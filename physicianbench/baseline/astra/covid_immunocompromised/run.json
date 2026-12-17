@@ -1,11 +1,23 @@
 {
+  "at": 1698217080000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "covid_immunocompromised",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-38fffa85",
-  "started": "2026-12-17T03:31:34.773Z",
+  "branch": "pb-v3-gui-astra-5841e216-at1698217080000",
+  "started": "2026-12-17T23:15:02.446Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:33:41.707Z",
-  "seconds": 127
+  "turns": 1,
+  "usage": {
+    "input_tokens": 877541,
+    "cached_input_tokens": 852038,
+    "output_tokens": 3626
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:18:20.452Z",
+  "seconds": 198
 }

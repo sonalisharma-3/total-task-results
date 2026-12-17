@@ -1,3 +1,9 @@
-I signed the second-opinion note for Patient/sr-204. The history and audiogram favor **left superior semicircular canal dehiscence syndrome**. Autophony, sound- and strain-induced oscillopsia, and a large low-frequency air–bone gap with supranormal bone conduction and preserved acoustic reflexes argue against stapes fixation. I documented advice to **defer the June 24 left stapedotomy** pending evaluation.
+Signed the second-opinion note for MRN SYN-2341997. The leading diagnosis is **left superior semicircular canal dehiscence syndrome**. Autophony, sound- and strain-induced oscillopsia, and large low-frequency air–bone gaps with bone thresholds of −10 dB HL support a third-window disorder. Preserved acoustic reflexes argue against the outside diagnosis of stapes fixation.
 
-**The orders remain incomplete.** The EHR required a catalog selection and did not accept the free-text CT order. I verified the signed note and created a care coordination task requesting bilateral noncontrast high-resolution temporal bone CT with Pöschl and Stenvers reformats, bilateral cervical and ocular VEMPs, neurotology review, and contact with the outside surgeon. The order worklist showed zero open orders. I left the follow-up item open.
+Signed and verified three orders in the chart:
+
+- High-resolution bilateral temporal bone CT without contrast, with 0.5–0.6 mm sections and Pöschl and Stenvers reformats
+- Bilateral cervical and ocular vestibular evoked myogenic potentials
+- Neurotology consultation
+
+The signed note recommends **postponing the June 24 left stapedotomy with prosthesis** pending review of imaging and physiologic testing. This was documented as advice. The outside surgical booking was not changed. The EHR showed an inbox count of zero.

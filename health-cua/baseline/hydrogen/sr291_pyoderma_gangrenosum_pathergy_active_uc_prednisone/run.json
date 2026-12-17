@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr291_pyoderma_gangrenosum_pathergy_active_uc_prednisone",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-640a4182",
-  "started": "2026-12-17T02:41:24.155Z",
+  "branch": "hcua-v3-gui-hydrogen-e1c74716-at1717426800000",
+  "started": "2026-12-17T23:12:30.261Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:43:49.963Z",
-  "seconds": 146
+  "stop": "final",
+  "turns": 86,
+  "usage": {
+    "input_tokens": 1688341,
+    "output_tokens": 4939,
+    "cached_tokens": 1105211,
+    "thoughts_tokens": 8812,
+    "total_tokens": 1702092
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:17:00.397Z",
+  "seconds": 270
 }

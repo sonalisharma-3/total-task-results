@@ -1,5 +1,5 @@
-I signed and verified the cardiology note for Patient/sr-285. The outside echocardiogram documents hypertrophic cardiomyopathy with provocable outflow obstruction. Clinical AF in this setting warrants long-term anticoagulation despite a CHA₂DS₂-VASc score of 0. I recommended warfarin 5 mg orally daily initially, titrated to INR 2–3, because carbamazepine can reduce DOAC exposure.
+I signed the cardiology note and verified the orders for **warfarin 5 mg orally once daily**, INR monitoring, TSH, transthoracic echocardiography, and ambulatory ECG monitoring. Warfarin entered the pharmacy verification queue.
 
-**The prescription and diagnostic orders remain unsigned.** The EHR required catalog selections and returned no selectable matches for warfarin, thyroid testing, transthoracic echocardiography, PT/INR, or Holter monitoring. Warfarin initiation is therefore unconfirmed.
+The scanned echocardiogram showed **obstructive hypertrophic cardiomyopathy**. With documented paroxysmal AF, long-term anticoagulation is indicated despite a CHA₂DS₂-VASc score of 0. Carbamazepine can reduce direct oral anticoagulant exposure and can also reduce warfarin’s effect. Warfarin allows dose adjustment against a measured INR.
 
-I created an anticoagulation clinic task to coordinate prescribing and an INR check within three days of initiation. I left the inbox work open because the orders remain pending.
+The signed plan calls for an **INR within 3 days**, with a target of **2–3**, and HCM follow-up within 2–4 weeks for rhythm review and sudden-death risk assessment. The inbox showed zero items.

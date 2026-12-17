@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr250_young_adult_transaminases_low_ceruloplasmin_wilson_confirmation",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-a3ba5cd7-at1717426800000",
+  "started": "2026-12-17T23:16:34.187Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 77,
+  "cost_usd": 1.9610629999999998,
+  "usage": {
+    "input_tokens": 82,
+    "cache_creation_input_tokens": 94598,
+    "cache_read_input_tokens": 4199155,
+    "output_tokens": 18206,
+    "output_tokens_details": {
+      "thinking_tokens": 3479
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 94598,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1193,
+        "cache_read_input_tokens": 133090,
+        "cache_creation_input_tokens": 704,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 704
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:19:38.260Z",
+  "seconds": 184
+}

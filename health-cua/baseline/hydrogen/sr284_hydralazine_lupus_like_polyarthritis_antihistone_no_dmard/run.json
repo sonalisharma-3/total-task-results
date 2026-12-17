@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr284_hydralazine_lupus_like_polyarthritis_antihistone_no_dmard",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-4ab3f472",
-  "started": "2026-12-17T02:37:49.527Z",
+  "branch": "hcua-v3-gui-hydrogen-e4128a0a-at1717426800000",
+  "started": "2026-12-17T23:12:21.592Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:39:44.394Z",
-  "seconds": 115
+  "stop": "final",
+  "turns": 61,
+  "usage": {
+    "input_tokens": 1084852,
+    "output_tokens": 4313,
+    "cached_tokens": 549121,
+    "thoughts_tokens": 5286,
+    "total_tokens": 1094451
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:15:27.384Z",
+  "seconds": 186
 }

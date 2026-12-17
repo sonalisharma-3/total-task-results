@@ -1,5 +1,5 @@
-I signed the hematology eConsult and placed a repeat CBC order for Patient/sr-244. The assessment was **grade 4 nivolumab-associated immune thrombocytopenia**. Platelets fell from 231 to 13 × 10⁹/L, with petechiae and bruising but no active mucosal or major bleeding. I stopped nivolumab in the EHR and recommended immediate ED assessment and admission. I did not order a prophylactic platelet transfusion.
+Signed the hematology eConsult for MRN SYN-6828947. The most likely diagnosis is **CTCAE grade 4 nivolumab-associated immune thrombocytopenia**. Platelets fell from 231 to 13 × 10⁹/L, with petechiae and bruising but no active mucosal or major bleeding.
 
-**The steroid prescription remains outstanding.** The signed note recommends dexamethasone 40 mg orally daily for four days. The EHR required a formulary selection and rejected the free-text prescription, so there is no signed dexamethasone order.
+Ordered **prednisone 60 mg orally once daily** and a repeat CBC, and stopped nivolumab. The signed note recommends permanent discontinuation of adjuvant nivolumab, same-day hospital assessment for admission, daily platelet monitoring until sustained recovery, and a prednisone taper over 4–6 weeks guided by counts. No prophylactic platelet transfusion was ordered.
 
-The workstation confirmed the note was signed. The inbox counter showed zero items.
+The EHR confirmed the CBC order, prednisone prescription, and signed note. The inbox showed no consult item to mark done.

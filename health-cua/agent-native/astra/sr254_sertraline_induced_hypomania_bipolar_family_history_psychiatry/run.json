@@ -1,10 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 3,
   "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
   "arm": "agent-native",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-an-astra-f5ea410b",
-  "started": "2026-12-16T22:12:03.895Z",
+  "branch": "hcua-v3-an-astra-d7c9f8b4-at1717426800000",
+  "started": "2026-12-17T22:51:58.547Z",
   "exit": 0,
-  "seconds": 47
+  "turns": 1,
+  "usage": {
+    "input_tokens": 142655,
+    "cached_input_tokens": 124660,
+    "output_tokens": 1897
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:52:45.028Z",
+  "seconds": 46
 }

@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr316_osteoporosis_persistently_low_alp_hypophosphatasia_no_bisphosphonate",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-b85e9d37",
-  "started": "2026-12-17T02:48:16.793Z",
+  "branch": "hcua-v3-gui-astra-9234dbdf-at1717426800000",
+  "started": "2026-12-17T22:57:52.523Z",
   "exit": 0,
-  "finished": "2026-12-17T02:49:52.801Z",
-  "seconds": 96
+  "turns": 1,
+  "usage": {
+    "input_tokens": 524380,
+    "cached_input_tokens": 502941,
+    "output_tokens": 2444
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:33.555Z",
+  "seconds": 101
 }

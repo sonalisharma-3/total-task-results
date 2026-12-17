@@ -1,0 +1,9 @@
+I added empagliflozin 10 mg once daily to the metformin, ordered a repeat A1c for 2024-09-03, and signed the assessment note. All three show as persisted on the chart.
+
+- **Why not the GLP-1 agonist cardiology suggested:** the patient's brother has medullary thyroid carcinoma with a RET mutation (MEN 2A), documented in the 2022 preventive visit note. The patient declined genetic testing, so his own status is unknown. That family history contraindicates GLP-1 receptor agonists such as semaglutide, and tirzepatide.
+- **Why an SGLT2 inhibitor:** it is the other class with proven cardiovascular benefit in established coronary disease, and nothing in the chart argues against it. A1c has risen from 7.6% to 8.7% on metformin 1000 mg twice daily. Kidney function is preserved (eGFR 74, urine albumin/creatinine 18 mg/g), and there is no history of ketoacidosis, genital or urinary infections, or foot ulcers. It is also oral, which matches his preference to avoid injections.
+- **Empagliflozin order:** it is signed and shows as "pending-verification / awaiting pharmacy". The instructions include holding it during acute illness with poor intake and for 3 days before planned surgery.
+- **Note:** it covers the rationale, the alternatives not chosen, counselling, a 3-month follow-up with a kidney function recheck, a possible increase to 25 mg, and re-offering RET testing.
+- **Inbox:** there was no item to mark done. The counter read 0 and the four folders I opened (patient messages, follow-ups and requests, signed reports, monitoring alerts) were empty; I did not open the other seven.
+
+The note says cardiology will be told why their recommendation was not followed and that the patient will be contacted with the plan. I did not send either message.

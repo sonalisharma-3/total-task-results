@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr290_masld_ferritin_after_iv_iron_fib4_repeat_iron_studies",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-f3dd5946",
-  "started": "2026-12-17T02:41:09.364Z",
+  "branch": "hcua-v3-gui-astra-56e6ce2a-at1717426800000",
+  "started": "2026-12-17T22:56:40.188Z",
   "exit": 0,
-  "finished": "2026-12-17T02:42:44.629Z",
-  "seconds": 95
+  "turns": 1,
+  "usage": {
+    "input_tokens": 525971,
+    "cached_input_tokens": 501627,
+    "output_tokens": 2407
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:12.259Z",
+  "seconds": 92
 }

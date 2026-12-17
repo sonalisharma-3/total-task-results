@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr238_urinary_retention_prior_psa_31_firm_nodule_prostate_mri_no_5ari",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-0e1a7cda-at1717426800000",
+  "started": "2026-12-17T23:15:00.874Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 42,
+  "cost_usd": 0.9489911999999998,
+  "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 44903,
+    "cache_read_input_tokens": 2089456,
+    "output_tokens": 8581,
+    "output_tokens_details": {
+      "thinking_tokens": 929
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 44903,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 972,
+        "cache_read_input_tokens": 83653,
+        "cache_creation_input_tokens": 446,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 446
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:16:36.114Z",
+  "seconds": 95
+}

@@ -1,5 +1,5 @@
-The bursal aspirate and both pre-antibiotic blood culture sets grew MSSA, confirming **right olecranon septic bursitis with bacteremia**. Oral cephalexin is inadequate despite improvement in the elbow, fever, and inflammatory markers.
+Both blood culture sets and the right olecranon bursal aspirate grew MSSA. The infection had spread beyond the bursa. The improving elbow exam and falling CRP did not establish bloodstream clearance.
 
-I signed and verified the ID note and placed CBC and CMP orders. I also verified a STAT direct-admission request for repeat peripheral blood cultures, cefazolin 2 g IV every 8 hours, transthoracic echocardiography, and orthopedic assessment of the residual collection.
+I stopped cephalexin and placed orders for same-day direct admission, **cefazolin 2 g IV every 8 hours**, two peripheral blood culture sets with repeat cultures every 24–48 hours until clearance, and transthoracic echocardiography.
 
-**The individual cefazolin, blood culture, and echocardiogram orders remain unsigned.** The EHR required catalog selections and returned no matching entries. The admission request remains open. Admission, culture collection, and antimicrobial administration are unconfirmed.
+I verified the orders and signed the ID note. It documents reassessment for drainage and at least 14 days of IV therapy from the first sustained negative blood culture if uncomplicated bacteremia is confirmed. The inbox showed zero items.

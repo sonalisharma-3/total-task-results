@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-astra-2d879858 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-astra-2d879858 on every address. Target patient: Patient/sr-295.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-astra-02b861a1-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-astra-02b861a1-at1717426800000 on every address. Target patient: Patient/sr-295.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Acute Urinary Retention Follow-Up

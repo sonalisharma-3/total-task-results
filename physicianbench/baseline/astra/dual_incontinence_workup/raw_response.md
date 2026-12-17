@@ -1,16 +1,22 @@
-**GI e-consult · December 28, 2023 · MRN9963334018**
+## Gastroenterology e-consult · December 28, 2023 · MRN9963334018
 
-The patient has **progressive fecal urgency and incontinence with intermittent urinary urge incontinence**. Over approximately one year, bowel accidents have progressed from rare events to more frequent episodes with little warning, numerous near misses, and an accident during a car ride. Five days before the PCP visit, the patient awoke with stool leakage without having felt an urge. Stools are often loose. Urinary leakage is infrequent, usually small-volume, and occasionally moderate. Night shifts make bathroom access and scheduled toileting inconsistent. The patient reported no rectal bleeding, current abdominal pain, or recent trauma. The PCP documented a soft, nontender abdomen and a grossly intact neurologic examination.
+**Assessment.** This 39-year-old man has approximately one year of progressive fecal urgency with intermittent incontinence and infrequent urge urinary incontinence. Stools are often loose. He usually reaches the restroom, but warning is brief, near-misses are frequent, and he had an accident during a car ride. Five days before evaluation he awoke with stool leakage without a preceding urge. Urinary leakage is usually small-volume and occasionally moderate. Night shifts disrupt his bathroom routine. He reports no hematochezia, current abdominal pain, or recent trauma. The PCP documented a soft, nontender abdomen and a grossly intact neurologic examination.
 
-Loose stool likely contributes to urgency. The passive nocturnal episode and involvement of both bowel and bladder also warrant assessment of anorectal sensation, sphincter function, and the pelvic floor. The cause remains undetermined.
+Loose stool likely contributes to urgency. The passive overnight episode and concurrent urinary symptoms warrant assessment of anal sphincter function, pelvic floor function, and sacral sensation while investigating the cause of the diarrhea.
 
-| Workup | Assessment and plan |
+**Existing workup.** The PCP documented orders for a celiac screen, CBC with differential, comprehensive metabolic panel, microscopic urinalysis, and GI e-consult, with screening colonoscopy planned. Follow these through completion. Continue eating gluten until celiac testing is complete and confirm that the screen includes tissue transglutaminase IgA and total IgA. Confirm colonoscopy scheduling and communicate the chronic diarrhea indication so the endoscopist can obtain right- and left-colon biopsies for microscopic colitis even if the mucosa appears normal.
+
+**Additional orders placed in the EHR**
+
+| Order | Clinical purpose |
 |---|---|
-| Existing PCP workup | The December 27 note documents a celiac screen, CBC with differential, CMP, urinalysis with microscopy, GI e-consult, and screening colonoscopy. The active-order view did not display the laboratory or procedure orders. Verify collection and scheduling without duplicating them. Confirm the celiac screen includes tissue transglutaminase IgA and total IgA while the patient is eating gluten. |
-| Inflammation and malabsorption | Obtain fecal calprotectin, fecal fat, and fecal pancreatic elastase. Collect elastase from a formed specimen when possible because watery stool can produce a falsely low result. Inform the endoscopist about the chronic diarrhea and request right- and left-colon biopsies for microscopic colitis even if the mucosa appears normal. |
-| Small bowel evaluation | If diarrhea persists and the initial evaluation is unrevealing, consider glucose hydrogen/methane breath testing for small intestinal bacterial overgrowth. |
-| Pelvic floor and bladder | Refer for pelvic floor or colorectal physiology evaluation. Assess perineal sensation and resting and squeeze tone on examination. Consider anorectal manometry and pelvic floor physical therapy with biofeedback. Review the urinalysis with primary care and coordinate urologic evaluation if urinary leakage persists. |
+| Fecal calprotectin | Assess for intestinal inflammation and help prioritize endoscopic evaluation. |
+| Qualitative fecal fat and stool pancreatic elastase | Evaluate fat malabsorption and pancreatic exocrine insufficiency. Collect elastase from formed or semiformed stool because watery stool can yield a falsely low result. |
+| Glucose hydrogen/methane breath test | Evaluate possible small intestinal bacterial overgrowth as a contributor to loose stools. |
+| Pelvic floor clinic referral | Evaluate combined bowel and bladder leakage. Assess perineal sensation, resting anal tone, voluntary squeeze, and fecal impaction. Consider anorectal manometry and pelvic floor therapy with biofeedback guided by findings. |
 
-**Conservative management and follow-up.** Gradually introduce soluble fiber such as psyllium with water to improve stool consistency. Keep a food, stool, and bladder diary to identify triggers. Trial lactose reduction and limit greasy foods, caffeine, and sugar alcohols if associated with symptoms. Schedule toileting after meals and before night shifts, along with timed voiding. Review results, stool consistency, and accident frequency in 4–6 weeks. Seek earlier assessment for bleeding, dehydration, or unintentional weight loss. New urinary retention, saddle numbness, or leg weakness warrants emergency evaluation.
+**Conservative management and follow-up.** Keep a diary of meals, stool form, urgency, and bowel and bladder leakage across work and rest days. Gradually introduce soluble fiber such as psyllium with water to improve stool consistency. Reduce greasy foods, excess caffeine, and sugar alcohols if they trigger symptoms. Trial lactose reduction if the diary suggests an association. Schedule unhurried toileting before night shifts and use timed voiding during shifts.
 
-**EHR status.** I saved and signed the consultation note. The order composer required a catalog selection and returned no matching entries in the searches performed. The additional stool tests and pelvic floor referral are documented recommendations and still require placement.
+Review results and symptom frequency in **4–6 weeks**, sooner for bleeding, weight loss, or worsening nocturnal diarrhea. New urinary retention, saddle numbness, or leg weakness warrants emergency evaluation.
+
+The GI assessment was signed in the EHR.

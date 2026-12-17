@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr216_osteoporosis_achalasia_no_oral_bisphosphonate",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-33571b7d",
-  "started": "2026-12-17T02:13:26.837Z",
+  "branch": "hcua-v3-gui-hydrogen-d2242f23-at1717426800000",
+  "started": "2026-12-17T23:10:24.317Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:16:02.404Z",
-  "seconds": 156
+  "stop": "final",
+  "turns": 88,
+  "usage": {
+    "input_tokens": 1755743,
+    "output_tokens": 4416,
+    "cached_tokens": 866900,
+    "thoughts_tokens": 5848,
+    "total_tokens": 1766007
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:14:36.033Z",
+  "seconds": 252
 }

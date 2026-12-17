@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-34ec43ec",
-  "started": "2026-12-17T02:44:00.807Z",
+  "branch": "hcua-v3-gui-luna-347e2acb-at1717426800000",
+  "started": "2026-12-17T23:15:01.064Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:45:18.130Z",
-  "seconds": 77
+  "turns": 1,
+  "usage": {
+    "input_tokens": 110093,
+    "cached_input_tokens": 100435,
+    "output_tokens": 420
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:22.832Z",
+  "seconds": 22
 }

@@ -1,11 +1,22 @@
 {
+  "at": 1708336320000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 35,
   "task": "ear_canal_dermatitis",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-9e464a8a",
-  "started": "2026-12-17T03:35:04.555Z",
+  "branch": "pb-v3-gui-astra-cac4621a-at1708336320000",
+  "started": "2026-12-17T22:55:03.868Z",
   "exit": 0,
-  "finished": "2026-12-17T03:36:45.232Z",
-  "seconds": 101
+  "turns": 1,
+  "usage": {
+    "input_tokens": 615194,
+    "cached_input_tokens": 591905,
+    "output_tokens": 2405
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:57:32.678Z",
+  "seconds": 149
 }

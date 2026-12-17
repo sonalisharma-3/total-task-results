@@ -1,3 +1,1 @@
-The chart review and signed assessment are complete. The note documents suspected olmesartan-associated sprue-like enteropathy, the negative celiac serology and failed gluten-free diet, the medication decision, HLA-DQ2/DQ8 testing, and follow-up.
-
-I stopped olmesartan with the suspected enteropathy reason. **I could not place the amlodipine or HLA-DQ2/DQ8 orders**: the medication composer rejected free text and required a formulary selection, and I did not complete a diagnostic test order. The refill-request folder showed no item, so there was no inbox item to mark done.
+I couldn’t complete the EHR work. The physician workstation opened, but searching for `sr-310` did not open the patient chart, so I couldn’t review the history or safely place orders and sign a note. No orders or documentation were saved, and I couldn’t mark the inbox item done.

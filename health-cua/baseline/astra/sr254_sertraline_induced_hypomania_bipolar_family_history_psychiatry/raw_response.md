@@ -1,3 +1,5 @@
-I signed and verified the note for MRN SYN-6103668. It documents a probable sertraline-associated hypomanic switch and suspected bipolar spectrum illness. The plan keeps sertraline discontinued, avoids antidepressant monotherapy, and calls for same-day psychiatric assessment, emergency evaluation if safety deteriorates, and PCP follow-up within 24 hours.
+I signed an **urgent same-day psychiatry referral** and the assessment and safety plan for Patient/sr-254. I verified the referral in the chart and the note’s signed status. The inbox showed zero items.
 
-I created and verified an urgent psychiatry coordination task. The EHR did not accept psychiatry as a signed referral order, so the formal referral remains outstanding. I left the task open pending handoff. No new medication was prescribed.
+The six-day change in sleep, speech, activity, and spending is most consistent with a **probable sertraline-associated hypomanic switch**. Her father’s bipolar I disorder raises concern for an underlying bipolar spectrum disorder. The note keeps that diagnosis provisional pending reassessment of impairment and the course after stopping sertraline.
+
+The plan keeps sertraline discontinued, avoids antidepressant monotherapy, and defers a new psychotropic until same-day assessment. The patient’s last documented denial of suicidal thoughts was during the overnight call. The signed plan calls for an immediate safety reassessment, emergency evaluation if unsafe or deteriorating, and follow-up within 24 hours.

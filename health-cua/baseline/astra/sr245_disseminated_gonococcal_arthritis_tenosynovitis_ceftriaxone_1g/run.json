@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr245_disseminated_gonococcal_arthritis_tenosynovitis_ceftriaxone_1g",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-ce6c7d13",
-  "started": "2026-12-17T02:26:55.362Z",
+  "branch": "hcua-v3-gui-astra-ebb5bf89-at1717426800000",
+  "started": "2026-12-17T22:54:50.804Z",
   "exit": 0,
-  "finished": "2026-12-17T02:28:57.162Z",
-  "seconds": 122
+  "turns": 1,
+  "usage": {
+    "input_tokens": 619983,
+    "cached_input_tokens": 595937,
+    "output_tokens": 2958
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:56.228Z",
+  "seconds": 125
 }

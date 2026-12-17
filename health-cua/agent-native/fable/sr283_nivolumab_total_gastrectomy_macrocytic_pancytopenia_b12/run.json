@@ -1,0 +1,53 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr283_nivolumab_total_gastrectomy_macrocytic_pancytopenia_b12",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-7145cd60-at1717426800000",
+  "started": "2026-12-17T22:56:48.230Z",
+  "exit": 0,
+  "turns": 57,
+  "cost_usd": 1.8865830000000008,
+  "usage": {
+    "input_tokens": 88,
+    "cache_creation_input_tokens": 67370,
+    "cache_read_input_tokens": 3325495,
+    "output_tokens": 13677,
+    "output_tokens_details": {
+      "thinking_tokens": 939
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 67370
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1050,
+        "cache_read_input_tokens": 105763,
+        "cache_creation_input_tokens": 803,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 803,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T22:59:05.172Z",
+  "seconds": 137
+}

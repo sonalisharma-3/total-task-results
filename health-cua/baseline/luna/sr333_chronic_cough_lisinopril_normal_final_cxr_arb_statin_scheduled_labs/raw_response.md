@@ -1,3 +1,1 @@
-The signed progress note is in the chart. I also discontinued lisinopril with the reason recorded and signed CMP and lipid panel orders. The inbox had no patient messages to mark done.
-
-The work is **incomplete**: I could not place the losartan, empagliflozin, or atorvastatin prescriptions because the prescribing form rejected free text and I couldn’t select a formulary item. I also did not place the scheduled follow-up lab orders. The note describes those intended medication changes and follow-up dates, so it should be reconciled with the orders before this plan is treated as complete.
+I couldn’t complete the visit: the EHR search field accepted `sr-333`, but no patient result appeared, and I couldn’t access the chart to review it or safely place orders and sign a note. No clinical work was entered.

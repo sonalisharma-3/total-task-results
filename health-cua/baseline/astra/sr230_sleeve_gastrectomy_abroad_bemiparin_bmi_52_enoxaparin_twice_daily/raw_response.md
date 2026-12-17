@@ -1,5 +1,5 @@
-**The enoxaparin order remains unsigned.** The EHR returned no selectable formulary entry for enoxaparin or Lovenox and rejected free-text prescribing. I verified that the hematology assessment and plan was signed in the chart for MRN SYN-3845228. I left the inbox unchanged because the prescription is pending.
+Ordered **enoxaparin 40 mg subcutaneously every 12 hours** for postoperative VTE prophylaxis in patient SYN-3845228. Start when the next bemiparin dose is due, without overlap, and stop after **28 total days of prophylaxis**, counting days already covered by bemiparin.
 
-The signed plan specifies **enoxaparin 40 mg subcutaneously every 12 hours** for extended VTE prophylaxis after sleeve gastrectomy. Start when the next bemiparin dose is due, without overlap. The planned last day is **June 25, 2024**, counting May 29 as day one of the original 28-day discharge course.
+The signed hematology note documents the recent sleeve gastrectomy, the rationale for twice-daily prophylaxis at 146 kg and BMI 51.7, creatinine of 0.8 mg/dL, and platelets of 284 K/µL. It also documents avoiding apixaban and other oral factor Xa inhibitors because absorption is uncertain this soon after bariatric surgery.
 
-Weight was 146 kg and BMI 51.7, supporting twice-daily prophylactic dosing. Creatinine was 0.8 mg/dL and platelets were 284,000/µL. The note documents avoidance of apixaban and other oral factor Xa inhibitors because absorption is uncertain soon after bariatric surgery.
+The EHR confirmed that the order entered the pharmacy verification queue and that the note was signed and final. I found no matching inbox item to mark done.

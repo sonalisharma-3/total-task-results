@@ -1,0 +1,53 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-a3e653f4-at1717426800000",
+  "started": "2026-12-17T22:57:00.126Z",
+  "exit": 0,
+  "turns": 57,
+  "cost_usd": 2.0905058,
+  "usage": {
+    "input_tokens": 72,
+    "cache_creation_input_tokens": 84811,
+    "cache_read_input_tokens": 2969299,
+    "output_tokens": 16199,
+    "output_tokens_details": {
+      "thinking_tokens": 880
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 84811
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 939,
+        "cache_read_input_tokens": 122480,
+        "cache_creation_input_tokens": 1527,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1527,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T22:59:45.379Z",
+  "seconds": 165
+}

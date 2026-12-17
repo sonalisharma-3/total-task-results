@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr288_incidental_nodule_outside_ldct_growth_doubling_time_pet",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-88068e06",
-  "started": "2026-12-17T02:39:47.734Z",
+  "branch": "hcua-v3-gui-astra-4621a389-at1717426800000",
+  "started": "2026-12-17T22:56:37.838Z",
   "exit": 0,
-  "finished": "2026-12-17T02:41:47.260Z",
-  "seconds": 120
+  "turns": 1,
+  "usage": {
+    "input_tokens": 504182,
+    "cached_input_tokens": 482660,
+    "output_tokens": 2011
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:11.865Z",
+  "seconds": 94
 }

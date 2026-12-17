@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr300_thigh_pain_continuous_alendronate_fills_atypical_femur_fracture_imaging",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-4c3ad90f",
-  "started": "2026-12-17T02:43:34.396Z",
+  "branch": "hcua-v3-gui-astra-674b81d8-at1717426800000",
+  "started": "2026-12-17T22:57:06.478Z",
   "exit": 0,
-  "finished": "2026-12-17T02:45:18.565Z",
-  "seconds": 104
+  "turns": 1,
+  "usage": {
+    "input_tokens": 363795,
+    "cached_input_tokens": 341398,
+    "output_tokens": 1974
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:26.933Z",
+  "seconds": 80
 }

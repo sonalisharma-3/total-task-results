@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-gui-fable-c4337aa5-at1717426800000",
+  "started": "2026-12-17T23:04:57.660Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 120,
+  "cost_usd": 3.084899799999999,
+  "usage": {
+    "input_tokens": 106,
+    "cache_creation_input_tokens": 110677,
+    "cache_read_input_tokens": 3195699,
+    "output_tokens": 16852,
+    "output_tokens_details": {
+      "thinking_tokens": 2943
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 110677,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 925,
+        "cache_read_input_tokens": 114289,
+        "cache_creation_input_tokens": 2032,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2032
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:08:11.809Z",
+  "seconds": 194
+}

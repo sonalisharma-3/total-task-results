@@ -1,5 +1,7 @@
-I signed the allergy consultation for MRN SYN-8627959 and verified the signed status. The leading diagnosis is **hypocomplementemic urticarial vasculitis**. The nurse documented a tender, burning plaque that remained fixed for 48 hours and developed peripheral purpura. Arthralgias, elevated ESR and CRP, and low C3 and C4 further support biopsy before treating this as chronic spontaneous urticaria.
+**Suspected hypocomplementemic urticarial vasculitis.** The eruption meets the duration criterion for chronic urticaria, but the nurse-confirmed 48-hour plaque, burning, residual purpura, arthralgias, elevated ESR and CRP, and low C3 and C4 make a diagnosis of chronic spontaneous urticaria premature.
 
-I placed and verified **CBC and CMP orders**. The remaining orders are incomplete. The EHR required a catalog selection, and I could not verify signed orders for the skin biopsies, urine studies, complement and autoimmune testing, or specialty referrals. I entered care-coordination tasks for those studies and for dermatology and rheumatology evaluation. The inbox showed zero items.
+I signed the consultation note and verified nine active diagnostic and referral orders for **Patient/sr-227**. These include paired skin biopsies for histology and direct immunofluorescence, rheumatology consultation, and testing for renal involvement, complement consumption and autoimmune disease. The dermatology order requests urgent biopsy in its text, although its EHR priority displays as routine.
 
-The signed plan continues cetirizine for symptom relief and defers omalizumab and further empiric systemic steroids pending biopsy, with urgent evaluation for signs of organ involvement.
+Continue cetirizine for symptom relief and reconcile the daily versus twice-daily dosing recorded in the chart. Defer omalizumab, repeat prednisone bursts and empiric immunosuppression pending biopsy and systemic assessment. The signed note documents escalation and referral criteria.
+
+The follow-up inbox showed no item to mark done.

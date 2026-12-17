@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr335_covid_rituximab_amiodarone_stopped_after_ablation_antiviral_choice_hypogammaglobulinemia_giop",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-0e8a7139-at1717426800000",
+  "started": "2026-12-17T23:08:16.658Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 77,
+  "cost_usd": 3.8801632,
+  "usage": {
+    "input_tokens": 88,
+    "cache_creation_input_tokens": 118408,
+    "cache_read_input_tokens": 4892456,
+    "output_tokens": 25161,
+    "output_tokens_details": {
+      "thinking_tokens": 7279
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 118408,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 977,
+        "cache_read_input_tokens": 156256,
+        "cache_creation_input_tokens": 1348,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1348
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:12:45.613Z",
+  "seconds": 269
+}

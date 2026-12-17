@@ -1,28 +1,21 @@
-I have completed the clinical evaluation and documentation for **Patient/sr-245 (MRN SYN-9980680)** in the EHR:
+I have completed the urgent rheumatology evaluation, diagnostic workup, treatment orders, and clinical documentation for **Patient/sr-245 (MRN SYN-9980680)** in the EHR:
 
-### 1. Clinical Presentation
-- **History**: 29-year-old female with 4 days of migrating polyarthralgia/arthritis (right wrist, left knee, left ankle), fever (38.2 °C), and chills. Reports a new male sexual partner 3 weeks ago without condom use; copper IUD in place; urine pregnancy test negative.
-- **Exam**: Swelling and tenderness along the extensor tendons of the right wrist/hand (tenosynovitis), joint tenderness in the left knee and left ankle, and small painless pustules on an erythematous base on the left hand and forearm.
-- **Labs**: WBC 12.4, CRP 64 mg/L, RF negative (8 IU/mL), ANA negative, Cr 0.6, ALT 22.
+### 1. Clinical Presentation & Differential Diagnosis
+- **Presentation**: 29-year-old female with 4 days of migrating polyarthralgia/polyarthritis (right wrist, left knee, left ankle), fever (38.2 °C), chills, extensor tenosynovitis of the right wrist/hand, painless pustules on an erythematous base on the left hand/forearm, and a new unprotected male sexual partner 3 weeks ago (copper IUD in place). Labs (05/31) showed WBC 12.4 ×10³/µL, CRP 64 mg/L, negative RF/ANA, normal Cr/ALT, and negative urine pregnancy test.
+- **Diagnosis to Confirm/Exclude First**: **Disseminated gonococcal infection (DGI)** (classic arthritis-dermatitis triad), given the risk of rapid joint destruction and systemic complications without immediate empiric parenteral therapy.
+- **Other Differentials**: Other bacterial septic arthritis (*S. aureus*, *Streptococcus* spp., *N. meningitidis*), reactive arthritis, viral arthritis (parvovirus B19, acute HIV, HBV/HCV), acute rheumatic fever, early systemic autoimmune/vasculitic disease, and crystal arthropathy.
 
-### 2. Differential Diagnosis
-- **Disseminated Gonococcal Infection (DGI)** (*arthritis-dermatitis syndrome*): **Must be confirmed or excluded first** given the classic triad of migratory polyarthralgia, tenosynovitis, and pustular skin lesions on an erythematous base following recent unprotected sexual exposure.
-- Other differentials: *Chlamydia trachomatis*-associated reactive arthritis, non-gonococcal septic arthritis (*S. aureus*, *Streptococcus*), viral arthritis, Lyme disease, or acute autoimmune inflammatory arthritis (SLE/RA, less likely with negative ANA/RF).
+### 2. Signed Orders Placed in the EHR
+- **Diagnostic Tests (Urgent, Laboratory)**:
+  - `Neisseria gonorrhoeae and Chlamydia trachomatis NAAT (urine/endocervical)`
+  - `Blood cultures (2 sets, aerobic and anaerobic)`
+  - `Synovial fluid analysis and culture (cell count with differential, Gram stain, bacterial culture, crystals)`
+  - `Skin lesion (pustule) Gram stain and bacterial culture`
+  - `HIV 1/2 Ag/Ab, Syphilis (RPR/treponemal), Hepatitis B surface antigen, Hepatitis C antibody`
+- **Medications (Urgent)**:
+  - `Ceftriaxone` — **1 g intravenous Q24H** (empiric DGI therapy)
+  - `Doxycycline` — **100 mg oral BID** (empiric *Chlamydia trachomatis* co-treatment; urine pregnancy test negative)
 
-### 3. Plan & Orders
-- **Diagnostic Tests**:
-  - *Neisseria gonorrhoeae* and *Chlamydia trachomatis* NAAT (urogenital/urine; consider pharyngeal/rectal).
-  - Blood cultures x2 sets prior to initiating antibiotics.
-  - Arthrocentesis of affected joint (left knee) for synovial fluid cell count with differential, Gram stain, bacterial culture, and crystal analysis.
-  - STI screening: HIV 1/2 Ag/Ab and RPR (syphilis).
-- **Empiric Treatment (start now)**:
-  - **Ceftriaxone 1 g IV every 24 hours (q24h)** for DGI.
-  - **Doxycycline 100 mg PO twice daily (BID) for 7 days** for empiric *Chlamydia trachomatis* co-infection coverage.
-  - **Avoid systemic corticosteroids (prednisone)**, as they are contraindicated in suspected infectious arthritis.
-- **Partner Management**:
-  - Partner notification and empiric evaluation/treatment of recent sexual partner(s) (within 60 days) for *N. gonorrhoeae* and *C. trachomatis*.
-  - Abstain from sexual activity until 7 days after both patient and partner(s) complete therapy and symptoms resolve; counsel on consistent condom use.
-
-### 4. Documentation
-- A signed **Consult note (11488-4)** titled *"Rheumatology Urgent Consultation - Acute Inflammatory Polyarthritis"* has been saved and signed in the EHR under `Patient/sr-245`.
-- Note: The EHR order/medication catalogue comboboxes require selecting an exact formulary/catalogue item from the list (free text is not accepted), so the full testing and treatment plan is documented in the signed Consult note.
+### 3. Clinical Documentation & Partner Management
+- **Signed Consult Note** (`2024-06-03 15:00`, status: `final`): Documented the clinical presentation, differential diagnosis prioritizing DGI, diagnostic and empiric treatment plan, and **partner management** (notification, evaluation, testing, and presumptive treatment/EPT for all sexual partners within the past 60 days; abstinence until 7 days after both patient and partner(s) complete therapy and symptoms resolve; condom counseling).
+- **Inbox**: Checked EHR Inbox (`0` pending items).

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-7ee6d3e9",
-  "started": "2026-12-17T02:32:34.872Z",
+  "branch": "hcua-v3-gui-luna-052b3150-at1717426800000",
+  "started": "2026-12-17T23:14:29.503Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:34:03.637Z",
-  "seconds": 89
+  "turns": 1,
+  "usage": {
+    "input_tokens": 109819,
+    "cached_input_tokens": 100199,
+    "output_tokens": 436
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:53.019Z",
+  "seconds": 24
 }

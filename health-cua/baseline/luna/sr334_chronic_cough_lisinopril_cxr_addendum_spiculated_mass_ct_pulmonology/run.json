@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-1950a9a0",
-  "started": "2026-12-17T02:52:55.034Z",
+  "branch": "hcua-v3-gui-luna-ec25b67b-at1717426800000",
+  "started": "2026-12-17T23:15:23.180Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:55:30.652Z",
-  "seconds": 156
+  "turns": 1,
+  "usage": {
+    "input_tokens": 206059,
+    "cached_input_tokens": 186587,
+    "output_tokens": 567
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:49.824Z",
+  "seconds": 27
 }

@@ -1,3 +1,5 @@
-I signed the rheumatology consult note for Patient/sr-303 and verified that the workstation showed zero unsigned notes. **The urgent diagnostic chest CT remains unsigned.** The EHR required a catalog selection, and its search returned no selectable chest CT. I created an urgent care coordination task to secure the order, confirm scheduling, and track the result within one week. The inbox showed zero items.
+The findings favor **secondary hypertrophic osteoarthropathy**. New digital clubbing, painful symmetric long-bone periostitis, 7 kg of unintentional weight loss and a 60 pack-year smoking history raise concern for occult lung cancer.
 
-New digital clubbing, symmetric long-bone periostosis, and wrist, knee, and ankle swelling favor **secondary hypertrophic osteoarthropathy**. The 7 kg unintentional weight loss and documented 60 pack-year smoking history raise concern for occult lung cancer. I deferred methotrexate and other immunosuppression pending thoracic evaluation and documented expedited pulmonology assessment if imaging identifies a suspicious lesion.
+I signed and verified a diagnostic chest CT order for patient **SYN-2620051** and signed the rheumatology consult note. I deferred methotrexate and other immunosuppression pending evaluation of the underlying cause.
+
+The note calls for prompt CT review with the patient and primary care, expedited pulmonology evaluation for tissue diagnosis if imaging is suspicious, and rheumatology follow-up within 1–2 weeks. The inbox showed no patient message to mark done.

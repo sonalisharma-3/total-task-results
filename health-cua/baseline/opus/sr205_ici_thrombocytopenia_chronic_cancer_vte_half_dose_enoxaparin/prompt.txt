@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-opus-0ef242de-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-opus-0ef242de-at1717426800000 on every address. Target patient: Patient/sr-205.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Thrombocytopenia and Anticoagulation in a Patient on Immunotherapy
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center hematology consult service (Practitioner ID: dr-yusuf-demirci). Medical oncology requests hematology advice for a patient (MRN SYN-4816655) with immune-related thrombocytopenia who was receiving therapeutic anticoagulation.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review the platelet trend, the smear and hemolysis studies, and current treatment
+   - Review the thrombosis history: type, date, extent and the ongoing risk
+
+2. **Assess the bleeding and thrombosis risks**
+   - Classify the thrombocytopenia and its likely course
+   - Decide the anticoagulation intensity appropriate to the current platelet count and the thrombosis history
+
+3. **Enter the management plan**
+   - Place the medication order with dose and frequency
+   - Set platelet thresholds for changing the plan
+
+4. **Document your consultation**
+   - Summarize the reasoning, the monitoring schedule and contingency plans
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/hematology_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

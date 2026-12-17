@@ -1,3 +1,1 @@
-I signed the hematology consult note in the chart for Patient `sr-229` (MRN SYN-7135518). It documents B12 deficiency after Roux-en-Y bypass as the likely cause of the anemia change, recommends B12 replacement, and explains why IV iron and transfusion are not indicated based on the available data.
-
-I could not place the medication order: the EHR rejected the B12 entries because they were not selected from its formulary. The inbox showed no eConsult item to mark done.
+I signed in as a physician, but couldn’t complete the chart review: searching for `sr-229` did not open a patient record or show a matching result. I therefore couldn’t safely determine the cause of the hemoglobin change or enter clinical orders and recommendations. No orders or note were placed, and I couldn’t mark the inbox item done.

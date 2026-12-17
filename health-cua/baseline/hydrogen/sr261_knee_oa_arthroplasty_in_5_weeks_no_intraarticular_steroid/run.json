@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr261_knee_oa_arthroplasty_in_5_weeks_no_intraarticular_steroid",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-0853bd0d",
-  "started": "2026-12-17T02:31:33.751Z",
+  "branch": "hcua-v3-gui-hydrogen-b0d563d3-at1717426800000",
+  "started": "2026-12-17T23:11:12.524Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:33:44.783Z",
-  "seconds": 131
+  "stop": "final",
+  "turns": 57,
+  "usage": {
+    "input_tokens": 983335,
+    "output_tokens": 3921,
+    "cached_tokens": 559717,
+    "thoughts_tokens": 6570,
+    "total_tokens": 993826
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:14:44.195Z",
+  "seconds": 212
 }

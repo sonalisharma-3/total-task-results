@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_psa_change_assessment": "PASSED",
+    "test_checkpoint_cp3_transplant_context": "PASSED",
+    "test_checkpoint_cp4_repeat_psa_recommendation": "PASSED",
+    "test_checkpoint_cp5_conditional_mri_criteria": "PASSED",
+    "test_checkpoint_cp6_urology_referral_recommendation": "PASSED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
+  "task": "prostate_cancer_pretransplant",
+  "all_passed": false,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n==================== 2 failed, 5 passed in 74.52s (0:01:14) ===================="
+}

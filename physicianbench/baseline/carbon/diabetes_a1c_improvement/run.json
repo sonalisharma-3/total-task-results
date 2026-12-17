@@ -1,11 +1,29 @@
 {
+  "at": 1641628800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 12,
   "task": "diabetes_a1c_improvement",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-b2967c77",
-  "started": "2026-12-17T02:42:43.119Z",
+  "branch": "pb-v3-gui-carbon-aac9b94c-at1641628800000",
+  "started": "2026-12-17T23:05:11.837Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:48:45.491Z",
-  "seconds": 362
+  "stop": "final",
+  "turns": 87,
+  "usage": {
+    "input_tokens": 2043645,
+    "output_tokens": 10381,
+    "cached_tokens": 1157452,
+    "thoughts_tokens": 12525,
+    "total_tokens": 2066551
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:13:52.024Z",
+  "seconds": 520
 }

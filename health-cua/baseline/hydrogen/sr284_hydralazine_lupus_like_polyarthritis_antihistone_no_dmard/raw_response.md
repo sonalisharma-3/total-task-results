@@ -1,13 +1,30 @@
-I have completed the rheumatology evaluation and plan for Patient SYN-3786234 (`Patient/sr-284`):
+I have completed the rheumatology evaluation and entered all required actions in the EHR for **Patient/sr-284 (MRN SYN-3786234)**:
 
-### 1. Clinical Review & Differential Diagnosis
-- **Presentation**: 74-year-old female with 7 weeks of symmetric inflammatory polyarthritis (hands, wrists, knees), myalgias, fatigue, low-grade evening fevers (37.9°C), and 2 weeks of left-sided pleuritic chest pain with a small left pleural effusion on CXR (2024-05-24).
-- **Labs**: ANA 1:640 (homogeneous), anti-dsDNA negative, RF negative, anti-CCP negative, normal complements (C3 124 mg/dL, C4 27 mg/dL), ESR 56 mm/h, CRP 2.2 mg/dL, normal renal function (Cr 0.9 mg/dL), and normal urinalysis (no blood or protein).
-- **Medications**: Hydralazine 50 mg TID (started August 2021), amlodipine 10 mg daily, lisinopril 40 mg daily, chlorthalidone 25 mg daily, and vitamin B12.
-- **Diagnosis**: **Drug-induced lupus erythematosus (DILE) secondary to hydralazine** is the most likely diagnosis, supported by chronic hydralazine exposure, polyarthritis, serositis, high-titer homogeneous ANA, negative anti-dsDNA, normal complements, and absence of renal involvement.
+### 1. Clinical Data Reviewed
+- **Symptoms & Exam (2024-05-24 Progress Note)**: 77-year-old female with a 6-week history of symmetric polyarthralgia and >1 hour of morning stiffness (wrists, MCPs, PIPs, knees), 2 weeks of low-grade fevers and pleuritic chest pain, mild synovitis of bilateral wrists/MCPs, and diminished breath sounds at the left lung base. No malar rash, oral ulcers, photosensitivity, Raynaud phenomenon, or alopecia.
+- **Labs & Imaging (2024-05-24)**:
+  - **ANA**: Positive 1:640 (homogeneous pattern)
+  - **Complements**: C3 118 mg/dL (normal), C4 28 mg/dL (normal)
+  - **Urinalysis**: Negative protein, negative blood, no casts
+  - **CBC / Renal**: WBC 6.4 K/uL, Hgb 11.8 g/dL (mild normocytic anemia), Plt 248 K/uL, Cr 0.92 mg/dL
+  - **Chest X-ray**: Small left pleural effusion; no infiltrate or pulmonary edema
+- **Medication List & Start Dates**:
+  - **Hydralazine 50 mg PO TID (150 mg/day)**: Started **2023-09-12** (~7 months prior to symptom onset)
+  - **Lisinopril 40 mg PO daily**: Started 2016-06-15
+  - **Chlorthalidone 25 mg PO daily**: Started 2016-06-15
+  - **Amlodipine 10 mg PO daily**: Started 2016-06-15
+  - **Vitamin B12 5 mg/mL injectable**: Started 2016-06-15
 
-### 2. Actions Taken in the EHR
-- **Discontinued Causative Agent**: Stopped **Hydralazine 50 MG Oral Tablet** with reason `Drug-induced lupus erythematosus (DILE)`.
-- **Disease-Modifying Therapy**: Deferred methotrexate or other DMARDs, as DILE typically resolves within weeks to months after discontinuing hydralazine.
-- **Serologic Plan**: Recommended **anti-histone antibodies** to support the diagnosis of hydralazine-induced lupus (note: the order catalog search did not list anti-histone antibodies as a selectable catalog item in the UI, so it is documented in the consultation note).
-- **Documentation**: Created and **signed** a `Consult note (11488-4)` titled *"Rheumatology Consultation - Inflammatory Polyarthritis"* summarizing the clinical data, differential diagnosis, serologic plan, and management.
+### 2. Differential Diagnosis & Serologic Plan
+- **Most Likely Diagnosis**: **Drug-induced lupus erythematosus (DILE) secondary to hydralazine** (older adult with subacute symmetric polyarthritis, serositis/pleural effusion, fever, high-titer homogeneous ANA 1:640, normal complements, bland urinalysis, and clear temporal exposure to hydralazine 150 mg/day).
+- **Other Considerations**: Idiopathic SLE (less likely given age, normal C3/C4, bland UA, lack of mucocutaneous features, and hydralazine exposure), rheumatoid arthritis, and ANCA-associated vasculitis/paraneoplastic effusion.
+- **Signed Laboratory Orders Placed**:
+  1. **Anti-histone antibodies** (supports DILE; positive in >90–95% of hydralazine-induced lupus)
+  2. **Anti-dsDNA antibody** (ordered to help exclude idiopathic SLE; typically negative in DILE)
+  3. **Anti-Smith (anti-Sm) antibody** (ordered to help exclude idiopathic SLE; typically negative in DILE)
+
+### 3. Management & Documentation
+- **Discontinued Causative Agent**: Stopped **Hydralazine 50 mg Oral Tablet** in the EHR Medications tab with reason *"Suspected hydralazine-induced lupus erythematosus (drug-induced lupus)"*.
+- **Disease-Modifying Therapy**: **Not indicated** at this time, as DILE typically resolves within weeks to months after discontinuing the offending drug.
+- **Signed Clinical Note**: Saved and finalized a **Consult note (11488-4)** titled *"Rheumatology Consultation - Inflammatory Polyarthritis and Serositis"* (`2024-06-03 15:00`, status `final`) summarizing the data review, differential diagnosis, serologic plan, and management.
+- **Inbox**: Checked Inbox (`0` pending items).

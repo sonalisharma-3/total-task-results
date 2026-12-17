@@ -1,5 +1,7 @@
-I signed the hematology assessment for MRN SYN-8996079 and verified that the chart showed zero unsigned notes. **Chelation is not indicated now.** Ferritin rose to 2,810 ng/mL, but the marrow shows progression to very-high-risk MDS-IB2. He has declined transplant and accepts clinic-based disease-directed therapy.
+The current **IPSS-R is 8.5, very high risk**. The May marrow addendum superseded the hemodilute aspirate count. Core biopsy blasts of 12% contribute 3 points, the complex karyotype with four abnormalities contributes 4, hemoglobin 8.2 contributes 1, platelets 62 contribute 0.5, and ANC 0.9 contributes 0.
 
-**IPSS-R is 8.5, very high risk.** The May addendum’s 12% core blasts supersede the hemodilute aspirate count and contribute 3 points. Four cytogenetic abnormalities contribute 4 points, hemoglobin 8.2 contributes 1, platelets 62 contribute 0.5, and ANC 0.9 contributes 0.
+I deferred iron chelation despite ferritin of 2,810 ng/mL. The patient has progressed to MDS with increased blasts-2, declines transplant, and accepts clinic-based disease-directed therapy. Deferasirox is contraindicated in high-risk MDS.
 
-**Azacitidine remains unsigned.** At 172 cm and 70 kg, Mosteller BSA is 1.83 m². At 75 mg/m², the dose is **137 mg subcutaneously daily on days 1–7 of each 28-day cycle**. The EHR returned no selectable azacitidine entry and rejected free text. I verified creation of an urgent hematology and oncology pharmacy task for consent, baseline laboratory review and signed chemotherapy order entry. I left that task open because treatment initiation remains pending.
+I ordered **azacitidine 137 mg subcutaneously once daily on days 1–7 of each 28-day cycle**. At 172 cm and 70 kg, his Mosteller body surface area is 1.83 m², giving 137 mg per dose at 75 mg/m². I reviewed the custom-medication alert and verified that the order entered the pharmacy verification queue.
+
+I verified the signed hematology note, including pretreatment review, weekly blood counts initially, transfusion support, and follow-up with the treating hematologist this week. The inbox showed no patient message or follow-up request to mark done.

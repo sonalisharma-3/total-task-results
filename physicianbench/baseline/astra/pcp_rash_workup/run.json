@@ -1,11 +1,23 @@
 {
+  "at": 1684393200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "pcp_rash_workup",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-bfd39d16",
-  "started": "2026-12-17T03:58:39.191Z",
+  "branch": "pb-v3-gui-astra-6f9c7d61-at1684393200000",
+  "started": "2026-12-17T23:15:02.825Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:59:59.342Z",
-  "seconds": 80
+  "turns": 1,
+  "usage": {
+    "input_tokens": 542495,
+    "cached_input_tokens": 527628,
+    "output_tokens": 2832
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:18:43.821Z",
+  "seconds": 221
 }

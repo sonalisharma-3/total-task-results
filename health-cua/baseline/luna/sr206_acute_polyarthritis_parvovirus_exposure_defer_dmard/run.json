@@ -1,10 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-gui-luna-e4457960",
-  "started": "2026-12-16T22:24:35.718Z",
+  "branch": "hcua-v3-gui-luna-60af0e9b-at1717426800000",
+  "started": "2026-12-17T23:13:28.814Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "seconds": 106
+  "turns": 1,
+  "usage": {
+    "input_tokens": 84951,
+    "cached_input_tokens": 77563,
+    "output_tokens": 348
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:13:44.791Z",
+  "seconds": 16
 }

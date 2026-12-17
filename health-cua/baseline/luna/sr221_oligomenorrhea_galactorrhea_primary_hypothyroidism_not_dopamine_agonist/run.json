@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-03c5ddad",
-  "started": "2026-12-17T02:15:09.539Z",
+  "branch": "hcua-v3-gui-luna-1f6c90f8-at1717426800000",
+  "started": "2026-12-17T23:13:47.636Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:17:11.837Z",
-  "seconds": 122
+  "turns": 1,
+  "usage": {
+    "input_tokens": 147160,
+    "cached_input_tokens": 131968,
+    "output_tokens": 504
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:17.071Z",
+  "seconds": 29
 }

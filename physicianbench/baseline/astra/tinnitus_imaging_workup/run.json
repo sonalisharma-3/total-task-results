@@ -1,11 +1,23 @@
 {
+  "at": 1703491200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "tinnitus_imaging_workup",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-33cd1102",
-  "started": "2026-12-17T04:15:33.160Z",
+  "branch": "pb-v3-gui-astra-b97e496c-at1703491200000",
+  "started": "2026-12-17T23:17:54.497Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:17:11.388Z",
-  "seconds": 98
+  "turns": 1,
+  "usage": {
+    "input_tokens": 523347,
+    "cached_input_tokens": 511449,
+    "output_tokens": 2606
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:19:53.284Z",
+  "seconds": 119
 }

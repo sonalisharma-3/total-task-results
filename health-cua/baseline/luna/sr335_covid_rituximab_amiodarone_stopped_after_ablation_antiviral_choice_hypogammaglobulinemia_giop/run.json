@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr335_covid_rituximab_amiodarone_stopped_after_ablation_antiviral_choice_hypogammaglobulinemia_giop",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-193a7769",
-  "started": "2026-12-17T02:53:15.561Z",
+  "branch": "hcua-v3-gui-luna-2e8374cb-at1717426800000",
+  "started": "2026-12-17T23:15:24.771Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:56:35.164Z",
-  "seconds": 200
+  "turns": 1,
+  "usage": {
+    "input_tokens": 106774,
+    "cached_input_tokens": 90153,
+    "output_tokens": 409
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:16:04.997Z",
+  "seconds": 40
 }

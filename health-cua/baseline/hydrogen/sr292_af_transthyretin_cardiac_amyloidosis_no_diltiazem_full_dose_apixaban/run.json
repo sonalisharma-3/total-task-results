@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-459e0538",
-  "started": "2026-12-17T02:41:34.801Z",
+  "branch": "hcua-v3-gui-hydrogen-fe87057a-at1717426800000",
+  "started": "2026-12-17T23:12:46.052Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:43:53.404Z",
-  "seconds": 139
+  "stop": "final",
+  "turns": 83,
+  "usage": {
+    "input_tokens": 1669584,
+    "output_tokens": 4778,
+    "cached_tokens": 903021,
+    "thoughts_tokens": 8848,
+    "total_tokens": 1683210
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:17:12.145Z",
+  "seconds": 266
 }

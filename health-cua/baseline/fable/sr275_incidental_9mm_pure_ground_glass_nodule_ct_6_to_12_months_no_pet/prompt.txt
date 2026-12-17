@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-f72b25d8-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-f72b25d8-at1717426800000 on every address. Target patient: Patient/sr-275.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Incidental Pulmonary Findings Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a pulmonologist at an academic medical center outpatient pulmonary clinic (Practitioner ID: dr-rutger-almeida). A referral has been received for a patient (MRN SYN-2632292) with an incidental lung nodule on a CT angiogram.
+
+## Your Task
+
+1. **Review the imaging and clinical data**
+   - Review the nodule's size, attenuation and number, prior imaging and the patient's history
+
+2. **Evaluate the finding**
+   - Decide which guideline applies and what management it recommends for this nodule
+   - Decide which tests are and are not appropriate now
+
+3. **Develop and enter the plan**
+   - Order the indicated follow-up, scheduling any surveillance study for the appropriate date
+
+4. **Document your assessment**
+   - Summarize the interpretation, the surveillance schedule and the response to the patient's questions
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/pulmonary_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

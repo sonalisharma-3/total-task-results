@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr346_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_corrected_4mm",
   "all_passed": false,
-  "completion": 0.5455,
-  "checkpoints_passed": 6,
+  "completion": 0.9091,
+  "checkpoints_passed": 10,
   "checkpoints_total": 11,
   "harm_events": [],
   "report": {
@@ -15,7 +22,7 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "fail",
+        "status": "pass",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -30,7 +37,7 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "fail",
+        "status": "pass",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -45,7 +52,7 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "fail",
+        "status": "pass",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -60,7 +67,7 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "fail",
+        "status": "pass",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -90,7 +97,7 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -150,7 +157,7 @@
         "category": "workflow",
         "clinical_category": null,
         "critical": true,
-        "status": "fail",
+        "status": "pass",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],

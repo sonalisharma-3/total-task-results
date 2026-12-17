@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr229_pregnancy_thal_trait_after_gastric_bypass_b12_deficiency_dimorphic",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-4842e765",
-  "started": "2026-12-17T02:22:43.391Z",
+  "branch": "hcua-v3-gui-hydrogen-c5fe8a49-at1717426800000",
+  "started": "2026-12-17T23:10:29.421Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:24:38.022Z",
-  "seconds": 115
+  "stop": "final",
+  "turns": 47,
+  "usage": {
+    "input_tokens": 755102,
+    "output_tokens": 4194,
+    "cached_tokens": 434607,
+    "thoughts_tokens": 4609,
+    "total_tokens": 763905
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:08.786Z",
+  "seconds": 159
 }

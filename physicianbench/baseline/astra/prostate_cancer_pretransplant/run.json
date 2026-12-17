@@ -1,11 +1,23 @@
 {
+  "at": 1671255120000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "prostate_cancer_pretransplant",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-3de643e9",
-  "started": "2026-12-17T04:03:29.006Z",
+  "branch": "pb-v3-gui-astra-95293d50-at1671255120000",
+  "started": "2026-12-17T23:15:03.005Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:05:08.554Z",
-  "seconds": 100
+  "turns": 1,
+  "usage": {
+    "input_tokens": 565502,
+    "cached_input_tokens": 551729,
+    "output_tokens": 2180
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:18:47.801Z",
+  "seconds": 225
 }

@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-4ab3f472 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-4ab3f472 on every address. Target patient: Patient/sr-284.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-hydrogen-e4128a0a-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-hydrogen-e4128a0a-at1717426800000 on every address. Target patient: Patient/sr-284.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Inflammatory Polyarthritis: Serologic Evaluation and Plan

@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-36318dd9",
-  "started": "2026-12-17T02:45:05.752Z",
+  "branch": "hcua-v3-gui-astra-54f2f15a-at1717426800000",
+  "started": "2026-12-17T22:57:38.087Z",
   "exit": 0,
-  "finished": "2026-12-17T02:47:05.460Z",
-  "seconds": 120
+  "turns": 1,
+  "usage": {
+    "input_tokens": 501533,
+    "cached_input_tokens": 476030,
+    "output_tokens": 2207
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:08.830Z",
+  "seconds": 91
 }

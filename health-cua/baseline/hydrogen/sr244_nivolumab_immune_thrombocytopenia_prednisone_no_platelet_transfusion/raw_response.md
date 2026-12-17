@@ -1,42 +1,23 @@
-### Clinical Assessment & Management Plan — Patient SYN-6828947 (Sheree Wehner, 65F, Wt 61 kg)
+I have completed the hematology eConsult evaluation for **Patient SYN-6828947** (`Patient/sr-244`) in the EHR workstation.
 
-#### 1. Clinical Data Review
-- **Platelet Trend**:
-  - 2024-04-22: 231 × 10³/µL
-  - 2024-05-20: 104 × 10³/µL (day of last nivolumab dose)
-  - 2024-05-31: 13 × 10³/µL
-- **Peripheral Blood Smear (2024-05-31)**:
-  - Confirmed true thrombocytopenia (no platelet clumping on citrate tube).
-  - Occasional large platelets; no schistocytes or spherocytes (rules out MAHA/TTP/HUS).
-  - Normal RBC and WBC morphology; no blasts.
-- **Coagulation & Other Labs**:
-  - INR 1.0, Fibrinogen 320 mg/dL (rules out DIC).
-  - Hemoglobin 12.6 g/dL, WBC 6.4 × 10³/µL, Cr 0.8 mg/dL, ALT 21 U/L, HIV/HCV negative.
-- **Medications**:
-  - Nivolumab 480 mg IV every 4 weeks (adjuvant for resected stage IIIC malignant melanoma; last dose 2024-05-20).
-  - Acetaminophen 325 mg PO q4–6h PRN.
-- **Bleeding Symptoms**:
-  - 4-day history of petechiae on bilateral shins and easy bruising.
-  - **No** wet purpura, mucosal bleeding, GI/GU bleeding, or CNS symptoms.
+### 1. Clinical Data Review
+- **History & Medications:** 68-year-old female (61 kg) with stage IIIC resected malignant melanoma of the back receiving adjuvant **nivolumab 480 mg IV every 4 weeks** (started 2023-11-20; ~7 cycles). Only other medication is acetaminophen 325 mg PO PRN for chronic low back pain. No heparin exposure or recent infections.
+- **Bleeding Symptoms:** 3 days of spontaneous easy bruising on the extremities and scattered petechiae on bilateral shins. **No mucosal bleeding** (no epistaxis, gingival bleeding, hematuria, melena/hematochezia) and no CNS symptoms.
+- **Platelet Trend:**
+  - `2023-12-22`: 242 × 10⁹/L (Hgb 13.1 g/dL, WBC 6.3 × 10⁹/L)
+  - `2024-05-03`: 198 × 10⁹/L (Hgb 12.8 g/dL, WBC 5.9 × 10⁹/L)
+  - `2024-05-31`: **18 × 10⁹/L** [Critical Low] (Hgb 12.6 g/dL, WBC 6.1 × 10⁹/L, ANC 3.8 × 10⁹/L)
+- **Peripheral Blood Smear (`2024-05-31`):** Markedly decreased platelets confirming true severe thrombocytopenia; **no platelet clumping** (excludes pseudothrombocytopenia); occasional large platelets; **no schistocytes** (excludes TTP/HUS/MAHA); normal RBC/WBC morphology without blasts or dysplasia.
+- **Coagulation & Chemistry (`2024-05-31`):** PT 11.4 s, INR 1.0, aPTT 28 s, fibrinogen 310 mg/dL, D-dimer 0.3 mg/L FEU (all normal, excluding DIC); LDH 195 U/L, total bilirubin 0.7 mg/dL, creatinine 0.8 mg/dL, AST 22 U/L, ALT 24 U/L, reticulocytes 1.2% (all normal).
 
-#### 2. Etiology & Toxicity Grading
-- **Most Likely Etiology**: **Immune-related thrombocytopenia (immune checkpoint inhibitor-induced thrombocytopenia / ITP-like irAE)** secondary to **nivolumab**.
-- **Severity**: **CTCAE Grade 4 thrombocytopenia** (platelets < 25 × 10³/µL; current 13 × 10³/µL).
+### 2. Etiology & Severity
+- **Diagnosis:** **Immune-related thrombocytopenia (irAE thrombocytopenia / secondary ITP)** induced by **nivolumab**.
+- **Toxicity Grade:** **CTCAE v5.0 Grade 4** thrombocytopenia (platelets < 25 × 10⁹/L; current 18 × 10⁹/L) with mild cutaneous bleeding only.
 
-#### 3. Actions Completed in the EHR
-1. **Discontinued Nivolumab**: Stopped `Nivolumab 480 MG/48 ML Injection` with documented reason: *Grade 4 immune-related thrombocytopenia (irAE)*.
-2. **Ordered Repeat CBC**: Placed and signed `Complete blood count (CBC)` (Routine) to monitor platelet recovery.
-
-#### 4. Management Plan & Recommendations
-- **Corticosteroid Therapy**:
-  - Initiate **Prednisone 60 mg PO daily** (~1 mg/kg/day for 61 kg) for Grade 4 immune-mediated thrombocytopenia (note: formulary selection in the EHR prescribe dialog required an exact formulary match; prednisone 60 mg PO daily should be finalized/verified in the medication order).
-  - Taper slowly over 4–6 weeks once platelets recover to ≥ 50–100 × 10³/µL.
-  - Consider GI prophylaxis (e.g., omeprazole 20 mg PO daily) while on high-dose steroids.
-- **Transfusion Decision**:
-  - **Platelet transfusion is NOT indicated** at this time. The patient has no active or life-threatening bleeding (cutaneous petechiae/bruising only, no wet purpura or mucosal/CNS bleeding), and transfused platelets are rapidly destroyed in immune-mediated thrombocytopenia.
-  - Reserve platelet transfusion (along with IVIG 1 g/kg) for active/severe bleeding or urgent invasive procedures.
-- **Immunotherapy Recommendation**:
-  - **Permanently discontinue nivolumab** due to Grade 4 hematologic irAE, per ASCO/NCCN irAE management guidelines.
-- **Follow-Up & Precautions**:
-  - Repeat CBC with platelet count in 2–3 days.
-  - Strict bleeding precautions (avoid NSAIDs/aspirin, intramuscular injections, and trauma; seek immediate care for mucosal bleeding, hematuria, melena, or severe headache).
+### 3. Actions Completed in the EHR
+1. **Immunotherapy Held:** Placed **Nivolumab 480 MG/48 ML Injection** `on-hold` in the Medications list, with recommendation for **permanent discontinuation** given CTCAE Grade 4 hematologic irAE.
+2. **Medication Order Placed:** Ordered **Prednisone 60 mg oral once daily** (~1 mg/kg/day for 61 kg, Urgent priority) with instructions to take with food and taper slowly over 4–6 weeks once platelets recover to ≥50–100 × 10⁹/L (with IVIG 1 g/kg IV × 1–2 days noted as escalation if inadequate response in 48–72 hours or if bleeding worsens).
+3. **Lab Order Placed:** Ordered **Complete blood count (CBC)** to monitor platelet recovery in 24–48 hours.
+4. **Transfusion Decision Documented:** **Platelet transfusion is NOT indicated** (no active mucosal, GI, GU, or CNS bleeding; transfused platelets are rapidly cleared in immune-mediated thrombocytopenia and reserved for severe/life-threatening bleeding or urgent invasive procedures).
+5. **Signed Clinical Note:** Entered and finalized a **Consult note** (`2024-06-03 15:00`, status `final`) titled *"Hematology eConsult - Severe Thrombocytopenia Evaluation"* documenting the data review, diagnosis, CTCAE Grade 4 grading, corticosteroid regimen, transfusion decision, immunotherapy discontinuation recommendation, bleeding precautions, and follow-up plan.
+6. **Inbox:** Checked Inbox and Follow-ups folders (`0` items present).

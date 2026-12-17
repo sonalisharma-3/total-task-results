@@ -1,5 +1,5 @@
-Hospital website: http://localhost:5200/?branch=hcua-gui-luna-f2f1f601 (sign in as physician). Keep ?branch=hcua-gui-luna-f2f1f601 on every address. Target patient: Patient/sr-217.
-Complete all required clinical orders, notes, and actions through the EHR web interface.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-luna-7ca6d9d9-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-luna-7ca6d9d9-at1717426800000 on every address. Target patient: Patient/sr-217.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Iron Chelation in Lower-Risk MDS
 

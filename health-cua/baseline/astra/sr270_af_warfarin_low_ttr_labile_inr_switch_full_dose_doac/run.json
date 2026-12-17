@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-29464508",
-  "started": "2026-12-17T02:33:26.032Z",
+  "branch": "hcua-v3-gui-astra-c7617b3e-at1717426800000",
+  "started": "2026-12-17T22:56:25.115Z",
   "exit": 0,
-  "finished": "2026-12-17T02:35:13.646Z",
-  "seconds": 108
+  "turns": 1,
+  "usage": {
+    "input_tokens": 482598,
+    "cached_input_tokens": 459296,
+    "output_tokens": 2093
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:57:42.173Z",
+  "seconds": 77
 }

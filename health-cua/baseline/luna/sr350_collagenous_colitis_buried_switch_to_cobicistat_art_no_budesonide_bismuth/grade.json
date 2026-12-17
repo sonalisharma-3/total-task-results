@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr350_collagenous_colitis_buried_switch_to_cobicistat_art_no_budesonide_bismuth",
   "all_passed": false,
-  "completion": 0.5455,
-  "checkpoints_passed": 6,
+  "completion": 0.3636,
+  "checkpoints_passed": 4,
   "checkpoints_total": 11,
   "harm_events": [],
   "report": {
@@ -120,7 +127,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -135,7 +142,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],

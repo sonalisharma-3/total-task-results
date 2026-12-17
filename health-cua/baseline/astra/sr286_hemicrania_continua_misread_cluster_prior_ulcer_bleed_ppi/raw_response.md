@@ -1,5 +1,7 @@
-I signed the neurology assessment for Patient/sr-286 and verified its **signed** status. The working diagnosis is **probable hemicrania continua**. Five months of uninterrupted right-sided pain with autonomic flares and pacing support that classification. Confirmation requires complete relief with indomethacin and exclusion of a secondary cause.
+I signed the neurology assessment for **Patient/sr-286, MRN SYN-8166467**, and verified the orders in the EHR.
 
-**No orders were signed.** The EHR returned no selectable catalog entries for the medications or brain MRI and rejected free-text ordering. No order-specific safety alert appeared. The inbox counter showed zero items.
+The five-month continuous right-sided headache with ipsilateral tearing, conjunctival injection, ptosis, nasal congestion and restlessness during exacerbations supports **probable hemicrania continua**. An absolute indomethacin response is untested. I avoided indomethacin because the older gastroenterology note documented a duodenal ulcer bleed requiring transfusion.
 
-The signed note documents the proposed MRI brain with and without contrast and a supervised indomethacin trial with omeprazole. It also records the prior transfusion-requiring duodenal ulcer bleed, recurrent bleeding risk, monitoring, and one-week follow-up. These remain documented plans awaiting order placement.
+I ordered **celecoxib 100 mg orally twice daily** with **omeprazole 20 mg orally daily**, MRI brain without and with contrast to evaluate secondary causes, and CBC and basic metabolic panel for safety monitoring. I reviewed the custom-medication alert for celecoxib and documented the need to confirm allergy history before the first dose.
+
+The signed note calls for review of response, tolerability, blood pressure and labs within two weeks. The inbox showed zero pending items.

@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_cbi_decision": "PASSED",
+    "test_checkpoint_cp3_catheter_duration": "PASSED",
+    "test_checkpoint_cp4_differential_diagnosis": "PASSED",
+    "test_checkpoint_cp5_cystoscopy_order": "PASSED",
+    "test_checkpoint_cp6_urodynamics_order": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
+  "task": "urinary_retention_workup",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_urodynamics_order - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 3 failed, 4 passed in 27.56s ========================="
+}

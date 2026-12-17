@@ -1,0 +1,54 @@
+{
+  "at": 1703783460000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "aortic_aneurysm_cad",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-0306fc79-at1703783460000",
+  "started": "2026-12-17T23:17:11.991Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 24,
+  "cost_usd": 1.0098498,
+  "usage": {
+    "input_tokens": 32,
+    "cache_creation_input_tokens": 62958,
+    "cache_read_input_tokens": 1282789,
+    "output_tokens": 12475,
+    "output_tokens_details": {
+      "thinking_tokens": 1714
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 62958,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3725,
+        "cache_read_input_tokens": 101219,
+        "cache_creation_input_tokens": 935,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 935
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:19:07.317Z",
+  "seconds": 115
+}

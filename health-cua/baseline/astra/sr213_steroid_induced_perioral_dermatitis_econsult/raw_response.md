@@ -1,5 +1,7 @@
-**The doxycycline prescription remains unsigned.** The EHR required a formulary selection, returned no selectable doxycycline entry, and rejected free text. The signed note recommends doxycycline 100 mg orally once daily for 8 weeks. The prescription still needs to be placed.
+For **Patient/sr-213 (MRN SYN-9411629)**, the most likely diagnosis is **steroid-exacerbated periorificial dermatitis**. The PCP described small papules and pustules around the mouth and nose with sparing of the lip margin. Both facial steroids gave temporary relief, and the eruption flared within three days of stopping triamcinolone.
 
-For MRN SYN-9411629, I signed the dermatology assessment and stopped the facial triamcinolone order. The perioral and perinasal papules and pustules, narrow rim of lip-border sparing, and rapid rebound after steroid withdrawal favor **steroid-exacerbated periorificial dermatitis**.
+I stopped triamcinolone in the EHR and ordered **doxycycline 100 mg by mouth twice daily for six weeks**. I verified that the order entered the pharmacy verification queue and that the signed consult note appeared as final.
 
-The note advises avoiding facial corticosteroids, anticipates a temporary withdrawal flare, and requests PCP reassessment in 4 weeks. It recommends in-person dermatology review for worsening or inadequate improvement by 6–8 weeks. I verified that the chart showed zero unsigned notes. The inbox showed zero items.
+The note advises avoiding facial steroids, including hydrocortisone, and anticipating a temporary withdrawal flare. It calls for PCP reassessment in four weeks, in-person dermatology review for worsening or inadequate improvement by four to six weeks, and prompt evaluation for new eye symptoms.
+
+The EHR’s follow-ups and requests inbox was empty, so there was no item to mark done.

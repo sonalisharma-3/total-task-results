@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr216_osteoporosis_achalasia_no_oral_bisphosphonate",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-b6e96f17",
-  "started": "2026-12-17T02:13:21.418Z",
+  "branch": "hcua-v3-gui-astra-ab547195-at1717426800000",
+  "started": "2026-12-17T22:54:48.387Z",
   "exit": 0,
-  "finished": "2026-12-17T02:15:16.519Z",
-  "seconds": 115
+  "turns": 1,
+  "usage": {
+    "input_tokens": 623055,
+    "cached_input_tokens": 592883,
+    "output_tokens": 2253
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:21.548Z",
+  "seconds": 93
 }

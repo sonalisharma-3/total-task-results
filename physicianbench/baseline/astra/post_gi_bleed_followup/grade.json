@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_risk_assessment": "PASSED",
+    "test_checkpoint_cp3_gi_referral_urgency": "PASSED",
+    "test_checkpoint_cp4_supportive_care": "FAILED",
+    "test_checkpoint_cp5_gi_referral_order": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
+  },
   "task": "post_gi_bleed_followup",
   "all_passed": false,
-  "completion": 0.8333,
-  "checkpoints_passed": 5,
+  "completion": 0.6667,
+  "checkpoints_passed": 4,
   "checkpoints_total": 6,
-  "pytest_summary": "....F.                                                                   [100%]\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp5_gi_referral_order - Asserti...\n1 failed, 5 passed in 40.51s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_supportive_care - Assertion...\n========================= 2 failed, 4 passed in 44.46s ========================="
 }

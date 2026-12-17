@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-041b6a64",
-  "started": "2026-12-17T02:39:42.075Z",
+  "branch": "hcua-v3-gui-luna-1610b707-at1717426800000",
+  "started": "2026-12-17T23:14:46.892Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:41:13.771Z",
-  "seconds": 92
+  "turns": 1,
+  "usage": {
+    "input_tokens": 83744,
+    "cached_input_tokens": 72922,
+    "output_tokens": 360
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:03.039Z",
+  "seconds": 16
 }

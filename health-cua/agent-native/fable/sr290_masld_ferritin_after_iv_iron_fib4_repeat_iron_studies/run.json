@@ -1,0 +1,53 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr290_masld_ferritin_after_iv_iron_fib4_repeat_iron_studies",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-995dc428-at1717426800000",
+  "started": "2026-12-17T22:57:20.222Z",
+  "exit": 0,
+  "turns": 41,
+  "cost_usd": 1.4787253999999996,
+  "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 68297,
+    "cache_read_input_tokens": 2250337,
+    "output_tokens": 8631,
+    "output_tokens_details": {
+      "thinking_tokens": 1212
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 68297
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 805,
+        "cache_read_input_tokens": 105969,
+        "cache_creation_input_tokens": 1524,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1524,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T22:59:01.879Z",
+  "seconds": 102
+}

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr253_ltbi_alcohol_associated_liver_disease_rifampin",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-1e17580c",
-  "started": "2026-12-17T02:29:14.315Z",
+  "branch": "hcua-v3-gui-luna-7e193507-at1717426800000",
+  "started": "2026-12-17T23:14:17.394Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:32:03.439Z",
-  "seconds": 169
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121352,
+    "cached_input_tokens": 110442,
+    "output_tokens": 415
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:46.150Z",
+  "seconds": 29
 }

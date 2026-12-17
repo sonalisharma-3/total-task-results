@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr220_disseminated_lyme_pr_340_carditis_iv_ceftriaxone",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-eff77a92",
-  "started": "2026-12-17T02:14:28.460Z",
+  "branch": "hcua-v3-gui-astra-6899ee14-at1717426800000",
+  "started": "2026-12-17T22:54:48.649Z",
   "exit": 0,
-  "finished": "2026-12-17T02:16:39.859Z",
-  "seconds": 131
+  "turns": 1,
+  "usage": {
+    "input_tokens": 704333,
+    "cached_input_tokens": 679666,
+    "output_tokens": 2866
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:55.820Z",
+  "seconds": 127
 }

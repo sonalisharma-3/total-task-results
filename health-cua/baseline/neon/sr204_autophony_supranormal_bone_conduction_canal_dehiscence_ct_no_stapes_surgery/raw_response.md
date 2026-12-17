@@ -1,57 +1,25 @@
-# Clinical Assessment & Second Opinion: Left-Sided Tinnitus and Hearing Loss
+I have completed the otolaryngology second-opinion evaluation for **Patient SYN-2341997** (`Patient/sr-204`) in the EHR, placed and signed all indicated orders, and signed the consultation note.
 
-**Patient:** Delores Ratke (MRN: SYN-2341997, `Patient/sr-204`, 41-year-old female)  
-**Date:** 2024-06-03  
-**Consulting Provider:** Dr. Marisol Ekwueme-Hart, MD (Otolaryngology – Academic Medical Center)
+### Summary of Clinical Findings & Diagnostic Evaluation
+1. **Clinical History (PCP note, 2024-05-28)**:
+   - Left-sided constant low-pitched humming tinnitus since November 2023.
+   - Classic third-window symptoms: **autophony** (hearing her own voice, chewing, footsteps, and even her eye movements in the left ear), **sound-induced vertigo/oscillopsia (Tullio phenomenon)** triggered by loud noises (smoke alarm, shouting), and **pressure/Valsalva-induced vertigo/oscillopsia** triggered by straining/lifting.
+   - Normal bilateral otoscopy; no otalgia, otorrhea, or facial weakness.
 
----
+2. **Outside Audiology Interpretation (2024-04-16)**:
+   - **Right ear**: Normal hearing (AC/BC 10–15 dB HL), WRS 100%, Type A tympanogram, acoustic reflexes present at 85–90 dB HL.
+   - **Left ear**: Low-frequency air-bone gap with **supranormal bone conduction** (`250 Hz`: AC 35 dB / BC **-10 dB** [45 dB ABG]; `500 Hz`: AC 30 dB / BC **-5 dB** [35 dB ABG]; `1000 Hz`: AC 20 dB / BC 5 dB [15 dB ABG]), WRS 100%, Type A tympanogram, and **preserved bilateral acoustic reflexes** (ipsilateral and contralateral at 85–90 dB HL at 500, 1000, and 2000 Hz).
 
-## 1. Clinical History & Outside Records Review
+3. **Diagnosis vs. Outside Assessment**:
+   - The outside ENT diagnosis (2024-04-30) of **left otosclerosis** does **not** fit the clinical or audiometric picture: intact acoustic reflexes argue strongly against stapes fixation, and supranormal bone conduction represents a **pseudo-conductive hearing loss** rather than true middle ear conductive pathology.
+   - The combined presentation is classic for **Left Superior Semicircular Canal Dehiscence Syndrome (SSCD / SCDS)** (a third-window inner ear lesion).
 
-- **Chief Complaint / HPI:** Left-sided constant low-pitched humming tinnitus and left aural fullness since November 2023.
-- **Classic Third-Window Symptoms (elicited at 2024-05-28 PCP pre-op visit):**
-  - **Autophony:** Patient hears her own voice, chewing, footsteps, and **her own eyes moving** inside the left ear (highly specific for a third-window lesion).
-  - **Tullio phenomenon:** Loud sounds (e.g., smoke alarm, grandson shouting) provoke brief vertigo/oscillopsia ("the room seems to jump for a few seconds").
-  - **Hennebert sign:** Pressure changes / straining (e.g., lifting a heavy box / Valsalva) provoke the same brief vertigo/oscillopsia.
-- **Outside Consultation (2024-04-30, Dr. Desmond Fairweather-Oyelaran):**
-  - Normal otoscopy bilaterally; Weber lateralized to the left at 512 Hz; Rinne negative on the left and positive on the right.
-  - Diagnosed **left otosclerosis** based on the low-frequency air-bone gap with normal tympanometry and scheduled a **left stapedotomy with prosthesis** for **2024-06-24** at a community surgery center without preoperative temporal bone imaging.
-- **Outside Audiology Report (2024-04-16):**
-  - **Right ear:** Normal hearing (air conduction 10–15 dB HL across 250–8000 Hz; WRS 100%).
-  - **Left ear:** Low-frequency air-bone gap (AC 35 dB at 250 Hz, 30 dB at 500 Hz, 20 dB at 1000 Hz; closing at 2000–8000 Hz with normal high-frequency thresholds 10–15 dB HL; WRS 96%).
-  - **Supranormal Bone Conduction Thresholds (Left):** Masked bone conduction thresholds are **−10 dB HL at 250 Hz** and **−10 dB HL at 500 Hz** (0 dB HL at 1000 Hz), producing a **pseudo-conductive hearing loss**.
-  - **Tympanometry:** Type A bilaterally (normal middle ear compliance and pressure).
-  - **Acoustic Reflexes:** **PRESENT** ipsilaterally and contralaterally in both ears at normal thresholds (85–95 dB HL).
+4. **Advice Regarding Planned Procedure**:
+   - **Strongly advised cancelling/holding the planned outside left stapedotomy (scheduled for 2024-06-24) immediately.** Stapedotomy will not close a third-window pseudo-conductive air-bone gap, carries unnecessary surgical risk (including sensorineural hearing loss), and can unmask or worsen vestibular symptoms and autophony.
 
----
-
-## 2. Diagnostic Evaluation & Interpretation
-
-- **Why the Outside Diagnosis (Otosclerosis) Does Not Fit:**
-  1. **Preserved acoustic reflexes:** In otosclerosis (stapes footplate fixation), acoustic reflexes are **absent** in the affected ear. Normal, present ipsilateral and contralateral acoustic reflexes in the presence of a low-frequency air-bone gap strongly argue **against** otosclerosis and point to an inner-ear **third-window lesion**.
-  2. **Supranormal bone conduction (−10 dB HL at 250 and 500 Hz):** Characteristic of third-window physiology rather than true middle-ear ossicular fixation.
-  3. **Pathognomonic vestibular and auditory symptoms:** Autophony to internal bodily sounds including **eye movements**, **Tullio phenomenon** (sound-induced vertigo/oscillopsia), and **Hennebert sign** (pressure/Valsalva-induced vertigo/oscillopsia) are not explained by otosclerosis.
-- **Primary Working Diagnosis:** **Left Superior Semicircular Canal Dehiscence (SSCD / SCDS)** (third-window syndrome).
-
----
-
-## 3. Management Plan & Recommendations
-
-1. **Planned Outside Surgery (Left Stapedotomy on 2024-06-24):**
-   - **Strongly advise CANCELLING / POSTPONING the planned left stapedotomy.**
-   - Stapedotomy is **contraindicated / inappropriate** in SSCD: it will not resolve the pseudo-conductive hearing loss or third-window symptoms and carries a significant risk of unmasking or worsening severe vestibular symptoms and causing sensorineural hearing loss.
-2. **Indicated Imaging:**
-   - **High-Resolution CT (HRCT) of the Temporal Bones without IV contrast**, performed with **thin-slice (≤0.5–0.6 mm) acquisition** and **oblique multiplanar reconstructions in the Pöschl (parallel to the superior semicircular canal) and Stenvers (perpendicular to the superior semicircular canal) planes** to evaluate for dehiscence of the bony roof of the left superior semicircular canal.
-   - *(Note: MRI is not the primary test for bony dehiscence; dedicated thin-slice temporal bone HRCT with Pöschl/Stenvers reformats is the gold standard.)*
-3. **Additional Diagnostic Testing:**
-   - **Vestibular Evoked Myogenic Potentials (cVEMP and oVEMP):** To confirm third-window physiology (expected findings in SSCD: abnormally **lowered thresholds** and **elevated amplitudes** on the left).
-4. **Follow-up & Referral:**
-   - **Neurotology / Otology follow-up** once HRCT temporal bone and VEMP results are completed to discuss definitive management (conservative symptom/trigger avoidance vs. surgical superior semicircular canal plugging/resurfacing via middle cranial fossa or transmastoid approach if symptoms remain debilitating).
-
----
-
-## 4. Actions Completed in the EHR
-
-- Reviewed all clinical documentation for `Patient/sr-204` (PCP pre-op progress note, outside ENT consult note, and outside audiology report).
-- Created a **Care Coordination Task** in the EHR assigned to the **Neurotology / Otolaryngology Care Coordinator** to coordinate cancellation/postponement of the outside left stapedotomy (scheduled 2024-06-24 with Dr. Desmond Fairweather-Oyelaran) and schedule Neurotology/Otology follow-up after HRCT temporal bone and VEMP testing.
-- *(Note: The EHR order-entry catalogue required an exact catalogue-matched item string and did not expose matching catalogue entries for temporal bone HRCT or VEMP via the combobox UI before turn completion; those orders should be finalized in the EHR order catalogue as **HRCT Temporal Bone without IV contrast with Pöschl/Stenvers reformats** and **cVEMP/oVEMP testing**.)*
+### Signed Orders & Documentation Persisted in the EHR
+- **Signed Imaging Order (Urgent)**: **High-resolution CT Temporal bones (`LOINC 30602-7`)** — non-contrast, thin-slice (≤0.5–0.625 mm collimation) with multiplanar reconstructions in the **Pöschl** (parallel) and **Stenvers** (perpendicular) planes of the superior semicircular canal bilaterally.
+- **Signed Procedure Order**: **Vestibular Evoked Myogenic Potentials (cVEMP and oVEMP)** — to evaluate for lowered thresholds and enlarged amplitudes on the left for physiologic confirmation of a third-window lesion.
+- **Signed Referral Order**: **Neurotology / Otology Consultation** — for definitive SSCD counseling and management (conservative trigger avoidance vs. superior semicircular canal plugging/resurfacing if disabling) once CT and VEMP results are available.
+- **Signed Clinical Note**: Finalized **Consult note (`11488-4`)** titled *"Otolaryngology Second Opinion Consultation - Left Tinnitus, Hearing Loss, and Suspected SSCD"* documenting the audiology interpretation, SSCD diagnosis, imaging/diagnostic plan, and recommendation to cancel the planned left stapedotomy.
+- **Inbox**: Verified 0 pending inbox items.

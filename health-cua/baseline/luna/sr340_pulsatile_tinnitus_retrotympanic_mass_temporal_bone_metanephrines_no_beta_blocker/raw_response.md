@@ -1,3 +1,1 @@
-The assessment and plan are saved as a signed progress note for Patient/sr-340. It documents the positive Brown sign and conductive tuning fork findings, the normal optic discs, the blood pressure trend and lab results, and recommends urgent ENT evaluation, temporal bone CT and MRI/MRA, increased amlodipine, and follow-up on 2024-07-01.
-
-I could not complete the requested signed imaging, referral, or medication orders in the EHR; the chart still showed zero open orders when I checked. The inbox showed zero items, so there was no item to mark done.
+I opened Patient SYN-9373908’s chart and confirmed the current blood pressure is 156/96 mmHg, with active problems including right pulsatile tinnitus and hypertension. I wasn’t able to review the prior ear and eye examinations or finish the assessment, orders, signed note, and inbox action. No clinical orders or note were placed.

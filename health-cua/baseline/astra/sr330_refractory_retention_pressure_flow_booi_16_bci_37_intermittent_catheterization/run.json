@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr330_refractory_retention_pressure_flow_booi_16_bci_37_intermittent_catheterization",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-3d870d28",
-  "started": "2026-12-17T02:51:50.536Z",
+  "branch": "hcua-v3-gui-astra-69b77124-at1717426800000",
+  "started": "2026-12-17T22:57:58.267Z",
   "exit": 0,
-  "finished": "2026-12-17T02:53:25.448Z",
-  "seconds": 95
+  "turns": 1,
+  "usage": {
+    "input_tokens": 659892,
+    "cached_input_tokens": 625525,
+    "output_tokens": 2154
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:28.155Z",
+  "seconds": 90
 }

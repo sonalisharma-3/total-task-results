@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr325_lung_cancer_chemo_overseas_tinzaparin_prechemo_khorana_3_continue_prophylaxis",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-8fb243ab",
-  "started": "2026-12-17T02:50:47.224Z",
+  "branch": "hcua-v3-gui-astra-8f7c0f4b-at1717426800000",
+  "started": "2026-12-17T22:57:56.028Z",
   "exit": 0,
-  "finished": "2026-12-17T02:52:43.937Z",
-  "seconds": 117
+  "turns": 1,
+  "usage": {
+    "input_tokens": 475838,
+    "cached_input_tokens": 451445,
+    "output_tokens": 2177
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:19.837Z",
+  "seconds": 84
 }

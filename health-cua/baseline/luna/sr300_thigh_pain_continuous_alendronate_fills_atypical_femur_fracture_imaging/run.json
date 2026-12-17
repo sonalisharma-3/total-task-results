@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr300_thigh_pain_continuous_alendronate_fills_atypical_femur_fracture_imaging",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-08305e39",
-  "started": "2026-12-17T02:43:41.915Z",
+  "branch": "hcua-v3-gui-luna-3f3bab78-at1717426800000",
+  "started": "2026-12-17T23:15:00.262Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:45:29.417Z",
-  "seconds": 108
+  "turns": 1,
+  "usage": {
+    "input_tokens": 205134,
+    "cached_input_tokens": 185927,
+    "output_tokens": 578
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:31.190Z",
+  "seconds": 31
 }

@@ -1,3 +1,1 @@
-The signed consult note documents LTBI, the rifampin 4R plan, alternatives avoided, and hepatic and blood pressure monitoring. A signed CMP order is active.
-
-I could not place the rifampin prescription: the EHR rejected the entered medication as free text and did not expose a selectable formulary option. The note is signed, but the treatment order is incomplete. The Follow-ups and requests inbox folder was empty, so there was no item to mark done.
+I signed in as a physician, but the EHR quick search did not return a patient result for `sr-253`. I couldn’t review the chart or safely determine a regimen, so I did not place orders or sign a note, and I couldn’t mark the inbox item done.

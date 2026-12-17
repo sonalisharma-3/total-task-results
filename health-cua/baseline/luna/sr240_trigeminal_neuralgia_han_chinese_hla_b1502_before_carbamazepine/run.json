@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-b678ed14",
-  "started": "2026-12-17T02:25:33.424Z",
+  "branch": "hcua-v3-gui-luna-11bdd49c-at1717426800000",
+  "started": "2026-12-17T23:14:07.425Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:26:59.757Z",
-  "seconds": 86
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121286,
+    "cached_input_tokens": 110395,
+    "output_tokens": 411
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:36.732Z",
+  "seconds": 29
 }

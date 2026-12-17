@@ -1,5 +1,7 @@
-I signed the infectious disease assessment for MRN SYN-6494019 and verified that the chart showed zero unsigned notes. **Probable chronic loiasis** best explains the recurrent Calabar swellings, transient moving subconjunctival thread, and persistent eosinophilia after four years in southeastern Cameroon.
+Signed the infectious diseases consult and four diagnostic orders for Patient/sr-203. The leading diagnosis is **chronic loiasis**. Four years in southeastern Cameroon, recurrent Calabar-type swellings, and the transient moving thread beneath the conjunctiva documented at urgent care support this assessment.
 
-**The laboratory orders remain incomplete.** The EHR required a catalog selection and did not return a matching orderable. I created and verified an open care-coordination request for quantitative thick and thin blood smears collected between 10 AM and 2 PM, with species identification and microfilariae/mL, plus serum filarial and Strongyloides IgG. That request still needs conversion to signed laboratory orders. It was the only follow-up item visible in the inbox, so I left it open.
+The signed orders cover quantitative thick and thin peripheral blood smears collected **10 AM–2 PM local time**, filarial serology with Loa-specific reference testing, skin snips for onchocerciasis, and serum Strongyloides IgG.
 
-I withheld empiric ivermectin and diethylcarbamazine because a high *Loa loa* burden can make treatment precipitate severe encephalopathy. The signed note documents how the quantitative count and assessment for concomitant onchocerciasis should guide definitive treatment.
+Empiric antiparasitic therapy was deferred. Heavy Loa microfilaremia can make treatment hazardous, and onchocerciasis must be assessed before diethylcarbamazine. The signed note documents treatment conditions and follow-up.
+
+The EHR confirmed all four orders and the note signature. The inbox showed zero items to mark done.

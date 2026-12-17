@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr276_young_paroxysmal_af_pill_in_pocket_flecainide_with_av_nodal_blocker",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-9b488f09",
-  "started": "2026-12-17T02:35:01.715Z",
+  "branch": "hcua-v3-gui-astra-8751e2be-at1717426800000",
+  "started": "2026-12-17T22:56:28.924Z",
   "exit": 0,
-  "finished": "2026-12-17T02:36:56.683Z",
-  "seconds": 115
+  "turns": 1,
+  "usage": {
+    "input_tokens": 536657,
+    "cached_input_tokens": 513796,
+    "output_tokens": 2537
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:00.567Z",
+  "seconds": 92
 }

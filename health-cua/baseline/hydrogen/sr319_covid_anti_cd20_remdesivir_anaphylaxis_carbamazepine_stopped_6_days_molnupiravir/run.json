@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr319_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_6_days_molnupiravir",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-f31a8c08",
-  "started": "2026-12-17T02:49:15.291Z",
+  "branch": "hcua-v3-gui-hydrogen-0856cbd4-at1717426800000",
+  "started": "2026-12-17T23:13:11.059Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:51:23.970Z",
-  "seconds": 129
+  "stop": "final",
+  "turns": 73,
+  "usage": {
+    "input_tokens": 1294497,
+    "output_tokens": 4542,
+    "cached_tokens": 816761,
+    "thoughts_tokens": 7053,
+    "total_tokens": 1306092
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:18:04.451Z",
+  "seconds": 293
 }

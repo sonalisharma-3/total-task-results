@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr341_ed_pe_two_low_morning_testosterone_trt_baseline_psa_scheduled_hct_bp",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-dc9ec9f9",
-  "started": "2026-12-17T02:55:12.761Z",
+  "branch": "hcua-v3-gui-luna-df6a1b85-at1717426800000",
+  "started": "2026-12-17T23:15:31.538Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:56:22.400Z",
-  "seconds": 70
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121946,
+    "cached_input_tokens": 110985,
+    "output_tokens": 379
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:16:16.225Z",
+  "seconds": 45
 }

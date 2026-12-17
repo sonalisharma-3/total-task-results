@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-ffb53213",
-  "started": "2026-12-17T02:43:08.091Z",
+  "branch": "hcua-v3-gui-hydrogen-9b3da498-at1717426800000",
+  "started": "2026-12-17T23:12:48.028Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:45:05.343Z",
-  "seconds": 117
+  "stop": "final",
+  "turns": 115,
+  "usage": {
+    "input_tokens": 2457748,
+    "output_tokens": 5484,
+    "cached_tokens": 1638641,
+    "thoughts_tokens": 10250,
+    "total_tokens": 2473482
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:18:45.477Z",
+  "seconds": 357
 }

@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr208_oud_fentanyl_positive_hcg_buprenorphine_not_naltrexone",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-1c8741e6",
-  "started": "2026-12-17T02:19:26.674Z",
+  "branch": "hcua-v3-gui-hydrogen-acccf735-at1717426800000",
+  "started": "2026-12-17T23:10:10.747Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:21:51.353Z",
-  "seconds": 145
+  "stop": "final",
+  "turns": 65,
+  "usage": {
+    "input_tokens": 1136420,
+    "output_tokens": 4170,
+    "cached_tokens": 604447,
+    "thoughts_tokens": 6919,
+    "total_tokens": 1147509
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:25.214Z",
+  "seconds": 194
 }

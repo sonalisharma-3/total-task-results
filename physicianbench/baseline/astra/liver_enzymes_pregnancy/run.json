@@ -1,11 +1,23 @@
 {
+  "at": 1707586320000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "liver_enzymes_pregnancy",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-701fa6dc",
-  "started": "2026-12-17T03:47:15.500Z",
+  "branch": "pb-v3-gui-astra-1f43a5d0-at1707586320000",
+  "started": "2026-12-17T23:15:02.680Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:49:09.328Z",
-  "seconds": 114
+  "turns": 1,
+  "usage": {
+    "input_tokens": 566299,
+    "cached_input_tokens": 549173,
+    "output_tokens": 3840
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:19:38.651Z",
+  "seconds": 276
 }

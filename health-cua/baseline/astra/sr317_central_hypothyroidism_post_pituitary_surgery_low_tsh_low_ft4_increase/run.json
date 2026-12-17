@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr317_central_hypothyroidism_post_pituitary_surgery_low_tsh_low_ft4_increase",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-1ddd063b",
-  "started": "2026-12-17T02:48:22.645Z",
+  "branch": "hcua-v3-gui-astra-ac3443bc-at1717426800000",
+  "started": "2026-12-17T22:57:52.719Z",
   "exit": 0,
-  "finished": "2026-12-17T02:50:22.111Z",
-  "seconds": 119
+  "turns": 1,
+  "usage": {
+    "input_tokens": 578061,
+    "cached_input_tokens": 555371,
+    "output_tokens": 2087
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:27.308Z",
+  "seconds": 95
 }

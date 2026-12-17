@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr316_osteoporosis_persistently_low_alp_hypophosphatasia_no_bisphosphonate",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-52cff15e",
-  "started": "2026-12-17T02:48:20.708Z",
+  "branch": "hcua-v3-gui-luna-f551e820-at1717426800000",
+  "started": "2026-12-17T23:15:08.910Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:50:13.466Z",
-  "seconds": 113
+  "turns": 1,
+  "usage": {
+    "input_tokens": 83417,
+    "cached_input_tokens": 72653,
+    "output_tokens": 364
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:16:14.769Z",
+  "seconds": 66
 }

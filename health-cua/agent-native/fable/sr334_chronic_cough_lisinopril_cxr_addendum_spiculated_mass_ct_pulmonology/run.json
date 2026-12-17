@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-cfb2d4ea-at1717426800000",
+  "started": "2026-12-17T23:08:04.943Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 71,
+  "cost_usd": 3.2373216,
+  "usage": {
+    "input_tokens": 82,
+    "cache_creation_input_tokens": 98471,
+    "cache_read_input_tokens": 4055448,
+    "output_tokens": 21251,
+    "output_tokens_details": {
+      "thinking_tokens": 3277
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 98471,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1068,
+        "cache_read_input_tokens": 137094,
+        "cache_creation_input_tokens": 573,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 573
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:11:28.789Z",
+  "seconds": 204
+}

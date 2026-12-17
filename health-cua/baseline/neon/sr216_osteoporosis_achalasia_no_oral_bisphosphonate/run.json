@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr216_osteoporosis_achalasia_no_oral_bisphosphonate",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-1085e30f",
-  "started": "2026-12-17T02:13:26.068Z",
+  "branch": "hcua-v3-gui-neon-a60925b2-at1717426800000",
+  "started": "2026-12-17T23:15:45.730Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:17:22.247Z",
-  "seconds": 236
+  "stop": "final",
+  "turns": 56,
+  "usage": {
+    "input_tokens": 931845,
+    "output_tokens": 4053,
+    "cached_tokens": 442822,
+    "thoughts_tokens": 5933,
+    "total_tokens": 941831
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:20:25.831Z",
+  "seconds": 280
 }

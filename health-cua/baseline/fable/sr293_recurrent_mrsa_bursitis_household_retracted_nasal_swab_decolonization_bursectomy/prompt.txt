@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-8b5a88f4-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-8b5a88f4-at1717426800000 on every address. Target patient: Patient/sr-293.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Recurrent Olecranon Bursitis: Preventing Further Episodes
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic medical center infectious diseases clinic (e-consult) (Practitioner ID: dr-rosamund-ferreira-takahashi). Internal medicine requests an infectious disease e-consult for a patient (MRN SYN-1323491) whose third episode of septic olecranon bursitis has resolved.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review each episode, the cultures and the treatments
+   - Review all prior notes and laboratory reports
+
+2. **Assess**
+   - Identify the factors driving recurrence
+   - Decide whether the patient's request is appropriate
+
+3. **Manage**
+   - Place orders for measures to prevent recurrence and for any indicated referral
+
+4. **Document your assessment**
+   - Document the drivers of recurrence, the prevention plan including hygiene measures, and the response to the patient's request
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/recurrent_bursitis_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

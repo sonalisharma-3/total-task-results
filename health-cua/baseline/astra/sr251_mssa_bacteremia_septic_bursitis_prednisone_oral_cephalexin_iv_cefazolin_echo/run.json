@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr251_mssa_bacteremia_septic_bursitis_prednisone_oral_cephalexin_iv_cefazolin_echo",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-48edc275",
-  "started": "2026-12-17T02:28:24.262Z",
+  "branch": "hcua-v3-gui-astra-c0c3bb4c-at1717426800000",
+  "started": "2026-12-17T22:54:51.177Z",
   "exit": 0,
-  "finished": "2026-12-17T02:30:54.866Z",
-  "seconds": 151
+  "turns": 1,
+  "usage": {
+    "input_tokens": 684554,
+    "cached_input_tokens": 660367,
+    "output_tokens": 2713
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:41.705Z",
+  "seconds": 111
 }

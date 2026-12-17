@@ -1,11 +1,23 @@
 {
+  "at": 1644189420000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "abnormal_uterine_bleeding",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-mac-gui-astra-469f5770",
-  "started": "2026-12-17T01:11:30.725Z",
+  "branch": "pb-v3-gui-astra-4fbf33ed-at1644189420000",
+  "started": "2026-12-17T23:15:02.304Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T01:18:54.959Z",
-  "seconds": 444
+  "turns": 1,
+  "usage": {
+    "input_tokens": 480252,
+    "cached_input_tokens": 468834,
+    "output_tokens": 2689
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:17:08.254Z",
+  "seconds": 126
 }

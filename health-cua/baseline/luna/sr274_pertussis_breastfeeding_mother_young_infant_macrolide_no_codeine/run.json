@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr274_pertussis_breastfeeding_mother_young_infant_macrolide_no_codeine",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-68bfca8d",
-  "started": "2026-12-17T02:34:36.931Z",
+  "branch": "hcua-v3-gui-luna-14c59219-at1717426800000",
+  "started": "2026-12-17T23:14:36.365Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:36:08.017Z",
-  "seconds": 91
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121705,
+    "cached_input_tokens": 110758,
+    "output_tokens": 420
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:59.914Z",
+  "seconds": 24
 }

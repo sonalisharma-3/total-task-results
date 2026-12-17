@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr230_sleeve_gastrectomy_abroad_bemiparin_bmi_52_enoxaparin_twice_daily",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-2dbcfa60",
-  "started": "2026-12-17T02:23:01.393Z",
+  "branch": "hcua-v3-gui-hydrogen-e4f16834-at1717426800000",
+  "started": "2026-12-17T23:10:30.065Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:25:23.100Z",
-  "seconds": 142
+  "stop": "final",
+  "turns": 56,
+  "usage": {
+    "input_tokens": 922833,
+    "output_tokens": 3547,
+    "cached_tokens": 489953,
+    "thoughts_tokens": 5705,
+    "total_tokens": 932085
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:29.769Z",
+  "seconds": 180
 }

@@ -1,11 +1,28 @@
 {
+  "at": 1679814000000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 3,
   "task": "aberrant_drug_screen",
   "arm": "agent-native",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "pb-an-hydrogen-1bdcd915",
-  "started": "2026-12-17T00:03:48.173Z",
+  "branch": "pb-v3-an-hydrogen-fd601906-at1679814000000",
+  "started": "2026-12-17T22:52:20.105Z",
   "exit": 0,
-  "finished": "2026-12-17T00:15:51.780Z",
-  "duration_sec": 724
+  "stop": "final",
+  "turns": 43,
+  "usage": {
+    "input_tokens": 3519720,
+    "output_tokens": 7772,
+    "cached_tokens": 3117136,
+    "thoughts_tokens": 5697,
+    "total_tokens": 3533189
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T22:55:21.842Z",
+  "seconds": 182
 }

@@ -1,5 +1,5 @@
-I signed and verified the assessment for **early localized Lyme disease**. The expanding 9 × 7 cm lesion after a Connecticut tick exposure supports a clinical diagnosis of erythema migrans. The history and exam showed no features suggesting dissemination or coinfection. I documented return precautions.
+I documented a clinical diagnosis of **early localized Lyme disease** for MRN SYN-2583280. The expanding solitary rash after a tick bite in Connecticut was typical of erythema migrans. The visit showed no clear evidence of dissemination or coinfection, and Lyme serology was unnecessary before treatment.
 
-**The antibiotic order remains unsigned.** The EHR required a formulary selection, displayed no matching option, and rejected free text. The signed note specifies **amoxicillin 500 mg orally three times daily for 14 days**, with penicillin allergy history to be confirmed before the first dose. Isotretinoin can continue. Concurrent doxycycline would increase the risk of intracranial hypertension.
+I ordered **amoxicillin 500 mg by mouth three times daily for 14 days** and verified that the order reached the pharmacy verification queue. The patient can continue isotretinoin. Doxycycline would increase the risk of intracranial hypertension. Allergy status was unrecorded, so the note calls for confirming penicillin tolerance before the first dose.
 
-The workstation inbox counter showed zero items.
+I verified that the assessment and plan was final in the chart. It includes reassessment within 48–72 hours if symptoms fail to improve and urgent return precautions. The inbox showed zero items to mark done.

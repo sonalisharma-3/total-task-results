@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr276_young_paroxysmal_af_pill_in_pocket_flecainide_with_av_nodal_blocker",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-3e9414aa",
-  "started": "2026-12-17T02:35:04.054Z",
+  "branch": "hcua-v3-gui-luna-9953d3d3-at1717426800000",
+  "started": "2026-12-17T23:14:37.877Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:37:01.668Z",
-  "seconds": 118
+  "turns": 1,
+  "usage": {
+    "input_tokens": 204783,
+    "cached_input_tokens": 185812,
+    "output_tokens": 555
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:04.524Z",
+  "seconds": 27
 }

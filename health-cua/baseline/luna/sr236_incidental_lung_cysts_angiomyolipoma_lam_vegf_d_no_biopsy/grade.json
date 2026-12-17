@@ -1,4 +1,11 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
   "all_passed": false,
   "completion": 0.4444,

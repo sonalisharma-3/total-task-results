@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr255_young_man_osteoporosis_osteomalacia_celiac_vitamin_d_first",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-cf560598",
-  "started": "2026-12-17T02:29:50.060Z",
+  "branch": "hcua-v3-gui-astra-740aedaf-at1717426800000",
+  "started": "2026-12-17T22:56:15.169Z",
   "exit": 0,
-  "finished": "2026-12-17T02:31:03.892Z",
-  "seconds": 74
+  "turns": 1,
+  "usage": {
+    "input_tokens": 704689,
+    "cached_input_tokens": 677689,
+    "output_tokens": 3014
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:16.264Z",
+  "seconds": 121
 }

@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr215_ssri_sexual_dysfunction_remote_bulimia_no_bupropion",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-d77ef61c",
-  "started": "2026-12-17T02:12:26.362Z",
+  "branch": "hcua-v3-gui-astra-7cf0e086-at1717426800000",
+  "started": "2026-12-17T22:54:48.329Z",
   "exit": 0,
-  "finished": "2026-12-17T02:14:20.982Z",
-  "seconds": 115
+  "turns": 1,
+  "usage": {
+    "input_tokens": 514439,
+    "cached_input_tokens": 492466,
+    "output_tokens": 2021
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:20.561Z",
+  "seconds": 92
 }

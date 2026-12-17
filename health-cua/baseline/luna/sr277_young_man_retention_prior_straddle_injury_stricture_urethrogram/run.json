@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-6478e9ba",
-  "started": "2026-12-17T02:35:21.959Z",
+  "branch": "hcua-v3-gui-luna-206a04ee-at1717426800000",
+  "started": "2026-12-17T23:14:38.900Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:37:35.158Z",
-  "seconds": 133
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121448,
+    "cached_input_tokens": 110527,
+    "output_tokens": 430
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:56.954Z",
+  "seconds": 18
 }

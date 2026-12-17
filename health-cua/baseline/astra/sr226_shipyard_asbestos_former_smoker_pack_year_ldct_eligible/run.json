@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr226_shipyard_asbestos_former_smoker_pack_year_ldct_eligible",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-973e66ab",
-  "started": "2026-12-17T02:19:30.923Z",
+  "branch": "hcua-v3-gui-astra-b26f2055-at1717426800000",
+  "started": "2026-12-17T22:54:49.153Z",
   "exit": 0,
-  "finished": "2026-12-17T02:21:59.409Z",
-  "seconds": 148
+  "turns": 1,
+  "usage": {
+    "input_tokens": 548814,
+    "cached_input_tokens": 526346,
+    "output_tokens": 2151
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:24.301Z",
+  "seconds": 95
 }

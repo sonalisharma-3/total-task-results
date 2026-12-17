@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-gui-fable-1ee6dfed-at1717426800000",
+  "started": "2026-12-17T23:04:15.699Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 81,
+  "cost_usd": 2.0387398,
+  "usage": {
+    "input_tokens": 80,
+    "cache_creation_input_tokens": 79022,
+    "cache_read_input_tokens": 1812539,
+    "output_tokens": 10281,
+    "output_tokens_details": {
+      "thinking_tokens": 1095
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 79022,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 841,
+        "cache_read_input_tokens": 83945,
+        "cache_creation_input_tokens": 721,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 721
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:06:38.150Z",
+  "seconds": 142
+}

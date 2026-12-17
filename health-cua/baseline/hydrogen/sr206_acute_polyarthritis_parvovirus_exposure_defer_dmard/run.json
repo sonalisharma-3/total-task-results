@@ -1,10 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-gui-hydrogen-bdb572b2",
-  "started": "2026-12-16T23:56:24.898Z",
+  "branch": "hcua-v3-gui-hydrogen-344f4954-at1717426800000",
+  "started": "2026-12-17T23:10:09.245Z",
+  "auth_mode": "api",
   "exit": 0,
-  "seconds": 454
+  "stop": "final",
+  "turns": 66,
+  "usage": {
+    "input_tokens": 1088854,
+    "output_tokens": 4231,
+    "cached_tokens": 607115,
+    "thoughts_tokens": 4757,
+    "total_tokens": 1097842
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:28.497Z",
+  "seconds": 199
 }

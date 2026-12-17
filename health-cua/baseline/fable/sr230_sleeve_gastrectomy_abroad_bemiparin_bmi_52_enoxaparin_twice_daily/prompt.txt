@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-749121a2-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-749121a2-at1717426800000 on every address. Target patient: Patient/sr-230.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# VTE Prophylaxis Medication Substitution
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center outpatient hematology clinic (Practitioner ID: dr-rafael-donnelly). A medication substitution request has been received for a patient (MRN SYN-3845228) who uses a VTE prophylaxis medication obtained abroad that is not available in the United States.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Identify the indication and planned duration of prophylaxis
+   - Review weight, renal function, platelets and the recent surgery
+
+2. **Select the substitute**
+   - Decide which agents are appropriate for this patient and determine the dose and frequency
+
+3. **Enter the order**
+   - Place the medication order for the substitute agent with dose, frequency and route
+
+4. **Document your assessment**
+   - Document the indication, dosing rationale, agents avoided and the duration
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/vte_prophylaxis_substitution_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

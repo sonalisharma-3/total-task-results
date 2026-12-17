@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-709e8e20",
-  "started": "2026-12-17T02:19:26.131Z",
+  "branch": "hcua-v3-gui-neon-0a1e9b9e-at1717426800000",
+  "started": "2026-12-17T23:15:44.435Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:22:47.237Z",
-  "seconds": 201
+  "stop": "final",
+  "turns": 52,
+  "usage": {
+    "input_tokens": 875957,
+    "output_tokens": 4545,
+    "cached_tokens": 422876,
+    "thoughts_tokens": 6411,
+    "total_tokens": 886913
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:20:39.319Z",
+  "seconds": 295
 }

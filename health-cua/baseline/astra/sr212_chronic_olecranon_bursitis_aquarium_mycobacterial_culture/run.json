@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-mac-gui-astra-b4bd4aaa",
-  "started": "2026-12-17T01:36:28.987Z",
+  "branch": "hcua-v3-gui-astra-8ca6c7f2-at1717426800000",
+  "started": "2026-12-17T22:54:48.176Z",
   "exit": 0,
-  "finished": "2026-12-17T01:38:49.749Z",
-  "seconds": 141
+  "turns": 1,
+  "usage": {
+    "input_tokens": 542455,
+    "cached_input_tokens": 518764,
+    "output_tokens": 2494
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:31.077Z",
+  "seconds": 103
 }

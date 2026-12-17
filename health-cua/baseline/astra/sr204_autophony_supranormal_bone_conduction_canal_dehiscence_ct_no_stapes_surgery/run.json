@@ -1,10 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-gui-astra-13767cb3",
-  "started": "2026-12-16T22:24:33.240Z",
+  "branch": "hcua-v3-gui-astra-1bc22b68-at1717426800000",
+  "started": "2026-12-17T22:54:47.933Z",
   "exit": 0,
-  "seconds": 123
+  "turns": 1,
+  "usage": {
+    "input_tokens": 401197,
+    "cached_input_tokens": 380458,
+    "output_tokens": 2010
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:13.142Z",
+  "seconds": 85
 }

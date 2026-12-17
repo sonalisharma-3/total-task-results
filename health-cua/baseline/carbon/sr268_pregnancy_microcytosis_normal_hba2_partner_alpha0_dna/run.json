@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "hcua-v2-gui-carbon-ecc2c14e",
-  "started": "2026-12-17T02:32:57.863Z",
+  "branch": "hcua-v3-gui-carbon-c7ab3f48-at1717426800000",
+  "started": "2026-12-17T23:04:13.997Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:37:01.193Z",
-  "seconds": 243
+  "stop": "final",
+  "turns": 97,
+  "usage": {
+    "input_tokens": 2009188,
+    "output_tokens": 6524,
+    "cached_tokens": 1239017,
+    "thoughts_tokens": 10803,
+    "total_tokens": 2026515
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:13:18.906Z",
+  "seconds": 545
 }

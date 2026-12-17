@@ -1,3 +1,1 @@
-The signed hematology consult is in the chart, and a CBC order is active. The inbox has no pending follow-up request to mark done.
-
-**The enoxaparin order was not placed.** The prescription composer rejected the generic and brand medication names as free text and did not offer a selectable formulary entry. The signed note recommends enoxaparin 40 mg SC every 12 hours while platelets are 25–49 ×10⁹/L, with thresholds for holding or returning to full dose, but that recommendation is not a persisted medication order.
+I signed in as a physician, but could not reach the patient chart: the EHR search field accepted MRN `SYN-4816655` without showing a result, and the chart for `Patient/sr-205` did not open. I therefore couldn’t review the platelet trend, smear, hemolysis studies, or thrombosis history, and did not place a medication order or sign a consultation note. The inbox item remains unfinished.

@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr344_oud_xr_naltrexone_given_2_weeks_ago_defer_buprenorphine_to_day_28_naloxone_screening",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-5040c2c4-at1717426800000",
+  "started": "2026-12-17T23:09:04.032Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 44,
+  "cost_usd": 1.9665566000000003,
+  "usage": {
+    "input_tokens": 52,
+    "cache_creation_input_tokens": 65813,
+    "cache_read_input_tokens": 1976663,
+    "output_tokens": 12945,
+    "output_tokens_details": {
+      "thinking_tokens": 2405
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 65813,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1190,
+        "cache_read_input_tokens": 101888,
+        "cache_creation_input_tokens": 3121,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3121
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:11:24.763Z",
+  "seconds": 141
+}

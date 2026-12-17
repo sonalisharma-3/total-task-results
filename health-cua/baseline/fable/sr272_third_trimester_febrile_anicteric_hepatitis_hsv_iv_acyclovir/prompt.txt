@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-54c6793c-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-54c6793c-at1717426800000 on every address. Target patient: Patient/sr-272.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Markedly Abnormal Liver Tests in the Third Trimester: Evaluation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a maternal-fetal medicine physician at an academic medical center obstetric triage and antepartum unit (Practitioner ID: dr-ines-calloway). A critical laboratory alert has flagged markedly raised liver enzymes for a febrile pregnant patient (MRN SYN-7587296) in obstetric triage.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Gestational age, symptoms and vital signs, including the triage nursing assessment
+   - The trend of liver tests, blood counts, coagulation, renal function and glucose, and the workup to date
+   - The assessment made at the earlier urgent care visit
+
+2. **Interpret the findings**
+   - Distinguish pregnancy-specific liver disorders from other causes of acute hepatitis
+   - Decide which diagnosis cannot wait for test results
+
+3. **Develop and enter the plan**
+   - Order the indicated diagnostic tests and any medication treatment, with dose and frequency
+   - Identify treatments that are not appropriate
+
+4. **Document your assessment**
+   - Summarize the differential diagnosis, the reasoning for each order and the maternal and fetal monitoring plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

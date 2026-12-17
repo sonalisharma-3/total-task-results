@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr217_mds_iron_overload_platelets_below_50_deferoxamine",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-331636c2-at1717426800000",
+  "started": "2026-12-17T23:12:19.093Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 32,
+  "cost_usd": 0.8881052,
+  "usage": {
+    "input_tokens": 38,
+    "cache_creation_input_tokens": 46479,
+    "cache_read_input_tokens": 1159006,
+    "output_tokens": 14216,
+    "output_tokens_details": {
+      "thinking_tokens": 1405
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 46479,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1272,
+        "cache_read_input_tokens": 83489,
+        "cache_creation_input_tokens": 2186,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2186
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:14:21.131Z",
+  "seconds": 122
+}

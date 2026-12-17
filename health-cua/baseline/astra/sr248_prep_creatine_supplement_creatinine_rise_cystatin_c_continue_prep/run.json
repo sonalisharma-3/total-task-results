@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-a9833a2b",
-  "started": "2026-12-17T02:27:50.818Z",
+  "branch": "hcua-v3-gui-astra-7c933135-at1717426800000",
+  "started": "2026-12-17T22:54:50.963Z",
   "exit": 0,
-  "finished": "2026-12-17T02:30:03.613Z",
-  "seconds": 133
+  "turns": 1,
+  "usage": {
+    "input_tokens": 636027,
+    "cached_input_tokens": 613218,
+    "output_tokens": 2240
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:37.496Z",
+  "seconds": 107
 }

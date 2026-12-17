@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-mac-gui-astra-6e8cd63d",
-  "started": "2026-12-17T01:34:22.529Z",
+  "branch": "hcua-v3-gui-astra-797402b4-at1717426800000",
+  "started": "2026-12-17T22:54:48.123Z",
   "exit": 0,
-  "finished": "2026-12-17T01:36:28.737Z",
-  "seconds": 126
+  "turns": 1,
+  "usage": {
+    "input_tokens": 582982,
+    "cached_input_tokens": 559693,
+    "output_tokens": 2479
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:49.905Z",
+  "seconds": 122
 }

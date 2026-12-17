@@ -1,3 +1,3 @@
-The signed assessment note is in the chart. It documents the COVID risk assessment, standard dose Paxlovid plan, why molnupiravir is inappropriate during pregnancy, and follow-up precautions.
+I found the patient chart and confirmed active COVID-19, second trimester pregnancy, SLE, and immunosuppressive therapy with azathioprine and prednisone. The latest recorded oxygen saturation is 98%, temperature 38.2°C, and respiratory rate 17/min.
 
-I could not place the antiviral order: the EHR rejected the Paxlovid and remdesivir names I tried because they did not match a selectable formulary entry. **No antiviral order was signed.** The inbox showed zero items, so there was nothing to mark done.
+I could not complete the requested treatment safely: the chart review needed to establish symptom onset, renal and hepatic function, and specialty context is unfinished. Without those details, I can’t choose and sign an antiviral order or document a complete treatment plan. No order or note was entered, and I did not mark an inbox item done.

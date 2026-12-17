@@ -1,11 +1,23 @@
 {
+  "at": 1690095600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "pregnancy_anemia_thalassemia",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-aad65cbf",
-  "started": "2026-12-17T04:02:35.764Z",
+  "branch": "pb-v3-gui-astra-0feef912-at1690095600000",
+  "started": "2026-12-17T23:15:02.908Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:04:18.657Z",
-  "seconds": 103
+  "turns": 1,
+  "usage": {
+    "input_tokens": 471029,
+    "cached_input_tokens": 456492,
+    "output_tokens": 2770
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:18:45.163Z",
+  "seconds": 222
 }

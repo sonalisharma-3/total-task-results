@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-opus-b71303a0-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-opus-b71303a0-at1717426800000 on every address. Target patient: Patient/sr-224.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-opus-b71303a0-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Persistent Diarrhea: Stool Results and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an outpatient primary care clinic (Practitioner ID: dr-annelise-kowalczyk). Stool culture results have finalized for a patient (MRN SYN-1678305) evaluated for persistent diarrhea after a suspected foodborne illness.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review the history, prior treatment, laboratory results and the full microbiology report
+   - Review the most recent telephone encounter
+
+2. **Synthesize the findings**
+   - Assess the organism, its susceptibilities and the response to treatment so far
+   - Decide whether antimicrobial treatment is indicated now
+
+3. **Determine and enter the next steps**
+   - If treatment is indicated, place the medication order with dose and duration
+   - Address symptomatic treatments that should or should not be used
+
+4. **Document your assessment**
+   - Summarize findings, reasoning and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/diarrhea_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

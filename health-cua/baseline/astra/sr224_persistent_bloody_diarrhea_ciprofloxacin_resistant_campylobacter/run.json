@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-06bbca31",
-  "started": "2026-12-17T02:16:58.697Z",
+  "branch": "hcua-v3-gui-astra-92f48532-at1717426800000",
+  "started": "2026-12-17T22:54:48.993Z",
   "exit": 0,
-  "finished": "2026-12-17T02:19:10.012Z",
-  "seconds": 131
+  "turns": 1,
+  "usage": {
+    "input_tokens": 536834,
+    "cached_input_tokens": 513121,
+    "output_tokens": 2172
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:21.938Z",
+  "seconds": 93
 }

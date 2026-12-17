@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr281_fascioliasis_watercress_peru_triclabendazole_not_praziquantel",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-a2b3d90e",
-  "started": "2026-12-17T02:37:44.963Z",
+  "branch": "hcua-v3-gui-astra-4d53bf81-at1717426800000",
+  "started": "2026-12-17T22:56:31.427Z",
   "exit": 0,
-  "finished": "2026-12-17T02:39:35.895Z",
-  "seconds": 111
+  "turns": 1,
+  "usage": {
+    "input_tokens": 658002,
+    "cached_input_tokens": 629700,
+    "output_tokens": 2517
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:16.668Z",
+  "seconds": 105
 }

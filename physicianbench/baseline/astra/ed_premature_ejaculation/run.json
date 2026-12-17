@@ -1,11 +1,23 @@
 {
+  "at": 1704268800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "ed_premature_ejaculation",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-9b3c54e4",
-  "started": "2026-12-17T03:35:48.491Z",
+  "branch": "pb-v3-gui-astra-c1985360-at1704268800000",
+  "started": "2026-12-17T23:15:02.500Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:37:56.800Z",
-  "seconds": 128
+  "turns": 1,
+  "usage": {
+    "input_tokens": 497888,
+    "cached_input_tokens": 479655,
+    "output_tokens": 2706
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:17:03.565Z",
+  "seconds": 121
 }

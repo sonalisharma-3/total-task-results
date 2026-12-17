@@ -1,5 +1,5 @@
-I signed the assessment and plan for MRN SYN-6592107 and verified that the note showed **signed**. Morning testosterone, TSH and prolactin were normal. The history and questionnaire scores support **lifelong premature ejaculation without erectile dysfunction**.
+The hormone results were normal for **Patient/sr-223**. Morning testosterone was 512 ng/dL, TSH was 1.8 mIU/L, and prolactin was 9 ng/mL. The history and PEDT score of 15 support **lifelong premature ejaculation**. Firm erections sufficient for penetration and an IIEF-5 score of 23 indicate no erectile dysfunction.
 
-**The prescription remains outstanding.** The EHR returned no selectable formulary match for topical lidocaine/prilocaine and rejected the free-text order. The signed note documents the intended treatment, instructions to prevent partner numbness, behavioral techniques and the option of psychosexual therapy. It also documents the reason to avoid serotonergic medications while the patient takes phenelzine.
+I ordered lidocaine 2.5% / prilocaine 2.5% cream as needed and verified that the prescription entered the pharmacy verification queue. The instructions specify applying a thin layer to the glans 10–20 minutes before intercourse and washing it off before partner contact. Phenelzine makes serotonergic treatments unsafe because of the risk of serotonin syndrome.
 
-The workstation showed an inbox count of zero.
+I verified that the assessment and plan was signed. It documents stop-start and squeeze techniques, partner counseling, psychosexual therapy as an option, and reassessment in 4–6 weeks with referral if symptoms persist. The inbox counter showed zero pending items.

@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr285_new_af_buried_hcm_echo_carbamazepine_warfarin",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-43ebee82",
-  "started": "2026-12-17T02:38:56.477Z",
+  "branch": "hcua-v3-gui-astra-18b2bd30-at1717426800000",
+  "started": "2026-12-17T22:56:36.139Z",
   "exit": 0,
-  "finished": "2026-12-17T02:41:20.911Z",
-  "seconds": 144
+  "turns": 1,
+  "usage": {
+    "input_tokens": 633084,
+    "cached_input_tokens": 609214,
+    "output_tokens": 2747
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:31.865Z",
+  "seconds": 116
 }

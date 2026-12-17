@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-e2f90807",
-  "started": "2026-12-17T02:25:44.476Z",
+  "branch": "hcua-v3-gui-astra-05d7e5e7-at1717426800000",
+  "started": "2026-12-17T22:54:50.491Z",
   "exit": 0,
-  "finished": "2026-12-17T02:27:23.106Z",
-  "seconds": 99
+  "turns": 1,
+  "usage": {
+    "input_tokens": 440017,
+    "cached_input_tokens": 420236,
+    "output_tokens": 2037
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:23.091Z",
+  "seconds": 93
 }

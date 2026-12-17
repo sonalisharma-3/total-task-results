@@ -1,3 +1,5 @@
-I signed the assessment and verified an active two-view chest radiograph order for Patient/sr-226. The note documents the elevated lifetime risk of mesothelioma and lung cancer after 16 years of daily unprotected shipyard exposure, the benign pleural plaques on the 2019 radiograph, and the plan for new symptoms or abnormal findings.
+I signed and verified an initial **low-dose chest CT for lung cancer screening** and the assessment and plan in the chart for MRN **SYN-4832741**.
 
-The order catalog lacked pulmonary function testing. I entered and verified a care-coordination request for spirometry, lung volumes, and DLCO. That request remains open for scheduling and is the only inbox item.
+The patient’s January 2023 clarification documents approximately **21 pack-years** and a January 2011 quit date. At age 72 in June 2024, he meets annual screening criteria. His 16 years of daily unprotected shipyard asbestos exposure also increase his risk of lung cancer and mesothelioma. The 2019 radiograph showed calcified pleural plaques without effusion or interstitial disease.
+
+The signed note distinguishes lung cancer screening from mesothelioma evaluation and documents follow-up for new symptoms or suspicious imaging findings. The EHR showed **zero inbox items**.

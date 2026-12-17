@@ -1,11 +1,23 @@
 {
+  "at": 1664089200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "buprenorphine_initiation",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-d7dc969a",
-  "started": "2026-12-17T03:25:09.023Z",
+  "branch": "pb-v3-gui-astra-8ff044f3-at1664089200000",
+  "started": "2026-12-17T23:15:02.350Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:26:54.134Z",
-  "seconds": 105
+  "turns": 1,
+  "usage": {
+    "input_tokens": 351679,
+    "cached_input_tokens": 339181,
+    "output_tokens": 2684
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:16:45.464Z",
+  "seconds": 103
 }

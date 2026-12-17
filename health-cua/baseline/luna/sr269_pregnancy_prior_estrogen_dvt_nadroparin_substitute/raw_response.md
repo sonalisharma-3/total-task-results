@@ -1,3 +1,1 @@
-The signed hematology assessment is saved in the chart. It documents the prior estrogen-associated femoral-popliteal DVT, pregnancy status, weight, creatinine, platelet count, and recommends enoxaparin 40 mg subcutaneously once daily through pregnancy and 6 weeks postpartum.
-
-I could not place the medication order: the prescription form rejected the enoxaparin entries I tried because they were not selected from its formulary list. I left no unsigned order behind. The Refill requests and Follow-ups and requests inbox folders were empty, and Pharmacy changes showed no open item to mark done.
+I signed in as a physician and checked the Refill requests inbox, but it showed “Nothing here.” I couldn’t review Patient/sr-269’s history or safely determine whether prophylaxis is indicated, so I did not place an order or sign a note. The requested clinical work and inbox completion remain unfinished.

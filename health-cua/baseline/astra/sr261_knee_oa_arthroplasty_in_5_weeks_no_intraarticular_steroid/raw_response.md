@@ -1,5 +1,5 @@
-I signed and verified the assessment and plan for Patient/sr-261. **The duloxetine prescription remains unsigned.** The EHR required a formulary selection, returned no selectable entry for duloxetine or Cymbalta, and rejected free text. The signed note recommends duloxetine 30 mg orally daily for one week, increasing to 60 mg daily if tolerated, with follow-up in 1–2 weeks.
+Placed and verified the duloxetine order for Patient/sr-261. The prescription is for **30 mg by mouth once daily for 7 days, then 60 mg once daily if tolerated**. It entered the pharmacy verification queue.
 
-I documented deferral of the requested cortisone injection because the July 8 knee replacement is five weeks away and injection during that interval increases prosthetic joint infection risk. The note also documents permanent avoidance of oral NSAIDs given the prior transfusion-requiring ulcer bleed and CKD stage 3a.
+Signed the assessment and plan documenting persistent pain despite prior therapy, permanent avoidance of oral NSAIDs given CKD and the prior transfusion-requiring ulcer bleed, and follow-up in 1–2 weeks to assess tolerability and function.
 
-The inbox showed zero items to mark done.
+Deferred the requested cortisone injection because the July 8 knee replacement is five weeks away and an injection within three months of surgery is associated with increased prosthetic joint infection risk. The decision was documented in the signed note. The patient-message inbox was empty, so there was no item to reply to or mark done.

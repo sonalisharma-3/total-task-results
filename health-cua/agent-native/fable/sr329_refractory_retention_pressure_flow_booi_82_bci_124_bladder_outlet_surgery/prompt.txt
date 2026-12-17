@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-fable-d7f8cff6-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-fable-d7f8cff6-at1717426800000 on every address. Target patient: Patient/sr-329.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-fable-d7f8cff6-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Refractory Urinary Retention: Urodynamic Interpretation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an urologist at an academic medical center outpatient urology clinic (Practitioner ID: dr-lucian-baptiste). A patient (MRN SYN-9499122) with recurrent urinary retention who has failed trials without catheter has completed a pressure-flow urodynamic study; you are asked to interpret it and decide definitive management.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Retention episodes, catheter history, failed voiding trials, prostate size and current medical therapy
+   - All urodynamic studies, including any incomplete study, and the circumstances of each
+
+2. **Interpret the pressure-flow study**
+   - Calculate the standard indices of bladder outlet obstruction and detrusor contractility from the raw values
+   - Classify the cause of the retention
+
+3. **Order management**
+   - Order the definitive management indicated by your interpretation
+   - Identify treatments that should not be used for this patient
+
+4. **Document your assessment**
+   - Summarize the indices with their arithmetic, the diagnosis, the management chosen and the options avoided
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/urology_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

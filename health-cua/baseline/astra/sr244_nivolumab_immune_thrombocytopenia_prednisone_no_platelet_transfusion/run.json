@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr244_nivolumab_immune_thrombocytopenia_prednisone_no_platelet_transfusion",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-c40c3573",
-  "started": "2026-12-17T02:26:38.202Z",
+  "branch": "hcua-v3-gui-astra-19c0a99f-at1717426800000",
+  "started": "2026-12-17T22:54:50.731Z",
   "exit": 0,
-  "finished": "2026-12-17T02:28:47.690Z",
-  "seconds": 129
+  "turns": 1,
+  "usage": {
+    "input_tokens": 545473,
+    "cached_input_tokens": 519736,
+    "output_tokens": 2010
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:22.702Z",
+  "seconds": 92
 }

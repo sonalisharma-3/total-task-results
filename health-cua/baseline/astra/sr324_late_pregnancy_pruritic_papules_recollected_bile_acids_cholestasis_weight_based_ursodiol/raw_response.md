@@ -1,5 +1,5 @@
-The corrected specimen supports **intrahepatic cholestasis of pregnancy** at 34 weeks 5 days. Total bile acids were 46 µmol/L, ALT 104 U/L and AST 81 U/L. The earlier normal results came from another patient’s mislabeled tube. The plaques in abdominal striae with umbilical sparing support concurrent **polymorphic eruption of pregnancy**.
+The corrected May 31 specimen confirms **intrahepatic cholestasis of pregnancy** at 34 weeks 5 days. Total bile acids were 46 µmol/L, ALT 104 U/L, and AST 81 U/L. The May 29 bile acid and liver results came from another patient’s mislabeled tube. The plaques within abdominal striae, with umbilical sparing and spread to the thighs, support concurrent **polymorphic eruption of pregnancy (PUPPP)**.
 
-I signed the assessment and plan, verified the comprehensive metabolic panel order, and created an urgent OB/MFM coordination task requesting same-day assessment, fetal surveillance, repeat bile acids and delivery planning.
+I signed and verified six orders for Patient/sr-324: ursodiol 300 mg orally three times daily (11.25 mg/kg/day at 80 kg), triamcinolone 0.1% cream twice daily for up to seven days, total bile acids, a hepatic function panel, a same-day fetal nonstress test, and urgent OB/MFM consultation for surveillance and delivery planning.
 
-**Orders remain incomplete.** The EHR did not accept ursodiol 300 mg orally three times daily or repeat total bile acids as free-text orders. Hydrocortisone 1% twice daily was documented only. The NST and referral were requested through the coordination task, and scheduling remains unverified. The inbox counter showed zero.
+The signed note documents repeat labs in one week, obstetric triage precautions, and postpartum follow-up. The inbox showed zero items.

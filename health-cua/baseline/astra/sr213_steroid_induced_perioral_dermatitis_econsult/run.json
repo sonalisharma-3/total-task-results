@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-0a2db065",
-  "started": "2026-12-17T03:42:30.900Z",
+  "branch": "hcua-v3-gui-astra-ce7f5b6b-at1717426800000",
+  "started": "2026-12-17T22:54:48.225Z",
   "exit": 0,
-  "finished": "2026-12-17T03:44:08.818Z",
-  "seconds": 98
+  "turns": 1,
+  "usage": {
+    "input_tokens": 503855,
+    "cached_input_tokens": 479684,
+    "output_tokens": 2173
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:23.495Z",
+  "seconds": 95
 }

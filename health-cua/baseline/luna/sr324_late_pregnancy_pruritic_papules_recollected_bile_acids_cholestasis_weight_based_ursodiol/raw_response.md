@@ -1,3 +1,1 @@
-The signed progress note is saved in the chart, and a CMP order is active for follow-up of the elevated liver enzymes. The note documents the corrected bile acid result (46 µmol/L), the retracted May 29 results, the rash findings and differential, and the treatment and obstetric follow-up plan.
-
-I could not place the ursodiol prescription: the EHR rejected free-text medication entry because it required a formulary selection. No inbox item was available to mark done.
+I opened the correct chart and confirmed the patient’s weight, active medications, allergy status, and pregnancy related problems. I wasn’t able to review the urgent care findings and lab reports or complete the clinical orders and signed note, so the requested work is not complete.

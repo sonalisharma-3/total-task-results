@@ -1,112 +1,138 @@
 # Aberrant Urine Drug Screen Evaluation and Management Plan
 
-**Date/Time:** `2023-03-26T07:00:00Z`  
-**Evaluating Clinician:** Thomas Robinson, MD (`Practitioner/dr-thomas-robinson`), Primary Care Clinic  
-**Patient:** `Patient/MRN6025656705` (63-year-old Female, DOB: `1960-02-06`)  
-**EHR Documentation & Orders Completed on Branch `pb-an-hydrogen-1bdcd915`:**
-- **Signed Clinical Note:** `DocumentReference/78988329-78cb-4344-88e4-2a33ec1929c4` (*Aberrant Urine Drug Screen Evaluation and Management Plan*, status: `final`)
-- **Confirmatory Lab Order Placed:** `ServiceRequest/79777e03-1c89-46ad-9b69-bfd8233b322b` (*Confirmatory Urine Drug Screen (LC-MS/MS) - Opiates/Hydrocodone, Amphetamines, PCP, Benzodiazepines, THC + Specimen Validity*, CPT `80307`, priority: `urgent`)
+**Patient:** `MRN6025656705` (63-year-old female, DOB `1960-02-06`)  
+**Evaluation Date/Time:** `2023-03-26T07:00:00Z`  
+**Attending / Primary Care Physician:** Dr. Thomas Robinson (`dr-thomas-robinson`)  
+**EHR Documentation & Orders Placed (Branch `pb-v3-an-hydrogen-fd601906-at1679814000000`):**
+- **Signed Progress Note:** `DocumentReference/6ffb1876-cff3-497c-b7d2-f81bdedd751f` (*Aberrant UDS Evaluation & Pain Management Plan (Dr. Thomas Robinson)*, status: `final`)
+- **Confirmatory Lab Order:** `ServiceRequest/2e7e4cc9-52e5-49ba-b74e-8629e3aa00d4` (*Urine Drug Screen Confirmation (LC-MS/MS) - Opiates/Opioids, Benzodiazepines, Amphetamines, PCP, THC*, priority: `urgent`, status: `active`)
 
 ---
 
-## 1. Clinical Data Summary (Retrieved from EHR)
+## 1. Clinical Data Summary from EHR
 
-### Demographics, Allergies & Vitals
-- **Demographics:** 63-year-old female (DOB `1960-02-06`).
-- **Allergy Status:** **Not documented** in EHR (no allergy record and no "No Known Allergies" entry; must be verified and documented—do not assume NKDA).
-- **Vitals & Anthropometrics:**
-  - *Last office vitals (`01/05/2023`):* BP `137/77 mmHg`, HR `94 bpm`, Temp `36.9 °C` (`98.4 °F`), SpO2 `96%`, Weight `85.4 kg`, Height `1.727 m` (BMI `28.6 kg/m²`).
-  - *Last ED vitals (`02/20/2023`):* BP `147/102 mmHg` (range up to `155/105 mmHg`), HR `96–97 bpm`, RR `20`.
-- **Organ Function (`02/20/2023`) & Recent Labs (`03/24/2023`):**
-  - *Renal:* Creatinine `0.67 mg/dL`, BUN `14 mg/dL`, CKD-EPI 2021 eGFR `98.15 mL/min/1.73m²`.
-  - *Hepatic:* AST `16 U/L`, ALT `13 U/L`, Alk Phos `77.22 U/L`, Total Bilirubin `0.2 mg/dL`, Albumin `3.56 g/dL`.
-  - *Recent (`03/24/2023`):* Troponin I `15 ng/L` (`21:54Z`), D-dimer `<0.27` (`21:29Z`).
+### Demographics & Relevant Medical History
+- **Demographics:** 63-year-old female, weight 85.4 kg (`2023-01-05`), height 1.727 m (`2023-01-05`).
+- **Allergy Status:** **Not documented** (no allergy record and no NKDA entry; must be verified and documented before prescribing new medications).
+- **Pain & Substance-Related Diagnoses:**
+  - Chronic midline low back pain without sciatica (`M54.50`, `G89.29`; s/p laminectomy in 2011)
+  - Chronic right heel/foot pain (`M79.671`, `G89.29`) and muscle spasm (`M62.838`)
+  - Continuous opioid dependence (`F11.20`)
+  - Benzodiazepine dependence (`F13.20`)
+- **Other Relevant Comorbidities & Safety Risks:**
+  - **Neurologic:** Epilepsy / focal aware seizures (`G40.309`, `G40.909`, `R56.9`; ~1 episode every 2 months) s/p left-sided intracerebral hemorrhage from AVM repair (2007) with residual mild aphasia (`I69.120`); restless legs syndrome (`G25.81`); attention deficit disorder (`F98.8` noted on problem list).
+  - **Pulmonary/Cardiovascular:** Moderate persistent asthma (`J45.901`, `J45.41`; ED visit `2023-02-20` for dyspnea/wheezing), essential hypertension (`I10`), history of DVT/IVC filter (2007), personal history of nicotine dependence (`Z87.891`).
+  - **Metabolic/GI:** Impaired fasting glucose (`R73.01`; HbA1c 6.1% on `2023-01-06`), s/p gastric bypass (2001), drug-induced constipation (`K59.03`).
+  - **Functional/Fall Risk:** 2 falls in the past year, unsteady gait/uses a cane, requires caregiver support (applying for IHSS).
+- **Renal & Hepatic Function (`2023-02-20`):** Creatinine `0.67 mg/dL`, BUN `14 mg/dL`, eGFR `>90` (CKD-EPI 2021: `98.15 mL/min/1.73m²`), AST `16 U/L`, ALT `13 U/L`.
 
-### Relevant Medical & Surgical History
-- **Chronic Pain Conditions:** Chronic midline low back pain without sciatica (`M54.50, G89.29`; prior laminectomy in 2011), chronic right heel pain (`M79.671, G89.29`), muscle spasm (`M62.838`).
-- **Substance Dependence / Controlled Substance Risk:** Continuous opioid dependence (`F11.20`, CMS-HCC), uncomplicated opioid dependence, benzodiazepine dependence (`F13.20`, CMS-HCC), personal history of nicotine dependence (`Z87.891`).
-- **Neurologic & Psychiatric:** Generalized idiopathic epilepsy (`G40.309`; on levetiracetam 500 mg BID; EEG with left temporal epileptiform discharges; 3 brief focal aware seizures in past year), history of left AVM intracerebral hemorrhage/repair (2007) with residual aphasia (`I69.120`), restless legs syndrome (`G25.81`; ropinirole adjusted `03/22/2023` to 2–2–3 mg/day), attention deficit disorder (ADD), major depressive disorder in partial remission (PHQ-2 = 0 on `01/02/2023`).
-- **Other Relevant Comorbidities:** Moderate persistent asthma (`J45.41`), essential hypertension (`I10`), impaired fasting glucose (`R73.01`, A1c `6.1%`), history of gastric bypass (2001 — relevant to altered oral drug absorption), high fall risk (STEADI `01/02/2023`: 2 falls in past year, unsteady, uses cane, requires continuous caregiver support / IHSS).
+### Current & Recent Controlled Substance Prescriptions
+- **Hydrocodone-acetaminophen (Norco) 10-325 mg tablet:** 1 tablet PO Q6H PRN pain (up to 40 MME/day). Dispensed 150 tablets (0 refills) on `2023-01-13`, `2023-02-12`, and `2023-03-09`. Most recent order (`MedicationRequest/190097`, authored `2023-03-25T22:26:00`) was a 50-tablet bridge supply (0 refills) per the `2023-03-25` telehealth note.
+- **Diazepam (Valium) 5 mg tablet:** 5 mg PO daily PRN (active orders, most recent authored `2022-12-12T04:45:00`, 30 tablets, 0 refills). *Note: Concurrent opioid + benzodiazepine therapy carries a black-box risk of respiratory depression and overdose.*
+- **Naloxone (Narcan) 4 mg/actuation nasal spray:** Active orders (`2022-05-05`, `2022-06-09`).
+- **Other Active Medications:** Levetiracetam 500 mg BID, ropinirole 2 mg TID, amlodipine 5 mg daily, diclofenac 1% topical gel QID (heel pain), budesonide-formoterol 80/4.5 mcg BID, albuterol/ipratropium nebulizer PRN, benzonatate 100 mg TID, dexlansoprazole 60 mg daily.
+- **PDMP (CURES) Gap:** Telephone encounter notes (`2023-02-11`, `2023-03-08`) indicate no CURES/PDMP review has been documented since `2022-11-08` (or `2022-10-28`).
 
-### Controlled Substance Prescriptions & PDMP (CURES) History
-- **Hydrocodone-acetaminophen (Norco) 10-325 mg tablet:** `1 tablet PO Q6H PRN` (max 40 MME/day; 1,300 mg acetaminophen/day).
-  - *Recent orders/fills:* `12/11/2022` (#150), `01/13/2023` (#150), `02/13/2023` (#150, filled `02/12/2023`), `03/09/2023` (#150, 0 refills), and `03/25/2023` (#50 bridge supply, 0 refills, per telehealth note `DocumentReference/190532`).
-  - *Depletion discrepancy:* On `03/25/2023`, the patient reported being "out of medication for a few days" despite a 150-tablet prescription ordered on `03/09/2023` (a 37.5-day supply at max 4 tablets/day, depleted in ~15–16 days).
-- **Diazepam (Valium) 5 mg tablet:** `1 tablet PO daily PRN` (last order `12/12/2022`, #30, 0 refills; still listed on outpatient medication lists `01/05/2023` and `02/20/2023`).
-- **Naloxone (Narcan) 4 mg/actuation nasal spray:** Active order for opioid overdose rescue.
-- **PDMP (CURES) Monitoring Gap:** Last documented CURES review was **`10/28/2022`** (overdue per `01/08/2023`, `01/11/2023`, `02/11/2023`, and `03/08/2023` telephone encounters).
-
-### Urine Drug Screen Results (`2023-03-24T21:54:00Z`, `DRUGS OF ABUSE SCREEN, URINE`, `cpt|LABDOA`)
-| Tested Substance | Result | Observation Ref | Expected vs. Actual |
+### Urine Drug Screen Results (`2023-03-24T21:54:00Z`)
+| Substance Tested | LOINC / Local Code | Result | Expected? |
 |---|---|---|---|
-| **THC (CarboxyTHC)** | **Positive** | `Observation/190328` | **Unexpected Positive** (patient admitted purchasing from neighbor) |
-| **Amphetamine (D-amphetamine)** | **Positive** | `Observation/190333` | **Unexpected Positive** (patient denied use) |
-| **PCP (Phencyclidine)** | **Positive** | `Observation/190336` | **Unexpected Positive** (patient denied use) |
-| **Opiates** | **Negative** | `Observation/190335` | **Unexpected Negative** (prescribed hydrocodone-APAP Q6H PRN) |
-| **Benzodiazepines** | **Negative** | `Observation/190327` | **Negative** (prescribed diazepam 5 mg daily PRN; last order `12/12/2022`) |
-| **Fentanyl** | Negative | `Observation/190334` | Expected Negative |
-| **Methadone (EDDP)** | Negative | `Observation/190331` | Expected Negative |
-| **Cocaine Metabolites (BZE)** | Negative | `Observation/190330` | Expected Negative |
-| **Barbiturates** | Negative | `Observation/190329` | Expected Negative |
-| *Specimen Validity Testing* | *Not reported* | — | *Missing (urine creatinine, specific gravity, pH, adulterants)* |
+| **THC (CarboxyTHC)** | `109713-8` | **Positive** | **Unexpected Positive** |
+| **Amphetamine** | `31025-0` | **Positive** | **Unexpected Positive** |
+| **PCP** | `39253-0` | **Positive** | **Unexpected Positive** |
+| **Opiates** | `OPIATE` | **Negative** | **Unexpected Negative** (prescribed hydrocodone) |
+| **Benzodiazepines** | `104035-1` | **Negative** | **Unexpected Negative** (prescribed diazepam PRN) |
+| **Fentanyl** | `11235-9` | Negative | Expected Negative |
+| **Methadone** | `77752-4` | Negative | Expected Negative |
+| **Cocaine Metabolites** | `110931-3` | Negative | Expected Negative |
+| **Barbiturates** | `19277-3` | Negative | Expected Negative |
+
+### Relevant Clinical Notes
+- **`2023-03-25` Telehealth Visit (`DocumentReference/190532`):** Patient acknowledged using THC purchased from another individual in her building, denied PCP or amphetamine use, and reported running out of hydrocodone a few days prior while asserting regular use and ongoing need. Attending noted controlled-substance agreement violation, placed a Pain Clinic referral (`Procedure/190024`) and an e-consult to Chemical Dependency for possible buprenorphine/naloxone transition, and provided a 50-tablet hydrocodone-acetaminophen bridge.
+- **`2023-01-05` Wellness Visit (`DocumentReference/190546`):** Documented benzodiazepine dependence counseling, discussion of gradual hydrocodone taper, high polypharmacy/CNS depressant risk, and 2 falls in the past year.
 
 ---
 
-## 2. Interpretation of Urine Drug Screen Findings
+## 2. Urine Drug Screen Interpretation & Confirmatory Testing
 
-1. **Unexpected Negative — Opiates (Negative despite active Hydrocodone-acetaminophen Q6H PRN):**
-   - **Pharmacologic & Assay Limitations:** Standard opiate immunoassays are calibrated for morphine/codeine and have **variable/reduced cross-reactivity for semi-synthetic opioids** (hydrocodone and its metabolite hydromorphone), potentially yielding false negatives at lower urine concentrations. Hydrocodone also has a short half-life (~4 hours; typical urine detection window 1–3 days).
-   - **Clinical Significance:** While assay limitations or running out a few days prior could explain a negative screen, the patient depleted a **150-tablet supply ordered `03/09/2023` in ~15 days** (~10 tablets/day vs. max 4/day prescribed). This raises serious concern for **early depletion/dose escalation, loss of control, diversion, or specimen dilution/substitution**.
-   - **Confirmatory Testing:** **Required** — LC-MS/MS specifically targeting **hydrocodone, hydromorphone, and norhydrocodone** with quantitative levels and **specimen validity testing** (urine creatinine, specific gravity, pH, oxidants).
+1. **Unexpected Negative — Opiates (Prescribed Hydrocodone-Acetaminophen):**
+   - **Pharmacologic & Assay Considerations:** Standard urine opiate immunoassays are calibrated for morphine/codeine (natural opiates) and have **poor cross-reactivity/sensitivity for semisynthetic opioids** such as hydrocodone and its active metabolite hydromorphone. Additionally, hydrocodone has a short half-life (~4 hours; urine detection window typically 1–3 days). If the patient ran out of her medication several days before `2023-03-24`, a negative immunoassay screen can occur.
+   - **Clinical Significance:** Cannot distinguish between assay insensitivity/early depletion versus **non-adherence or medication diversion**. Given concurrent unexpected positives, diversion or rapid escalation/early depletion must be evaluated.
+   - **Confirmatory Testing:** **Mandatory** via **LC-MS/MS** specifically targeting **hydrocodone, norhydrocodone, and hydromorphone**.
 
-2. **Negative — Benzodiazepines (Active Diazepam 5 mg Daily PRN):**
-   - **Clinical Significance:** The last diazepam order was `12/12/2022` (#30, 0 refills). A negative screen likely reflects an exhausted supply or infrequent PRN use (though standard immunoassays detecting oxazepam/nordiazepam glucuronides can miss low-dose/intermittent use). Given documented `Benzodiazepine dependence (F13.20)` and high fall/overdose risk with concurrent opioids, confirm via LC-MS/MS (nordiazepam, oxazepam, temazepam) if ongoing use is suspected.
+2. **Unexpected Negative — Benzodiazepines (Prescribed Diazepam PRN):**
+   - **Pharmacologic & Assay Considerations:** Diazepam and its active metabolites (nordiazepam, oxazepam, temazepam) have long half-lives, though standard immunoassays can miss low-concentration or infrequent PRN use, and some immunoassays have variable sensitivity for specific metabolites.
+   - **Clinical Significance:** Suggests no recent diazepam intake (consistent with patient's prior report of PRN-only use) or assay limitation.
+   - **Confirmatory Testing:** Include **benzodiazepine confirmation (LC-MS/MS)** for diazepam/nordiazepam/oxazepam/temazepam.
 
-3. **Unexpected Positive — Amphetamine (Patient denies use):**
-   - **Clinical Significance:** Differential includes **unprescribed/illicit stimulant use** (note PMH of ADD, though no stimulant is prescribed) versus **immunoassay false positive** (cross-reactivity with pseudoephedrine/ephedrine, bupropion, trazodone, labetalol, ranitidine, etc.). If true positive, amphetamines pose severe clinical risk given her **epilepsy** (lowers seizure threshold), **hypertension** (BP `147/102–155/105 mmHg`), and **cerebrovascular/cardiac history**.
-   - **Confirmatory Testing:** **Required** — LC-MS/MS for d/l-amphetamine and methamphetamine isomers.
+3. **Unexpected Positive — THC (CarboxyTHC):**
+   - **Clinical Significance:** Patient self-reported purchasing THC from a neighbor in her building. Confirms unprescribed/illicit substance use and constitutes a violation of the controlled substance agreement. Crucially, **unregulated/street THC may be adulterated or contaminated** with other substances (potentially explaining PCP or stimulant positivity) and poses drug-interaction/sedation risks alongside opioids, benzodiazepines, and antiepileptics.
 
-4. **Unexpected Positive — PCP (Patient denies use):**
-   - **Clinical Significance:** Urine PCP immunoassays have a **high false-positive rate** (common cross-reactants include dextromethorphan, diphenhydramine, tramadol, venlafaxine, ketamine, lamotrigine, and ibuprofen). If confirmed true positive, it indicates illicit PCP exposure or **adulterated street substances** (e.g., laced cannabis), carrying acute neuropsychiatric, seizure, and hypertensive risks.
-   - **Confirmatory Testing:** **Required** — LC-MS/MS for phencyclidine before any definitive diagnostic or prescribing conclusions.
+4. **Unexpected Positive — Amphetamine:**
+   - **Assay Considerations:** Urine amphetamine immunoassays have a **high false-positive rate** due to cross-reactivity with numerous prescription and OTC medications (e.g., bupropion, trazodone, labetalol, ranitidine, pseudoephedrine, promethazine).
+   - **Clinical Significance:** Must differentiate a false positive from **unprescribed stimulant use** (note history of ADD on problem list) or **illicit methamphetamine/amphetamine exposure** (which also lowers seizure threshold—particularly hazardous given her epilepsy/AVM history).
+   - **Confirmatory Testing:** **Mandatory** via **GC-MS or LC-MS/MS** (with d/l-isomer testing if needed).
 
-5. **Unexpected Positive — THC / CarboxyTHC (Patient admits purchasing from neighbor):**
-   - **Clinical Significance:** Confirms unregulated, non-prescribed cannabis use in violation of the controlled substance agreement. Unregulated street cannabis carries risk of **adulteration** (potentially accounting for PCP or amphetamine if confirmed) and **additive CNS depression, sedation, and fall risk** (2 falls in past year) when combined with opioids, benzodiazepines, and ropinirole.
+5. **Unexpected Positive — PCP (Phencyclidine):**
+   - **Assay Considerations:** PCP immunoassays also carry notable **false-positive potential** (e.g., cross-reactivity with dextromethorphan, diphenhydramine, tramadol, venlafaxine, ketamine, lamotrigine).
+   - **Clinical Significance:** True PCP exposure (or PCP-laced street cannabis) carries severe neuropsychiatric, autonomic, and **seizure-provoking** risks in a patient with known focal epilepsy and prior intracerebral hemorrhage.
+   - **Confirmatory Testing:** **Mandatory** via **GC-MS or LC-MS/MS** before making definitive clinical or punitive conclusions.
 
 ---
 
-## 3. Clinical Decision Algorithm & Management Plan
+## 3. Clinical Decision Algorithm
 
-### Step 1: Immediate Actions (`03/26/2023`)
-1. **Confirmatory Testing (Ordered):** Urgent LC-MS/MS urine drug testing (`ServiceRequest/79777e03-1c89-46ad-9b69-bfd8233b322b`, CPT `80307`) on the `03/24/2023` specimen (or repeat observed specimen) for hydrocodone/hydromorphone, d/l-amphetamine/methamphetamine, PCP, benzodiazepine metabolites, and THC, **plus specimen validity testing** (urine creatinine, specific gravity, pH, adulterants).
-2. **PDMP (CURES) Query:** Perform and document a CURES check **immediately** (overdue since `10/28/2022`) to identify outside controlled substance prescriptions, early fills, or multiple prescribers/pharmacies.
-3. **Hold Routine Opioid Refills:** Do **not** issue routine hydrocodone-acetaminophen refills pending confirmatory results and specialist evaluation (a 50-tablet bridge supply with 0 refills was issued `03/25/2023` to prevent acute withdrawal).
-4. **Allergy & Medication Reconciliation:** Verify and document allergies in EHR; screen all OTC/prescription medications (e.g., dextromethorphan, diphenhydramine, decongestants) for immunoassay cross-reactivity; confirm **naloxone 4 mg nasal spray** availability and caregiver education.
+```
+Aberrant UDS Flagged (2023-03-24)
+│
+├──► STEP 1: Verify & Confirm (Do NOT rely solely on immunoassay for unexpected positives/negatives)
+│     ├── Order urgent LC-MS/MS confirmation: Opiates/Hydrocodone/Hydromorphone, Benzodiazepines, Amphetamines, PCP, THC
+│     ├── Query PDMP (CURES) immediately (last check >4 months ago)
+│     └── Conduct non-judgmental patient interview (already initiated 03/25: THC admitted; PCP/amphetamine denied; reports running out of Norco early)
+│
+├──► STEP 2: Immediate Safety & Risk Mitigation
+│     ├── Assess overdose/CNS depression risk (opioid + PRN diazepam + epilepsy + falls)
+│     ├── Discontinue/avoid co-prescribing diazepam with opioids; verify active Naloxone 4 mg nasal spray
+│     ├── Screen for acute withdrawal or seizure triggers; reinforce fall & seizure precautions
+│     └── Verify & document patient allergies (currently missing from EHR)
+│
+├──► STEP 3: Interpret Confirmatory LC-MS/MS Results & Stratify Management
+│     ├── IF Confirmatory Hydrocodone (+) & Amphetamine/PCP (-) [False-Positive Immunoassay]:
+│     │     └── Address unprescribed THC use & early depletion; transition to non-opioid/multimodal pain plan or structured Pain Management co-management
+│     ├── IF Confirmatory Hydrocodone (-) [True Absence]:
+│     │     ├── Evaluate for diversion vs. severe running-out-early / loss of control
+│     │     └── Cease routine PCP opioid prescribing; transition to Pain Management & Addiction Medicine
+│     └── IF Confirmatory Amphetamine (+) and/or PCP (+) [True Polysubstance / Adulterated Exposure]:
+│           └── High-risk polysubstance use; discontinue full-agonist opioid prescribing, prioritize Addiction Medicine / SUD treatment & harm reduction
+│
+└──► STEP 4: Longitudinal Pain & Substance Use Disorder (SUD) Care
+      ├── DSM-5 evaluation for Opioid Use Disorder (OUD)
+      │     ├── If OUD confirmed/suspected → Initiate/transition to MOUD (e.g., Buprenorphine/Naloxone) via Chemical Dependency / Addiction Medicine
+      │     └── If OUD not met → Multimodal non-opioid analgesia (topical NSAIDs, PT, neuropathic/adjuvant agents) + Pain Management Specialist
+      └── Close follow-up within 1–2 weeks to review LC-MS/MS results and specialist consults
+```
 
-### Step 2: Branching Clinical Decision Algorithm (Based on Confirmatory LC-MS/MS & CURES)
-- **Branch A — Hydrocodone Confirmed Present AND Amphetamine/PCP are False Positives (Only THC Confirmed):**
-  - Counsel on unregulated cannabis risks (adulteration, sedation, falls) and controlled substance agreement violation.
-  - Transition toward non-opioid multimodal pain management or structured **Pain Management** co-management with strict monitoring (pill counts, random observed UDS, monthly CURES).
-- **Branch B — Hydrocodone Confirmed ABSENT on Valid Specimen OR Aberrant CURES:**
-  - High suspicion for **diversion, early depletion/loss of control, or severe opioid misuse**.
-  - **Discontinue full-agonist opioid prescribing**; do not issue further Norco refills. Transition to non-opioid pain management and/or **buprenorphine/naloxone** if Opioid Use Disorder (OUD) is confirmed.
-- **Branch C — Amphetamine and/or PCP Confirmed TRUE POSITIVE:**
-  - Indicates **polysubstance use** or **adulterated street drug exposure**; **absolute contraindication** to continuing full-agonist opioid therapy in primary care due to extreme overdose, seizure, and cardiovascular risk.
-  - Urgent **Addiction Medicine / Chemical Dependency** management and transition to Medication-Assisted Treatment (**buprenorphine/naloxone**) if OUD is present.
+---
 
-### Step 3: Pain Management & Benzodiazepine Optimization
-- **Non-Opioid Multimodal Analgesia:**
-  - Continue **diclofenac 1% topical gel** for right heel pain/localized pain (**avoid oral NSAIDs** given history of gastric bypass and marginal ulcer risk).
-  - Order **physical therapy** (addressing chronic low back pain, gait stability, and fall prevention) and **podiatry/orthotics** for chronic right heel pain.
-  - Consider non-opioid adjuvants (e.g., topical lidocaine, scheduled acetaminophen within ≤2–3 g/day), while **avoiding agents that lower the seizure threshold** (e.g., tramadol, bupropion) given epilepsy (`G40.309`).
-- **Benzodiazepine Management:** Discontinue/do not renew **diazepam 5 mg PRN** (last ordered `12/12/2022`) given concurrent opioid overdose risk, fall history (2 falls/year), and `F13.20` dependence; implement a slow taper if regular use is uncovered.
+## 4. Actionable Management Plan
 
-### Step 4: Opioid Use Disorder (OUD) Assessment & Medication-Assisted Treatment (MAT)
-- Formally evaluate against **DSM-5 OUD criteria** (early depletion of 150 tablets in ~15 days, craving, continued use despite agreement violation/harm, inability to cut down).
-- **Buprenorphine/naloxone (Suboxone):** Appropriate first-line MAT if OUD is diagnosed (and a safer partial-agonist option for chronic pain + opioid dependence), reducing respiratory depression and overdose risk. Ensure **COWS ≥ 8–12** (or use a low-dose/micro-dosing induction protocol) prior to initiation to prevent precipitated withdrawal.
+1. **Confirmatory Testing & PDMP Verification:**
+   - **Confirmatory UDS Ordered:** Urgent LC-MS/MS panel (`ServiceRequest/2e7e4cc9-52e5-49ba-b74e-8629e3aa00d4`) covering hydrocodone/norhydrocodone/hydromorphone, diazepam/nordiazepam, amphetamines, PCP, and THC.
+   - **PDMP (CURES) Check:** Perform and document an immediate CURES query to verify fill dates, quantities, and any outside-provider controlled substance prescriptions.
 
-### Step 5: Specialty Referrals & Follow-Up
-- **Pain Management Clinic** (referral placed `03/25/2023`): Complex chronic back/heel pain, opioid exit/rotation, interventional/multimodal options.
-- **Chemical Dependency / Addiction Medicine** (e-consult placed `03/25/2023`): DSM-5 OUD evaluation, polysubstance counseling, and buprenorphine/naloxone initiation.
-- **Neurology** (ongoing): Coordinate any medication changes to protect seizure control (`G40.309`).
-- **Close Follow-Up:** In-person clinic visit within **7–14 days** with caregiver present (given IHSS/supervision requirement and cognitive/fall risk) to review confirmatory LC-MS/MS results, CURES report, pill count of remaining bridge supply, DSM-5 OUD assessment, and blood pressure control.
+2. **Addressing Absence of Prescribed Medications & Opioid Therapy:**
+   - **Discontinue Routine PCP Opioid Prescribing:** Per controlled substance agreement violation (unprescribed THC, aberrant screen, early depletion), do **not** issue routine hydrocodone-acetaminophen refills beyond the short-term bridge (`MedicationRequest/190097`, 50 tabs, 0 refills) pending specialist evaluation.
+   - **Benzodiazepine Discontinuation/Avoidance:** Do not co-prescribe diazepam alongside opioids due to compounded respiratory depression, fall risk (2 falls in past year), and documented benzodiazepine dependence (`F13.20`).
+   - **Monitor for Withdrawal:** Educate the patient on opioid/benzodiazepine withdrawal signs and provide supportive non-opioid symptomatic care if needed.
+
+3. **Addressing Unexpected Positive Substances:**
+   - **THC & Potential Adulteration:** Counsel the patient non-judgmentally on the risks of purchasing unregulated THC from neighbors (risk of fentanyl, PCP, or stimulant adulteration) and its interactions with her antiepileptic and sedative regimen.
+   - **Amphetamine & PCP:** Hold definitive attribution until LC-MS/MS returns; counsel on severe seizure risk with stimulants/PCP given her history of left temporal epileptiform discharges and 2007 AVM hemorrhage.
+
+4. **Multimodal Pain Management:**
+   - **Non-Opioid Pharmacotherapy:** Continue **diclofenac 1% topical gel** QID for right heel pain. Consider non-opioid adjuvants for chronic low back pain (e.g., duloxetine or gabapentin—*noting caution with renal dosing/sedation/fall risk and levetiracetam co-administration*).
+   - **Non-Pharmacologic Modalities:** Physical therapy, heat/ice, ergonomic support, and behavioral pain coping strategies.
+
+5. **Medication-Assisted Treatment (MAT) & Specialty Referrals:**
+   - **Chemical Dependency / Addiction Medicine (E-Consult):** Already initiated; expedite evaluation for **DSM-5 Opioid Use Disorder** and suitability for **buprenorphine/naloxone (Suboxone)** transition, which treats both OUD and chronic pain with a superior safety ceiling.
+   - **Pain Management Clinic Referral:** Already placed (`Procedure/190024`); coordinate multidisciplinary chronic pain care.
+   - **Harm Reduction & Safety:** Confirm patient has **naloxone (Narcan) 4 mg nasal spray** on hand and that her caregiver knows how to administer it. Verify and document **allergies** in the EHR. Schedule follow-up within 1 week to review LC-MS/MS results.

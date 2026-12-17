@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-898faa14",
-  "started": "2026-12-17T02:15:24.693Z",
+  "branch": "hcua-v3-gui-astra-75ecf34d-at1717426800000",
+  "started": "2026-12-17T22:54:48.811Z",
   "exit": 0,
-  "finished": "2026-12-17T02:17:13.059Z",
-  "seconds": 108
+  "turns": 1,
+  "usage": {
+    "input_tokens": 542184,
+    "cached_input_tokens": 519675,
+    "output_tokens": 2250
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:28.583Z",
+  "seconds": 100
 }

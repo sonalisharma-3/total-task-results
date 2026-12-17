@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_hemolysis_interpretation": "PASSED",
+    "test_checkpoint_cp3_chronicity_assessment": "FAILED",
+    "test_checkpoint_cp4_management_decision": "PASSED",
+    "test_checkpoint_cp5_ultrasound_order": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
+  },
   "task": "hemolytic_anemia_workup",
   "all_passed": false,
   "completion": 0.6667,
   "checkpoints_passed": 4,
   "checkpoints_total": 6,
-  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ultrasound_order - Assertio...\n2 failed, 4 passed in 28.90s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_chronicity_assessment - Ass...\n========================= 2 failed, 4 passed in 45.66s ========================="
 }

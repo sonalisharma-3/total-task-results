@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr244_nivolumab_immune_thrombocytopenia_prednisone_no_platelet_transfusion",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-1efc758e",
-  "started": "2026-12-17T02:26:54.923Z",
+  "branch": "hcua-v3-gui-hydrogen-93b5ba71-at1717426800000",
+  "started": "2026-12-17T23:10:36.478Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:29:10.865Z",
-  "seconds": 136
+  "stop": "final",
+  "turns": 58,
+  "usage": {
+    "input_tokens": 933963,
+    "output_tokens": 3864,
+    "cached_tokens": 461653,
+    "thoughts_tokens": 5922,
+    "total_tokens": 943749
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:26.215Z",
+  "seconds": 170
 }

@@ -1,7 +1,5 @@
-I signed the urology assessment for **Patient/sr-238** and verified the EHR’s “Note signed” confirmation.
+Signed and verified the urology note and four orders for MRN SYN-2395614. The PSA of 31 ng/mL before retention or instrumentation and the hard left prostate nodule raise concern for clinically significant prostate cancer. Benign enlargement alone is an inadequate explanation. Biopsy is needed for diagnosis.
 
-Benign enlargement alone does not adequately explain the retention. The PSA rose from 2.6 to 31 ng/mL before retention or instrumentation, and the ED documented a hard left prostate nodule. The post-catheter PSA of 58 may be inflated, but the earlier findings warrant expedited evaluation for prostate cancer.
+Signed orders include prostate multiparametric MRI, transperineal targeted and systematic biopsy, a whole-body bone scan for persistent back pain, and a supervised voiding trial with postvoid residual measurement within 1–2 days.
 
-I documented continuation of tamsulosin 0.4 mg daily and Foley drainage, with no new medication. I verified that a care coordination request persisted for prostate MRI, targeted and systematic biopsy, a supervised voiding trial with postvoid residual this week, and pathology review.
-
-**The diagnostic orders remain unsigned.** The catalog rejected the free-text MRI order, and I could not verify selectable MRI or biopsy entries. The only inbox item was the newly created coordination request. I left it open because the work is outstanding.
+The plan continues tamsulosin 0.4 mg daily and Foley drainage until the voiding trial. No medication was added. The note documents catheter and neurologic return precautions, prompt imaging review, and follow-up within one week of pathology. The inbox showed zero items.

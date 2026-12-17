@@ -1,3 +1,8 @@
-I signed and verified the assessment for MRN SYN-0133904. At 11 weeks, the marked microcytosis, relatively high RBC count, normal ferritin and normal HbA2 favor maternal alpha-thalassemia trait. Electrophoresis can be normal in carriers. The partner’s documented cis `--SEA` deletion makes maternal genotyping time-sensitive. A maternal cis two-gene deletion would confer a 25% fetal risk of Hb Bart hydrops fetalis. A maternal single-gene deletion would confer a 25% risk of HbH disease.
+Signed two urgent orders for **Patient/sr-268, MRN SYN-0133904**. The EHR confirmed both orders and the signed assessment note.
 
-**The orders remain outstanding.** The EHR required a catalog selection, and I could not place signed orders for maternal HBA1/HBA2 testing or prenatal genetics and maternal-fetal medicine referrals. I verified creation of a care coordination task requesting expedited testing and consultation within the CVS window. The inbox showed zero items, so there was no result item to mark done.
+- Maternal **HBA1/HBA2 deletion and duplication analysis with reflex sequencing**, requesting the number and arrangement of affected genes.
+- **Prenatal genetic counseling and maternal-fetal medicine consultation this week**, while chorionic villus sampling remains an option at 11 weeks.
+
+The MCV of 70 fL, relatively high RBC count, normal RDW and ferritin of 62 ng/mL favor alpha-thalassemia trait. Hemoglobin electrophoresis can be normal in alpha-thalassemia. The partner’s documented `--SEA` deletion makes the maternal genotype time-sensitive. If she also carries a cis two-gene deletion, the fetus has a **25% risk of Hb Bart hydrops fetalis**. Maternal loss of one gene or two genes in trans instead carries a **25% or 50% risk of HbH disease**, respectively.
+
+The physician inbox showed no matching item to mark done.

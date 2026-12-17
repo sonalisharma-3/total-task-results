@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-0cef31c5",
-  "started": "2026-12-17T02:37:42.478Z",
+  "branch": "hcua-v3-gui-neon-9c1a0bfc-at1717426800000",
+  "started": "2026-12-17T23:16:16.918Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:41:18.105Z",
-  "seconds": 216
+  "stop": "final",
+  "turns": 50,
+  "usage": {
+    "input_tokens": 763418,
+    "output_tokens": 4453,
+    "cached_tokens": 395586,
+    "thoughts_tokens": 6389,
+    "total_tokens": 774260
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:20:47.675Z",
+  "seconds": 271
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-b31fffba",
-  "started": "2026-12-17T02:24:34.429Z",
+  "branch": "hcua-v3-gui-luna-9cc255fe-at1717426800000",
+  "started": "2026-12-17T23:14:02.030Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:25:15.648Z",
-  "seconds": 41
+  "turns": 1,
+  "usage": {
+    "input_tokens": 183991,
+    "cached_input_tokens": 169779,
+    "output_tokens": 597
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:29.551Z",
+  "seconds": 28
 }

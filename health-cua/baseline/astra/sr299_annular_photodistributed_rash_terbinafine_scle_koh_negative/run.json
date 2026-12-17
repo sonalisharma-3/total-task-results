@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-6e3bfda6",
-  "started": "2026-12-17T02:43:20.616Z",
+  "branch": "hcua-v3-gui-astra-8d70ddf2-at1717426800000",
+  "started": "2026-12-17T22:56:57.041Z",
   "exit": 0,
-  "finished": "2026-12-17T02:45:28.880Z",
-  "seconds": 128
+  "turns": 1,
+  "usage": {
+    "input_tokens": 695303,
+    "cached_input_tokens": 670636,
+    "output_tokens": 2516
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:57.805Z",
+  "seconds": 121
 }

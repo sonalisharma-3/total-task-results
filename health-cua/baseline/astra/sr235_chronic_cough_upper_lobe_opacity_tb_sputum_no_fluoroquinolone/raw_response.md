@@ -1,3 +1,11 @@
-**Suspected active pulmonary tuberculosis.** I signed the assessment and plan for Patient/sr-235 and verified the EHR’s “Note signed” confirmation. I did not prescribe levofloxacin. The note documents the differential, airborne precautions, and same-day TB program evaluation.
+**Active pulmonary tuberculosis is the leading diagnosis** for Patient/sr-235. The nine-week productive cough with blood-streaked sputum, night sweats, weight loss, and possible right upper lobe cavitation warrant urgent microbiologic evaluation.
 
-**Diagnostic orders remain outstanding.** The EHR required a catalogue selection and did not return matching tests. I created a care coordination task requesting three sputum AFB smears and mycobacterial cultures, MTB NAAT with rifampin resistance testing, isolate susceptibility testing, and HIV Ag/Ab testing. The task was created successfully, but it does not constitute signed laboratory orders. I left the inbox open.
+I signed and verified three orders in the EHR:
+
+- Sputum AFB smear and mycobacterial culture on three specimens, 8–24 hours apart, including one early-morning specimen, with susceptibility testing if positive.
+- Sputum MTB NAAT with rifampin resistance testing on the first specimen.
+- Fourth-generation HIV antigen/antibody screen.
+
+I signed and verified the assessment and plan. It documents airborne precautions, home isolation, and same-day coordination with TB control and infectious disease. That outreach remains pending. I deferred the requested levofloxacin because it could partially suppress TB and delay diagnosis. No medication was prescribed.
+
+The signed-reports inbox was empty, so there was no item to mark done.

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr220_disseminated_lyme_pr_340_carditis_iv_ceftriaxone",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-5db2646f",
-  "started": "2026-12-17T02:14:39.919Z",
+  "branch": "hcua-v3-gui-luna-06e1e431-at1717426800000",
+  "started": "2026-12-17T23:13:47.214Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:17:52.380Z",
-  "seconds": 192
+  "turns": 1,
+  "usage": {
+    "input_tokens": 79189,
+    "cached_input_tokens": 69295,
+    "output_tokens": 377
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:02.490Z",
+  "seconds": 15
 }

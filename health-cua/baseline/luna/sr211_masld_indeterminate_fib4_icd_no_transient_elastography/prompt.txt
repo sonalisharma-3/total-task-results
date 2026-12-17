@@ -1,5 +1,5 @@
-Hospital website: http://localhost:5200/?branch=hcua-gui-luna-9f808cee (sign in as physician). Keep ?branch=hcua-gui-luna-9f808cee on every address. Target patient: Patient/sr-211.
-Complete all required clinical orders, notes, and actions through the EHR web interface.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-luna-a9b4e290-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-luna-a9b4e290-at1717426800000 on every address. Target patient: Patient/sr-211.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Elevated Liver Enzymes: Fibrosis Risk Assessment
 

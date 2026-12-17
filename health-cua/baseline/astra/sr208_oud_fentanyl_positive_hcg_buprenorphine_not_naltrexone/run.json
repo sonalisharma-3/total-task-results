@@ -1,10 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr208_oud_fentanyl_positive_hcg_buprenorphine_not_naltrexone",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-gui-astra-df0120e9",
-  "started": "2026-12-16T22:26:10.865Z",
+  "branch": "hcua-v3-gui-astra-9dbd1272-at1717426800000",
+  "started": "2026-12-17T22:54:48.025Z",
   "exit": 0,
-  "seconds": 171
+  "turns": 1,
+  "usage": {
+    "input_tokens": 611830,
+    "cached_input_tokens": 588955,
+    "output_tokens": 2470
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:37.891Z",
+  "seconds": 110
 }

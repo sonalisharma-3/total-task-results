@@ -1,0 +1,54 @@
+{
+  "at": 1706774400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "thyroid_medication_management",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-an-fable-d15ac281-at1706774400000",
+  "started": "2026-12-17T23:13:03.602Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 51,
+  "cost_usd": 2.1238246000000003,
+  "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 86449,
+    "cache_read_input_tokens": 2792983,
+    "output_tokens": 16764,
+    "output_tokens_details": {
+      "thinking_tokens": 2085
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4955,
+      "ephemeral_5m_input_tokens": 81494
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3680,
+        "cache_read_input_tokens": 124494,
+        "cache_creation_input_tokens": 1151,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1151,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:15:46.308Z",
+  "seconds": 163
+}

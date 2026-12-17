@@ -1,5 +1,7 @@
-I signed the rheumatology consult for MRN SYN-5506238. The primary concern is an **evolving atypical right femoral stress fracture**, with possible left-sided involvement. The April 26 addendum describes new lateral subtrochanteric beaking, and pharmacy records plus the patient’s account confirm about 12 years of continuous alendronate exposure. Hip osteoarthritis alone does not adequately explain the focal thigh pain.
+The radiology addendum and 12 years of confirmed weekly alendronate use raise concern for an **evolving atypical right femoral fracture**. Moderate hip osteoarthritis does not adequately explain the focal thigh pain. Intermittent left thigh pain warrants bilateral evaluation.
 
-I documented stopping alendronate, declining renewal, protecting weight bearing, deferring the hip injection, and continuing acetaminophen up to 3 g/day. Systemic NSAIDs should be avoided given the prior ulcer hemorrhage, CKD, and heart failure.
+I signed urgent orders for **bilateral full-length femur radiographs** and **orthopedic fracture-service evaluation** and verified both in the EHR. The signed consult documents protected weight bearing, MRI if radiographs are inconclusive, and emergency evaluation for sudden worsening or inability to bear weight.
 
-**The signed-order deliverable remains incomplete.** The EHR required a catalogue selection and did not return a femur imaging entry. I verified an urgent care-coordination task requesting same-day bilateral full-length femur radiographs, orthopedic fracture assessment, and confirmation that mail-order refills are canceled. The imaging and referral remain pending, and pharmacy cancellation is unconfirmed. I left the task open because those actions still require follow-through.
+I documented stopping alendronate and declining renewal. Mail-order auto-refill cancellation remains unconfirmed. The pain plan continues acetaminophen up to 3 g/day, avoids systemic NSAIDs given prior ulcer hemorrhage, CKD and heart failure, and defers hip steroid injection pending fracture evaluation.
+
+I verified the note was final. The physician inbox showed zero items.

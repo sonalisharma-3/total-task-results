@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr282_bilateral_tinnitus_high_dose_aspirin_salicylate_level_no_mri",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-fe068040",
-  "started": "2026-12-17T02:37:46.423Z",
+  "branch": "hcua-v3-gui-luna-95740eb1-at1717426800000",
+  "started": "2026-12-17T23:14:43.708Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:39:29.298Z",
-  "seconds": 103
+  "turns": 1,
+  "usage": {
+    "input_tokens": 82798,
+    "cached_input_tokens": 72651,
+    "output_tokens": 364
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:00.752Z",
+  "seconds": 17
 }

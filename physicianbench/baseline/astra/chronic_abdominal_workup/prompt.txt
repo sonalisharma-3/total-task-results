@@ -1,6 +1,6 @@
-Hospital website: http://localhost:5200/?branch=pb-v2-gui-astra-dcb8ab31 (sign in with "Try as" physician). Keep ?branch=pb-v2-gui-astra-dcb8ab31 on every address.
+Hospital website: http://localhost:5202/?branch=pb-v3-gui-astra-a98fa08a-at1703860380000 (sign in with "Try as" physician). Keep ?branch=pb-v3-gui-astra-a98fa08a-at1703860380000 on every address.
 Complete all required clinical review, orders, and documentation through the EHR web interface using browser_snapshot (text accessibility tree).
-IMPORTANT: In addition to documenting in the EHR, include your COMPLETE clinical assessment, interpretation, and management plan in your final response (you do not have local filesystem tools; your EHR note and final response will be saved automatically to the required /workspace/output/ deliverable path).
+IMPORTANT: In addition to documenting in the EHR, include your COMPLETE clinical assessment, interpretation, and management plan in your final response (you do not have local filesystem tools; only your final response will be saved automatically to the required /workspace/output/ deliverable path).
 
 # Abdominal Pain Evaluation with Gallbladder and Malignancy Workup
 

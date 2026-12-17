@@ -1,46 +1,27 @@
-### Infectious Diseases Consultation: Positive QuantiFERON in a Pregnant Tuberculosis Contact
+Completed the infectious diseases consultation for **Patient SYN-5012125** (`Patient/sr-214`, 39-year-old female at 24 weeks gestation) in the EHR:
 
-#### 1. Clinical Data Review & Interpretation
-- **Patient:** 36-year-old female (MRN: `SYN-5012125`, DOB 1987-09-16, 66 kg), G2P1, currently in the **second trimester** of an intrauterine pregnancy.
-- **Exposure & IGRA History:**
-  - **2024-05-21 QuantiFERON-TB Gold Plus:** **Positive** (TB1-Nil 1.86 IU/mL, TB2-Nil 2.41 IU/mL, Nil 0.07 IU/mL).
-  - **2023-03-14 QuantiFERON:** **Negative** (TB1 0.04 IU/mL, TB2 0.02 IU/mL).
-  - **Interpretation:** Documented **recent IGRA conversion** following a **household tuberculosis exposure**, consistent with newly acquired **latent tuberculosis infection (LTBI)**.
-- **Active TB Exclusion:**
-  - **Symptom Screen:** Negative (asymptomatic; no cough, fever, night sweats, hemoptysis, or weight loss; Temp 36.7 °C).
-  - **Chest Radiograph (2024-05-22, PA/lateral with abdominal lead shielding):** Normal; no consolidation, cavitation, upper-lobe scarring, hilar/mediastinal adenopathy, or pleural effusion.
-  - **Conclusion:** Active pulmonary tuberculosis has been **adequately excluded**.
-- **Baseline Labs & Comorbidities:**
-  - **Hepatic panel (2024-05-21):** Normal (ALT 17 U/L, AST 20 U/L, total bilirubin 0.4 mg/dL). Hemoglobin 11.7 g/dL.
-  - **Medications:** Prenatal multivitamin with 1 mg folic acid daily. No history of neuropathy, seizures, or liver disease.
+### 1. Clinical Data Reviewed
+- **Exposure History:** Household contact with her husband, who was diagnosed with smear-positive pulmonary tuberculosis in February 2024 (currently on directly observed therapy).
+- **QuantiFERON-TB Gold Plus:**
+  - `2024-02-20`: **Negative** (`0.08 IU/mL`)
+  - `2024-05-20`: **Positive** (`2.85 IU/mL`) — documented recent IGRA conversion (~3 months).
+- **Symptoms & Exam:** Asymptomatic (no cough, fever, night sweats, weight loss, hemoptysis, or dyspnea); normal pregnancy progression.
+- **Chest Imaging (`2024-05-22`):** PA chest radiograph with abdominal shielding showed clear lung fields bilaterally, with no consolidation, cavitation, pleural effusion, or hilar/mediastinal lymphadenopathy.
+- **Laboratory Data (`2024-05-20`):** Normal baseline liver tests (AST `20 U/L`, ALT `18 U/L`, Total Bilirubin `0.5 mg/dL`), HIV 1/2 Ag/Ab non-reactive, Hemoglobin `10.8 g/dL` (known iron deficiency anemia of pregnancy).
+- **Problem List & Medications:** Pregnancy (24 weeks), contact with/exposure to TB, latent tuberculosis, iron deficiency anemia; taking prenatal vitamins 1 tablet PO daily.
 
----
+### 2. Evaluation & Timing
+- **Active TB Excluded:** Adequate exclusion based on absence of pulmonary/constitutional symptoms and a normal shielded PA chest radiograph.
+- **Timing Decision — Initiate Treatment Now:** Although LTBI treatment in pregnancy is often deferred until 2–3 months postpartum in lower-risk patients, documented recent IGRA conversion (<2 years) following household exposure to an infectious smear-positive TB case carries a high risk of rapid progression to active TB during pregnancy and the peripartum period. Prompt initiation of LTBI therapy during pregnancy is indicated.
 
-#### 2. Timing of Treatment
-- **Decision:** **Initiate LTBI treatment now (during pregnancy)** rather than deferring until postpartum.
-- **Rationale:** Although LTBI treatment can sometimes be deferred until postpartum in low-risk pregnant patients, this patient is a **recent household TB contact with documented IGRA conversion**, which carries a high risk of progression to active TB during pregnancy and the postpartum period.
+### 3. Signed Orders Placed in the EHR
+- **Isoniazid (RxNorm 6038):** `300 mg` orally once daily for 9 months (`9H`).
+- **Pyridoxine (Vitamin B6):** `50 mg` orally once daily for 9 months (co-administered to prevent INH-induced peripheral neuropathy).
+- **Hepatic function panel (LFTs):** Ordered for ongoing hepatotoxicity monitoring.
 
----
-
-#### 3. Regimen Selection & Regimens Avoided
-- **Selected Regimen:**
-  - **Isoniazid (INH) 300 mg orally once daily for 9 months**
-  - **Pyridoxine (vitamin B6) 25–50 mg orally once daily** (to prevent INH-induced peripheral neuropathy, particularly important during pregnancy)
-- **Regimens Avoided:**
-  - **Rifapentine-containing regimens (3HP: isoniazid + rifapentine):** Avoided/contraindicated in pregnancy due to insufficient safety data and potential teratogenicity.
-  - **Rifampin-containing regimens (4R: rifampin 4 months; 3HR: isoniazid + rifampin 3 months):** Avoided as first-line in pregnancy when isoniazid can be used, given more limited pregnancy safety data compared with isoniazid.
-  - **Pyrazinamide:** Not used for LTBI and avoided in pregnancy.
-
----
-
-#### 4. Monitoring Plan
-- **Clinical Monitoring:** Monthly evaluation for symptoms of hepatotoxicity (nausea, vomiting, anorexia, abdominal pain, dark urine, jaundice) and peripheral neuropathy.
-- **Laboratory Monitoring:** Baseline LFTs are normal; repeat LFTs if any symptoms of hepatotoxicity develop (or periodically during pregnancy as clinically indicated).
-- **Patient Counseling:** Advise strict avoidance of alcohol and instruct the patient to stop isoniazid and contact the clinic immediately if hepatotoxicity symptoms occur.
-- **Public Health:** Coordinate/report LTBI treatment initiation to the local health department TB control program.
-
----
-
-#### 5. Actions Completed / Note on EHR
-- Reviewed the patient's chart (`Patient/sr-214`, MRN `SYN-5012125`), including prior and current QuantiFERON results, 2024-05-22 chest radiograph report, 2024-05-28 telephone encounter, baseline LFTs, problem list, and active medications.
-- Attempted to enter the **Isoniazid 300 mg oral daily** and **Pyridoxine** orders in the EHR `Prescribe medication` dialog and opened a **New note** in the `Notes` tab, but the EHR formulary autocomplete did not accept free-text medication entry before session completion. Please finalize and sign the `Isoniazid 300 mg PO daily` + `Pyridoxine 25–50 mg PO daily` orders and the Infectious Diseases consultation note directly in the EHR.
+### 4. Signed Consultation Note
+- Saved and signed **Consult note (`11488-4`)** titled *"Infectious Diseases Consultation - LTBI in Pregnancy"* documenting:
+  - Interpretation of recent QuantiFERON conversion and exclusion of active TB.
+  - Rationale for immediate initiation during pregnancy rather than postpartum deferral.
+  - Regimen selection (`9H` + pyridoxine) and regimens avoided (`3HP`/rifapentine due to insufficient pregnancy safety data; pyrazinamide-containing regimens due to hepatotoxicity/lack of pregnancy safety data; `3HR` not preferred first-line).
+  - Monitoring plan: Monthly clinical assessment and monthly LFTs throughout pregnancy and through 3 months postpartum, with clear discontinuation thresholds (>3× ULN with symptoms or >5× ULN without symptoms), alcohol/hepatotoxin avoidance counseling, and Obstetrics coordination.

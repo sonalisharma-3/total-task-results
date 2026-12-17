@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-6277ed12",
-  "started": "2026-12-17T02:29:08.181Z",
+  "branch": "hcua-v3-gui-hydrogen-67527ff1-at1717426800000",
+  "started": "2026-12-17T23:11:00.209Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:30:42.476Z",
-  "seconds": 94
+  "stop": "final",
+  "turns": 48,
+  "usage": {
+    "input_tokens": 745477,
+    "output_tokens": 2917,
+    "cached_tokens": 360078,
+    "thoughts_tokens": 4743,
+    "total_tokens": 753137
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:46.105Z",
+  "seconds": 166
 }

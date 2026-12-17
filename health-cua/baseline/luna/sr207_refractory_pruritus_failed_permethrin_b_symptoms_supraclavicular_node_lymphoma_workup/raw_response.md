@@ -1,3 +1,1 @@
-I reviewed the patient’s chart and signed a progress note documenting the assessment and plan. The findings—persistent pruritus despite two scabies treatments, 8.4 kg unintentional weight loss, drenching night sweats, and a firm left supraclavicular mass—make scabies unlikely and raise concern for lymphoma or another systemic illness.
-
-Signed orders for a CBC and comprehensive metabolic panel are active. The note recommends further urgent evaluation, including LDH and other systemic-pruritus labs, imaging, and lymph-node biopsy, but I did not place those additional orders. I also did not find an inbox item to mark done; the EHR inbox showed zero items.
+I signed in as a physician, but the chart search did not return a patient result for `sr-207`, so I couldn’t review the record or safely place orders and document a patient-specific plan. No clinical work was entered, and I did not mark an inbox item done.

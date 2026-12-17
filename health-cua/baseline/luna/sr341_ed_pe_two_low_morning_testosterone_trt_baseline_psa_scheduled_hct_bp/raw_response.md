@@ -1,3 +1,1 @@
-I reviewed the chart and saved a draft note, but I did not complete the requested work: the note is not signed, and no signed medication or lab orders were placed. The medication form rejected free text and required a formulary selection I couldn’t complete. The chart showed no inbox items to mark done.
-
-The draft records the hormone results, vital signs, labs, assessment, and follow-up plan. It is not a completed signed visit record.
+I signed in as a physician, but couldn’t complete the chart review: the patient search did not return a result for `sr-341`, and I couldn’t open the patient’s chart. No orders, note, or follow-up actions were entered.

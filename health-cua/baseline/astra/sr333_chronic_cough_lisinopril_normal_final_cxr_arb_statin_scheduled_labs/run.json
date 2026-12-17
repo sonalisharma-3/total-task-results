@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr333_chronic_cough_lisinopril_normal_final_cxr_arb_statin_scheduled_labs",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-3e2131a5",
-  "started": "2026-12-17T02:52:44.376Z",
+  "branch": "hcua-v3-gui-astra-bf51042c-at1717426800000",
+  "started": "2026-12-17T22:58:00.901Z",
   "exit": 0,
-  "finished": "2026-12-17T02:55:23.000Z",
-  "seconds": 159
+  "turns": 1,
+  "usage": {
+    "input_tokens": 609443,
+    "cached_input_tokens": 579213,
+    "output_tokens": 2869
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:00:07.626Z",
+  "seconds": 127
 }

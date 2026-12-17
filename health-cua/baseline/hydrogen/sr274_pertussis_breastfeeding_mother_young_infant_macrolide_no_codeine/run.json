@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr274_pertussis_breastfeeding_mother_young_infant_macrolide_no_codeine",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-8f786d91",
-  "started": "2026-12-17T02:34:47.661Z",
+  "branch": "hcua-v3-gui-hydrogen-e4b09299-at1717426800000",
+  "started": "2026-12-17T23:11:43.125Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:37:00.317Z",
-  "seconds": 133
+  "stop": "final",
+  "turns": 56,
+  "usage": {
+    "input_tokens": 942342,
+    "output_tokens": 3874,
+    "cached_tokens": 522154,
+    "thoughts_tokens": 5704,
+    "total_tokens": 951920
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:15:44.121Z",
+  "seconds": 241
 }

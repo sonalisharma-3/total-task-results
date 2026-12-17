@@ -1,0 +1,54 @@
+{
+  "at": 1661842800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "pretransplant_covid_clearance",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-an-fable-73001e54-at1661842800000",
+  "started": "2026-12-17T23:10:55.293Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 56,
+  "cost_usd": 3.7223921999999985,
+  "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 124382,
+    "cache_read_input_tokens": 4763011,
+    "output_tokens": 23623,
+    "output_tokens_details": {
+      "thinking_tokens": 4398
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 96743,
+      "ephemeral_5m_input_tokens": 27639
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4322,
+        "cache_read_input_tokens": 162525,
+        "cache_creation_input_tokens": 1053,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1053,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:15:02.023Z",
+  "seconds": 247
+}

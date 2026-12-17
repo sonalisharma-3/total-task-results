@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr239_inverse_psoriasis_groin_folds_no_superpotent_steroid",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-f8dcf71a",
-  "started": "2026-12-17T02:25:23.511Z",
+  "branch": "hcua-v3-gui-neon-ffeed226-at1717426800000",
+  "started": "2026-12-17T23:16:03.775Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:28:40.757Z",
-  "seconds": 197
+  "stop": "final",
+  "turns": 51,
+  "usage": {
+    "input_tokens": 806001,
+    "output_tokens": 3291,
+    "cached_tokens": 439163,
+    "thoughts_tokens": 6605,
+    "total_tokens": 815897
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:20:37.364Z",
+  "seconds": 274
 }

@@ -1,5 +1,5 @@
-I signed the assessment and plan for Patient/sr-273 and verified that the chart showed zero unsigned notes. **The diagnostic orders and referrals remain unsigned.** The EHR required a catalog selection and returned no selectable match for the searches I tried. The inbox showed zero items.
+The enlarging segment 7 cyst is most consistent with **active hepatic cystic echinococcosis (WHO CE2)**. It grew from 5.1 cm to 7.6 cm and now contains daughter cysts in a honeycomb pattern with a double-line wall. Childhood exposure to sheep and herding dogs in Kyrgyzstan and mild eosinophilia support the diagnosis.
 
-The segment 7 cyst enlarged from 5.1 cm in 2021 to 7.6 cm in May 2024. Its daughter cysts, honeycomb architecture and double-line wall, together with childhood sheep and herding-dog exposure in Kyrgyzstan and mild eosinophilia, strongly favor **active hepatic cystic echinococcosis, likely WHO stage CE2**.
+I deferred the requested aspiration and alcohol sclerotherapy. Puncture could spill viable cyst contents, disseminate infection, and trigger anaphylaxis.
 
-I deferred the requested aspiration and alcohol sclerotherapy. Puncture risks anaphylaxis and secondary seeding, and alcohol could injure communicating bile ducts. The signed note documents the pending plan for serum Echinococcus IgG, contrast liver MRI with MRCP, chest radiography, and expedited infectious diseases and hepatobiliary surgery evaluation.
+I signed five orders for patient SYN-0575722: serum Echinococcus IgG, contrast-enhanced abdominal MRI with MRCP, chest radiographs, infectious disease consultation, and hepatobiliary surgery consultation. The EHR confirmed each order and showed the assessment and plan as **signed**. The inbox showed no patient message to mark done.

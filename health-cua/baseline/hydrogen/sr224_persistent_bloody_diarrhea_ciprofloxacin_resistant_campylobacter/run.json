@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-31f7b415",
-  "started": "2026-12-17T02:19:30.252Z",
+  "branch": "hcua-v3-gui-hydrogen-2dc62551-at1717426800000",
+  "started": "2026-12-17T23:10:28.632Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:21:35.140Z",
-  "seconds": 125
+  "stop": "final",
+  "turns": 43,
+  "usage": {
+    "input_tokens": 602811,
+    "output_tokens": 2528,
+    "cached_tokens": 290697,
+    "thoughts_tokens": 3165,
+    "total_tokens": 608504
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:12:29.932Z",
+  "seconds": 121
 }

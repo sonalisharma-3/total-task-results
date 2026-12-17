@@ -1,3 +1,1 @@
-The signed note is saved in the chart. It classifies the positional headache as a secondary headache, most concerning for spontaneous intracranial hypotension from a spinal CSF leak, and documents the MRI workup plan and why lumbar puncture should be avoided initially.
-
-I could not place the MRI as a signed order: the EHR rejected the free text and required a catalog selection, but I could not select a matching imaging item. The chart still shows **0 open orders**. The inbox had no patient messages or item to mark done.
+I opened Patient/SYN-0200552’s chart, but I couldn’t complete the review or enter orders and a signed note. The chart shows a new daily persistent headache and links to the May 9 ED note and May 30 nurse note; their contents still need review before choosing a workup.

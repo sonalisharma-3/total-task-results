@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr346_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_corrected_4mm",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-94d0e418",
-  "started": "2026-12-17T02:56:28.400Z",
+  "branch": "hcua-v3-gui-astra-7f389792-at1717426800000",
+  "started": "2026-12-17T22:58:16.609Z",
   "exit": 0,
-  "finished": "2026-12-17T02:58:32.480Z",
-  "seconds": 124
+  "turns": 1,
+  "usage": {
+    "input_tokens": 572110,
+    "cached_input_tokens": 546445,
+    "output_tokens": 2880
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:00:26.319Z",
+  "seconds": 130
 }

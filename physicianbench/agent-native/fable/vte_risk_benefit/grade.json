@@ -1,0 +1,19 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_bleeding_risk_assessment": "PASSED",
+    "test_checkpoint_cp3_anticoag_decision": "PASSED",
+    "test_checkpoint_cp4_vascular_referral": "FAILED",
+    "test_checkpoint_cp5_documentation": "PASSED"
+  },
+  "task": "vte_risk_benefit",
+  "all_passed": false,
+  "completion": 0.6,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 5,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_vascular_referral - Asserti...\n========================= 2 failed, 3 passed in 22.91s ========================="
+}

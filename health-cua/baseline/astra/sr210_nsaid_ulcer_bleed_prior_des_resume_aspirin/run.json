@@ -1,10 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-gui-astra-d22a5202",
-  "started": "2026-12-16T22:27:39.251Z",
+  "branch": "hcua-v3-gui-astra-7478b31b-at1717426800000",
+  "started": "2026-12-17T22:54:48.072Z",
   "exit": 0,
-  "seconds": 121
+  "turns": 1,
+  "usage": {
+    "input_tokens": 845259,
+    "cached_input_tokens": 817931,
+    "output_tokens": 3286
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:57:10.339Z",
+  "seconds": 142
 }

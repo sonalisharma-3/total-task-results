@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr342_ed_pe_discordant_morning_testosterone_normal_repeat_no_trt_bp",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-b9b50465",
-  "started": "2026-12-17T02:55:26.536Z",
+  "branch": "hcua-v3-gui-luna-c111b075-at1717426800000",
+  "started": "2026-12-17T23:15:31.906Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:57:27.772Z",
-  "seconds": 121
+  "turns": 1,
+  "usage": {
+    "input_tokens": 269125,
+    "cached_input_tokens": 247026,
+    "output_tokens": 648
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:16:11.497Z",
+  "seconds": 40
 }

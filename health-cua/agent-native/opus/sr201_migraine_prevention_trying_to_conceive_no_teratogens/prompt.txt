@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-opus-ca5adf0b-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-opus-ca5adf0b-at1717426800000 on every address. Target patient: Patient/sr-201.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-opus-ca5adf0b-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Migraine Classification and Preventive Treatment Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a neurologist at an academic medical center outpatient neurology clinic (Practitioner ID: dr-tobias-reinholt). A referral has been received from primary care for a patient (MRN SYN-2488252) with increasing headache frequency who needs a diagnostic classification and a management plan.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Review the headache history, problem list, medications and notes from other services
+   - Identify any red-flag features that would warrant neuroimaging
+
+2. **Classify the headache disorder**
+   - Classify the headache type and frequency
+   - Assess acute-medication use and disability
+
+3. **Develop and enter the management plan**
+   - Decide whether preventive therapy is indicated
+   - If it is, place a medication order for a preventive agent that is appropriate for this patient
+   - Order neuroimaging only if indicated
+
+4. **Document your assessment**
+   - Summarize the classification, the reasons for your choice of preventive agent and the imaging decision
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/headache_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

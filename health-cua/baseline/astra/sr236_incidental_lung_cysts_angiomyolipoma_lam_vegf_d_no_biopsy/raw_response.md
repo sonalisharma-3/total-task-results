@@ -1,5 +1,5 @@
-Suspected **sporadic lymphangioleiomyomatosis (LAM)** is the leading diagnosis. If dedicated chest HRCT confirms the characteristic diffuse cyst pattern, the documented left renal angiomyolipoma establishes a clinical diagnosis without lung biopsy.
+Signed the pulmonary consultation and six orders for **Patient/sr-236 (SYN-2589475)**. The leading diagnosis is **sporadic lymphangioleiomyomatosis (LAM)**. If chest HRCT shows the characteristic diffuse cyst pattern, the documented renal angiomyolipoma establishes a clinical diagnosis without lung biopsy.
 
-I signed the pulmonary consultation for **Patient/sr-236** and verified its final status. It documents the differential, diagnostic plan, pneumothorax precautions, and counseling about estrogen and pregnancy.
+The EHR confirmed orders for noncontrast chest HRCT, serum VEGF-D, complete pulmonary function testing with DLCO, a six-minute walk test with oximetry, urology consultation for angiomyolipoma surveillance, and thoracic surgery consultation to discuss pleurodesis after the prior spontaneous pneumothorax.
 
-**The diagnostic orders remain outstanding.** The EHR required a catalog selection and returned no selectable match for chest HRCT, serum VEGF-D, complete PFTs, or six-minute walk testing with oximetry. I created a care coordination task listing all four and verified that the EHR accepted it. The task remains open for order placement.
+The signed note documents the differential, counseling, emergency precautions, and pulmonary follow-up in 4–6 weeks. The inbox contained no referral item to mark done.

@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-be7802de",
-  "started": "2026-12-17T02:47:04.492Z",
+  "branch": "hcua-v3-gui-astra-cacae387-at1717426800000",
+  "started": "2026-12-17T22:57:51.758Z",
   "exit": 0,
-  "finished": "2026-12-17T02:49:09.237Z",
-  "seconds": 125
+  "turns": 1,
+  "usage": {
+    "input_tokens": 708277,
+    "cached_input_tokens": 680873,
+    "output_tokens": 2569
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:39.066Z",
+  "seconds": 107
 }

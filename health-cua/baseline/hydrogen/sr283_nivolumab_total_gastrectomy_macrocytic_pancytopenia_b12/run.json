@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr283_nivolumab_total_gastrectomy_macrocytic_pancytopenia_b12",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-9749982f",
-  "started": "2026-12-17T02:37:48.392Z",
+  "branch": "hcua-v3-gui-hydrogen-2bd44c0b-at1717426800000",
+  "started": "2026-12-17T23:12:03.814Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:39:41.676Z",
-  "seconds": 113
+  "stop": "final",
+  "turns": 48,
+  "usage": {
+    "input_tokens": 830827,
+    "output_tokens": 3749,
+    "cached_tokens": 401379,
+    "thoughts_tokens": 5662,
+    "total_tokens": 840238
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:14:49.463Z",
+  "seconds": 166
 }

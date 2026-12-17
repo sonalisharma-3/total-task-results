@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr218_post_traumatic_pulsatile_tinnitus_chemosis_orbital_bruit_carotid_cavernous_fistula_cta",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-ab5c12b9",
-  "started": "2026-12-17T02:13:44.256Z",
+  "branch": "hcua-v3-gui-luna-d4adb9a3-at1717426800000",
+  "started": "2026-12-17T23:13:45.136Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:14:57.939Z",
-  "seconds": 74
+  "turns": 1,
+  "usage": {
+    "input_tokens": 139580,
+    "cached_input_tokens": 128439,
+    "output_tokens": 434
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:07.079Z",
+  "seconds": 22
 }

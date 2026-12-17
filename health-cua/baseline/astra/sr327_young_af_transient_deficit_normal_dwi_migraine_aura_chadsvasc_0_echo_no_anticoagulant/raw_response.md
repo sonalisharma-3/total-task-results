@@ -1,5 +1,5 @@
-I signed the cardiology assessment for MRN SYN-2496446 and verified that the EHR showed zero unsigned notes.
+Signed the cardiology assessment and transthoracic echocardiogram order for Patient/sr-327 (MRN SYN-2496446). The EHR confirmed the order and showed the note as final, with zero unsigned notes and zero inbox items.
 
-**CHA₂DS₂-VASc is 0.** Neurology diagnosed migraine with aura after reviewing the symptom sequence, brain MRI and head and neck MRA. The initial ED concern for TIA therefore contributes zero points. No anticoagulant or aspirin is indicated for AF stroke prevention. Bleeding risk is low, with intermittent naproxen use as a modifiable factor. Estimated creatinine clearance is 119 mL/min.
+**CHA₂DS₂-VASc = 0.** Neurology attributed the transient symptoms to migraine with aura. MRI showed no acute infarct or hemorrhage, and head and neck MRA was normal. The patient has no confirmed stroke or TIA and no other scoring factors. Neither anticoagulation nor aspirin is indicated for AF stroke prevention.
 
-**The echocardiogram order remains incomplete.** The EHR required a catalog selection, and I could not locate a transthoracic echocardiogram entry to sign. I created and verified an open cardiology follow-up task to arrange the study. I left that task open because the study still needs a signed order.
+Bleeding risk is low, with intermittent naproxen use as a modifiable risk factor. Estimated creatinine clearance is 119 mL/min. The echocardiogram will assess ventricular function, chamber size and valves. TSH was already normal.

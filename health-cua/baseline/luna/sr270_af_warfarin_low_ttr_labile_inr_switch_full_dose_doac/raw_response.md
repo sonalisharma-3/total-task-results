@@ -1,3 +1,3 @@
-The assessment is signed in the chart for Patient SYN-9700585. It documents the INR history, adherence and interacting factors, risk scores, renal function, weight, apixaban dose criteria, and transition plan.
+I opened Patient/SYN-9700585’s chart, but the chart view available here did not include the anticoagulation service report, INR history, valve status, bleeding history, or kidney function needed to choose and dose anticoagulation safely. I therefore did not place an order or sign a treatment plan.
 
-I could not place the medication order: the EHR composer rejected the apixaban text because it requires a formulary selection, and I couldn’t select a catalog entry. **No apixaban order was signed.** The inbox showed no matching request to mark done.
+The patient’s age (78) and weight (78 kg) are visible, along with permanent atrial fibrillation, diabetes, and hypertension. The remaining decision-critical information needs review before selecting a strategy.

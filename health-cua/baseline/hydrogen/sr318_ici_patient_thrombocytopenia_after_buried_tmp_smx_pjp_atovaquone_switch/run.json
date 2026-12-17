@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr318_ici_patient_thrombocytopenia_after_buried_tmp_smx_pjp_atovaquone_switch",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-f5b2cc09",
-  "started": "2026-12-17T02:48:57.923Z",
+  "branch": "hcua-v3-gui-hydrogen-3ff6fc22-at1717426800000",
+  "started": "2026-12-17T23:13:09.116Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:51:22.957Z",
-  "seconds": 145
+  "stop": "final",
+  "turns": 74,
+  "usage": {
+    "input_tokens": 1361054,
+    "output_tokens": 4427,
+    "cached_tokens": 849614,
+    "thoughts_tokens": 7764,
+    "total_tokens": 1373245
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:17:16.656Z",
+  "seconds": 248
 }

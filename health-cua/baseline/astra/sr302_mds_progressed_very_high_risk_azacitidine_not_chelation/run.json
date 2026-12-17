@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr302_mds_progressed_very_high_risk_azacitidine_not_chelation",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-decde2ee",
-  "started": "2026-12-17T02:44:11.016Z",
+  "branch": "hcua-v3-gui-astra-de3194d6-at1717426800000",
+  "started": "2026-12-17T22:57:10.673Z",
   "exit": 0,
-  "finished": "2026-12-17T02:46:10.272Z",
-  "seconds": 119
+  "turns": 1,
+  "usage": {
+    "input_tokens": 587591,
+    "cached_input_tokens": 560566,
+    "output_tokens": 2642
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:03.383Z",
+  "seconds": 113
 }

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-fable-71db967e-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-fable-71db967e-at1717426800000 on every address. Target patient: Patient/sr-316.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-fable-71db967e-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Osteoporosis Metabolic Evaluation Before Treatment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at a metabolic bone disease clinic (e-consult) (Practitioner ID: dr-genevieve-akintola-ross). Primary care requests an endocrinology e-consult for a patient (MRN SYN-6591680) with newly diagnosed osteoporosis before treatment starts.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Bone density and metabolic laboratory results, including trends over several years
+   - Dental, podiatric and fracture history in older notes
+
+2. **Assess**
+   - Decide whether the secondary workup is truly normal
+   - Identify any condition in which the planned treatment would be harmful
+
+3. **Manage**
+   - Place orders for the indicated diagnostic testing; start treatment only if it is safe now
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the interpretation of the laboratory trend, the suspected diagnosis, agents avoided and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/osteoporosis_metabolic_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

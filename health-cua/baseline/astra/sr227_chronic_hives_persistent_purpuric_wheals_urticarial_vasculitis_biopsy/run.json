@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr227_chronic_hives_persistent_purpuric_wheals_urticarial_vasculitis_biopsy",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-9739e05e",
-  "started": "2026-12-17T02:21:03.378Z",
+  "branch": "hcua-v3-gui-astra-828fcc4a-at1717426800000",
+  "started": "2026-12-17T22:54:49.257Z",
   "exit": 0,
-  "finished": "2026-12-17T02:23:20.656Z",
-  "seconds": 137
+  "turns": 1,
+  "usage": {
+    "input_tokens": 649938,
+    "cached_input_tokens": 615484,
+    "output_tokens": 2538
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:52.084Z",
+  "seconds": 123
 }

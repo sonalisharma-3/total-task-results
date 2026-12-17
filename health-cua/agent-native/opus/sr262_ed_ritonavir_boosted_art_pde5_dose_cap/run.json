@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-0cb52ecc-at1717426800000",
+  "started": "2026-12-17T23:17:33.907Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 47,
+  "cost_usd": 1.4706807999999998,
+  "usage": {
+    "input_tokens": 86,
+    "cache_creation_input_tokens": 61816,
+    "cache_read_input_tokens": 3306544,
+    "output_tokens": 15725,
+    "output_tokens_details": {
+      "thinking_tokens": 905
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 61816,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1121,
+        "cache_read_input_tokens": 99785,
+        "cache_creation_input_tokens": 1227,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1227
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:20:18.469Z",
+  "seconds": 165
+}

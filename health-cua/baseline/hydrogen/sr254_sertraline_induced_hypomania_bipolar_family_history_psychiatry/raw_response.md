@@ -1,14 +1,19 @@
-I have completed the clinical review, assessment, orders, and documentation for **Patient/sr-254** (Shin Paucek, MRN `SYN-6103668`) in the EHR.
+All clinical review, orders, problem list updates, and documentation have been completed and verified in the EHR for **Patient/sr-254 (MRN SYN-6103668)**.
 
-### Summary of Clinical Findings & Assessment
-- **Timeline & Reaction:** Sertraline (25 mg daily for 1 week, then 50 mg daily) was started on `2024-04-29` for moderate major depressive disorder (PHQ-9 18). Approximately 4 weeks later (6 days prior to `2024-06-02`), the patient developed acute hypomanic symptoms: decreased need for sleep (2–3 hours/night without fatigue), rapid/pressured speech, increased goal-directed activity (starting three new business plans), impulsive spending (~$2,800 online), and elevated mood. Sertraline was discontinued overnight on `2024-06-02`.
-- **Pertinent History & Safety:** The `2019-09-10` intake note documents a strong family history of mood disorder and suicide (father with Bipolar I disorder treated with lithium; paternal aunt died by suicide). The patient denies suicidal ideation, hallucinations, or substance/alcohol use. Today's vitals (`2024-06-03 13:30`) are stable (HR 92 bpm, BP 124/80 mmHg), and TSH from `2024-04-29` was normal (1.9 mIU/L).
-- **Classification & Diagnostic/Treatment Implications:**
-  - **Reaction:** Antidepressant-induced hypomania (sertraline-induced hypomanic switch), not an allergic reaction or serotonin syndrome.
-  - **Revised Diagnosis:** Suspected **Bipolar Disorder** (Bipolar II vs. Bipolar I disorder / antidepressant-induced bipolarity), revising the prior working diagnosis of Major Depressive Disorder.
-  - **Medication Plan:** Sertraline remains permanently discontinued, and **antidepressant monotherapy (SSRIs/SNRIs) is contraindicated** due to the risk of mood switching and destabilization.
+### 1. Clinical Review & Assessment
+- **Timeline & Reaction:** Five weeks after starting **sertraline 50 mg PO daily** (2024-04-29) for presumed major depressive disorder, the patient developed a 6-day episode (onset ~2024-05-27) of decreased need for sleep (2–3 hours/night without fatigue), rapid/pressured speech, increased goal-directed activity (starting three new business plans), elevated mood ("feels better than ever"), and impulsive spending (~$2,800 online). Sertraline was stopped overnight on 2024-06-02 by the on-call physician.
+- **Safety & History:** Denies suicidal ideation, hallucinations, or substance/alcohol use. Vitals today (2024-06-03 13:30) are stable (HR 92 bpm, BP 124/80 mmHg) with no fever, rigidity, clonus, or autonomic instability. Prior labs (2024-04-29) showed normal TSH (1.9 mIU/L), CMP (Cr 0.72 mg/dL), and CBC. Family history (2019-09-10) is significant for **Bipolar I disorder in her father (treated with lithium)** and **suicide in a paternal aunt**.
+- **Classification & Implications:**
+  - Classified as an **antidepressant-induced manic episode (manic switch)** rather than serotonin syndrome or an allergic reaction.
+  - **Revised Diagnosis:** Inactivated *Major depressive disorder, single episode, moderate* and added active problem ***Bipolar I disorder, current episode manic, without psychotic features (F31.12)***.
+  - **Antidepressant Management:** Sertraline remains permanently discontinued, and antidepressant monotherapy (SSRIs/SNRIs) should be avoided going forward due to risk of mania/rapid cycling.
 
-### Actions Completed in the EHR
-1. **Urgent Psychiatry Referral:** Created an urgent care coordination task assigned to **Psychiatry** for diagnostic confirmation and mood stabilizer evaluation/initiation.
-2. **Baseline Lab Orders (Signed):** Ordered **Comprehensive metabolic panel (CMP)** and **Complete blood count (CBC)** as baseline workup prior to mood stabilizer consideration.
-3. **Signed Progress Note:** Documented and signed the clinical progress note (*"Primary care follow-up: Sertraline-induced hypomania / Bipolar disorder evaluation"*) detailing the reaction, timeline, family history, revised diagnosis, contraindication to antidepressant monotherapy, urgent psychiatry referral, baseline labs, and safety/ED precautions with close PCP follow-up in 3–7 days.
+### 2. Orders & Actions Completed in the EHR
+- **Medication Order:** **Lithium 300 mg oral twice daily** (`Lithium (RxNorm 6448)`), instructed to start only after today's negative urine pregnancy test, with a 5-day trough serum lithium level. (Valproate avoided given childbearing potential; oral contraceptive continued.)
+- **Referral Order (Signed, Urgent):** **Psychiatry urgent consultation** for evaluation and ongoing co-management of Bipolar I disorder.
+- **Laboratory Orders (Signed):**
+  - **Urine pregnancy test (hCG)** (STAT, prior to initiating lithium)
+  - **Urine drug screen** (STAT, to rule out substance-induced mania)
+  - **Serum Lithium level (trough)** (Routine, scheduled for **2024-06-08**)
+- **Clinical Documentation:** Signed and finalized Progress Note (`2024-06-03 15:00`, status `final`) documenting the reaction classification, revised diagnosis, treatment plan, and safety/follow-up plan (financial/behavioral safeguards, sleep hygiene, 2–3 day primary care follow-up, and ED/988 crisis return precautions).
+- **Inbox:** Checked (`Inbox: 0`, no pending items).

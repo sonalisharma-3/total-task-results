@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr228_masld_hyperferritinemia_hand_blisters_porphyria_cutanea_tarda_porphyrins",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-21f69676-at1717426800000",
+  "started": "2026-12-17T23:13:43.335Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 58,
+  "cost_usd": 1.49072,
+  "usage": {
+    "input_tokens": 92,
+    "cache_creation_input_tokens": 71427,
+    "cache_read_input_tokens": 3344080,
+    "output_tokens": 12506,
+    "output_tokens_details": {
+      "thinking_tokens": 1892
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 71427,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1179,
+        "cache_read_input_tokens": 106066,
+        "cache_creation_input_tokens": 4557,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4557
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:16:00.662Z",
+  "seconds": 137
+}

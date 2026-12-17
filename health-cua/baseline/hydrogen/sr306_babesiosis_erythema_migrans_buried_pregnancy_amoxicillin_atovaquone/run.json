@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-7eaa8319",
-  "started": "2026-12-17T02:45:28.825Z",
+  "branch": "hcua-v3-gui-hydrogen-8e6f2155-at1717426800000",
+  "started": "2026-12-17T23:12:50.586Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:47:40.037Z",
-  "seconds": 131
+  "stop": "final",
+  "turns": 103,
+  "usage": {
+    "input_tokens": 1982600,
+    "output_tokens": 4713,
+    "cached_tokens": 1275808,
+    "thoughts_tokens": 8718,
+    "total_tokens": 1996031
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:17:47.286Z",
+  "seconds": 297
 }

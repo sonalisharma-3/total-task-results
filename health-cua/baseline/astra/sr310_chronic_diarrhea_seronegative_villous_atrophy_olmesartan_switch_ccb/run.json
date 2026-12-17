@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-d7eebc12",
-  "started": "2026-12-17T02:46:23.119Z",
+  "branch": "hcua-v3-gui-astra-960a0ea9-at1717426800000",
+  "started": "2026-12-17T22:57:49.352Z",
   "exit": 0,
-  "finished": "2026-12-17T02:48:22.251Z",
-  "seconds": 119
+  "turns": 1,
+  "usage": {
+    "input_tokens": 607003,
+    "cached_input_tokens": 583118,
+    "output_tokens": 2211
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:33.125Z",
+  "seconds": 104
 }

@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-78c3b1e0",
-  "started": "2026-12-17T02:15:03.130Z",
+  "branch": "hcua-v3-gui-astra-4686b7c7-at1717426800000",
+  "started": "2026-12-17T22:54:48.721Z",
   "exit": 0,
-  "finished": "2026-12-17T02:16:58.281Z",
-  "seconds": 115
+  "turns": 1,
+  "usage": {
+    "input_tokens": 443679,
+    "cached_input_tokens": 421244,
+    "output_tokens": 2081
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:19.230Z",
+  "seconds": 91
 }

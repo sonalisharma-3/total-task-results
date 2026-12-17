@@ -1,3 +1,1 @@
-The signed visit note is saved in the chart. It documents the ultrasound addendum’s verified 4 mm thin-stalk gallbladder polyp and recommends no polyp follow-up imaging.
-
-I could not verify any imaging or lab orders in the chart: the order composer did not persist the entries I attempted. I also did not find a pending inbox item to mark done. The note’s liver-risk assessment needs correction: using the 2024 values, FIB-4 is about 1.5, which is indeterminate rather than low risk.
+I couldn’t complete the chart review or enter orders and documentation. The EHR opened, but searching for `sr-346` did not bring up a patient result, and I couldn’t proceed to the chart. No orders or note were saved, and I did not mark an inbox item done.

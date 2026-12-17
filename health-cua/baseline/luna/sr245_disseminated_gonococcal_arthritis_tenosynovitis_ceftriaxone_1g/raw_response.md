@@ -1,3 +1,1 @@
-The signed progress note is in Patient SYN-9980680’s chart. It documents the leading concern for disseminated gonococcal infection, the urgent need to exclude septic arthritis, the recommended ED workup and treatment, and partner management.
-
-I also created a STAT care coordination task for ED transfer and evaluation. It remains **requested** because the handoff has not been confirmed; I left it open rather than mark an uncompleted action done. I could not place or sign the diagnostic lab or medication orders through the order composer, so those orders are not persisted in the EHR.
+I signed in as a physician, but the EHR search did not return a patient result for `sr-245`, and I couldn’t review the referral’s clinical details. I therefore couldn’t safely choose or sign diagnostic tests or medication orders, write an evidence-based assessment, or mark the inbox item done. No clinical work was entered.

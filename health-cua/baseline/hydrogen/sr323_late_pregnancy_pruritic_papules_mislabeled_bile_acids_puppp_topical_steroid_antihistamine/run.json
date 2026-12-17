@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr323_late_pregnancy_pruritic_papules_mislabeled_bile_acids_puppp_topical_steroid_antihistamine",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-b3372d55",
-  "started": "2026-12-17T02:50:15.565Z",
+  "branch": "hcua-v3-gui-hydrogen-53df78a5-at1717426800000",
+  "started": "2026-12-17T23:13:16.487Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:52:48.793Z",
-  "seconds": 153
+  "stop": "final",
+  "turns": 61,
+  "usage": {
+    "input_tokens": 1061785,
+    "output_tokens": 3898,
+    "cached_tokens": 546212,
+    "thoughts_tokens": 6213,
+    "total_tokens": 1071896
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:16:42.274Z",
+  "seconds": 206
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-0927ca56",
-  "started": "2026-12-17T02:31:39.463Z",
+  "branch": "hcua-v3-gui-luna-d2ad0b7d-at1717426800000",
+  "started": "2026-12-17T23:14:27.530Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:34:20.854Z",
-  "seconds": 161
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121522,
+    "cached_input_tokens": 110581,
+    "output_tokens": 430
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:52.389Z",
+  "seconds": 25
 }

@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr327_young_af_transient_deficit_normal_dwi_migraine_aura_chadsvasc_0_echo_no_anticoagulant",
   "all_passed": false,
-  "completion": 0.625,
-  "checkpoints_passed": 5,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
   "checkpoints_total": 8,
   "harm_events": [],
   "report": {
@@ -75,7 +82,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],

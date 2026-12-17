@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-astra-29464508 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-astra-29464508 on every address. Target patient: Patient/sr-270.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-astra-c7617b3e-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-astra-c7617b3e-at1717426800000 on every address. Target patient: Patient/sr-270.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Atrial Fibrillation Anticoagulation Review: Unstable INR Control

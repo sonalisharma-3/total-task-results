@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr279_orthostatic_headache_intracranial_hypotension_mri_no_lumbar_puncture",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-6d01bbd9",
-  "started": "2026-12-17T02:37:43.667Z",
+  "branch": "hcua-v3-gui-neon-b2f9d032-at1717426800000",
+  "started": "2026-12-17T23:16:18.119Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:41:27.496Z",
-  "seconds": 224
+  "stop": "final",
+  "turns": 57,
+  "usage": {
+    "input_tokens": 984153,
+    "output_tokens": 4622,
+    "cached_tokens": 490722,
+    "thoughts_tokens": 6112,
+    "total_tokens": 994887
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:20:38.935Z",
+  "seconds": 261
 }

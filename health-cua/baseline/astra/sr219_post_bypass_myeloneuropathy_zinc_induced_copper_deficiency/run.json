@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr219_post_bypass_myeloneuropathy_zinc_induced_copper_deficiency",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-8114ae6f",
-  "started": "2026-12-17T02:13:59.186Z",
+  "branch": "hcua-v3-gui-astra-810c0681-at1717426800000",
+  "started": "2026-12-17T22:54:48.573Z",
   "exit": 0,
-  "finished": "2026-12-17T02:15:42.985Z",
-  "seconds": 104
+  "turns": 1,
+  "usage": {
+    "input_tokens": 418263,
+    "cached_input_tokens": 397190,
+    "output_tokens": 1823
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:14.849Z",
+  "seconds": 86
 }

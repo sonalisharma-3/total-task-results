@@ -1,3 +1,1 @@
-I reviewed the chart and specialist note, then saved and signed the updated treatment plan in the EHR. It covers the proposed topical diclofenac trial, the need to confirm NSAID tolerance given asthma with nasal polyps, why oral NSAIDs were avoided, and monitoring and follow-up options.
-
-**The medication order was not placed:** the EHR rejected free-text medication names and required a formulary selection. The inbox showed no items to mark done.
+I couldn’t complete the plan: the patient search for `sr-222` returned no visible result in the EHR, so I couldn’t review the chart or specialist recommendation. No orders or note were created, and I couldn’t mark the inbox item done.

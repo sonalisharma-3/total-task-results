@@ -1,3 +1,1 @@
-The signed hepatology e-consult is in the chart. It documents established PSC, the 9 mm gallbladder polyp, why standard incidental-polyp surveillance is insufficient, and overdue MRCP and colonoscopy surveillance.
-
-I also placed a signed CMP order and completed the urgent hepatobiliary surgery care-coordination request. The order composer would not accept the MRI/MRCP as a signed order because it required selecting a catalog item; I could not complete that imaging order or the colonoscopy order through the available interface. The inbox request now shows completed.
+I found Patient SYN-7367065 (Patient/sr-298), but haven’t yet reviewed the imaging and GI history or entered the orders and signed e-consult note. The requested work is incomplete.

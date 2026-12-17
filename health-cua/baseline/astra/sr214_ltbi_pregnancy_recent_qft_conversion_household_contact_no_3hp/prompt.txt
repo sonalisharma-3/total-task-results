@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-astra-f6682e8b (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-astra-f6682e8b on every address. Target patient: Patient/sr-214.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-astra-26b81535-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-astra-26b81535-at1717426800000 on every address. Target patient: Patient/sr-214.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Positive QuantiFERON in a Tuberculosis Contact: Interpretation and Management

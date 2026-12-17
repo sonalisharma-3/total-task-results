@@ -1,3 +1,1 @@
-I reviewed the A1c trend (10.4% → 7.6% → 6.2%), the active diabetes medications, and the May 30 telephone note documenting five fasting readings below 70 and a severe overnight glucose of 48 mg/dL requiring assistance. I signed a reassessment note recommending glargine reduction from 30 to 20 units nightly, an individualized A1c goal of about 7.5–8%, glucose monitoring, and follow-up.
-
-**The medication and HbA1c orders were not successfully placed.** The EHR rejected the typed medication as not selected from its formulary, and no HbA1c order persisted. The Monitoring alerts inbox folder was empty, so there was no item to mark done.
+I couldn’t complete the reassessment. The Patients list shows 10 records, none with the requested `Patient/sr-202` ID, and the quick search did not return a patient result. I did not place orders or sign a note without confirming the correct chart.

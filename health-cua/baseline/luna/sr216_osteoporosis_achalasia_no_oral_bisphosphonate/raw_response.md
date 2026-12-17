@@ -1,3 +1,1 @@
-The signed osteoporosis assessment and plan is saved in the chart. It documents the DXA and FRAX findings, relevant labs and dental status, achalasia as the reason to avoid oral bisphosphonates, denosumab 60 mg subcutaneously every 6 months as the plan, current calcium and vitamin D supplementation, and monitoring.
-
-I could not place the medication order: the EHR’s RxNorm field rejected free text and did not accept the denosumab/Prolia entries I tried. **No medication order was signed.** The inbox counter showed 0, so there was no inbox item to mark done.
+I signed in as a physician, but the chart search did not return a patient for MRN SYN-4959438. I couldn’t review the clinical data or safely choose a treatment, so I did not place orders or document a plan. The requested target is Patient/sr-216; please confirm whether I should proceed using that patient ID instead.

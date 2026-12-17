@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-fcc5342c",
-  "started": "2026-12-17T02:32:27.118Z",
+  "branch": "hcua-v3-gui-astra-d47bf9b9-at1717426800000",
+  "started": "2026-12-17T22:56:23.851Z",
   "exit": 0,
-  "finished": "2026-12-17T02:34:12.060Z",
-  "seconds": 105
+  "turns": 1,
+  "usage": {
+    "input_tokens": 562787,
+    "cached_input_tokens": 540605,
+    "output_tokens": 2080
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:57:53.315Z",
+  "seconds": 89
 }

@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-8689f231",
-  "started": "2026-12-17T02:19:28.473Z",
+  "branch": "hcua-v3-gui-hydrogen-1b991b4a-at1717426800000",
+  "started": "2026-12-17T23:10:12.259Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:22:05.533Z",
-  "seconds": 157
+  "stop": "final",
+  "turns": 57,
+  "usage": {
+    "input_tokens": 949987,
+    "output_tokens": 3577,
+    "cached_tokens": 482022,
+    "thoughts_tokens": 4791,
+    "total_tokens": 958355
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:36.616Z",
+  "seconds": 204
 }

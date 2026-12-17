@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-2911bba1-at1717426800000",
+  "started": "2026-12-17T23:16:00.982Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 76,
+  "cost_usd": 1.5599782000000002,
+  "usage": {
+    "input_tokens": 94,
+    "cache_creation_input_tokens": 75857,
+    "cache_read_input_tokens": 3594031,
+    "output_tokens": 11697,
+    "output_tokens_details": {
+      "thinking_tokens": 1456
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 75857,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1343,
+        "cache_read_input_tokens": 113728,
+        "cache_creation_input_tokens": 1325,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1325
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:18:20.810Z",
+  "seconds": 140
+}

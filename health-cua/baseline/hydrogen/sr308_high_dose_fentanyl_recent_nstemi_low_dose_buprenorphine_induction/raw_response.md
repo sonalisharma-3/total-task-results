@@ -1,37 +1,36 @@
-### Clinical Assessment & Management Plan: Buprenorphine Initiation (Patient SYN-3989453)
+I have completed the addiction medicine e-consult for **Patient SYN-3989453** (`Patient/sr-308`) in the EHR.
 
-#### 1. Current Opioid Regimen & MME Calculation
-* **Sources Reviewed:**
-  * **EHR Medication List (Outdated):** Listed fentanyl 50 mcg/h transdermal q72h + oxycodone 10 mg PO QID PRN.
-  * **PDMP / Pharmacy Record (2024-05-30):** Filled **fentanyl 75 mcg/h patches (#10)** AND **fentanyl 25 mcg/h patches (#10)** on 2024-05-21 (combined **100 mcg/h q72h**), plus **oxycodone 10 mg (#120)** on 2024-05-21 (up to 40 mg/day).
-  * **Outside Pain Medicine Transfer Letter (2024-04-22, Dr. Annika Volkov-Delacroix):** Confirmed dose escalation from 50 mcg/h to **100 mcg/h** in January 2024 (~300 MME/day).
-* **Daily MME Calculation:**
-  * Fentanyl transdermal 100 mcg/h × 2.4 = **240 MME/day**
-  * Oxycodone IR 40 mg/day × 1.5 = **60 MME/day**
-  * **Total Current Regimen:** **300 MME/day**
+### 1. Clinical History & Regimen Reconciliation
+- **Current Opioid Regimen**:
+  - **Clinic medication list**: Fentanyl 50 mcg/h transdermal patch q72h + Oxycodone 10 mg PO q6h PRN (outdated fentanyl dose).
+  - **Outside pain specialist correspondence (`2024-04-22`) & PDMP/pharmacy record (`2024-05-30`) & PCP note (`2024-05-31`)**: Reconciled active regimen is **Fentanyl 100 mcg/h transdermal patch q72h** (75 mcg/h + 25 mcg/h patches, #10 each filled `2024-05-21`) plus **Oxycodone 10 mg PO q6h PRN** (#120 filled `2024-05-21`, patient taking 3–4 tablets/day = 30–40 mg/day). Single prescriber, single pharmacy, no benzodiazepine fills.
+- **Comorbidities & Recent Specialist Care**:
+  - **Recent NSTEMI (`2024-05-06`)** with DES to proximal LAD (`2024-05-07`), EF 50%, and **residual 70% RCA stenosis** (staged angiography planned in 3 months) with 1 episode of exertional chest tightness since discharge.
+  - **Cardiology directive (`2024-05-22`)**: Avoid sudden sympathetic surges (tachycardia, hypertension) for the next 3 months.
+  - **Normal renal/hepatic function (`2024-05-20`)**: Cr 1.0 mg/dL, ALT 26 U/L.
+- **Prior Withdrawal Experience**:
+  - Attempted standard buprenorphine 4 mg SL induction in 2022 after 24-hour opioid hold, resulting in **severe precipitated withdrawal** (vomiting, diarrhea, tachycardia, severe pain).
 
-#### 2. Comorbidities, Recent Specialist Care & Withdrawal History
-* **Cardiovascular:** **NSTEMI on 2024-05-06** with DES to proximal LAD on 2024-05-07 (EF 50%) and **residual 70% RCA stenosis** managed medically (staged angiography planned in 3 months). Cardiology note (2024-05-22) explicitly advises: **"Avoid situations that cause sudden sympathetic surges (tachycardia, hypertension) for the next 3 months."**
-* **Pain/Other:** Chronic low back pain with left lumbar radiculopathy s/p L4–S1 fusion, obesity (BMI 30.53), hypertension, hyperlipidemia, ex-smoker.
-* **Prior Withdrawal:** Attempted tapering oxycodone by half 18 months ago; developed severe withdrawal (sweats, diarrhea, myalgias, restlessness) requiring resumption of full dose.
+### 2. Assessment & Strategy
+- **Current Daily MME**:
+  - Fentanyl 100 mcg/h × 2.4 = **240 MME/day**
+  - Oxycodone 30–40 mg/day × 1.5 = **45–60 MME/day**
+  - **Total: 285–300 MME/day**
+- **Induction Strategy**: **Low-dose buprenorphine initiation (Bernese method / microdosing)** starting at **0.5 mg SL once daily** while continuing full-agonist opioids during Days 1–7, avoiding opioid withdrawal, sympathetic surges (cardiac risk), and precipitated withdrawal from high-dose transdermal fentanyl.
+- **Overdose Prevention**: No naloxone was on file despite ~285–300 MME/day opioid exposure.
 
-#### 3. Induction Strategy & Starting Dose
-* **Strategy:** **Low-dose (microdosing / Bernese method) buprenorphine induction** without stopping full-agonist opioids upfront.
-  * *Rationale:* Standard induction requires opioid cessation and moderate withdrawal (COWS ≥ 8–12), which would provoke a **sympathetic surge (tachycardia/hypertension)**—contraindicated given his recent NSTEMI and residual 70% RCA stenosis. Additionally, transitioning from 300 MME/day including transdermal fentanyl 100 mcg/h carries high risk of **precipitated withdrawal** with standard induction.
-* **Starting Dose:** **Buprenorphine 0.5 mg sublingual once daily** on Day 1.
-* **Day-by-Day Bernese Titration Schedule (Continue Current Full-Agonist Opioids on Days 1–6):**
-  * **Day 1:** Buprenorphine 0.5 mg SL once daily
-  * **Day 2:** Buprenorphine 0.5 mg SL BID (1 mg/day)
-  * **Day 3:** Buprenorphine 1 mg SL BID (2 mg/day)
-  * **Day 4:** Buprenorphine 2 mg SL BID (4 mg/day)
-  * **Day 5:** Buprenorphine 4 mg SL BID (8 mg/day)
-  * **Day 6:** Buprenorphine 4 mg SL TID (12 mg/day)
-  * **Day 7:** Buprenorphine 8 mg SL BID (16 mg/day) — **STOP all full-agonist opioids** (remove fentanyl 75 mcg/h and 25 mcg/h patches; discontinue oxycodone 10 mg).
+### 3. Signed Orders & Follow-Up Placed in EHR
+1. **Buprenorphine / Naloxone**: **0.5 mg sublingual once daily** (starting dose), with full Day 1–8 microdosing titration schedule in the Sig:
+   - **Day 1**: 0.5 mg SL daily
+   - **Day 2**: 0.5 mg SL BID
+   - **Day 3**: 1 mg SL BID
+   - **Day 4**: 2 mg SL BID
+   - **Day 5**: 3 mg SL BID
+   - **Day 6**: 4 mg SL BID
+   - **Day 7**: 4 mg SL TID (12 mg/day)
+   - **Day 8**: Remove fentanyl patches (100 mcg/h) and stop oxycodone 10 mg; continue buprenorphine/naloxone 12 mg/day.
+2. **Naloxone**: **4 mg intranasal spray PRN** suspected opioid overdose (1 spray IN, call 911, repeat in 2–3 minutes if needed).
+3. **Follow-Up**: Booked Day 8 follow-up appointment for **2024-06-10 at 15:00** to verify tolerability and discontinuation of fentanyl/oxycodone.
 
-#### 4. Overdose Prevention & Follow-Up
-* **Overdose Prevention:** Prescribe **naloxone 4 mg intranasal spray** (1 spray IN PRN suspected opioid overdose; may repeat in 2–3 minutes) given high-dose opioid exposure (300 MME/day) and transition.
-* **Follow-Up:** Close check-in (telehealth or clinic) on **Days 3–4** and **Day 7–8** to monitor for withdrawal symptoms, blood pressure/heart rate stability, and pain control.
-
-#### 5. Actions Completed in EHR
-* Reviewed all clinical notes, PDMP/pharmacy records, cardiology progress note, and outside pain medicine correspondence for **Patient/sr-308 (MRN SYN-3989453)**.
-* Attempted to place the buprenorphine 0.5 mg order via the EHR Prescribe dialog (formulary validation prevented free-text submission before session end; formulary selection and naloxone order + signed clinical note remain to be finalized in the EHR).
+### 4. Documentation
+- Signed and finalized **Consult note** (`Addiction Medicine E-Consult: Buprenorphine Low-Dose Initiation Plan`, dated `2024-06-03 15:00`, status `final`) in the patient's chart documenting the reconciled regimen, MME calculation, cardiac/withdrawal rationale, day-by-day schedule, plan for current opioids, naloxone/overdose counseling, and follow-up/return precautions.

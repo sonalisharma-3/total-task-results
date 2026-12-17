@@ -1,10 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr202_older_t2dm_a1c_drop_nocturnal_hypoglycemia_glargine_reduction",
   "arm": "baseline",
   "model_key": "hydrogen",
-  "branch": "hcua-mac-gui-hydrogen-820f7f05",
-  "started": "2026-12-17T01:03:28.058Z",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v3-gui-hydrogen-73967598-at1717426800000",
+  "started": "2026-12-17T23:10:06.334Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T01:16:22.465Z",
-  "seconds": 774
+  "stop": "final",
+  "turns": 58,
+  "usage": {
+    "input_tokens": 925820,
+    "output_tokens": 3258,
+    "cached_tokens": 468304,
+    "thoughts_tokens": 5492,
+    "total_tokens": 934570
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:12:50.267Z",
+  "seconds": 164
 }

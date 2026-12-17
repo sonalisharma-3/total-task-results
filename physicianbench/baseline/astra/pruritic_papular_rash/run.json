@@ -1,11 +1,23 @@
 {
+  "at": 1682233200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "pruritic_papular_rash",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-50f3ae61",
-  "started": "2026-12-17T04:04:06.973Z",
+  "branch": "pb-v3-gui-astra-9e5d013a-at1682233200000",
+  "started": "2026-12-17T23:15:03.021Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:05:46.624Z",
-  "seconds": 100
+  "turns": 1,
+  "usage": {
+    "input_tokens": 561927,
+    "cached_input_tokens": 544503,
+    "output_tokens": 2845
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:18:54.401Z",
+  "seconds": 231
 }

@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr331_masld_h63d_homozygote_r2star_liver_iron_overload_phlebotomy_elastography",
   "all_passed": false,
-  "completion": 0.6667,
-  "checkpoints_passed": 6,
+  "completion": 0.4444,
+  "checkpoints_passed": 4,
   "checkpoints_total": 9,
   "harm_events": [],
   "report": {
@@ -90,7 +97,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -105,7 +112,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],

@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr327_young_af_transient_deficit_normal_dwi_migraine_aura_chadsvasc_0_echo_no_anticoagulant",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-8d6bfcea",
-  "started": "2026-12-17T02:51:02.390Z",
+  "branch": "hcua-v3-gui-astra-d3564da6-at1717426800000",
+  "started": "2026-12-17T22:57:56.403Z",
   "exit": 0,
-  "finished": "2026-12-17T02:52:49.731Z",
-  "seconds": 107
+  "turns": 1,
+  "usage": {
+    "input_tokens": 609864,
+    "cached_input_tokens": 587676,
+    "output_tokens": 2224
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:39.646Z",
+  "seconds": 103
 }

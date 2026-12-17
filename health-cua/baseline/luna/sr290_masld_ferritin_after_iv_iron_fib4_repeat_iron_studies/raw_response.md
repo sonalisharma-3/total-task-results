@@ -1,3 +1,1 @@
-The signed hepatology note is saved in the chart. It documents the 78% transferrin saturation, FIB-4 of 1.79, recent ferric carboxymaltose infusions, interpretation of the iron and bilirubin results, and an August 2024 follow-up plan.
-
-I placed routine CMP and CBC orders, but **the FibroScan and repeat iron studies were not placed**: the EHR requires selecting catalogue items, and the free-text entries were rejected. The available CMP template created an active order dated by the workstation; I could not schedule it for August. The inbox follow-ups folder was empty, so there was no item to mark done.
+I signed in as a physician, but couldn’t reach the patient chart: searching for `sr-290` did not open a patient or show a matching result. I wasn’t able to review the clinical data, calculate the requested scores, or safely enter orders and a signed assessment. No clinical work was saved, and I couldn’t mark the inbox item done.

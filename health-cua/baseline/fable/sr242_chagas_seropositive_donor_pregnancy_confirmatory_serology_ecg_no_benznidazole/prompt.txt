@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-63fd8e86-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-63fd8e86-at1717426800000 on every address. Target patient: Patient/sr-242.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Travel- and Migration-Related Parasitic Infection Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic medical center infectious diseases clinic (Practitioner ID: dr-anouk-verbeek). A referral has been received for a patient (MRN SYN-4790974) with a reactive screening test for a parasitic infection acquired before she moved to the United States.
+
+## Your Task
+
+1. **Retrieve and review clinical data**
+   - Review the screening result, exposure history, symptoms and pregnancy status
+
+2. **Assess the infection**
+   - Decide what is needed to confirm the diagnosis and to assess for organ involvement
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic tests you recommend
+   - Decide whether antiparasitic treatment should be ordered now
+
+4. **Document your recommendations**
+   - Document the diagnostic plan, the treatment decision and its timing, and recommendations for family members and the infant
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/parasitic_infection_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

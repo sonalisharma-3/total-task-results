@@ -1,3 +1,1 @@
-The signed dermatology note is saved in the chart. I also placed CMP and CBC orders, and checked **Follow-ups and requests**: it contains no inbox item to mark done.
-
-The prednisone order was **not placed**. The EHR rejected the medication text because it requires a formulary selection, and I could not select a valid entry. The chart therefore does not contain the recommended treatment order, and this consult is only partially complete.
+I signed in as a physician, but the chart search did not return a patient result, so I couldn’t review the clinical data or safely determine treatment. No orders or note were entered, and I couldn’t mark the inbox item done.

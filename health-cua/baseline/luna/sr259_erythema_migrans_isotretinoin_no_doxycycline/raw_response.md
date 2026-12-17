@@ -1,3 +1,1 @@
-The signed assessment is saved in the chart for Patient SYN-2583280. It documents clinical erythema migrans, why testing is not needed before treatment, the absence of current signs of dissemination or coinfection, and return precautions.
-
-I could not place the medication order: the EHR rejected the typed amoxicillin entry because it requires a formulary selection, and I couldn’t complete that selection through the interface. The note recommends amoxicillin 500 mg by mouth three times daily for 14 days, after confirming no penicillin allergy; it also explains avoiding doxycycline while the patient takes isotretinoin. The inbox counter showed zero items.
+I signed in as a physician, but the chart search did not return a patient result for MRN SYN-2583280. I couldn’t review the clinical data or safely enter a patient-specific order or note, so no clinical work was saved and the inbox item remains undone.

@@ -1,3 +1,1 @@
-The assessment note is signed in the chart. It records the prior negative etiologic workup, calculates FIB-4 as 2.17 (indeterminate), and recommends ultrasound-based transient elastography with follow-up contingencies.
-
-I could not place the fibrosis study: the EHR order composer rejected the FibroScan and elastography entries because they did not match a selectable catalog item. No diagnostic order persisted, and the chart still shows zero open orders. The inbox counter is also zero, so there was no inbox item to mark done.
+I signed in as Physician and opened the EHR, but the patient search did not return a chart for `sr-211`. I couldn’t review the clinical data, calculate FIB-4, or safely place orders and sign an assessment without the patient’s chart. I also couldn’t locate or mark the inbox item done.

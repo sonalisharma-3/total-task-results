@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr344_oud_xr_naltrexone_given_2_weeks_ago_defer_buprenorphine_to_day_28_naloxone_screening",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-535ade7a",
-  "started": "2026-12-17T02:55:54.980Z",
+  "branch": "hcua-v3-gui-astra-2f70029a-at1717426800000",
+  "started": "2026-12-17T22:58:15.807Z",
   "exit": 0,
-  "finished": "2026-12-17T02:57:57.836Z",
-  "seconds": 123
+  "turns": 1,
+  "usage": {
+    "input_tokens": 598307,
+    "cached_input_tokens": 573310,
+    "output_tokens": 2743
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:00:03.242Z",
+  "seconds": 107
 }

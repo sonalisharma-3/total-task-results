@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-b0e11384-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-b0e11384-at1717426800000 on every address. Target patient: Patient/sr-282.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Tinnitus Evaluation and Imaging Decision
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an academic medical center primary care clinic (Practitioner ID: dr-gideon-ashworth-nakai). A visit for new tinnitus and hearing change has been routed to you for a patient (MRN SYN-7045057).
+
+## Your Task
+
+1. **Review the history and examination**
+   - Review the character and laterality of the tinnitus, the medication history, the examination and the audiology result
+
+2. **Interpret the findings**
+   - Decide whether the hearing loss is symmetric or asymmetric and what the most likely cause is
+   - Decide whether imaging is indicated
+
+3. **Develop and enter the plan**
+   - Order the diagnostic tests you judge indicated and address any contributing medication
+
+4. **Document your assessment**
+   - Summarize the interpretation, the imaging decision and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/tinnitus_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

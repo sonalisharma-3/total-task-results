@@ -1,3 +1,1 @@
-The signed ID consultation note is persisted in the chart. It documents the likely chronic loiasis, key alternatives, the recommended timed quantitative blood smear and serologies, and why ivermectin or DEC should be withheld until Loa loa burden is assessed.
-
-I could not place a signed diagnostic order: the EHR requires choosing a catalog item, and “Loa loa” was not accepted from the order search. I also found no inbox item to mark done (Inbox showed 0). The proposed workup is in the signed note, but still needs to be entered as orders.
+I signed in as a physician, but couldn’t complete the chart review: the Patients list shows records with SYN MRNs, and the exact search field for patient ID `sr-203` didn’t return a result. I wasn’t able to verify the target patient or their clinical history, so I didn’t place orders or sign an assessment.

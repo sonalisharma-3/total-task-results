@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-535a947e",
-  "started": "2026-12-17T02:26:16.066Z",
+  "branch": "hcua-v3-gui-luna-f0aa1887-at1717426800000",
+  "started": "2026-12-17T23:14:08.948Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:28:42.000Z",
-  "seconds": 146
+  "turns": 1,
+  "usage": {
+    "input_tokens": 867762,
+    "cached_input_tokens": 792295,
+    "output_tokens": 1887
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:26.363Z",
+  "seconds": 77
 }

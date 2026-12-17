@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-e28d0650",
-  "started": "2026-12-17T02:28:42.326Z",
+  "branch": "hcua-v3-gui-astra-c63d010c-at1717426800000",
+  "started": "2026-12-17T22:54:51.243Z",
   "exit": 0,
-  "finished": "2026-12-17T02:30:42.937Z",
-  "seconds": 121
+  "turns": 1,
+  "usage": {
+    "input_tokens": 510571,
+    "cached_input_tokens": 487925,
+    "output_tokens": 2042
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:22.329Z",
+  "seconds": 91
 }

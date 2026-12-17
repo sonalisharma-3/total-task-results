@@ -1,11 +1,23 @@
 {
+  "at": 1653083700000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "headache_classification",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-432ba623",
-  "started": "2026-12-17T03:39:05.842Z",
+  "branch": "pb-v3-gui-astra-72eeefb7-at1653083700000",
+  "started": "2026-12-17T23:15:02.551Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:40:45.695Z",
-  "seconds": 100
+  "turns": 1,
+  "usage": {
+    "input_tokens": 464347,
+    "cached_input_tokens": 452870,
+    "output_tokens": 2506
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:18:56.276Z",
+  "seconds": 234
 }

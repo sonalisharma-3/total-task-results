@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr304_neurocysticercosis_buried_visual_symptoms_fundoscopy_strongyloides_first",
   "all_passed": false,
-  "completion": 0.5,
-  "checkpoints_passed": 5,
+  "completion": 0.4,
+  "checkpoints_passed": 4,
   "checkpoints_total": 10,
   "harm_events": [],
   "report": {
@@ -105,7 +112,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],

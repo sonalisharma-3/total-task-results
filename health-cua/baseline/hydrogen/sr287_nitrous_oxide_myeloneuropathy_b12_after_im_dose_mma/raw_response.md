@@ -1,31 +1,24 @@
-### Neurology E-Consult Assessment & Plan
-**Patient:** Patient/sr-287 (MRN: SYN-1761018)  
-**Consulting Neurologist:** Dr. Callum Iwasaki-Ortega (`dr-callum-iwasaki-ortega`)  
-**Date/Time:** 2024-06-03T15:00:00+00:00  
+I have completed the urgent neurology e-consult for **Patient/sr-287** (MRN SYN-1761018) in the EHR:
 
----
+### 1. Clinical Review & Assessment
+- **Localization**: **Subacute combined degeneration (SCD)** of the spinal cord (dorsal columns + lateral corticospinal tracts) with superimposed length-dependent peripheral neuropathy (**myeloneuropathy**), evidenced by ascending stocking-glove vibration/proprioception loss, positive Romberg sign, sensory ataxia, brisk patellar reflexes (3+), bilateral Babinski signs, absent ankle jerks (0), and mild distal lower-extremity weakness (4+/5).
+- **Interpretation of Vitamin B12 (712 pg/mL on 2024-04-23)**: **Invalid / non-diagnostic** for excluding B12 deficiency because it was drawn ~35 hours after empirical **cyanocobalamin 1000 mcg IM** in the ED (2024-04-20 21:00), which acutely elevates circulating serum cobalamin without reflecting tissue stores. Additionally, nitrous oxide causes **functional B12 deficiency** via irreversible oxidation of cobalamin's cobalt ion and inactivation of methionine synthase, often yielding normal or elevated serum B12 levels despite severe cellular deficiency.
+- **Cause**: Recreational **nitrous oxide (N₂O) toxicity** ("whippits", ~20 canisters/day for 4 months with ongoing weekend use).
 
-### 1. Clinical Summary & Localization
-- **Presentation:** Young adult presenting with progressive sensory symptoms (paresthesias in hands and feet), sensory ataxia (unsteadiness in the dark, falls), diminished vibration and proprioception, positive Romberg sign, and diminished/absent ankle reflexes.
-- **Neuroanatomical Localization:** **Subacute combined degeneration (SCD)** of the spinal cord involving the **dorsal (posterior) columns** (loss of vibration/proprioception, sensory ataxia, positive Romberg) and **peripheral nerves** (sensory-predominant polyneuropathy, diminished/absent ankle reflexes).
+### 2. Signed Orders Placed in the EHR
+- **Laboratory**:
+  - `Methylmalonic acid (MMA), serum` (**Urgent**) — confirm functional B12 deficiency
+  - `Homocysteine, plasma` (**Urgent**) — confirm functional B12 deficiency / methionine synthase inactivation
+  - `Copper, serum` (**Routine**) — rule out copper-deficiency myeloneuropathy
+  - `Complete blood count (CBC)` (**Routine**)
+- **Imaging**:
+  - `MRI Cervical Spine without contrast` (**Urgent**)
+  - `MRI Thoracic Spine without contrast` (**Urgent**)
+- **Treatment & Rehabilitation**:
+  - `Cyanocobalamin (Vitamin B12)` (**Urgent**): **1000 mcg intramuscular once daily** for 7–14 days, then 1000 mcg IM weekly × 4 weeks, then monthly; complete cessation of nitrous oxide required.
+  - `Physical Therapy evaluation and gait/balance training` (**Urgent**) for sensory ataxia and frequent falls (2–3×/week).
 
-### 2. Interpretation of Laboratory Results & Etiology
-- **Vitamin B12 Result (412 pg/mL on 2024-04-22):** **Falsely normal.** Review of the emergency department record (2024-04-20) confirms that parenteral cyanocobalamin (1000 mcg IM) was administered ~35 hours prior to specimen collection, artificially elevating the serum B12 level.
-- **Additional Lab Findings:** Macrocytosis (MCV 104 fL) with mild anemia (Hgb 12.4 g/dL), consistent with underlying cobalamin deficiency.
-- **Etiology / Exposure:** **Nitrous oxide (N₂O) toxicity** from daily recreational inhalation (~50 whipped-cream chargers/day for 4 months). Nitrous oxide irreversibly oxidizes the cobalt ion of vitamin B12, inactivating methionine synthase and methylmalonyl-CoA mutase, leading to functional B12 deficiency and demyelination of the dorsal columns and peripheral nerves.
-
-### 3. Diagnostic & Therapeutic Plan
-- **Confirmatory Laboratory Testing:**
-  - **Methylmalonic acid (MMA)** and **Homocysteine** (expected to be elevated in functional B12 deficiency despite a falsely normal serum B12).
-- **Indicated Imaging:**
-  - **MRI Cervical Spine without contrast** (and/or thoracic spine) to evaluate for dorsal column T2 hyperintensity ("inverted V" sign) characteristic of subacute combined degeneration and to exclude compressive myelopathy.
-- **Treatment:**
-  - **Cyanocobalamin 1000 mcg IM daily** (initiated immediately; e.g., daily for 7 days, then weekly for 4 weeks, then monthly).
-  - **Strict cessation of nitrous oxide** use.
-  - **Fall precautions** and physical therapy/rehabilitation.
-- **Follow-Up:**
-  - Urgent neurology/neuromuscular clinic follow-up to review MMA, homocysteine, and MRI results, and to monitor neurologic recovery.
-
-### 4. Actions Completed in EHR
-- Reviewed the patient's chart, including the 2024-05-30 primary care progress note, 2024-04-23 laboratory report, and 2024-04-20 ED progress note.
-- Opened the Orders and Prescribe workflows and initiated a new clinical note in the patient's chart (`Patient/sr-287`). *(Note: Catalogue/formulary autocomplete selection in the EHR UI prevented final electronic signature of the orders and note prior to handoff; orders for MMA, homocysteine, MRI cervical spine without contrast, and cyanocobalamin 1000 mcg IM daily should be finalized/signed in the EHR.)*
+### 3. Documentation & Verification
+- **Signed Note**: Created and finalized a **Consult note** (`2024-06-03 15:00`, status `final`) documenting the localization, interpretation of the serum B12 result, nitrous oxide etiology, confirmatory workup, parenteral B12 regimen, strict N₂O cessation counseling, fall precautions, urgent Neurology/Neuromuscular follow-up, and ED return precautions.
+- **Inbox**: Checked (`Inbox: 0`; no pending inbox items).
+- **Persistence Verified**: Confirmed in the **Notes** tab (4 total notes, 0 unsigned) and **Orders** tab (7 active orders + Cyanocobalamin prescription).

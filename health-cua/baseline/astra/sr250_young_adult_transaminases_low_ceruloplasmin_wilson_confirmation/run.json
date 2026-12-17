@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr250_young_adult_transaminases_low_ceruloplasmin_wilson_confirmation",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-1249ba6c",
-  "started": "2026-12-17T02:28:14.614Z",
+  "branch": "hcua-v3-gui-astra-cf6967b3-at1717426800000",
+  "started": "2026-12-17T22:54:51.105Z",
   "exit": 0,
-  "finished": "2026-12-17T02:30:16.436Z",
-  "seconds": 122
+  "turns": 1,
+  "usage": {
+    "input_tokens": 555898,
+    "cached_input_tokens": 526458,
+    "output_tokens": 2307
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:36.200Z",
+  "seconds": 105
 }

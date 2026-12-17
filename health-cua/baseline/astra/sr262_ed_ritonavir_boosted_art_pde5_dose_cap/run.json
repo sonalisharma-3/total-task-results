@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-a5d496fa",
-  "started": "2026-12-17T02:31:35.754Z",
+  "branch": "hcua-v3-gui-astra-2f3dcadb-at1717426800000",
+  "started": "2026-12-17T22:56:22.269Z",
   "exit": 0,
-  "finished": "2026-12-17T02:33:36.972Z",
-  "seconds": 121
+  "turns": 1,
+  "usage": {
+    "input_tokens": 455940,
+    "cached_input_tokens": 434813,
+    "output_tokens": 1901
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:57:41.296Z",
+  "seconds": 79
 }

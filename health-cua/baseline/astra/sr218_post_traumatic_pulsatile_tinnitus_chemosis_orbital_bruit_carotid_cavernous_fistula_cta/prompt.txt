@@ -1,5 +1,5 @@
-Hospital website: http://localhost:5200/?branch=hcua-gui-astra-df9f812f (sign in as physician). Keep ?branch=hcua-gui-astra-df9f812f on every address. Target patient: Patient/sr-218.
-Complete all required clinical orders, notes, and actions through the EHR web interface.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-astra-2a4ed945-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-astra-2a4ed945-at1717426800000 on every address. Target patient: Patient/sr-218.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Pulsatile Tinnitus Evaluation and Diagnostic Workup
 

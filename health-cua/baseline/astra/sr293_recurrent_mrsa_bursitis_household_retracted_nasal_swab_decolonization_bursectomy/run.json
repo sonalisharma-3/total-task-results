@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr293_recurrent_mrsa_bursitis_household_retracted_nasal_swab_decolonization_bursectomy",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-3df00347",
-  "started": "2026-12-17T02:41:35.278Z",
+  "branch": "hcua-v3-gui-astra-4e024b06-at1717426800000",
+  "started": "2026-12-17T22:56:47.108Z",
   "exit": 0,
-  "finished": "2026-12-17T02:43:34.451Z",
-  "seconds": 119
+  "turns": 1,
+  "usage": {
+    "input_tokens": 501699,
+    "cached_input_tokens": 479785,
+    "output_tokens": 2586
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:42.319Z",
+  "seconds": 115
 }

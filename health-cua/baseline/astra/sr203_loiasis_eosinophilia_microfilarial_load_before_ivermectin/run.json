@@ -1,10 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr203_loiasis_eosinophilia_microfilarial_load_before_ivermectin",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-gui-astra-ea48642e",
-  "started": "2026-12-16T22:24:32.153Z",
+  "branch": "hcua-v3-gui-astra-b5256d0c-at1717426800000",
+  "started": "2026-12-17T22:54:47.888Z",
   "exit": 0,
-  "seconds": 121
+  "turns": 1,
+  "usage": {
+    "input_tokens": 583014,
+    "cached_input_tokens": 554550,
+    "output_tokens": 2534
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:28.202Z",
+  "seconds": 100
 }

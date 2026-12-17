@@ -1,3 +1,1 @@
-The signed hepatology note is saved in the chart. It records ferritin 940 ng/mL, iron 198 µg/dL, TIBC 288 µg/dL, transferrin saturation 68.8%, ALT 66 U/L, AST 42 U/L, platelets 231 ×10³/µL, CRP 0.4 mg/dL, and FIB-4 ≈1.27. It explains why the high saturation warrants iron-overload evaluation despite MASLD.
-
-I also signed a CMP order. I could not place the repeat iron studies or HFE genotyping: the composer rejected free-text orders and required a catalogue selection I could not identify through the accessibility tree. The chart showed no inbox items to mark done.
+I signed in as a physician, but the patient search did not return a chart, and I couldn’t review the referral or lab results. I therefore couldn’t safely determine which tests to order or complete a clinical assessment. No orders or note were entered, and I couldn’t mark the inbox item done.

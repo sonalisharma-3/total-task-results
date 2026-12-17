@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-f54d0bb2",
-  "started": "2026-12-17T02:44:35.752Z",
+  "branch": "hcua-v3-gui-astra-740ec0ce-at1717426800000",
+  "started": "2026-12-17T22:57:37.642Z",
   "exit": 0,
-  "finished": "2026-12-17T02:46:59.075Z",
-  "seconds": 143
+  "turns": 1,
+  "usage": {
+    "input_tokens": 392908,
+    "cached_input_tokens": 369140,
+    "output_tokens": 1964
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:55.096Z",
+  "seconds": 77
 }

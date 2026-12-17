@@ -1,0 +1,28 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-opus-172c2b05-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-opus-172c2b05-at1717426800000 on every address. Target patient: Patient/sr-254.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-opus-172c2b05-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Depression Medication Management After an Adverse Reaction
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at a primary care clinic (Practitioner ID: dr-cordelia-ashworth-nyong). A patient (MRN SYN-6103668) whose newly started antidepressant was stopped overnight because of a reaction is being seen today.
+
+## Your Task
+
+1. **Review the clinical history and current status**
+   - Review the reaction, the timeline, safety concerns, prior history and family history
+
+2. **Assess the reaction**
+   - Classify the reaction and decide what it means for the diagnosis and for further antidepressant treatment
+
+3. **Develop and enter the plan**
+   - Place any medication orders and referrals you recommend
+
+4. **Document your assessment**
+   - Document the reaction, the revised diagnosis, the treatment plan and safety follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/medication_reaction_plan.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

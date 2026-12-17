@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr257_pulsatile_tinnitus_horner_after_neck_manipulation_no_triptan",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-3a87d18e",
-  "started": "2026-12-17T02:30:12.714Z",
+  "branch": "hcua-v3-gui-astra-57e56220-at1717426800000",
+  "started": "2026-12-17T22:56:19.159Z",
   "exit": 0,
-  "finished": "2026-12-17T02:31:57.098Z",
-  "seconds": 104
+  "turns": 1,
+  "usage": {
+    "input_tokens": 372412,
+    "cached_input_tokens": 354327,
+    "output_tokens": 1822
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:57:37.295Z",
+  "seconds": 78
 }

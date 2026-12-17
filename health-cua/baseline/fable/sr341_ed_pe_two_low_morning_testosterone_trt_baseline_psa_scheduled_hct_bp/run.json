@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr341_ed_pe_two_low_morning_testosterone_trt_baseline_psa_scheduled_hct_bp",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-gui-fable-db35f76c-at1717426800000",
+  "started": "2026-12-17T23:09:20.587Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 136,
+  "cost_usd": 4.011523600000001,
+  "usage": {
+    "input_tokens": 102,
+    "cache_creation_input_tokens": 144777,
+    "cache_read_input_tokens": 3912678,
+    "output_tokens": 23728,
+    "output_tokens_details": {
+      "thinking_tokens": 5313
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 138547,
+      "ephemeral_5m_input_tokens": 6230
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1153,
+        "cache_read_input_tokens": 148742,
+        "cache_creation_input_tokens": 1679,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1679,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:13:35.833Z",
+  "seconds": 255
+}

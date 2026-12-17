@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr216_osteoporosis_achalasia_no_oral_bisphosphonate",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-49ca2b6a",
-  "started": "2026-12-17T02:13:22.373Z",
+  "branch": "hcua-v3-gui-luna-6808ebf7-at1717426800000",
+  "started": "2026-12-17T23:13:36.943Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:15:25.122Z",
-  "seconds": 123
+  "turns": 1,
+  "usage": {
+    "input_tokens": 75860,
+    "cached_input_tokens": 66340,
+    "output_tokens": 384
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:13:52.829Z",
+  "seconds": 16
 }

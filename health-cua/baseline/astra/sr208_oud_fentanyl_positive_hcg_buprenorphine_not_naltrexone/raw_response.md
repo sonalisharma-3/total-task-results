@@ -1,5 +1,7 @@
-**Buprenorphine initiation remains pending.** The EHR formulary returned no selectable sublingual buprenorphine monoproduct and rejected free-text prescribing. No medication order was signed or dose administered. I created an urgent OBAT task to resolve prescription access and left the medication review open.
+For **Patient/sr-208 (MRN SYN-8017936)**, I placed the buprenorphine monoproduct order and high-risk obstetrics referral and signed the treatment note. The EHR confirmed both orders and the note signature.
 
-I reviewed the intake, laboratory results and ultrasound for MRN SYN-8017936, then signed and verified the treatment note. Ultrasound confirmed a live intrauterine pregnancy at 6 weeks 5 days. Recent daily fentanyl use makes the requested extended-release naltrexone unsafe to start now because it can precipitate severe withdrawal.
+The ultrasound confirmed a viable intrauterine pregnancy at 6 weeks 5 days. I documented why the requested monthly naltrexone injection was deferred, including the risk of precipitated withdrawal with ongoing fentanyl dependence.
 
-The signed plan calls for supervised induction after confirming the last fentanyl use and objective withdrawal with **COWS ≥13**. The intake score was 9. Start buprenorphine monoproduct 2 mg sublingually, reassess every 1–2 hours, and repeat 2 mg as clinically indicated, up to **8 mg on day 1**. The note documents home naloxone, overdose response, next-day reassessment and weekly follow-up until stable. I also created a prenatal and addiction-care coordination task.
+The order calls for **observed induction** after confirming the last fentanyl use and objective withdrawal with **COWS ≥13**. Her intake score was 9. The starting dose is **2 mg sublingually**, with reassessment every 1–2 hours and a maximum of **8 mg on day 1**. The plan includes next-day reassessment, weekly follow-up until stable, and overdose-response instructions using her existing home naloxone.
+
+The physician inbox showed zero items, and the follow-up requests folder was empty. There was no visible request to mark done.

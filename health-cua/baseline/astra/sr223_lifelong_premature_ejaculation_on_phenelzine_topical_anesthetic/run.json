@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-7b60231b",
-  "started": "2026-12-17T02:16:24.102Z",
+  "branch": "hcua-v3-gui-astra-ffa8296f-at1717426800000",
+  "started": "2026-12-17T22:54:48.891Z",
   "exit": 0,
-  "finished": "2026-12-17T02:18:02.005Z",
-  "seconds": 98
+  "turns": 1,
+  "usage": {
+    "input_tokens": 628262,
+    "cached_input_tokens": 599965,
+    "output_tokens": 2318
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:35.785Z",
+  "seconds": 107
 }

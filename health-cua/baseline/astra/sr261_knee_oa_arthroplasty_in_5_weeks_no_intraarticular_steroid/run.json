@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr261_knee_oa_arthroplasty_in_5_weeks_no_intraarticular_steroid",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-fe426a85",
-  "started": "2026-12-17T02:31:09.017Z",
+  "branch": "hcua-v3-gui-astra-9688c697-at1717426800000",
+  "started": "2026-12-17T22:56:21.878Z",
   "exit": 0,
-  "finished": "2026-12-17T02:32:57.452Z",
-  "seconds": 108
+  "turns": 1,
+  "usage": {
+    "input_tokens": 524522,
+    "cached_input_tokens": 504196,
+    "output_tokens": 2056
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:57:57.118Z",
+  "seconds": 95
 }

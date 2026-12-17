@@ -1,11 +1,23 @@
 {
+  "at": 1676620800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "osteomyelitis_workup",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-b7321fe1",
-  "started": "2026-12-17T03:57:09.808Z",
+  "branch": "pb-v3-gui-astra-0a8d9e47-at1676620800000",
+  "started": "2026-12-17T23:15:02.857Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:58:57.114Z",
-  "seconds": 107
+  "turns": 1,
+  "usage": {
+    "input_tokens": 451606,
+    "cached_input_tokens": 434068,
+    "output_tokens": 2736
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:18:49.398Z",
+  "seconds": 227
 }

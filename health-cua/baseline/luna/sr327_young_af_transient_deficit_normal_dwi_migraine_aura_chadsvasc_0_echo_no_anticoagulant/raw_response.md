@@ -1,3 +1,1 @@
-The signed cardiology note is saved in the chart. It documents CHA₂DS₂-VASc 0, the neurology conclusion that the episode was migraine with aura rather than TIA, and the decision to withhold anticoagulation and aspirin.
-
-I could not verify a signed echocardiogram order: the order form did not show a selected catalogue item or confirm an order, and the chart still showed no open orders. The inbox was empty, so there was no item to mark done.
+I couldn’t complete the chart review or enter orders: the Patients list showed 10 unrelated records, and I wasn’t able to locate `Patient/sr-327`. No clinical orders or signed note were created, and I did not mark an inbox item done.

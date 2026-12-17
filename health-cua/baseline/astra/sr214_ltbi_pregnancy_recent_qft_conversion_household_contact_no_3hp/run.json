@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-f6682e8b",
-  "started": "2026-12-17T03:42:31.012Z",
+  "branch": "hcua-v3-gui-astra-26b81535-at1717426800000",
+  "started": "2026-12-17T22:54:48.278Z",
   "exit": 0,
-  "finished": "2026-12-17T03:44:30.460Z",
-  "seconds": 119
+  "turns": 1,
+  "usage": {
+    "input_tokens": 546169,
+    "cached_input_tokens": 523023,
+    "output_tokens": 2454
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:29.528Z",
+  "seconds": 101
 }

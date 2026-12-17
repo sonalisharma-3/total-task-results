@@ -1,11 +1,23 @@
 {
+  "at": 1700256720000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "endocrine_lab_abnormality",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-6a141070",
-  "started": "2026-12-17T03:37:17.845Z",
+  "branch": "pb-v3-gui-astra-43ba2323-at1700256720000",
+  "started": "2026-12-17T23:15:02.500Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:39:15.139Z",
-  "seconds": 117
+  "turns": 1,
+  "usage": {
+    "input_tokens": 438135,
+    "cached_input_tokens": 420992,
+    "output_tokens": 2901
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:17:08.637Z",
+  "seconds": 126
 }

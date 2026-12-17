@@ -1,3 +1,1 @@
-The progress note is signed and persisted in the chart. It documents biopsy proven collagenous colitis, the Biktarvy regimen and interaction review, lansoprazole discontinuation rationale, hypokalemia management, celiac screening as the remaining evaluation, and follow-up.
-
-I could not complete or verify the clinical orders. The medication form rejected free-text drug names and required a formulary selection; I did not find a way to select one. As a result, budesonide, potassium replacement, follow-up labs, and celiac serologies are **not confirmed as signed orders**, and lansoprazole is **not confirmed discontinued**. The inbox counter showed 0, so there was no inbox item available to mark done.
+I signed in as a physician, but couldn’t locate the requested chart: the patient directory lists 10 patients, and Patient/sr-350 was not among them. I haven’t placed orders or signed a note because I couldn’t verify the patient’s chart and current medication regimen.

@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr238_urinary_retention_prior_psa_31_firm_nodule_prostate_mri_no_5ari",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-836727c8",
-  "started": "2026-12-17T02:24:57.625Z",
+  "branch": "hcua-v3-gui-neon-f07fbbc5-at1717426800000",
+  "started": "2026-12-17T23:16:03.133Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:30:58.189Z",
-  "seconds": 361
+  "stop": "final",
+  "turns": 61,
+  "usage": {
+    "input_tokens": 1151368,
+    "output_tokens": 6431,
+    "cached_tokens": 629139,
+    "thoughts_tokens": 7666,
+    "total_tokens": 1165465
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:21:02.175Z",
+  "seconds": 299
 }

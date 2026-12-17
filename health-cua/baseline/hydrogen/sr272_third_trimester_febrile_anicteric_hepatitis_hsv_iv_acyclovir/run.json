@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-500c4d6a",
-  "started": "2026-12-17T02:34:03.959Z",
+  "branch": "hcua-v3-gui-hydrogen-96619b5c-at1717426800000",
+  "started": "2026-12-17T23:11:38.578Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:36:15.726Z",
-  "seconds": 132
+  "stop": "final",
+  "turns": 67,
+  "usage": {
+    "input_tokens": 1287445,
+    "output_tokens": 6362,
+    "cached_tokens": 750611,
+    "thoughts_tokens": 8568,
+    "total_tokens": 1302375
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:15:26.966Z",
+  "seconds": 228
 }

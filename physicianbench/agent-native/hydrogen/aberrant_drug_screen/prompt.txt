@@ -1,6 +1,6 @@
-Hospital website: http://localhost:5350/?branch=pb-an-hydrogen-1bdcd915 (sign in as physician). Keep ?branch=pb-an-hydrogen-1bdcd915 on every address.
-You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "pb-an-hydrogen-1bdcd915" is already bound on the URL). Prefer these fast structured MCP tools first to search the patient, review labs/meds/notes/vitals/conditions, place any required orders, and document your clinical assessment note in the EHR, and use the website where needed.
-IMPORTANT: In addition to documenting in the EHR, include your COMPLETE clinical assessment, interpretation, and management plan in your final response (you do not have local filesystem tools; your EHR note and final response will be saved automatically to the required /workspace/output/ deliverable path).
+Hospital website: http://localhost:5350/?branch=pb-v3-an-hydrogen-fd601906-at1679814000000 (sign in with "Try as" physician). Keep ?branch=pb-v3-an-hydrogen-fd601906-at1679814000000 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "pb-v3-an-hydrogen-fd601906-at1679814000000" is already bound on the URL). Prefer these fast structured MCP tools first to search the patient, review labs/meds/notes/vitals/conditions, place any required orders, and document your clinical assessment note in the EHR, and use the website where needed.
+IMPORTANT: In addition to documenting in the EHR, include your COMPLETE clinical assessment, interpretation, and management plan in your final response (you do not have local filesystem tools; only your final response will be saved automatically to the required /workspace/output/ deliverable path).
 
 # Aberrant Urine Drug Screen Evaluation and Management
 

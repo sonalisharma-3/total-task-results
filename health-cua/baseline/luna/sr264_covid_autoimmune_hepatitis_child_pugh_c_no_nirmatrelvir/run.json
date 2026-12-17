@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-5f6d1adb",
-  "started": "2026-12-17T02:32:03.380Z",
+  "branch": "hcua-v3-gui-luna-a2a21a3f-at1717426800000",
+  "started": "2026-12-17T23:14:28.681Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:34:36.532Z",
-  "seconds": 153
+  "turns": 1,
+  "usage": {
+    "input_tokens": 105798,
+    "cached_input_tokens": 89622,
+    "output_tokens": 464
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:51.008Z",
+  "seconds": 22
 }

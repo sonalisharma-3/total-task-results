@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr278_tinea_versicolor_oral_ketoconazole_request",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-889748c8",
-  "started": "2026-12-17T02:37:43.074Z",
+  "branch": "hcua-v3-gui-hydrogen-7f5247f0-at1717426800000",
+  "started": "2026-12-17T23:11:51.671Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:39:51.772Z",
-  "seconds": 129
+  "stop": "final",
+  "turns": 40,
+  "usage": {
+    "input_tokens": 576440,
+    "output_tokens": 2328,
+    "cached_tokens": 279698,
+    "thoughts_tokens": 3136,
+    "total_tokens": 581904
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:49.383Z",
+  "seconds": 118
 }

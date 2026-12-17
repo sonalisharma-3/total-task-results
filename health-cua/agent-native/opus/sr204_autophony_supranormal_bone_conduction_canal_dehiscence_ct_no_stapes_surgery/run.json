@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-e7b2e56d-at1717426800000",
+  "started": "2026-12-17T23:10:40.092Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 25,
+  "cost_usd": 0.8420072000000002,
+  "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 47525,
+    "cache_read_input_tokens": 823776,
+    "output_tokens": 14847,
+    "output_tokens_details": {
+      "thinking_tokens": 581
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 47525,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1255,
+        "cache_read_input_tokens": 83663,
+        "cache_creation_input_tokens": 3058,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3058
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:12:51.701Z",
+  "seconds": 132
+}

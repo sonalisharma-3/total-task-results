@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-99e4f383",
-  "started": "2026-12-17T02:39:37.754Z",
+  "branch": "hcua-v3-gui-astra-01c68032-at1717426800000",
+  "started": "2026-12-17T22:56:37.444Z",
   "exit": 0,
-  "finished": "2026-12-17T02:41:38.609Z",
-  "seconds": 121
+  "turns": 1,
+  "usage": {
+    "input_tokens": 589765,
+    "cached_input_tokens": 557882,
+    "output_tokens": 2475
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:17.104Z",
+  "seconds": 100
 }

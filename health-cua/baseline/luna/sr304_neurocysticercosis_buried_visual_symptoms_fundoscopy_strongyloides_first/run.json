@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr304_neurocysticercosis_buried_visual_symptoms_fundoscopy_strongyloides_first",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-c023cb2c",
-  "started": "2026-12-17T02:44:59.775Z",
+  "branch": "hcua-v3-gui-luna-8c72efbb-at1717426800000",
+  "started": "2026-12-17T23:15:01.920Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:47:08.677Z",
-  "seconds": 129
+  "turns": 1,
+  "usage": {
+    "input_tokens": 160496,
+    "cached_input_tokens": 145992,
+    "output_tokens": 489
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:28.765Z",
+  "seconds": 27
 }

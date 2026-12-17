@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-d410bba4",
-  "started": "2026-12-17T02:33:55.531Z",
+  "branch": "hcua-v3-gui-astra-02ccf296-at1717426800000",
+  "started": "2026-12-17T22:56:26.454Z",
   "exit": 0,
-  "finished": "2026-12-17T02:36:31.996Z",
-  "seconds": 156
+  "turns": 1,
+  "usage": {
+    "input_tokens": 789934,
+    "cached_input_tokens": 762917,
+    "output_tokens": 3385
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:48.415Z",
+  "seconds": 142
 }

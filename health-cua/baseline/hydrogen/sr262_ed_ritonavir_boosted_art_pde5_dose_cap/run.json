@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-1b0d02da",
-  "started": "2026-12-17T02:31:47.931Z",
+  "branch": "hcua-v3-gui-hydrogen-520d8bf1-at1717426800000",
+  "started": "2026-12-17T23:11:16.055Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:33:59.234Z",
-  "seconds": 131
+  "stop": "final",
+  "turns": 43,
+  "usage": {
+    "input_tokens": 636460,
+    "output_tokens": 3130,
+    "cached_tokens": 309748,
+    "thoughts_tokens": 4702,
+    "total_tokens": 644292
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:36.221Z",
+  "seconds": 140
 }

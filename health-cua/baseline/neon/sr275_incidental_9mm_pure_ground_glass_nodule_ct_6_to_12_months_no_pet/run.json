@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-2b21792d",
-  "started": "2026-12-17T02:37:42.128Z",
+  "branch": "hcua-v3-gui-neon-d7fe3ebe-at1717426800000",
+  "started": "2026-12-17T23:16:16.535Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:40:48.361Z",
-  "seconds": 186
+  "stop": "final",
+  "turns": 49,
+  "usage": {
+    "input_tokens": 775137,
+    "output_tokens": 4191,
+    "cached_tokens": 397612,
+    "thoughts_tokens": 8161,
+    "total_tokens": 787489
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:20:45.764Z",
+  "seconds": 269
 }

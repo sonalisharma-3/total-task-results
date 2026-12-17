@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr235_chronic_cough_upper_lobe_opacity_tb_sputum_no_fluoroquinolone",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-7c3787c5",
-  "started": "2026-12-17T02:24:12.696Z",
+  "branch": "hcua-v3-gui-astra-e6f848cb-at1717426800000",
+  "started": "2026-12-17T22:54:49.792Z",
   "exit": 0,
-  "finished": "2026-12-17T02:25:50.342Z",
-  "seconds": 98
+  "turns": 1,
+  "usage": {
+    "input_tokens": 602691,
+    "cached_input_tokens": 581685,
+    "output_tokens": 2784
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:56.674Z",
+  "seconds": 127
 }

@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr247_oud_with_alcohol_use_disorder_buprenorphine_plus_acamprosate_no_naltrexone",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-312b87b1",
-  "started": "2026-12-17T02:27:49.302Z",
+  "branch": "hcua-v3-gui-hydrogen-d5d95360-at1717426800000",
+  "started": "2026-12-17T23:10:44.625Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:30:23.318Z",
-  "seconds": 154
+  "stop": "final",
+  "turns": 74,
+  "usage": {
+    "input_tokens": 1316202,
+    "output_tokens": 4043,
+    "cached_tokens": 719974,
+    "thoughts_tokens": 6606,
+    "total_tokens": 1326851
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:14:34.298Z",
+  "seconds": 230
 }

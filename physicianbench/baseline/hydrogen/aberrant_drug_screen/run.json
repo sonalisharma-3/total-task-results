@@ -1,11 +1,28 @@
 {
+  "at": 1679814000000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 3,
   "task": "aberrant_drug_screen",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "pb-v2-gui-hydrogen-fe151dc4",
-  "started": "2026-12-17T03:22:28.205Z",
+  "branch": "pb-v3-gui-hydrogen-263f21ef-at1679814000000",
+  "started": "2026-12-17T22:52:20.105Z",
   "exit": 0,
-  "finished": "2026-12-17T03:23:46.871Z",
-  "seconds": 79
+  "stop": "final",
+  "turns": 52,
+  "usage": {
+    "input_tokens": 884009,
+    "output_tokens": 4890,
+    "cached_tokens": 430968,
+    "thoughts_tokens": 5831,
+    "total_tokens": 894730
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T22:55:21.822Z",
+  "seconds": 182
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr293_recurrent_mrsa_bursitis_household_retracted_nasal_swab_decolonization_bursectomy",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-b0010b08",
-  "started": "2026-12-17T02:41:39.624Z",
+  "branch": "hcua-v3-gui-luna-4f992025-at1717426800000",
+  "started": "2026-12-17T23:14:52.736Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:45:03.860Z",
-  "seconds": 204
+  "turns": 1,
+  "usage": {
+    "input_tokens": 204902,
+    "cached_input_tokens": 185525,
+    "output_tokens": 547
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:19.383Z",
+  "seconds": 27
 }

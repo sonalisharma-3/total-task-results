@@ -1,3 +1,1 @@
-The signed assessment is saved in the patient chart. It documents mild to moderate COVID-19 without hypoxemia, treatment eligibility, the remdesivir regimen and rationale, why Paxlovid was not chosen, and monitoring advice. I also placed a CMP order and marked the infusion coordination task done.
-
-I could not place the antiviral medication order: the EHR rejected both “remdesivir” and “Veklury 100 MG Injection,” requiring a formulary selection that was unavailable. The recommended regimen is documented and the infusion center task is recorded, but the medication itself is **not** a signed order.
+I opened the chart for Patient SYN-9950405, but didn’t complete the treatment plan or sign an order or note. The chart shows COVID-19, SpO₂ 96%, fever 38°C, and prednisone plus azathioprine use. I also haven’t reviewed the symptom timeline, organ function, specialty notes, or family request needed to choose a safe antiviral.

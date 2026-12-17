@@ -1,3 +1,1 @@
-The assessment and management plan is saved as a signed note in the chart. It documents the concern for active pulmonary TB, the differential, recommended sputum AFB smears and cultures with MTB NAAT and HIV testing, airborne precautions, and why levofloxacin was deferred.
-
-I could not persist a signed diagnostic order: the EHR’s order field did not accept the test text, and the order was not added to Active orders. The inbox showed zero items, so there was nothing to mark done.
+I located Patient/sr-235 (MRN SYN-4132464), but could not complete the clinical work: the chart’s History view shows no encounter data, and the Imaging view shows “0 of 0” items. I have not entered or signed any orders or note, or marked an inbox item done. The chart summary does show a finalized diagnostic report dated 2024-05-31, but its contents were not available in the views I checked.

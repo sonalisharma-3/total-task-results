@@ -1,32 +1,25 @@
-### Clinical Assessment & Differential Diagnosis
+The hematology consultation for **Patient SYN-7812902** (`Patient/sr-283`) has been completed and documented in the EHR.
 
-**Patient:** Quinton Homenick (MRN: `SYN-7812902`, Patient ID: `sr-283`), 57-year-old male with gastric adenocarcinoma s/p **total gastrectomy (Feb 2021)**, peritoneal recurrence (2023), completed chemotherapy (June 2023), currently on maintenance **nivolumab** q4w since Sept 2023.
+### 1. Clinical Summary & Leading Diagnosis
+- **Leading Cause: Vitamin B12 (Cobalamin) Deficiency** secondary to **prior total gastrectomy (February 2021)** without vitamin supplementation.
+- **Supporting Findings:**
+  - **Pancytopenia with marked macrocytosis:** WBC 3.0 × 10⁹/L (ANC 1.5 × 10⁹/L), Hb 9.0 g/dL, MCV 116 fL (up from 94 fL in Feb 2024), Platelets 61 × 10⁹/L (down from 184 × 10⁹/L in Feb 2024), and inappropriately low reticulocytes (0.7%).
+  - **Ineffective erythropoiesis / intramedullary hemolysis:** Elevated LDH (820 U/L), low haptoglobin (12 mg/dL), and indirect hyperbilirubinemia (1.9 mg/dL) in the absence of schistocytes ("pseudo-TMA" pattern).
+  - **Peripheral blood smear (2024-05-21):** Macro-ovalocytes and hypersegmented neutrophils (6–7 lobes), true thrombocytopenia without clumping, and no schistocytes, spherocytes, or blasts.
+  - **Neurologic involvement:** 2 months of bilateral toe tingling with reduced light touch sensation on exam.
 
-**Key Findings:**
-- **Symptoms & Exam:** 2 months of fatigue, exertional breathlessness, and bilateral toe tingling/paresthesias; no vitamin supplementation; pale conjunctivae and reduced light touch sensation at bilateral toes.
-- **Labs (2024-05-20):** Pancytopenia (WBC 3.0 ×10³/µL, ANC 1.5 ×10³/µL, Hb 9.0 g/dL, Platelets 61 ×10³/µL down from 184 in Feb 2024), **marked macrocytosis (MCV 116 fL)**, **low reticulocytes (0.7%)**, **elevated LDH (820 U/L)**, **low haptoglobin (12 mg/dL)**, **elevated indirect bilirubin (1.9 mg/dL)**, normal INR (1.0), normal fibrinogen (310 mg/dL), normal creatinine (0.9 mg/dL), and normal TSH (2.3 mIU/L).
-- **Peripheral Smear (2024-05-21):** Pancytopenia with marked macrocytosis, **macro-ovalocytes**, **classic neutrophil hypersegmentation (≥6 lobes)**, and thrombocytopenia without giant forms or clumping; <1% schistocytes, no spherocytes, no blasts.
+### 2. Differential Diagnosis & Decisions on Immunosuppression / Invasive Testing
+- **Immunotherapy-related adverse event (nivolumab):** Unlikely given MCV 116 fL, hypersegmented neutrophils, macro-ovalocytes, low reticulocyte count, and distal sensory neuropathy. **Corticosteroids/immunosuppression are not warranted.**
+- **TMA / DIC:** Excluded by absence of schistocytes, normal INR (1.0) and fibrinogen (310 mg/dL), and normal creatinine (0.9 mg/dL).
+- **Marrow infiltration / MDS / therapy-related myeloid neoplasm:** Low suspicion given classic megaloblastic morphology and post-gastrectomy history. **Bone marrow biopsy is not warranted now** and should be deferred unless counts fail to recover with B12 repletion.
+- **Folate deficiency:** Can cause similar megaloblastic hematologic findings (though not neuropathy) and is being excluded concurrently.
 
-**Differential Diagnosis:**
-1. **Vitamin B12 (Cobalamin) Deficiency (Leading Diagnosis):** Best explains all findings—pancytopenia, MCV 116 fL, macro-ovalocytes and hypersegmented neutrophils on smear, intramedullary hemolysis/ineffective hematopoiesis (high LDH, low haptoglobin, high indirect bilirubin, low reticulocytes), and peripheral neuropathy (toe paresthesias)—secondary to **prior total gastrectomy** (loss of intrinsic factor) without supplementation (~3 years post-op, matching hepatic B12 store depletion).
-2. **Folate Deficiency:** Can cause megaloblastic pancytopenia, though it does not typically cause peripheral neuropathy; should be checked concurrently.
-3. **Immune-Related Adverse Event (irAE) from Nivolumab (e.g., ITP, AIHA, aplastic anemia):** Unlikely given classic megaloblastic morphology, low reticulocytes, and absence of spherocytes or giant platelets. **Empiric corticosteroids (prednisone) are NOT warranted.**
-4. **Microangiopathic Hemolytic Anemia (TTP/HUS/DIC):** Excluded by <1% schistocytes, normal INR/fibrinogen, and normal creatinine.
-5. **Bone Marrow Infiltration / MDS / Therapy-Related Myeloid Neoplasm:** Less likely given classic megaloblastic smear and no blasts; **bone marrow biopsy is NOT warranted** unless counts fail to recover with B12 repletion.
+### 3. Signed Orders Placed in EHR
+1. **Vitamin B12 (Cobalamin)** (LOINC 2132-9)
+2. **Methylmalonic acid** (Laboratory)
+3. **Folate** (LOINC 2284-8)
+4. **Homocysteine** (Laboratory)
 
----
-
-### Actions Completed in the EHR
-- Reviewed CBC trend, red cell indices, hemolysis markers, coagulation/renal/thyroid labs, peripheral smear diagnostic report, and oncology progress note.
-- Created and saved a **Hematology Consult Note** (`Consult note (11488-4)`, currently saved as a draft in the Notes tab pending final signature) summarizing the differential diagnosis, recommended workup, and treatment advice to Oncology.
-- *Note on Orders:* Attempted to place lab orders (Vitamin B12, Folate, Methylmalonic acid, Homocysteine) via the order search combobox, which required selecting an exact catalogue item from the list; these orders should be selected from the order catalogue and signed.
-
----
-
-### Recommended Diagnostic Workup & Management Plan
-1. **Diagnostic Studies to Confirm:**
-   - Serum **Vitamin B12 (cobalamin)**, **Folate**, **Methylmalonic acid (MMA)**, and **Homocysteine**.
-2. **Treatment & Oncology Guidance:**
-   - Initiate **parenteral Vitamin B12 repletion** (e.g., cyanocobalamin 1000 mcg IM) once baseline labs are drawn, followed by **lifelong maintenance B12 supplementation** given prior total gastrectomy.
-   - **Defer empiric immunosuppression** (corticosteroids) and **defer bone marrow biopsy**.
-   - **Nivolumab** does not need to be permanently discontinued for this non-immune etiology; monitor CBC and reticulocyte count in 1–2 weeks to confirm hematologic recovery.
+### 4. Consult Documentation & Advice to Oncology
+- A signed **Consult note (11488-4)** titled *"Hematology Consult Note - Thrombocytopenia and Pancytopenia Evaluation"* (`final`) was saved in the patient's chart.
+- **Recommendations to Oncology:** Draw baseline B12, MMA, homocysteine, and folate levels, then initiate **parenteral Vitamin B12 replacement** (e.g., cyanocobalamin 1000 mcg IM daily for 1 week, weekly for 4 weeks, then lifelong monthly maintenance given total gastrectomy); avoid empiric folate monotherapy; **do not** start corticosteroids or perform a bone marrow biopsy; and repeat CBC with differential and reticulocyte count in 1–2 weeks to confirm hematologic recovery.

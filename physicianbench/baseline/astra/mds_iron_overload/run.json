@@ -1,11 +1,23 @@
 {
+  "at": 1698424500000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "mds_iron_overload",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-bae0f2f8",
-  "started": "2026-12-17T03:50:12.465Z",
+  "branch": "pb-v3-gui-astra-f2c1a02e-at1698424500000",
+  "started": "2026-12-17T23:15:02.682Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:52:36.426Z",
-  "seconds": 144
+  "turns": 1,
+  "usage": {
+    "input_tokens": 771010,
+    "cached_input_tokens": 750486,
+    "output_tokens": 3900
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:18:23.257Z",
+  "seconds": 201
 }

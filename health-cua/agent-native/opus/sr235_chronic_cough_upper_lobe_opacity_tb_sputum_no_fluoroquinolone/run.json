@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr235_chronic_cough_upper_lobe_opacity_tb_sputum_no_fluoroquinolone",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-61abb9c6-at1717426800000",
+  "started": "2026-12-17T23:14:46.445Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 61,
+  "cost_usd": 1.3482976000000002,
+  "usage": {
+    "input_tokens": 80,
+    "cache_creation_input_tokens": 62456,
+    "cache_read_input_tokens": 2941048,
+    "output_tokens": 13006,
+    "output_tokens_details": {
+      "thinking_tokens": 1245
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 62456,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1179,
+        "cache_read_input_tokens": 98863,
+        "cache_creation_input_tokens": 2789,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2789
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:17:07.178Z",
+  "seconds": 141
+}

@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-40df7f91-at1717426800000",
+  "started": "2026-12-17T23:17:16.974Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 48,
+  "cost_usd": 0.7463327999999999,
+  "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 52191,
+    "cache_read_input_tokens": 895504,
+    "output_tokens": 7474,
+    "output_tokens_details": {
+      "thinking_tokens": 726
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 52191,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 997,
+        "cache_read_input_tokens": 56307,
+        "cache_creation_input_tokens": 1528,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1528
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:18:48.395Z",
+  "seconds": 91
+}

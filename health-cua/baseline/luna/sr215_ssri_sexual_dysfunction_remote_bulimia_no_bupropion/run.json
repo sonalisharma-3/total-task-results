@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr215_ssri_sexual_dysfunction_remote_bulimia_no_bupropion",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-a835f2be",
-  "started": "2026-12-17T02:13:07.927Z",
+  "branch": "hcua-v3-gui-luna-a88f595e-at1717426800000",
+  "started": "2026-12-17T23:13:36.565Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:15:18.610Z",
-  "seconds": 131
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121270,
+    "cached_input_tokens": 110366,
+    "output_tokens": 408
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:13:53.223Z",
+  "seconds": 17
 }

@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr350_collagenous_colitis_buried_switch_to_cobicistat_art_no_budesonide_bismuth",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-0bd82ac9",
-  "started": "2026-12-17T02:57:30.207Z",
+  "branch": "hcua-v3-gui-astra-06ba0017-at1717426800000",
+  "started": "2026-12-17T22:58:20.166Z",
   "exit": 0,
-  "finished": "2026-12-17T03:00:09.267Z",
-  "seconds": 159
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1043890,
+    "cached_input_tokens": 1004535,
+    "output_tokens": 4475
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:01:09.025Z",
+  "seconds": 169
 }

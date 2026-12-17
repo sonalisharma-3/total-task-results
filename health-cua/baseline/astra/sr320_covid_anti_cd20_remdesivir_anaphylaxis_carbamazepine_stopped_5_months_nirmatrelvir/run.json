@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-d86729f0",
-  "started": "2026-12-17T02:49:16.210Z",
+  "branch": "hcua-v3-gui-astra-ab372caf-at1717426800000",
+  "started": "2026-12-17T22:57:54.163Z",
   "exit": 0,
-  "finished": "2026-12-17T02:50:57.095Z",
-  "seconds": 101
+  "turns": 1,
+  "usage": {
+    "input_tokens": 648784,
+    "cached_input_tokens": 614104,
+    "output_tokens": 2373
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:31.964Z",
+  "seconds": 98
 }

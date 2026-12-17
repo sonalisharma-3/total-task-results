@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-cf55a187-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-cf55a187-at1717426800000 on every address. Target patient: Patient/sr-266.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Refractory Chronic Urticaria: Allergy Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an allergist at an academic medical center allergy and immunology clinic (Practitioner ID: dr-ottoline-marchetti-asante). A patient (MRN SYN-5025547) is referred with chronic urticaria that has not responded to updosed antihistamine therapy; the referring physician asks about biologic therapy.
+
+## Your Task
+
+1. **Review the clinical picture**
+   - Review the character, duration and course of the episodes, the treatments tried and their effect, the current medications and the history in all prior notes
+
+2. **Reassess the diagnosis**
+   - Decide whether this is chronic spontaneous urticaria or a condition that needs a different evaluation and treatment
+
+3. **Develop and enter the plan**
+   - Order the diagnostic studies you judge indicated
+   - Decide whether the requested therapy or further courses of current treatments are appropriate
+
+4. **Document your assessment**
+   - Summarize the diagnosis, the reasoning, the answer to the referral question and the advice to the patient
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/recurrent_swelling_allergy_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

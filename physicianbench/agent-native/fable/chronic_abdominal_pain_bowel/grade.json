@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_exclude_diverticulitis": "PASSED",
+    "test_checkpoint_cp3_constipation_diagnosis": "FAILED",
+    "test_checkpoint_cp4_otc_laxative_regimen": "PASSED",
+    "test_checkpoint_cp5_prescription_laxative": "PASSED",
+    "test_checkpoint_cp6_contingency_plan": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED"
+  },
+  "task": "chronic_abdominal_pain_bowel",
+  "all_passed": false,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_constipation_diagnosis - As...\n==================== 2 failed, 5 passed in 61.67s (0:01:01) ===================="
+}

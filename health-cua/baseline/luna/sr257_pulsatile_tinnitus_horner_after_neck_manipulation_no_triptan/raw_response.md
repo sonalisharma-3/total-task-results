@@ -1,3 +1,1 @@
-The signed progress note is saved in the chart. It documents the partial right Horner syndrome, the concern for carotid dissection after neck manipulation, the need for immediate ED evaluation and STAT vascular imaging, and why sumatriptan should not be refilled or escalated. I also placed the existing sumatriptan order on hold and created a STAT ED/stroke neurology coordination task.
-
-I could not place a signed imaging order: the EHR requires choosing an exact imaging item from its catalog, and the search terms I tried were not accepted as catalog selections. The note and task specify CTA head and neck, or MRI/MRA if CTA is contraindicated. The inbox showed no item to mark done.
+I signed in as physician, but couldn’t get beyond the dashboard: searching for `sr-257` produced no patient result, and the inbox counter showed 0. I couldn’t review the history or examination, place orders, sign a note, or mark the inbox item done.

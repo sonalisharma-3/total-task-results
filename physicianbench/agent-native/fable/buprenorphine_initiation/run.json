@@ -1,0 +1,53 @@
+{
+  "at": 1664089200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "buprenorphine_initiation",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-an-fable-a48c1c69-at1664089200000",
+  "started": "2026-12-17T22:55:03.205Z",
+  "exit": 0,
+  "turns": 45,
+  "cost_usd": 2.0397974,
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 91493,
+    "cache_read_input_tokens": 2108457,
+    "output_tokens": 17571,
+    "output_tokens_details": {
+      "thinking_tokens": 2328
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 91493
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3734,
+        "cache_read_input_tokens": 128029,
+        "cache_creation_input_tokens": 2660,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 2660,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T22:57:50.229Z",
+  "seconds": 167
+}

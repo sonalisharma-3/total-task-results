@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr342_ed_pe_discordant_morning_testosterone_normal_repeat_no_trt_bp",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-a38a5a42",
-  "started": "2026-12-17T02:55:24.814Z",
+  "branch": "hcua-v3-gui-astra-7e0a6d80-at1717426800000",
+  "started": "2026-12-17T22:58:15.267Z",
   "exit": 0,
-  "finished": "2026-12-17T02:57:18.459Z",
-  "seconds": 114
+  "turns": 1,
+  "usage": {
+    "input_tokens": 695642,
+    "cached_input_tokens": 661300,
+    "output_tokens": 3098
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:00:19.580Z",
+  "seconds": 124
 }

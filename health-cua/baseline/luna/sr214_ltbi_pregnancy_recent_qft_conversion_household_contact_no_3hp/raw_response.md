@@ -1,3 +1,1 @@
-The signed ID consultation is saved in Patient SYN-5012125’s chart. It documents the positive IGRA conversion, exposure history, symptoms, liver tests, pregnancy timing, recommended INH plus vitamin B6 regimen, and monitoring plan.
-
-I could not place the medication orders: the prescription form required selecting a formulary item, but typing “isoniazid” produced no selectable option. The inbox counter showed 0, so there was no item available to mark done. The chart therefore has the signed note, but the treatment medication orders remain unplaced.
+I opened the correct chart, Patient SYN-5012125, and confirmed pregnancy, a positive TB screening problem, household TB exposure, and prenatal vitamin use. I couldn’t complete the requested evaluation because I wasn’t able to review the QuantiFERON results, chest imaging, symptoms, or liver tests before the session ended. No treatment order or signed consultation note was entered, and I did not mark an inbox item done.

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr238_urinary_retention_prior_psa_31_firm_nodule_prostate_mri_no_5ari",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-a666f258",
-  "started": "2026-12-17T02:24:56.063Z",
+  "branch": "hcua-v3-gui-luna-f0cb81de-at1717426800000",
+  "started": "2026-12-17T23:14:02.825Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:26:59.264Z",
-  "seconds": 123
+  "turns": 1,
+  "usage": {
+    "input_tokens": 109524,
+    "cached_input_tokens": 99943,
+    "output_tokens": 406
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:23.567Z",
+  "seconds": 21
 }

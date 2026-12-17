@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-d8e1b779",
-  "started": "2026-12-17T02:42:50.027Z",
+  "branch": "hcua-v3-gui-astra-b55416a1-at1717426800000",
+  "started": "2026-12-17T22:56:56.161Z",
   "exit": 0,
-  "finished": "2026-12-17T02:45:07.354Z",
-  "seconds": 137
+  "turns": 1,
+  "usage": {
+    "input_tokens": 561286,
+    "cached_input_tokens": 537172,
+    "output_tokens": 2265
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:32.305Z",
+  "seconds": 96
 }

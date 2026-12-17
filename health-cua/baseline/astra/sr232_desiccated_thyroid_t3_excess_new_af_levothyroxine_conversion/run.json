@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-fd191281",
-  "started": "2026-12-17T02:23:20.600Z",
+  "branch": "hcua-v3-gui-astra-e37e7f1c-at1717426800000",
+  "started": "2026-12-17T22:54:49.613Z",
   "exit": 0,
-  "finished": "2026-12-17T02:24:57.281Z",
-  "seconds": 97
+  "turns": 1,
+  "usage": {
+    "input_tokens": 589566,
+    "cached_input_tokens": 566589,
+    "output_tokens": 2321
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:27.637Z",
+  "seconds": 98
 }

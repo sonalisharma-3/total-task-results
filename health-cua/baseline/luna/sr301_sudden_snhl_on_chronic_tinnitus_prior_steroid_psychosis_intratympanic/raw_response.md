@@ -1,3 +1,1 @@
-I reviewed Patient SYN-5891111’s audiogram and symptom timeline, including the May 30 telephone note and the 2019 discharge summary documenting severe prednisone induced psychosis/mania. The assessment note is saved as a draft in the chart, with the audiogram findings, sudden asymmetric left sensorineural hearing loss classification, rationale to avoid systemic steroids, and urgent ENT/intratympanic treatment and MRI follow-up recommendations.
-
-I could not complete the EHR actions: the note remains unsigned, and the MRI order did not persist. I also did not find an inbox item to mark done.
+I signed in as a physician and opened the EHR, but the patient search did not return a chart or inbox item for `Patient/sr-301`. I couldn’t review the audiogram or history, so I haven’t placed orders or documented a clinical plan.

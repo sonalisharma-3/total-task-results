@@ -1,3 +1,1 @@
-The signed consult note is in Patient SYN-2319887’s chart. It documents treatment eligibility, the Paxlovid regimen, medication interaction review, alternatives, and return precautions.
-
-I could not place the medication order: the EHR composer rejected Paxlovid as free text and required a formulary selection. No inbox item was available to mark done.
+I signed in as a physician and opened the EHR, but the patient search did not return a chart, so I couldn’t review the clinical data or safely place treatment orders. No orders or note were saved, and I couldn’t mark an inbox item done.

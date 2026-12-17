@@ -1,5 +1,1 @@
-**The assessment note is signed** in Patient SYN-3178675’s chart. It documents an excellent response to therapy, a TSH target of 0.5–2 mIU/L, and the recommendation to reduce levothyroxine from 137 to 125 mcg daily: 959 to 875 mcg/week, a reduction of 84 mcg/week (8.75%). It also documents repeat TSH and free T4 in 6–8 weeks and annual Tg/TgAb and neck ultrasound surveillance.
-
-**The medication and lab orders were not placed.** The EHR rejected the medication entry because it required choosing a formulary item, and rejected the lab entry because it required choosing a catalog order. Those choices were not available in the accessibility tree; signing attempts did not create orders. The existing 137 mcg order remains active. The Inbox showed zero items, so there was nothing to mark done.
-
-The clinical plan is documented, but the requested signed orders remain incomplete.
+I couldn’t complete the chart review or save any orders or documentation. The EHR search field accepted MRN **SYN-3178675**, but no patient result appeared, and the requested chart ID **Patient/sr-321** wasn’t opened. I did not change the levothyroxine dose or mark the inbox item done.

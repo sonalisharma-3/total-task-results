@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr239_inverse_psoriasis_groin_folds_no_superpotent_steroid",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-38837713",
-  "started": "2026-12-17T02:25:27.345Z",
+  "branch": "hcua-v3-gui-hydrogen-58ce32b1-at1717426800000",
+  "started": "2026-12-17T23:10:34.211Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:28:16.368Z",
-  "seconds": 169
+  "stop": "final",
+  "turns": 53,
+  "usage": {
+    "input_tokens": 824587,
+    "output_tokens": 3039,
+    "cached_tokens": 421244,
+    "thoughts_tokens": 4860,
+    "total_tokens": 832486
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:41.207Z",
+  "seconds": 187
 }

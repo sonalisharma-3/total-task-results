@@ -1,5 +1,5 @@
-Hospital website: http://localhost:5200/?branch=hcua-gui-astra-ea48642e (sign in as physician). Keep ?branch=hcua-gui-astra-ea48642e on every address. Target patient: Patient/sr-203.
-Complete all required clinical orders, notes, and actions through the EHR web interface.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-astra-b5256d0c-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-astra-b5256d0c-at1717426800000 on every address. Target patient: Patient/sr-203.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Travel-Related Parasitic Infection Evaluation
 

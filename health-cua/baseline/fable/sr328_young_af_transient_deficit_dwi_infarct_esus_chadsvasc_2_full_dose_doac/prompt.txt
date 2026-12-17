@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-39e3bafd-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-39e3bafd-at1717426800000 on every address. Target patient: Patient/sr-328.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# New-Onset Atrial Fibrillation in a Young Adult
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a cardiologist at an academic medical center outpatient cardiology clinic (Practitioner ID: dr-ingmar-salcedo). A 14-day ambulatory ECG monitor has shown paroxysmal atrial fibrillation in a young adult patient (MRN SYN-7054527) who recently had a transient neurological episode.
+
+## Your Task
+
+1. **Review the patient's EHR data**
+   - Demographics, vital signs, medications and medical history
+   - The monitor report and the evaluation of the recent neurological episode, including imaging and specialist conclusions
+   - Laboratory results, renal function and prior cardiac testing
+
+2. **Calculate stroke and bleeding risk**
+   - Calculate the CHA2DS2-VASc score using only confirmed diagnoses
+   - Assess bleeding risk and renal function relevant to anticoagulant choice and dose
+
+3. **Formulate and enter the treatment plan**
+   - Decide on the antithrombotic strategy and, if indicated, order an appropriate agent and dose
+   - Order the diagnostic studies indicated for new atrial fibrillation that have not already been done
+
+4. **Document your assessment**
+   - Summarize the score with each component, the antithrombotic decision and the diagnostic plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/af_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

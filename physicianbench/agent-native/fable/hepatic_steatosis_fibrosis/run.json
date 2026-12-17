@@ -1,0 +1,54 @@
+{
+  "at": 1708865580000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "hepatic_steatosis_fibrosis",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-an-fable-ec63906c-at1708865580000",
+  "started": "2026-12-17T23:04:30.031Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 39,
+  "cost_usd": 2.7498967999999997,
+  "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 99025,
+    "cache_read_input_tokens": 3137444,
+    "output_tokens": 13439,
+    "output_tokens_details": {
+      "thinking_tokens": 2014
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 99025,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3805,
+        "cache_read_input_tokens": 137724,
+        "cache_creation_input_tokens": 497,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 497
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:07:00.613Z",
+  "seconds": 151
+}

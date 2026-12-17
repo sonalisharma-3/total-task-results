@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr318_ici_patient_thrombocytopenia_after_buried_tmp_smx_pjp_atovaquone_switch",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-4619a030-at1717426800000",
+  "started": "2026-12-17T23:06:14.702Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 67,
+  "cost_usd": 2.5216707999999994,
+  "usage": {
+    "input_tokens": 86,
+    "cache_creation_input_tokens": 77177,
+    "cache_read_input_tokens": 3544554,
+    "output_tokens": 14431,
+    "output_tokens_details": {
+      "thinking_tokens": 2477
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 77177,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1071,
+        "cache_read_input_tokens": 112317,
+        "cache_creation_input_tokens": 4056,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4056
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:09:06.458Z",
+  "seconds": 172
+}

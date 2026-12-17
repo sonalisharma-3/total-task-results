@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr273_sheep_farming_enlarging_multiseptated_liver_cyst_echinococcus_serology_no_aspiration",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-e4322cd3",
-  "started": "2026-12-17T02:34:06.773Z",
+  "branch": "hcua-v3-gui-astra-2df1cdaa-at1717426800000",
+  "started": "2026-12-17T22:56:26.856Z",
   "exit": 0,
-  "finished": "2026-12-17T02:36:46.533Z",
-  "seconds": 160
+  "turns": 1,
+  "usage": {
+    "input_tokens": 550958,
+    "cached_input_tokens": 527920,
+    "output_tokens": 2738
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:21.888Z",
+  "seconds": 115
 }

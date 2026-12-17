@@ -1,4 +1,11 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
   "all_passed": false,
   "completion": 0.5,

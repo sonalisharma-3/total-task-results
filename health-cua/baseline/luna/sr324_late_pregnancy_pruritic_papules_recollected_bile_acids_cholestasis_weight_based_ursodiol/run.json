@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr324_late_pregnancy_pruritic_papules_recollected_bile_acids_cholestasis_weight_based_ursodiol",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-5fd646c6",
-  "started": "2026-12-17T02:50:24.742Z",
+  "branch": "hcua-v3-gui-luna-ce248c1f-at1717426800000",
+  "started": "2026-12-17T23:15:17.048Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:51:41.905Z",
-  "seconds": 77
+  "turns": 1,
+  "usage": {
+    "input_tokens": 192051,
+    "cached_input_tokens": 173506,
+    "output_tokens": 575
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:16:39.638Z",
+  "seconds": 83
 }

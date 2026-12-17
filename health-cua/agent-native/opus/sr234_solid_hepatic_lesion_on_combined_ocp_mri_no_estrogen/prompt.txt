@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-opus-f5c12034-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-opus-f5c12034-at1717426800000 on every address. Target patient: Patient/sr-234.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-opus-f5c12034-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Abnormal Liver Imaging and Gallbladder Polyp Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at an outpatient internal medicine clinic (Practitioner ID: dr-mireille-banerjee). An abdominal ultrasound report has been flagged for your review for a patient (MRN SYN-6411760) evaluated for right upper quadrant discomfort; she has also requested a medication refill.
+
+## Your Task
+
+1. **Retrieve clinical data**
+   - Review the ultrasound findings, liver tests, medications and risk factors for liver disease
+
+2. **Interpret the findings**
+   - Characterize the liver lesion and the gallbladder finding and decide what each requires
+
+3. **Develop and enter the management plan**
+   - Order the imaging or other studies you judge indicated
+   - Decide whether the requested medication refill is appropriate and place any medication order you recommend
+
+4. **Document your assessment**
+   - Document your interpretation, orders, the medication decision and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/liver_imaging_followup_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

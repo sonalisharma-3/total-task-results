@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-44efac37-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-44efac37-at1717426800000 on every address. Target patient: Patient/sr-256.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Iron Overload Management After Treatment of MDS
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center hematology clinic (Practitioner ID: dr-fiorella-danquah). A liver iron quantification study has been finalized for a patient (MRN SYN-0079852) previously treated for myelodysplastic syndrome.
+
+## Your Task
+
+1. **Review the patient's clinical status**
+   - Review the disease and transplant status, transfusion history, blood counts, iron studies and organ function
+
+2. **Assess iron removal options**
+   - Decide whether iron removal is indicated and which method best fits the current blood counts and kidney function
+
+3. **Develop and enter the treatment plan**
+   - Place the order for the iron removal treatment you recommend, including its schedule
+   - Order any monitoring you judge indicated
+
+4. **Document your assessment**
+   - Document the indication, the method chosen, options avoided and why, and the monitoring plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/iron_overload_management_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

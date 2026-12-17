@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr323_late_pregnancy_pruritic_papules_mislabeled_bile_acids_puppp_topical_steroid_antihistamine",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-087c482e",
-  "started": "2026-12-17T02:50:08.141Z",
+  "branch": "hcua-v3-gui-luna-c022402a-at1717426800000",
+  "started": "2026-12-17T23:15:14.746Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:52:32.799Z",
-  "seconds": 145
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121758,
+    "cached_input_tokens": 110808,
+    "output_tokens": 412
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:40.762Z",
+  "seconds": 26
 }

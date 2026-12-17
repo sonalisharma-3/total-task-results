@@ -1,5 +1,7 @@
-**Severe symptomatic Lyme carditis requires immediate monitored transfer and inpatient treatment.** Exertional presyncope, a pulse of 46, and a PR interval of 340 ms with intermittent Mobitz I block indicate risk of progression to complete heart block. Negative Babesia and Anaplasma PCRs, normal blood counts, and normal ALT support continuing Lyme-directed therapy without additional co-infection treatment.
+I signed the assessment and verified the orders for Patient/sr-220. Presyncope with a PR interval of 340 ms and intermittent Mobitz I second-degree AV block indicates **symptomatic severe Lyme carditis** with risk of progression to complete heart block. Negative Babesia and Anaplasma PCRs, normal blood counts, and normal ALT supported continuing Lyme-directed treatment without additional co-infection therapy.
 
-I signed the assessment for MRN SYN-3574853 and verified three persisted STAT care-coordination requests covering transfer and admission, ceftriaxone 2 g IV every 24 hours, and continuous telemetry with serial ECGs. The signed note specifies transition to doxycycline 100 mg twice daily once symptoms resolve, second-degree block clears, and PR remains below 300 ms, completing 14–21 total days of therapy.
+I ordered immediate EMS transfer for monitored admission, ceftriaxone 2 g IV every 24 hours, continuous telemetry, serial 12-lead ECGs, and urgent cardiology consultation. I verified that oral doxycycline was on hold. Transfer and medication administration remain unconfirmed.
 
-**Order entry remains incomplete.** The EHR required catalog selections and returned no selectable ceftriaxone or ECG entry. The care requests remain open. Medication administration, monitoring, and transfer are unconfirmed. I found no original ECG inbox item to mark done.
+The signed note specifies oral step-down once symptoms resolve, hemodynamics stabilize, second-degree block resolves, and the PR interval stays below 300 ms on serial ECGs. At that point, resume doxycycline 100 mg twice daily to complete 21 total days, counting prior oral and IV therapy.
+
+I found no matching ECG inbox item to mark done.

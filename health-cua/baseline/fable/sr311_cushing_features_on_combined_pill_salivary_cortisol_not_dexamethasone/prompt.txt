@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-dcccd804-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-dcccd804-at1717426800000 on every address. Target patient: Patient/sr-311.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Oligomenorrhea and Hyperandrogenism Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at an endocrinology clinic (e-consult) (Practitioner ID: dr-seraphine-adewale-kowalski). Primary care requests an endocrinology e-consult for a patient (MRN SYN-6198936) with oligomenorrhea and hirsutism thought to be polycystic ovary syndrome.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Menstrual history, androgen levels and metabolic results over time
+   - Examination findings in every note, including other specialties
+   - Medicines from every source, including telephone encounters
+
+2. **Assess**
+   - Decide whether the presentation fits PCOS or another disorder that must be excluded first
+   - Choose testing that will be valid with her current medicines
+
+3. **Manage**
+   - Place orders for the indicated laboratory testing; start treatment only if appropriate now
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the differential diagnosis, the test chosen and why, the treatment decision and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/oligomenorrhea_endocrine_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

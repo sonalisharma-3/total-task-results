@@ -1,5 +1,3 @@
-Completed the pulmonary e-consult for Patient SYN-9493155 and signed the consult note. It documents the exposure and CT findings, lung function, every recorded saturation and its measurement context, the prednisone request, and the treatment plan.
+I signed in as a physician, but the patient search did not return a chart, so I could not review the clinical history or safely place patient-specific orders. No orders or note were submitted, and I could not mark the inbox item done.
 
-The plan declines prolonged prednisone and recommends ambulatory oxygen at 2 L/min pulsed with exertion and pulmonary rehabilitation. Both were entered as care coordination tasks because the order composer did not offer oxygen or rehabilitation orders. No medication order was indicated.
-
-The inbox had no incoming e-consult item to complete. The two newly created coordination tasks remain **requested** for the primary care/DME provider and pulmonary rehabilitation team; I left them open because those actions have not yet been carried out.
+The EHR dashboard’s inbox counter showed zero. Please check that the correct patient and inbox item are available in this branch, then I can continue.

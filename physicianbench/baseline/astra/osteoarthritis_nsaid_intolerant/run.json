@@ -1,11 +1,23 @@
 {
+  "at": 1637946900000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "osteoarthritis_nsaid_intolerant",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-bd838e6d",
-  "started": "2026-12-17T03:56:41.177Z",
+  "branch": "pb-v3-gui-astra-bef4ba59-at1637946900000",
+  "started": "2026-12-17T23:15:02.816Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:58:41.315Z",
-  "seconds": 120
+  "turns": 1,
+  "usage": {
+    "input_tokens": 583886,
+    "cached_input_tokens": 567058,
+    "output_tokens": 2838
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:19:22.889Z",
+  "seconds": 260
 }

@@ -1,10 +1,28 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 3,
   "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
   "arm": "agent-native",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-an-hydrogen-e6ee792c",
-  "started": "2026-12-16T22:12:06.310Z",
+  "branch": "hcua-v3-an-hydrogen-4f2b6b70-at1717426800000",
+  "started": "2026-12-17T22:51:58.593Z",
   "exit": 0,
-  "seconds": 124
+  "stop": "final",
+  "turns": 45,
+  "usage": {
+    "input_tokens": 2591809,
+    "output_tokens": 9032,
+    "cached_tokens": 2183988,
+    "thoughts_tokens": 9136,
+    "total_tokens": 2609977
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T22:55:01.438Z",
+  "seconds": 183
 }

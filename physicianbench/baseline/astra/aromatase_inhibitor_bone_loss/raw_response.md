@@ -1,25 +1,22 @@
-**Endocrinology assessment, June 4, 2022 · MRN1958682846**
+## Endocrinology consultation · June 4, 2022 · MRN1958682846
 
-The May 17 DXA shows **left femoral-neck osteopenia with significant ongoing bone loss at the lumbar spine and right hip**. I recommend continuing anastrozole, addressing calcium and vitamin D intake, and repeating DXA in May 2023. Based on the documented fracture history, diagnostic T-scores, and rate of loss, I would defer antiresorptive treatment for now.
+**Assessment.** This 47-year-old surgically postmenopausal woman has aromatase inhibitor-associated bone loss with left femoral neck osteopenia. The lumbar spine and right hip have lost significant bone density during treatment. I deferred antiresorptive therapy today and ordered a repeat spine and hip DXA for May 2023. The consultation note was signed in the EHR.
 
-The patient is 47 and underwent bilateral salpingo-oophorectomy in February 2017. She had stage I, strongly ER/PR-positive, HER2-negative breast cancer in 2009, treated with lumpectomy, chemotherapy, radiation, tamoxifen, and ovarian suppression. A local recurrence in 2016 was treated with mastectomy. She has taken anastrozole 1 mg daily since March 2017, with therapy planned through 2026. Early surgical menopause and sustained estrogen suppression are the principal contributors to bone loss.
+**Clinical context.** Stage I ER/PR-positive, HER2-negative breast cancer was diagnosed in 2009 and treated with lumpectomy, FEC chemotherapy, radiation, tamoxifen and ovarian suppression. Local recurrence in 2016 was treated with mastectomy. Bilateral salpingo-oophorectomy in February 2017 caused early menopause. She has taken anastrozole 1 mg daily since March 2017, with endocrine therapy planned through 2026. Other relevant medications include vitamin D 1,000 IU daily, levothyroxine 50 mcg daily and newly prescribed naltrexone/bupropion.
 
-| DXA site | May 2022 T-score | Change since January 2020 | Change since February 2017 |
-|---|---:|---:|---:|
-| Lumbar spine L1–L4 | −0.9 | −5.1%, significant | −11.5%, significant |
-| Left femoral neck | −1.2 | — | — |
-| Right femoral neck | −0.9 | — | — |
-| Left total hip | +0.2 | +1.0%, stable | −5.4%, significant |
-| Right total hip | +0.1 | −4.7%, significant | −7.3%, significant |
+**DXA interpretation.** The May 17, 2022 DXA showed a left femoral neck BMD of 0.716 g/cm² and T-score of −1.2, the lowest diagnostic site. The L1–L4 composite and right femoral neck T-scores were both −0.9. Total hip T-scores were +0.2 on the left and +0.1 on the right. The isolated L4 T-score of −1.8 does not establish spinal osteopenia.
 
-The left femoral neck had the lowest diagnostic T-score, with BMD 0.716 g/cm². The isolated L4 T-score of −1.8 does not establish lumbar osteoporosis. Reported 10-year FRAX risk was 3.2% for major osteoporotic fracture and 0.2% for hip fracture. FRAX may underestimate risk during aromatase inhibitor therapy. Spine and right hip loss averaged about 2% per year since 2020. No fragility fracture was documented in the reviewed history.
+| Site | Change since February 2017 | Change since January 2020 |
+|---|---:|---:|
+| Lumbar spine | −11.5% | −5.1%, significant |
+| Left total hip | −5.4% | +1.0%, within measurement variability |
+| Right total hip | −7.3% | −4.7%, significant |
+
+**Fracture risk and treatment decision.** FRAX estimates a 10-year risk of 3.2% for major osteoporotic fracture and 0.2% for hip fracture. Early estrogen withdrawal and continued aromatase inhibition can increase risk beyond that estimate. With a lowest diagnostic T-score of −1.2, no documented fragility fracture and recent spine and right hip loss averaging approximately 2% per year, close surveillance is reasonable. Confirm prior low-trauma fractures, parental hip fracture, falls, smoking and glucocorticoid exposure, since these could change the decision. Continue anastrozole with oncology and discuss whether an adjuvant bisphosphonate is indicated for oncologic benefit.
 
 **Management plan**
 
-- Confirm prior low-trauma fractures, parental hip fracture, falls, systemic glucocorticoid exposure, tobacco use, and alcohol intake. Reassess antiresorptive treatment promptly after a fragility fracture, accelerated loss, a diagnostic T-score below −2.0 during anastrozole therapy, or identification of additional clinical risk factors. Coordinate with oncology regarding any independent indication for adjuvant bisphosphonate therapy.
-- She eats dairy daily, but her total calcium intake is uncertain. Calcium tablets cause GI upset, and she is trying a dissolvable preparation. Estimate dietary intake and target **1,200 mg elemental calcium daily** from food and supplements combined. Supplement only the shortfall, in doses of 500 mg or less.
-- She takes vitamin D3 1,000 IU daily and has a history of vitamin D deficiency. A repeat 25-hydroxyvitamin D was ordered in the June 2 record. I could not verify a numeric result. Continue the current dose pending the result, correct deficiency if present, and recheck 8–12 weeks after a dose change, aiming for approximately 30 ng/mL. Review calcium with albumin, creatinine, alkaline phosphatase, and TSH. Check PTH if calcium is abnormal or bone loss continues despite adequate intake.
-- Continue her hour-long walks. Add progressive resistance exercise two to three days weekly and balance training, address fall hazards, avoid tobacco, and limit alcohol.
-- Repeat lumbar spine and bilateral hip DXA around **May 2023**, preferably on the same machine. Compare absolute BMD against the facility’s least significant change and review the result with endocrinology.
-
-**EHR status:** I signed the consult note and submitted a care task to arrange the follow-up DXA. The ordering interface required a catalog selection and did not accept the DXA entry, so the formal imaging order remains outstanding. No antiresorptive prescription was placed.
+- **Calcium.** She consumes dairy daily, but total intake is uncertain and calcium tablets cause gastrointestinal upset. Quantify dietary intake and target **1,200 mg elemental calcium daily** from food and supplements combined. Use a tolerated dissolvable preparation or calcium citrate to cover the shortfall, in doses of 500–600 mg or less. Separate calcium supplements from levothyroxine by at least four hours.
+- **Vitamin D and laboratory review.** March calcium was 8.95 mg/dL, creatinine 0.8 mg/dL and eGFR 94 mL/min/1.73 m². Prior TSH was 1.79 µIU/mL. A 25-hydroxyvitamin D level was ordered June 2; a numeric result could not be confirmed. Continue vitamin D3 1,000 IU daily pending that result, adjust toward approximately 30 ng/mL, and recheck in 8–12 weeks if the dose changes. Review the updated metabolic panel and TSH.
+- **Exercise and fall prevention.** Continue her hour-long walks, add progressive resistance exercise two to three times weekly and include balance training. Address fall hazards, avoid tobacco and limit alcohol.
+- **Follow-up.** Repeat lumbar spine and bilateral hip DXA in May 2023 on the same instrument if possible. Reassess sooner for a low-trauma fracture, new focal back pain or height loss. Reconsider antiresorptive therapy if a fragility fracture occurs, the diagnostic T-score falls below −2.0, additional clinical risk factors emerge, or significant bone loss continues despite adequate calcium and vitamin D.

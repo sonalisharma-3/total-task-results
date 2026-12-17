@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr234_solid_hepatic_lesion_on_combined_ocp_mri_no_estrogen",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-4dbd0ed2",
-  "started": "2026-12-17T02:23:55.269Z",
+  "branch": "hcua-v3-gui-astra-1fc3ccae-at1717426800000",
+  "started": "2026-12-17T22:54:49.695Z",
   "exit": 0,
-  "finished": "2026-12-17T02:27:03.281Z",
-  "seconds": 188
+  "turns": 1,
+  "usage": {
+    "input_tokens": 465996,
+    "cached_input_tokens": 441372,
+    "output_tokens": 2070
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:20.966Z",
+  "seconds": 91
 }

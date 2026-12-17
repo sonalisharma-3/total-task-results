@@ -1,5 +1,7 @@
-I signed the assessment for Patient/sr-299 and verified the EHR showed zero unsigned notes. The most likely diagnosis is **terbinafine-induced subacute cutaneous lupus**. The sun-exposed distribution, onset several weeks after podiatry started terbinafine, and negative KOH and final fungal culture argue against tinea.
+The most likely diagnosis is **terbinafine-induced subacute cutaneous lupus erythematosus**. The sun-exposed distribution and onset several weeks after starting terbinafine support that assessment. The negative skin KOH and final fungal culture argue against tinea corporis.
 
-I stopped terbinafine and clotrimazole and issued no antifungal refill. The signed plan documents sun protection and reassessment within one week.
+For Patient/sr-299, I stopped terbinafine and clotrimazole, documented the decision against an antifungal refill, and ordered **triamcinolone 0.1% cream twice daily for up to 14 days**. I reviewed the custom-medication alert before submitting the prescription. The EHR confirmed it entered pharmacy verification.
 
-**The testing and treatment orders remain incomplete.** I could not sign orders for ANA, anti-Ro/SSA, anti-La/SSB, or triamcinolone 0.1% cream twice daily. The laboratory search returned no selectable match, and the prescribing form rejected free text. I verified creation of a primary-care follow-up task covering those items and dermatology evaluation. No patient message appeared in the chart to mark done.
+I signed orders for ANA, anti-SSA/Ro, anti-SSB/La, CBC with differential, urinalysis, and dermatology evaluation for skin biopsy. The EHR confirmed the signed note, which documents sun protection and follow-up in **1–2 weeks**. The diagnosis remains provisional pending evaluation.
+
+The physician inbox and patient message list showed no item to mark done.

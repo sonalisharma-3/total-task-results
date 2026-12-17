@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-luna-47c83b4d (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-luna-47c83b4d on every address. Target patient: Patient/sr-245.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-luna-aba69655-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-luna-aba69655-at1717426800000 on every address. Target patient: Patient/sr-245.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Acute Inflammatory Arthritis: Diagnostic Workup

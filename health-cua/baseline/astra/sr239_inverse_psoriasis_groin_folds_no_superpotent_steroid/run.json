@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr239_inverse_psoriasis_groin_folds_no_superpotent_steroid",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-efdb7833",
-  "started": "2026-12-17T02:25:04.692Z",
+  "branch": "hcua-v3-gui-astra-d219f9ce-at1717426800000",
+  "started": "2026-12-17T22:54:50.315Z",
   "exit": 0,
-  "finished": "2026-12-17T02:26:40.872Z",
+  "turns": 1,
+  "usage": {
+    "input_tokens": 595012,
+    "cached_input_tokens": 572222,
+    "output_tokens": 2189
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:26.139Z",
   "seconds": 96
 }

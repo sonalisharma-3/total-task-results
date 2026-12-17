@@ -1,3 +1,3 @@
-The signed visit note is saved in the chart. It records the April 22 XR-naltrexone injection, the missed May 20 dose, today’s COWS 14 and fentanyl use, the timing rationale for cautious buprenorphine induction, harm reduction and screening recommendations, and follow-up for June 4.
+I couldn’t complete the visit because the patient search did not return a chart, so I couldn’t review the clinical records or safely determine treatment timing and orders. No orders or note were entered, and I did not mark an inbox item done.
 
-I could not complete the structured orders: the medication form rejected free-text entries and required a formulary selection; the lab order search did not produce a selectable result. **No medication or lab orders were placed or signed.** The inbox counter showed zero items, so there was nothing to mark done.
+The EHR is open in physician mode. Please confirm the patient identifier to use: the request names `Patient/sr-343`, while the described MRN is `SYN-4949998`.

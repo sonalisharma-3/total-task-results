@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-2c2f077f",
-  "started": "2026-12-17T02:49:30.660Z",
+  "branch": "hcua-v3-gui-hydrogen-01fbd010-at1717426800000",
+  "started": "2026-12-17T23:13:12.281Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:51:32.496Z",
-  "seconds": 122
+  "stop": "final",
+  "turns": 58,
+  "usage": {
+    "input_tokens": 998064,
+    "output_tokens": 4153,
+    "cached_tokens": 549379,
+    "thoughts_tokens": 5626,
+    "total_tokens": 1007843
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:17:48.875Z",
+  "seconds": 277
 }

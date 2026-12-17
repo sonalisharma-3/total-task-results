@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr321_thyroid_cancer_resolved_indeterminate_node_excellent_response_levothyroxine_reduction",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-686db161",
-  "started": "2026-12-17T02:49:37.125Z",
+  "branch": "hcua-v3-gui-luna-36aeb9af-at1717426800000",
+  "started": "2026-12-17T23:15:12.595Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:53:27.240Z",
-  "seconds": 230
+  "turns": 1,
+  "usage": {
+    "input_tokens": 84104,
+    "cached_input_tokens": 73205,
+    "output_tokens": 398
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:16:23.830Z",
+  "seconds": 71
 }

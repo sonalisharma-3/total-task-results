@@ -1,5 +1,7 @@
-I signed and verified the assessment and plan for **inverse psoriasis** in patient SYN-5171310’s chart. The fold plaques, typical elbow psoriasis, negative KOH preparation and lack of response to clotrimazole support the diagnosis.
+Diagnosed **inverse psoriasis** of the inguinal folds and gluteal cleft. The smooth, sharply demarcated plaques, typical elbow psoriasis, negative KOH preparation, and lack of response to clotrimazole support the diagnosis.
 
-The note recommends a thin layer of **hydrocortisone 2.5% cream** to the affected folds twice daily for up to 14 days, stopping when clear, with reassessment in two weeks. It directs the patient to reserve clobetasol for the elbow and knee plaques and avoid it in the groin and gluteal cleft because of the risk of skin atrophy and striae.
+Ordered **tacrolimus 0.1% ointment**, one thin topical application to the affected folds twice daily until clear. Verified that the order entered the pharmacy verification queue.
 
-**The prescription remains unsigned.** The EHR returned no selectable hydrocortisone product and rejected the free-text order. The inbox showed zero items.
+Signed and verified the clinical note. It instructs the patient to reserve clobetasol for elbow and knee plaques and avoid using it in the folds because of the risk of skin atrophy and striae. Follow-up is in **2–4 weeks**, sooner for spreading redness, drainage, worsening pain, or fever.
+
+The EHR inbox showed zero items to mark done.

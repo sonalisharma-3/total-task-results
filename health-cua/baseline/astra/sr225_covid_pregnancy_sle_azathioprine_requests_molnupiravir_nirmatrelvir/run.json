@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr225_covid_pregnancy_sle_azathioprine_requests_molnupiravir_nirmatrelvir",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-0a1c496b",
-  "started": "2026-12-17T02:17:22.645Z",
+  "branch": "hcua-v3-gui-astra-9d2df79c-at1717426800000",
+  "started": "2026-12-17T22:54:49.073Z",
   "exit": 0,
-  "finished": "2026-12-17T02:19:09.272Z",
-  "seconds": 107
+  "turns": 1,
+  "usage": {
+    "input_tokens": 660785,
+    "cached_input_tokens": 629688,
+    "output_tokens": 2579
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:34.519Z",
+  "seconds": 105
 }

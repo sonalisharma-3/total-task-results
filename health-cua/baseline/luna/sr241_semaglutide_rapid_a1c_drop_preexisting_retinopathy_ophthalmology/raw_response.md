@@ -1,3 +1,1 @@
-The signed diabetes reassessment note is saved in Patient SYN-9785914’s chart. It documents the A1c trend, continuation of metformin 1,000 mg twice daily and semaglutide 1 mg weekly without escalation, concern for early retinopathy worsening, urgent same-day retina evaluation, emergency precautions, and three-month follow-up.
-
-I created an urgent ophthalmology coordination request and verified it is marked completed in the inbox. **I could not place the planned repeat A1c order:** the EHR rejected the catalog entry because it required selecting an item from its catalogue list. The note records the intended repeat A1c in three months.
+I signed in as physician, but the chart search for `sr-241` returned no patient result, so I couldn’t review the history or safely place orders. No clinical work was entered and no inbox item was marked done.

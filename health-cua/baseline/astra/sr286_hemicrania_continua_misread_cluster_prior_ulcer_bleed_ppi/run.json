@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr286_hemicrania_continua_misread_cluster_prior_ulcer_bleed_ppi",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-f45ed297",
-  "started": "2026-12-17T02:39:23.613Z",
+  "branch": "hcua-v3-gui-astra-095386ed-at1717426800000",
+  "started": "2026-12-17T22:56:36.567Z",
   "exit": 0,
-  "finished": "2026-12-17T02:41:33.479Z",
-  "seconds": 130
+  "turns": 1,
+  "usage": {
+    "input_tokens": 767889,
+    "cached_input_tokens": 741628,
+    "output_tokens": 2653
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:24.850Z",
+  "seconds": 108
 }

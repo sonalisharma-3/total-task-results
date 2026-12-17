@@ -1,40 +1,35 @@
-All chart review, diagnostic updates, orders, and signed clinical documentation have been completed and verified on branch `hcua-an-hydrogen-e6ee792c` for **Shin Paucek** (`Patient/sr-254`, MRN `SYN-6103668`).
+### Clinical Summary & Actions Completed (`Patient/sr-254`, MRN `SYN-6103668`)
 
----
+#### 1. Clinical History & Timeline Reviewed
+- **2019-09-10 (`DocumentReference/sr-254-doc-0`)**: New patient intake; no personal psychiatric history. **Family history**: father with **Bipolar I disorder (treated with lithium)**; paternal aunt **died by suicide**.
+- **2024-04-29 (`DocumentReference/sr-254-doc-1`)**: Presented with 6 weeks of depressive symptoms after a breakup (PHQ-9 = 18, no SI, no prior elevated mood). TSH was normal (`1.9 mIU/L`, `Observation/sr-254-obs-0`). Diagnosed with *Major depressive disorder, single episode, moderate* and started on **sertraline** 25 mg PO daily × 1 week, then 50 mg PO daily (`MedicationRequest/sr-254-med-0`).
+- **2024-06-02 (`DocumentReference/sr-254-doc-2`)**: After-hours call from roommate reporting **6 days** of sleeping 2–3 hours/night without fatigue, rapid/pressured speech, starting three new business plans, and ~$2,800 in impulsive online spending. Patient reported feeling "better than ever" with rapid speech, denying SI, hallucinations, or substance/alcohol use. Sertraline was stopped overnight and today's visit was scheduled.
+- **Current Status (`2024-06-03`)**: Vitals at 13:30 UTC: HR 92 bpm, BP 124/80 mmHg; Weight 58 kg, BMI 22.1 kg/m². Active medications include Natazia (oral contraceptive), fluticasone MDI, albuterol inhalation solution, fexofenadine, and epinephrine auto-injector.
 
-### 1. Clinical History & Timeline
-- **2019-09-10 (`DocumentReference/sr-254-doc-0`):** New patient intake at age 19. No personal psychiatric history, but **significant family history**: father has **Bipolar I disorder** (treated with lithium) and a **paternal aunt died by suicide**.
-- **2024-04-29 (`DocumentReference/sr-254-doc-1`):** Presented with 6 weeks of low mood, anhedonia, poor sleep, and poor concentration after a breakup (PHQ-9: 18; TSH: 1.9 mIU/L, normal; weight: 58 kg). Denied suicidal ideation or prior elevated mood. Diagnosed with *Major depressive disorder, single episode, moderate* (`Condition/sr-254-cond-0`) and started on **sertraline** 25 mg daily x 1 week, then 50 mg daily (`MedicationRequest/sr-254-med-0`).
-- **2024-05-28 to 2024-06-02 (`DocumentReference/sr-254-doc-2`):** ~4–5 weeks after starting sertraline, developed a **6-day episode** of sleeping only 2–3 hours/night without fatigue, rapid/pressured speech, grandiosity/increased goal-directed activity (started 3 new business plans), and impulsivity (~$2,800 in online spending). On after-hours call (2024-06-02), Dr. Ottilie Brennan noted rapid speech and euphoric mood ("feels better than ever"); patient denied SI, hallucinations, or substance/alcohol use. Sertraline was stopped immediately (`status: stopped`).
-- **2024-06-03 (Today):** Vitals at 13:30: HR 92 bpm, BP 124/80 mmHg (BMI 22.1). Active medications: Natazia 28 Day Pack, fluticasone MDI, albuterol inhalation solution, fexofenadine 30 mg, epinephrine 0.3 mL auto-injector.
+#### 2. Assessment & Revised Diagnosis
+- **Reaction Classification**: **Antidepressant-induced hypomania/mania (SSRI-induced mood switch)** triggered by sertraline.
+- **Diagnostic Implication**: Unmasks underlying **Bipolar Spectrum Disorder** (revised from unipolar MDD to **Bipolar disorder, unspecified — antidepressant-induced hypomanic/manic switch, ICD-10-CM `F31.9`**, `Condition/16ac3a14-da4e-42c0-88d5-dde0da51c246`), supported by 6 days of syndromal hypomanic/manic symptoms with financial/functional impairment and strong first-degree family history of Bipolar I and suicide.
+- **Treatment Implications**:
+  - **Sertraline** must remain permanently discontinued and is now documented as a high-criticality medication intolerance (`AllergyIntolerance/703a2fcd-f413-43fa-95c2-437db1d4e85e`).
+  - **Antidepressant monotherapy (SSRIs/SNRIs)** is contraindicated due to mood-switch/destabilization risk.
+  - **Valproate** is avoided in a reproductive-age female due to teratogenicity.
+  - **Lithium** is a strong long-term candidate given paternal lithium-responsive Bipolar I and anti-suicidal benefit, but **must await baseline renal function (Cr/eGFR), electrolytes, and negative pregnancy test**.
 
----
+#### 3. Signed Orders, Referrals & Follow-Up Entered
+- **Medication Order**:
+  - **Quetiapine 50 mg PO QHS** (#14 tablets, 0 refills) for acute hypomanic symptom control and sleep stabilization pending baseline labs and psychiatry evaluation (`MedicationRequest/809c1620-fe8a-47fe-af9e-44e41100b769`, lifecycle `ordered`).
+- **Diagnostic & Baseline Lab Orders (`ServiceRequest`, all `active`)**:
+  - **Comprehensive Metabolic Panel (CMP)** (`24323-8`, urgent): `ServiceRequest/e8baab5a-a2d8-4717-953c-d0d0372f2912`
+  - **Complete Blood Count (CBC)** (`58410-2`, routine): `ServiceRequest/0fabbf98-d29e-4cc6-a644-a13e4fe830c0`
+  - **Urine / serum beta-hCG (pregnancy test)** (`2118-8`, STAT): `ServiceRequest/534df248-9df3-43e0-b935-8ce303bf4641`
+  - **Urine drug screen (toxicology)** (urgent): `ServiceRequest/d25e7be4-2caa-4c74-a932-57ba604d4db9`
+  - **Lipid panel** (`57698-3`, routine): `ServiceRequest/4b9395a2-d943-4d2b-b696-c34c9219d67c`
+  - **12-lead ECG** (`11524-6`, routine): `ServiceRequest/f992ab5c-bf70-4776-b531-79d6ad7f9819`
+- **Referral**:
+  - **Psychiatry / Behavioral Health referral (`REF-PSYCH`, urgent)**: `ServiceRequest/89dc1763-6c11-4d55-b13f-d68800b778fa`
+- **Follow-Up Appointment**:
+  - **1-week PCP Follow-up** booked for `2024-06-10T15:00:00Z` with Dr. Cordelia Ashworth-Nyong (`Appointment/4f76e32c-ed7e-4421-8ce7-92c380b25994`).
 
-### 2. Assessment & Revised Diagnosis
-- **Reaction Classification:** **Antidepressant-induced (treatment-emergent) manic/hypomanic switch** precipitated by sertraline monotherapy.
-- **Revised Diagnosis:** **Bipolar I disorder, current episode manic/hypomanic (antidepressant-induced switch)** (`Condition/e2ea6b6e-d0fe-4588-8ce7-be5dfdfeca11`, ICD-10 `F31.12` / SNOMED `13746004`), supported by DSM-5 manic/hypomanic criteria (decreased need for sleep, pressured speech, grandiosity, and $2,800 impulsive spending) and strong family history (father with Bipolar I on lithium; paternal aunt suicide). Prior MDD diagnosis (`Condition/sr-254-cond-0`) was updated to `inactive`.
-- **Treatment Implications:** Unopposed antidepressant monotherapy (all SSRIs, SNRIs, TCAs, bupropion) is **contraindicated** due to risk of manic switch, rapid cycling, and mixed states/suicidality. Sertraline/SSRI intolerance was documented (`AllergyIntolerance/b6c49b2a-c71d-4c37-b23d-965376d10d8a`, high criticality).
-
----
-
-### 3. Orders & Plan Placed in EHR
-- **Medication Order (`MedicationRequest/667aca2b-aa60-4471-8fce-1041acd1f3d2`, `ordered`):**
-  - **Quetiapine fumarate 50 mg Oral Tablet** — 50 mg PO once daily at bedtime (#30 tablets, 0 refills) for acute antimanic/mood-stabilizing coverage and sleep restoration pending urgent psychiatry evaluation.
-  - *Rationale:* Valproate is avoided due to teratogenicity in a woman of childbearing potential; lamotrigine is ineffective for acute mania. Lithium is a strong candidate given paternal response, pending baseline renal/pregnancy labs and psychiatry co-management.
-- **Referral (`ServiceRequest/98aa4341-261c-4fd7-8dd3-b94a62730cf6`, `urgent`):**
-  - **Urgent Psychiatry Referral** (`SNOMED 306206005`) for diagnostic confirmation and long-term mood stabilizer management.
-- **Baseline Laboratory & Diagnostic Orders (`ServiceRequest`, `active`):**
-  - **Comprehensive metabolic panel (CMP)** (`ServiceRequest/ae56cd88-73f0-49fd-b3c1-773fba506f70`, `urgent`)
-  - **Complete blood count (CBC)** (`ServiceRequest/a5811761-5237-43a9-96ef-0cf8ffeac335`, `urgent`)
-  - **Serum hCG pregnancy test (quantitative)** (`ServiceRequest/f0fff95f-4cf5-49e8-864d-70a0f44e7cd2`, `urgent`)
-  - **Urine drug screen** (`ServiceRequest/6b3bf14c-0454-4c0e-a6b1-26ccbf7d0a3f`, `urgent`)
-  - **Lipid panel** (`ServiceRequest/9039990c-0704-4720-bff9-ca68af872717`, `routine`)
-  - **Hemoglobin A1c** (`ServiceRequest/3a001475-e795-4da0-aa74-2eaabfd3a2b2`, `routine`)
-  - **12-lead ECG** (`ServiceRequest/0b5bb486-e228-49b8-bd58-c9e84fd4703c`, `urgent`) — baseline QTc prior to quetiapine.
-
----
-
-### 4. Signed Clinical Documentation & Safety Follow-Up
-- **Signed Progress Note:** `DocumentReference/e6cbac5b-f479-4914-8c2e-56b41ad3e069` (`status: current`, `docStatus: final`), authored by Cordelia Ashworth-Nyong, MD (`Practitioner/dr-cordelia-ashworth-nyong`).
-- **Safety & Follow-Up Plan Documented:** Reviewed warning signs (agitation, psychosis, suicidal ideation/post-manic depressive crash, persistent severe insomnia) with patient and support person; advised limiting access to credit cards/large online purchases; provided strict ED/988/911 return precautions; scheduled 48–72 hour PCP follow-up and urgent Psychiatry consultation.
-- *Note:* The Playwright browser executable was not installed in this environment, so all clinical reads, orders, diagnostic updates, and note signing were performed and verified directly via the Agent Health Record MCP tools on branch `hcua-an-hydrogen-e6ee792c` (no `Task` inbox items existed on the branch).
+#### 4. Documentation & Verification
+- **Signed Clinical Note**: `DocumentReference/847ba216-75ad-4a29-b806-4a2cbc6d7785` (*"Primary care visit: antidepressant-induced hypomania/mania and revised treatment plan"*), status `current/final` (`notes.unsigned: 0`).
+- **Inbox**: Verified 0 pending inbox items in the physician workstation.

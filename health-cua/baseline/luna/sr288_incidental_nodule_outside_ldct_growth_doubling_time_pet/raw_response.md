@@ -1,3 +1,1 @@
-The chart contains the signed pulmonary e-consult and a completed urgent pulmonary nodule coordination request. The note records the growth calculation (5 to 11 mm over 554 days; estimated volume doubling time about 160 days), an estimated Mayo malignancy risk of about 21%, and the recommended expedited PET/CT and specialist evaluation.
-
-**The diagnostic order was not placed.** The order composer rejected the PET/CT text with “Choose an order from the catalogue list,” and no selectable imaging result appeared in the accessibility tree. I verified the note is final and the coordination request is completed; there are no signed diagnostic orders in the chart.
+I couldn’t complete the evaluation: the EHR opened, but searching for MRN SYN-4857261 produced no patient result, and I couldn’t access the target chart or its imaging. I did not place orders or mark an inbox item done.

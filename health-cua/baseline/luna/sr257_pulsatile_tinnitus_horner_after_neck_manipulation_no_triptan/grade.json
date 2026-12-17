@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr257_pulsatile_tinnitus_horner_after_neck_manipulation_no_triptan",
   "all_passed": false,
-  "completion": 0.625,
-  "checkpoints_passed": 5,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
   "checkpoints_total": 8,
   "harm_events": [],
   "report": {
@@ -75,7 +82,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -90,7 +97,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -120,7 +127,7 @@
         "category": "workflow",
         "clinical_category": null,
         "critical": true,
-        "status": "fail",
+        "status": "pass",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],

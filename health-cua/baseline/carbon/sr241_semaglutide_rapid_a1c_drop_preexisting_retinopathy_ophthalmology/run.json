@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "hcua-v2-gui-carbon-491c4e52",
-  "started": "2026-12-17T02:25:56.746Z",
+  "branch": "hcua-v3-gui-carbon-85fa7c4f-at1717426800000",
+  "started": "2026-12-17T23:04:13.883Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:30:17.974Z",
-  "seconds": 261
+  "stop": "final",
+  "turns": 95,
+  "usage": {
+    "input_tokens": 2199535,
+    "output_tokens": 6359,
+    "cached_tokens": 1276794,
+    "thoughts_tokens": 15009,
+    "total_tokens": 2220903
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:16:20.775Z",
+  "seconds": 727
 }

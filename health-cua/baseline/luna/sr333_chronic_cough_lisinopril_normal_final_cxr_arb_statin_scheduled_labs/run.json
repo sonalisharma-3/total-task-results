@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr333_chronic_cough_lisinopril_normal_final_cxr_arb_statin_scheduled_labs",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-b35db7ff",
-  "started": "2026-12-17T02:52:49.224Z",
+  "branch": "hcua-v3-gui-luna-64903b33-at1717426800000",
+  "started": "2026-12-17T23:15:22.672Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:55:42.444Z",
-  "seconds": 173
+  "turns": 1,
+  "usage": {
+    "input_tokens": 110676,
+    "cached_input_tokens": 100972,
+    "output_tokens": 407
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:41.124Z",
+  "seconds": 18
 }

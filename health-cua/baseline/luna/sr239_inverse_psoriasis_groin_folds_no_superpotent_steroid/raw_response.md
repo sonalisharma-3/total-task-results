@@ -1,3 +1,1 @@
-The signed progress note is saved in the chart. It documents inverse psoriasis, the relevant medication and history, today’s exam, the March HbA1c result, fold-safe steroid instructions, and follow-up.
-
-I could not place the medication order: the prescribing form rejected the entered hydrocortisone text because it required a selection from its formulary, and I could not select a matching item. So the treatment plan is documented, but **no medication order was signed**. The inbox showed no patient messages.
+I couldn’t complete the chart work. The patient search/list did not locate **Patient/sr-239**, so I could not review the record, place a signed medication order, document a signed note, or mark an inbox item done.

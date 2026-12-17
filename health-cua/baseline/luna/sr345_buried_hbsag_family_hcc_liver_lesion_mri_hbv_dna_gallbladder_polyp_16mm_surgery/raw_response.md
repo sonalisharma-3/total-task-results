@@ -1,3 +1,1 @@
-The results visit note is signed in the EHR. I also verified signed active orders for a CBC and CMP.
-
-I could not place the multiphasic liver MRI or general surgery referral: the order search returned no matching catalogue items. The CMP order’s reason field also retained the MRI text, so it needs correction. The inbox counter was 0, with no item to mark done. I did not verify the family history or scanned outside documents, so those parts of the requested review remain incomplete.
+I signed in as a physician, but couldn’t open Patient/sr-345: the EHR search didn’t return a chart or navigate after I entered the ID. I wasn’t able to review the records, place signed orders, or document the visit.

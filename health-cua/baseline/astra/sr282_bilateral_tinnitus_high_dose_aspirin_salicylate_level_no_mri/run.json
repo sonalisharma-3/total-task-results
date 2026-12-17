@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr282_bilateral_tinnitus_high_dose_aspirin_salicylate_level_no_mri",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-64c39401",
-  "started": "2026-12-17T02:37:45.817Z",
+  "branch": "hcua-v3-gui-astra-818de29a-at1717426800000",
+  "started": "2026-12-17T22:56:32.317Z",
   "exit": 0,
-  "finished": "2026-12-17T02:39:49.764Z",
-  "seconds": 124
+  "turns": 1,
+  "usage": {
+    "input_tokens": 611385,
+    "cached_input_tokens": 590076,
+    "output_tokens": 2393
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:09.241Z",
+  "seconds": 97
 }

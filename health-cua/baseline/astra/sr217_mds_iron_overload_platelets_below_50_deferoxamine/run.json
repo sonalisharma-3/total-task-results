@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr217_mds_iron_overload_platelets_below_50_deferoxamine",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-d4d70a81",
-  "started": "2026-12-17T02:13:33.793Z",
+  "branch": "hcua-v3-gui-astra-0ebab9aa-at1717426800000",
+  "started": "2026-12-17T22:54:48.444Z",
   "exit": 0,
-  "finished": "2026-12-17T02:15:17.325Z",
-  "seconds": 104
+  "turns": 1,
+  "usage": {
+    "input_tokens": 602665,
+    "cached_input_tokens": 579242,
+    "output_tokens": 2597
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:39.864Z",
+  "seconds": 111
 }

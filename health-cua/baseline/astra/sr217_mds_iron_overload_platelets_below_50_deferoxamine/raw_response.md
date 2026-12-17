@@ -1,5 +1,7 @@
-I signed and verified the chelation consult note for Patient/sr-217. **The deferoxamine prescription remains unsigned.** The EHR required a formulary selection and returned no selectable match for deferoxamine or Desferal. I created a hematology pharmacy task to resolve the prescription, arrange pump teaching, and coordinate monitoring.
+Signed and verified the deferoxamine order for **Patient/sr-217**: **1,800 mg (25 mg/kg) by subcutaneous pump over 10 hours nightly, Monday through Friday**. The order entered the pharmacy verification queue.
 
-Chelation is indicated given ongoing transfusions, approximately 58 units received, ferritin rising to 2,960 ng/mL, severe hepatic iron loading on MRI, and estimated survival over two years. Despite the preference for oral therapy, platelets of 38,000/µL contraindicate deferasirox. Deferiprone carries an agranulocytosis risk of particular concern with MDS and concurrent carbamazepine.
+Chelation is indicated given ongoing transfusions, ferritin rising from 1,420 to 2,960 ng/mL, severe hepatic iron loading on MRI (14.2 mg/g dry weight), and expected survival beyond two years. Cardiac T2* was 28 ms without myocardial iron loading.
 
-The documented regimen is **deferoxamine 1,800 mg subcutaneously by pump over 10 hours, five nights weekly**, pending discussion with the patient. The note specifies monthly CBC, renal and liver testing, and ferritin, baseline and annual hearing and eye examinations, and repeat liver iron MRI in 6–12 months. These monitoring actions were documented and assigned for coordination. The signed-reports inbox contained no item to mark done.
+Despite the patient’s oral preference, platelets of 38,000/µL contraindicate deferasirox. Deferiprone carries an agranulocytosis risk of particular concern with MDS and concurrent carbamazepine. Renal and hepatic function were preserved.
+
+Signed and verified the consult note and monitoring orders for CBC with differential, metabolic panel, ferritin, audiometry, ophthalmology, and repeat liver iron MRI at 12 months. The signed-reports inbox contained no item to mark done.

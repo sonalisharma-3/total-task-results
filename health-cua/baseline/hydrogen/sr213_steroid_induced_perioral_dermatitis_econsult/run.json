@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-74378386",
-  "started": "2026-12-17T02:19:28.096Z",
+  "branch": "hcua-v3-gui-hydrogen-c7dee7a1-at1717426800000",
+  "started": "2026-12-17T23:10:11.852Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:22:08.680Z",
-  "seconds": 161
+  "stop": "final",
+  "turns": 66,
+  "usage": {
+    "input_tokens": 1107857,
+    "output_tokens": 3644,
+    "cached_tokens": 604883,
+    "thoughts_tokens": 5651,
+    "total_tokens": 1117152
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:16.168Z",
+  "seconds": 184
 }

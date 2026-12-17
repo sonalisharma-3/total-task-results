@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr259_erythema_migrans_isotretinoin_no_doxycycline",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-bcc3ea77",
-  "started": "2026-12-17T02:30:55.288Z",
+  "branch": "hcua-v3-gui-hydrogen-3b124c83-at1717426800000",
+  "started": "2026-12-17T23:11:01.819Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:32:51.475Z",
-  "seconds": 116
+  "stop": "final",
+  "turns": 50,
+  "usage": {
+    "input_tokens": 764246,
+    "output_tokens": 3076,
+    "cached_tokens": 392724,
+    "thoughts_tokens": 4008,
+    "total_tokens": 771330
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:31.481Z",
+  "seconds": 150
 }

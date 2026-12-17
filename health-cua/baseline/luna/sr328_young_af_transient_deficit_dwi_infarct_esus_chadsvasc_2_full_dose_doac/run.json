@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr328_young_af_transient_deficit_dwi_infarct_esus_chadsvasc_2_full_dose_doac",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-1e341a01",
-  "started": "2026-12-17T02:51:23.414Z",
+  "branch": "hcua-v3-gui-luna-e67a92b1-at1717426800000",
+  "started": "2026-12-17T23:15:19.134Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:53:21.839Z",
-  "seconds": 118
+  "turns": 1,
+  "usage": {
+    "input_tokens": 122154,
+    "cached_input_tokens": 111157,
+    "output_tokens": 416
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:41.522Z",
+  "seconds": 22
 }

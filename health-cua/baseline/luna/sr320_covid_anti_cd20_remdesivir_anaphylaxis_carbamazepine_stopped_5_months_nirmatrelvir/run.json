@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-81615e29",
-  "started": "2026-12-17T02:49:27.761Z",
+  "branch": "hcua-v3-gui-luna-1955d424-at1717426800000",
+  "started": "2026-12-17T23:15:10.786Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:51:20.660Z",
-  "seconds": 113
+  "turns": 1,
+  "usage": {
+    "input_tokens": 122239,
+    "cached_input_tokens": 111249,
+    "output_tokens": 414
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:16:22.722Z",
+  "seconds": 72
 }

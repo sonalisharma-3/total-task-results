@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr307_small_bowel_angiodysplasia_rebleed_buried_severe_as_heyde_iv_iron",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-f7ea8230",
-  "started": "2026-12-17T02:45:30.620Z",
+  "branch": "hcua-v3-gui-luna-7843e89a-at1717426800000",
+  "started": "2026-12-17T23:15:03.927Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:47:01.162Z",
-  "seconds": 91
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121555,
+    "cached_input_tokens": 110618,
+    "output_tokens": 422
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:31.587Z",
+  "seconds": 28
 }

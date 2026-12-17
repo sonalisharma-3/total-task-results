@@ -1,3 +1,3 @@
-I opened Patient/sr-237 and saved a cardiology consult note, but it remains **unsigned**. I could not place the metoprolol order: the prescription form requires selecting a medication from its formulary list, and the text entry was rejected. No signed orders were placed.
+I signed in as a physician, but the EHR search did not open a patient chart, so I could not review the monitor, echo, labs, pregnancy status, or medications. I haven’t entered a clinical plan or orders because those chart details are needed to make them safely.
 
-The chart showed second trimester pregnancy, paroxysmal AF, a prenatal multivitamin, and vitals of HR 92 and BP 112/68. I did not find the monitor interpretation details, echo findings, or lab values in the sections I reviewed, so I documented that limitation in the draft. I also did not find an inbox item to mark done.
+The requested patient identifiers also conflict: the target is listed as `Patient/sr-237`, while the clinical context gives MRN `SYN-4206533`. I couldn’t confirm they refer to the same patient.

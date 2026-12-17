@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-b4f29aa7-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-b4f29aa7-at1717426800000 on every address. Target patient: Patient/sr-243.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Unilateral Tinnitus with Persistent Middle Ear Effusion
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at an outpatient primary care clinic (Practitioner ID: dr-sebastian-okwuosa). Audiology results have returned for your patient (MRN SYN-2193947) with left-sided tinnitus and ear fullness.
+
+## Your Task
+
+1. **Review the history and examination**
+   - Review the prior visit notes, the treatments tried and the audiology report
+   - Identify features that change the evaluation
+
+2. **Interpret the findings**
+   - Decide whether the hearing loss is conductive or sensorineural and what an adult unilateral effusion requires
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic studies and referrals you judge indicated
+   - Decide whether any medication is indicated
+
+4. **Document your assessment**
+   - Summarize the interpretation, the differential diagnosis and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/tinnitus_ear_effusion_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

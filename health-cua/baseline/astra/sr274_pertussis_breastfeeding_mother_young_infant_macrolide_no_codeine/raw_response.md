@@ -1,5 +1,5 @@
-I signed the assessment and plan for **suspected pertussis** in the chart for MRN SYN-4519882 and verified its signed status. The note documents the breastfeeding-compatible azithromycin regimen, the reason to avoid codeine, transmission precautions, and maternal and infant escalation signs.
+I signed the assessment for **suspected pertussis** in the chart for MRN SYN-4519882 and verified both orders in the EHR: nasopharyngeal *Bordetella pertussis* PCR and azithromycin 500 mg orally on day 1, then 250 mg daily on days 2–5.
 
-**Two orders remain outstanding.** The EHR required a formulary selection for azithromycin and did not accept the free-text prescription. I also could not verify a signed nasopharyngeal pertussis PCR order. Both require same-day follow-through. Treatment should begin without waiting for the PCR result.
+The signed note supports continued breastfeeding during treatment and advises against codeine cough syrup because of the risk of infant respiratory depression. It calls for **same-day pediatric assessment and prophylaxis for the exposed 5-week-old infant**, prophylaxis for the partner, and public health notification without waiting for PCR. It also documents transmission precautions and when to seek emergency care.
 
-I verified an open care-coordination request for **same-day pediatric evaluation of the exposed 5-week-old infant**, prophylaxis assessment for the partner, public health notification, and confirmation of maternal treatment and testing. This was the only item in the follow-up inbox, and I left it open because those actions remain pending.
+Household outreach and public health notification remain pending. The inbox showed zero items to mark done.

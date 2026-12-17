@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-cfe2af69",
-  "started": "2026-12-17T02:40:42.655Z",
+  "branch": "hcua-v3-gui-luna-c3f71a98-at1717426800000",
+  "started": "2026-12-17T23:14:48.212Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:42:12.670Z",
-  "seconds": 90
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121876,
+    "cached_input_tokens": 110909,
+    "output_tokens": 427
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:08.958Z",
+  "seconds": 21
 }

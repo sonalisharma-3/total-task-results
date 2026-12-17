@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr255_young_man_osteoporosis_osteomalacia_celiac_vitamin_d_first",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-c6bb4195",
-  "started": "2026-12-17T02:30:05.035Z",
+  "branch": "hcua-v3-gui-hydrogen-2b28e5b6-at1717426800000",
+  "started": "2026-12-17T23:11:01.359Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:32:13.619Z",
-  "seconds": 129
+  "stop": "final",
+  "turns": 95,
+  "usage": {
+    "input_tokens": 2129069,
+    "output_tokens": 6356,
+    "cached_tokens": 1436595,
+    "thoughts_tokens": 9448,
+    "total_tokens": 2144873
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:16:16.589Z",
+  "seconds": 315
 }

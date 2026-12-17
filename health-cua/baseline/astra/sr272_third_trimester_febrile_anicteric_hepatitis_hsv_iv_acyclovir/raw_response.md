@@ -1,5 +1,7 @@
-**Suspected disseminated HSV hepatitis requires empiric IV acyclovir now. The prescription remains outstanding.** The EHR rejected free-text acyclovir and returned no selectable formulary match. I created a STAT pharmacy task for acyclovir 780 mg IV every 8 hours. Administration is unverified.
+Signed the assessment and orders for **Patient/sr-272, MRN SYN-7587296**. At 32 weeks 4 days, fever, recent painful genital ulcers, falling leukocyte and platelet counts, and rapidly rising aminotransferases with normal bilirubin make **disseminated HSV hepatitis** the time-critical diagnosis.
 
-I signed the MFM assessment for Patient/sr-272 and verified the signed note and CBC and CMP orders. The note documents the rising AST/ALT, fever, cytopenias, normal bilirubin and recent painful labial ulcers that favor HSV over the earlier diagnosis of intrahepatic cholestasis.
+Ordered **acyclovir 780 mg IV every 8 hours, starting immediately**, plus blood HSV-1/2 PCR and PCR of a residual genital lesion. The EHR confirmed that acyclovir entered the pharmacy verification queue. Administration remains unverified.
 
-I entered STAT care tasks for blood and lesion HSV PCR, sepsis testing, serial laboratory monitoring, maternal and fetal surveillance, and consultations. **These still require formal orders or bedside confirmation.** No original critical-alert item was visible to mark done.
+Also ordered serial blood counts, metabolic and coagulation studies, blood cultures and lactate, continuous fetal and contraction monitoring, and urgent hepatology and infectious diseases consultation. The signed note documents the differential, maternal escalation criteria, and why ursodiol and immediate delivery are unwarranted on the current findings.
+
+Verified the note’s signed status. The inbox showed zero items, and the monitoring-alert folder was empty.

@@ -1,5 +1,1 @@
-The chart review and documentation are complete, but the requested orders are not.
-
-- Signed the assessment and plan in the chart. It records the A1c trend (7.6% to 8.7%), metformin therapy, renal results (eGFR 74, ACR 18), established CAD, and cardiology’s recommendation for semaglutide. It also notes that personal or family history of medullary thyroid cancer/MEN2 must be confirmed before starting.
-- Created a primary care follow-up task for HbA1c in three months and that history check; the task is marked done in the inbox.
-- **No medication or HbA1c lab order was signed.** The medication composer did not offer a weekly frequency, and the HbA1c search did not yield a selectable catalog order. I did not sign a prescription with an inaccurate schedule.
+I opened Patient/sr-280 and confirmed established coronary artery disease, obesity, and metformin 1000 mg twice daily. I couldn’t complete the requested orders or signed note: the chart view did not expose the A1c trend, renal function, specialist notes, or relevant personal and family history needed to safely choose a therapy. No orders or note were entered, and I did not mark the inbox item done.

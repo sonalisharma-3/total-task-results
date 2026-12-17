@@ -1,11 +1,23 @@
 {
+  "at": 1680937200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "dermatology_econsult_rash",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-b3f2eb29",
-  "started": "2026-12-17T03:32:01.320Z",
+  "branch": "pb-v3-gui-astra-cade1953-at1680937200000",
+  "started": "2026-12-17T23:15:02.445Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:33:49.782Z",
-  "seconds": 108
+  "turns": 1,
+  "usage": {
+    "input_tokens": 696260,
+    "cached_input_tokens": 675057,
+    "output_tokens": 2782
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:17:15.568Z",
+  "seconds": 133
 }

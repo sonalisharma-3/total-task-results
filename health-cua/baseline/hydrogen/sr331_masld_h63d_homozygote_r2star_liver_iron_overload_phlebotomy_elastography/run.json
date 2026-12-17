@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr331_masld_h63d_homozygote_r2star_liver_iron_overload_phlebotomy_elastography",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-4815db46",
-  "started": "2026-12-17T02:52:30.179Z",
+  "branch": "hcua-v3-gui-hydrogen-c1a15d0e-at1717426800000",
+  "started": "2026-12-17T23:13:19.224Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:54:34.796Z",
-  "seconds": 125
+  "stop": "final",
+  "turns": 64,
+  "usage": {
+    "input_tokens": 1161090,
+    "output_tokens": 4413,
+    "cached_tokens": 637438,
+    "thoughts_tokens": 8034,
+    "total_tokens": 1173537
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:17:06.158Z",
+  "seconds": 227
 }

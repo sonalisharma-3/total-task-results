@@ -1,3 +1,1 @@
-The assessment is saved and signed in Patient/sr-218’s chart. It documents concern for a traumatic carotid-cavernous fistula or related vascular injury, same day ED evaluation, STAT CTA head/neck with contrast, urgent neurovascular and ophthalmology evaluation, and avoidance of steroid eye drops given the elevated right eye pressure.
-
-I could not place the imaging order: the EHR required selecting an item from its order catalogue, and rejected the entered CTA text with “Choose an order from the catalogue list.” The order is therefore **not signed or persisted**. The inbox counter showed zero items, so there was no inbox item to mark done.
+I signed in as Physician, but the patient search did not open a chart, so I couldn’t review the referral or history, place signed orders, or document the assessment. No clinical work was completed.

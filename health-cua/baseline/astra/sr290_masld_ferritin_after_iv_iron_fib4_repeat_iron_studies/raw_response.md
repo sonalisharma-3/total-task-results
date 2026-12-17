@@ -1,5 +1,7 @@
-I signed the hepatology e-consult for MRN SYN-4244143 and verified its **signed** status. **No orders were signed or scheduled.** The EHR required a catalog selection, and searches for elastography, iron, and ferritin returned no selectable entries. The inbox showed zero items.
+Signed the hepatology e-consult for **Patient/sr-290 (MRN SYN-4244143)** and verified the note’s final status. Signed and verified two orders: **FibroScan** and a **fasting iron panel with ferritin scheduled for July 1, 2024**, eight weeks after the last IV iron dose.
 
-The May 20 transferrin saturation was **78%** (188 ÷ 241 × 100), with ferritin 1120. The draw occurred only 14 days after the second ferric carboxymaltose infusion. In February, ferritin was 6 with hemoglobin 9.4. This sequence favors a post-infusion rise. The signed note recommends deferring HFE testing and phlebotomy and repeating fasting iron studies, ferritin, CBC, and liver tests on **July 1, 2024**, eight weeks after the final infusion.
+On May 20, TSAT was **78%** (188/241 × 100) and ferritin was **1,120 ng/mL**. These values were drawn two weeks after the second 750 mg ferric carboxymaltose infusion. With a pre-infusion ferritin of 6 ng/mL, recent iron repletion is the most likely explanation. HFE testing was deferred pending repeat studies.
 
-**FIB-4 was 1.79**, an indeterminate result warranting transient elastography. Indirect bilirubin was **1.9 mg/dL**. Prior fasting-associated icterus and normal LDH and haptoglobin favor Gilbert syndrome.
+**FIB-4 was 1.79**, an indeterminate result warranting elastography. Bilirubin was predominantly indirect (1.9 of 2.2 mg/dL). Normal LDH and haptoglobin and prior fasting-related scleral icterus favor Gilbert syndrome.
+
+Neither order presented an alert requiring override. I found no matching inbox item to mark done.

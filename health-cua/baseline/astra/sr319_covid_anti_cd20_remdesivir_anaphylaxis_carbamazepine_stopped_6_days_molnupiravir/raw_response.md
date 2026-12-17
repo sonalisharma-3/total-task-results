@@ -1,5 +1,5 @@
-I signed and verified the infectious diseases consult for MRN SYN-7540617. **The molnupiravir prescription remains unsigned.** The EHR required a formulary selection and returned no match for molnupiravir or Lagevrio. I created an urgent pharmacy coordination task for **800 mg orally every 12 hours for 5 days**, quantity 40 capsules. Dispensing and treatment initiation remain unconfirmed.
+Signed the order for **molnupiravir 800 mg by mouth every 12 hours for 5 days**, starting June 3, for Cristobal Valenzuela (MRN SYN-7540617). The EHR confirmed the order entered the pharmacy verification queue.
 
-On June 3, the patient was on symptom day 3, stable at home with SpO₂ 95% on room air. His age, obinutuzumab-associated B-cell depletion, and hypogammaglobulinemia put him at high risk of progression. Residual enzyme induction six days after his last carbamazepine dose excludes nirmatrelvir/ritonavir. The outside hospital record confirms remdesivir anaphylaxis requiring epinephrine.
+He was on symptom day 3, with SpO₂ 95% on room air. His age, complete B-cell depletion and hypogammaglobulinemia put him at high risk of progression. Recent carbamazepine use excluded nirmatrelvir/ritonavir because enzyme induction persists after discontinuation. The outside hospital record confirmed prior remdesivir anaphylaxis.
 
-The signed note includes follow-up and emergency return precautions. The inbox showed zero items before I created the pharmacy task, which remains open.
+The EHR confirmed the infectious diseases note was **saved and signed**, including emergency return precautions and follow-up within 24–48 hours. The inbox showed no patient messages to mark done.

@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-542a2f3c",
-  "started": "2026-12-17T02:27:59.976Z",
+  "branch": "hcua-v3-gui-hydrogen-a8c08311-at1717426800000",
+  "started": "2026-12-17T23:10:54.603Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:30:31.033Z",
-  "seconds": 151
+  "stop": "final",
+  "turns": 79,
+  "usage": {
+    "input_tokens": 1506105,
+    "output_tokens": 5367,
+    "cached_tokens": 928802,
+    "thoughts_tokens": 7993,
+    "total_tokens": 1519465
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:14:57.336Z",
+  "seconds": 243
 }

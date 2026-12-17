@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr269_pregnancy_prior_estrogen_dvt_nadroparin_substitute",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-d3bdc8a1",
-  "started": "2026-12-17T02:33:05.203Z",
+  "branch": "hcua-v3-gui-luna-3b7ac26e-at1717426800000",
+  "started": "2026-12-17T23:14:30.253Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:35:34.431Z",
-  "seconds": 149
+  "turns": 1,
+  "usage": {
+    "input_tokens": 201484,
+    "cached_input_tokens": 185937,
+    "output_tokens": 543
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:15:02.285Z",
+  "seconds": 32
 }

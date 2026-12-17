@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr258_sensory_ataxic_neuropathy_otc_pyridoxine_b6_level",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-dc25ce67",
-  "started": "2026-12-17T02:30:21.603Z",
+  "branch": "hcua-v3-gui-astra-57617023-at1717426800000",
+  "started": "2026-12-17T22:56:19.627Z",
   "exit": 0,
-  "finished": "2026-12-17T02:32:03.915Z",
-  "seconds": 102
+  "turns": 1,
+  "usage": {
+    "input_tokens": 573759,
+    "cached_input_tokens": 540319,
+    "output_tokens": 2094
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:57:46.011Z",
+  "seconds": 86
 }

@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr260_rapid_virilization_testosterone_tumor_workup",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-750362e2-at1717426800000",
+  "started": "2026-12-17T23:17:23.503Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 45,
+  "cost_usd": 1.0077058,
+  "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 50853,
+    "cache_read_input_tokens": 1875289,
+    "output_tokens": 11280,
+    "output_tokens_details": {
+      "thinking_tokens": 1537
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 50853,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1352,
+        "cache_read_input_tokens": 87220,
+        "cache_creation_input_tokens": 2829,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2829
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:19:23.740Z",
+  "seconds": 120
+}

@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-fb89d8ab",
-  "started": "2026-12-17T02:39:44.791Z",
+  "branch": "hcua-v3-gui-hydrogen-a9a091a5-at1717426800000",
+  "started": "2026-12-17T23:12:25.943Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:41:34.445Z",
-  "seconds": 110
+  "stop": "final",
+  "turns": 72,
+  "usage": {
+    "input_tokens": 1329583,
+    "output_tokens": 5025,
+    "cached_tokens": 718630,
+    "thoughts_tokens": 5925,
+    "total_tokens": 1340533
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:15:50.597Z",
+  "seconds": 205
 }

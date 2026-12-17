@@ -1,11 +1,23 @@
 {
+  "at": 1665957360000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "svt_tuberous_sclerosis",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-c8b3450e",
-  "started": "2026-12-17T04:09:44.332Z",
+  "branch": "pb-v3-gui-astra-c30729ab-at1665957360000",
+  "started": "2026-12-17T23:17:56.520Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:11:29.699Z",
-  "seconds": 105
+  "turns": 1,
+  "usage": {
+    "input_tokens": 752463,
+    "cached_input_tokens": 724018,
+    "output_tokens": 3326
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:20:37.734Z",
+  "seconds": 161
 }

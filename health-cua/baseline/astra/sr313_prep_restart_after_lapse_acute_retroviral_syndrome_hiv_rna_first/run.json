@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-ca606e12",
-  "started": "2026-12-17T02:47:10.784Z",
+  "branch": "hcua-v3-gui-astra-dceda544-at1717426800000",
+  "started": "2026-12-17T22:57:52.056Z",
   "exit": 0,
-  "finished": "2026-12-17T02:49:00.667Z",
-  "seconds": 110
+  "turns": 1,
+  "usage": {
+    "input_tokens": 410557,
+    "cached_input_tokens": 388831,
+    "output_tokens": 1920
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:59:21.055Z",
+  "seconds": 89
 }

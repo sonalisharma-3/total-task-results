@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-fable-219c3a3b-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-fable-219c3a3b-at1717426800000 on every address. Target patient: Patient/sr-212.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Persistent Olecranon Bursitis Despite Antibiotics
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic medical center infectious diseases clinic (Practitioner ID: dr-lorcan-fitzmaurice). A patient (MRN SYN-9469998) is referred for persistent right olecranon bursitis after two antibiotic courses. The referring clinician requests guidance on next steps.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review the course, the aspirate results and all prior encounters, including nurse visits
+   - Identify exposures and host factors relevant to the cause
+
+2. **Assess the infection status**
+   - Decide whether this represents treatment failure, recurrence or a non-bacterial process
+   - Consider the need for additional diagnostic evaluation
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic studies needed, specifying specimen handling
+   - Decide on antimicrobial therapy, procedures and any treatments to avoid
+
+4. **Document your assessment**
+   - Summarize the key findings, the differential diagnosis and the actionable recommendations
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/id_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

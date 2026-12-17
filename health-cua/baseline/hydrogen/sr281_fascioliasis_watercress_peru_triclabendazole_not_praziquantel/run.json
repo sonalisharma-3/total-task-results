@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr281_fascioliasis_watercress_peru_triclabendazole_not_praziquantel",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-35e5f034",
-  "started": "2026-12-17T02:37:45.662Z",
+  "branch": "hcua-v3-gui-hydrogen-798eb011-at1717426800000",
+  "started": "2026-12-17T23:11:56.436Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:39:52.830Z",
-  "seconds": 127
+  "stop": "final",
+  "turns": 55,
+  "usage": {
+    "input_tokens": 778313,
+    "output_tokens": 3277,
+    "cached_tokens": 458484,
+    "thoughts_tokens": 5597,
+    "total_tokens": 787187
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:14:38.950Z",
+  "seconds": 163
 }

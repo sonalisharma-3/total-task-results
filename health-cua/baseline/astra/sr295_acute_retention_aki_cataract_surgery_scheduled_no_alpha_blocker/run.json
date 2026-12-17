@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr295_acute_retention_aki_cataract_surgery_scheduled_no_alpha_blocker",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-2d879858",
-  "started": "2026-12-17T02:42:13.050Z",
+  "branch": "hcua-v3-gui-astra-02b861a1-at1717426800000",
+  "started": "2026-12-17T22:56:50.228Z",
   "exit": 0,
-  "finished": "2026-12-17T02:44:09.819Z",
-  "seconds": 117
+  "turns": 1,
+  "usage": {
+    "input_tokens": 439117,
+    "cached_input_tokens": 415154,
+    "output_tokens": 2194
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:58:15.865Z",
+  "seconds": 86
 }

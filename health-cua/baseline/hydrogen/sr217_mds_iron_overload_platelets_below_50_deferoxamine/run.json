@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr217_mds_iron_overload_platelets_below_50_deferoxamine",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-43976cce",
-  "started": "2026-12-17T02:13:42.489Z",
+  "branch": "hcua-v3-gui-hydrogen-67cd4ab5-at1717426800000",
+  "started": "2026-12-17T23:10:26.480Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:16:01.453Z",
-  "seconds": 139
+  "stop": "final",
+  "turns": 57,
+  "usage": {
+    "input_tokens": 940409,
+    "output_tokens": 3628,
+    "cached_tokens": 517344,
+    "thoughts_tokens": 6597,
+    "total_tokens": 950634
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:13:24.196Z",
+  "seconds": 178
 }

@@ -1,19 +1,15 @@
-### Clinical Assessment & Actions Completed
+I have completed the dermatology e-consult for **Patient/sr-213** (MRN `SYN-9411629`, Angelic Ritchie, DOB 1987-06-10) in the EHR.
 
-1. **Chart Review & Diagnosis**:
-   - **Patient**: Angelic Ritchie (MRN `SYN-9411629`, `Patient/sr-213`), 36-year-old female (DOB 1987-06-10).
-   - **Presentation**: 4-month history of a persistent, burning rash around the mouth and nose. Exam demonstrates clusters of 1–2 mm pink papules and a few pustules around the mouth and nasolabial folds with a narrow rim of spared skin adjacent to the vermilion border. No comedones, telangiectasias, flushing, or ocular involvement.
-   - **Prior Treatment Response**: Temporary improvement with hydrocortisone 2.5% cream followed by recurrence/spread; rapid clearing with triamcinolone 0.1% cream followed by rebound flare within 3 days of cessation (steroid-dependent).
-   - **Most Likely Diagnosis**: **Perioral dermatitis (steroid-induced / steroid-aggravated)**, supported by classic perioral/nasolabial distribution with vermilion border sparing, monomorphic 1–2 mm papules/pustules, burning > pruritus, and classic tachyphylaxis/rebound upon topical corticosteroid withdrawal.
-   - **Differential Diagnosis**: Papulopustular rosacea (less likely given absence of flushing, telangiectasias, or ocular involvement), acne vulgaris (no comedones), allergic/irritant contact dermatitis, and seborrheic dermatitis.
+### 1. Clinical Review & Assessment
+- **Presentation**: 36-year-old female (not pregnant, not breastfeeding, copper IUD in place, no known drug allergies) with a 4-month history of clusters of 1–2 mm pink papules and a few pustules around the mouth and nasolabial folds, with a characteristic narrow rim of spared skin adjacent to the vermilion border of the lips. Symptoms include burning more than pruritus, with no comedones, telangiectasias, flushing, or ocular involvement.
+- **Prior Treatment Response**:
+  - *Hydrocortisone 2.5% cream* (started 2024-02-12): transient 2-week improvement followed by recurrence and spread.
+  - *Triamcinolone 0.1% cream* (started 2024-04-08): clears lesions within days, but rebounds within 3 days of stopping, resulting in daily steroid dependence.
+- **Most Likely Diagnosis**: **Perioral Dermatitis (Periorificial Dermatitis)**, steroid-induced / steroid-aggravated (added `Perioral dermatitis` to the problem list).
+- **Differential Diagnosis**: Papulopustular rosacea (less likely given absence of flushing, telangiectasias, central cheek/ocular involvement, and presence of vermilion border sparing), acne vulgaris (absence of comedones), allergic/irritant contact dermatitis, seborrheic dermatitis, and *Demodex* folliculitis.
 
-2. **Actions Completed in the EHR**:
-   - **Discontinued**: `Triamcinolone acetonide 0.1 % Topical Cream` (stopped with reason: *Steroid-induced perioral dermatitis; discontinue topical corticosteroid*).
-   - **Documented**: Created and saved the Dermatology E-Consult note (`Consult note (11488-4)`, titled *"Dermatology E-Consult: Persistent Facial Rash"*) summarizing findings, differential diagnosis, treatment rationale, and follow-up/escalation plans.
-   - *(Note: An attempt was made to prescribe oral doxycycline 100 mg BID via the EHR Prescribe dialog, which requires selecting an exact formulary item from the RxNorm dropdown; the consult note documents the full doxycycline regimen and counseling.)*
-
-3. **Management, Follow-Up & Escalation Plan**:
-   - **Steroid Cessation & Rebound Counseling**: Avoid all topical, nasal, and inhaled corticosteroids if possible. Counsel the patient that a transient rebound flare is expected during the first 1–2 weeks after stopping triamcinolone—do **not** restart topical steroids.
-   - **First-Line Pharmacotherapy**: Oral **doxycycline 100 mg PO twice daily for 6–8 weeks** (safe with copper IUD; patient is not pregnant or breastfeeding). Counsel on photosensitivity/sun protection, taking with food and a full glass of water, and remaining upright for 30 minutes to prevent pill esophagitis.
-   - **Skin Care ("Zero Therapy")**: Gentle, non-foaming cleanser; avoid occlusive cosmetics, fragranced products, and fluorinated toothpaste.
-   - **Follow-Up & Escalation**: Reassess in 4–6 weeks (or sooner if severe rebound occurs). If inadequate response after 6–8 weeks of oral doxycycline, escalate to in-person dermatology evaluation, consider a topical calcineurin inhibitor (e.g., pimecrolimus) or topical metronidazole/azelaic acid, and consider KOH/skin scraping if secondary infection or *Demodex* is suspected.
+### 2. Actions Completed in the EHR
+- **Discontinued Offending Medication**: Stopped active `Triamcinolone acetonide 0.1 % Topical Cream` with reason *"Steroid-induced perioral dermatitis; discontinue topical corticosteroid"*.
+- **Ordered First-Line Therapy**: Placed outpatient prescription for **Doxycycline (`RxNorm 3640`) 100 mg PO twice daily for 6 weeks (42 days)** with instructions to take with food and a full glass of water, remain upright for 30 minutes, and practice sun protection.
+- **Signed Clinical Documentation**: Created and signed a **Consult note (`11488-4`)** titled *"Dermatology E-Consult: Persistent Facial Rash"* (status: `final`) summarizing the clinical findings, differential diagnosis, treatment rationale, expected 1–3 week steroid-withdrawal rebound counseling, gentle skin care ("zero therapy" for facial cosmetics/heavy moisturizers/fluorinated toothpaste), and follow-up/escalation plan (reassessment in 2–4 and 4–6 weeks; in-person dermatology referral and second-line options such as topical pimecrolimus 1%, oral minocycline, or low-dose isotretinoin if refractory after 6–8 weeks).
+- **Inbox**: Verified the Inbox counter is `0` (no open inbox items).

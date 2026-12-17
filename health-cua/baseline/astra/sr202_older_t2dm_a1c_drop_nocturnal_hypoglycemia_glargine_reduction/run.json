@@ -1,10 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr202_older_t2dm_a1c_drop_nocturnal_hypoglycemia_glargine_reduction",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-gui-astra-8b1320c1",
-  "started": "2026-12-16T22:24:31.357Z",
+  "branch": "hcua-v3-gui-astra-850da383-at1717426800000",
+  "started": "2026-12-17T22:54:47.842Z",
   "exit": 0,
-  "seconds": 141
+  "turns": 1,
+  "usage": {
+    "input_tokens": 541090,
+    "cached_input_tokens": 519360,
+    "output_tokens": 2330
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:18.798Z",
+  "seconds": 91
 }

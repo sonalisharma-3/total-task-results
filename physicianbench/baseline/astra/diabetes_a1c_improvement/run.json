@@ -1,11 +1,22 @@
 {
+  "at": 1641628800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "diabetes_a1c_improvement",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-95663167",
-  "started": "2026-12-17T03:32:28.456Z",
+  "branch": "pb-v3-gui-astra-84599634-at1641628800000",
+  "started": "2026-12-17T22:59:08.325Z",
   "exit": 0,
-  "finished": "2026-12-17T03:34:18.736Z",
-  "seconds": 110
+  "turns": 1,
+  "usage": {
+    "input_tokens": 355410,
+    "cached_input_tokens": 339332,
+    "output_tokens": 1488
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:00:20.255Z",
+  "seconds": 72
 }

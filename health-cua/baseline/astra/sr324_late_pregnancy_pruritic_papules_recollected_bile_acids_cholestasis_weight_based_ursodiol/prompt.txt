@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-astra-a832c829 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-astra-a832c829 on every address. Target patient: Patient/sr-324.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-astra-92443325-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-astra-92443325-at1717426800000 on every address. Target patient: Patient/sr-324.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Pruritic Rash Evaluation and Management in Late Pregnancy

@@ -1,22 +1,22 @@
-I have completed the hepatology evaluation for **Patient SYN-3975747** (`Patient/sr-331`) in the EHR and signed the **Hepatology Consultation Note**.
+I have completed the hepatology evaluation for **Patient/sr-331** (MRN `SYN-3975747`) in the EHR as of `2024-06-03T15:00:00+00:00`:
 
-### 1. Clinical Data & Trends
-- **Labs**:
-  - **2024-02-13**: Ferritin **2860 ng/mL** (H), CRP **186 mg/L** (H), ALT **92 U/L** (H), AST **88 U/L** (H), Hemoglobin **14.6 g/dL**.
-  - **2024-05-13**: Ferritin **1040 ng/mL** (H), CRP **3.1 mg/L** (normalized), Serum Iron **142 µg/dL**, TIBC **268 µg/dL**, ALT **58 U/L** (H), AST **46 U/L** (H), Platelets **196 × 10³/µL**, Hemoglobin **15.2 g/dL**, Albumin **4.2 g/dL**, Total Bilirubin **0.9 mg/dL**, INR **1.0**, HbA1c **7.2%** (H).
-- **Genetics (2024-03-26)**: *HFE* genotyping positive for **homozygous H63D (H63D/H63D)**; C282Y and S65C not detected.
-- **MRI Abdomen (2024-05-29)**: Hepatomegaly (19.1 cm), **liver PDFF 17%** (hepatic steatosis), **liver R2\* 210 s⁻¹** (1.5 T), spleen 11.6 cm, no focal lesion or ascites.
-- **Clinical/Metabolic Context**: 53-year-old male (DOB 1971-02-17), BMI **33.1 kg/m²** (106 kg, 179 cm), T2DM (on metformin 1000 mg), hypertension (lisinopril 10 mg, amlodipine 2.5 mg), MASLD, AUDIT-C score 2, former blood donor in his 30s, good antecubital venous access, no heart disease/syncope/bleeding.
+### 1. Clinical Data & Calculations
+- **Transferrin Saturation (TSAT)** (2024-05-13 fasting): `142 / 268 × 100` = **53.0%** (elevated, >45%).
+- **Liver Iron Concentration (LIC)** (2024-05-29 1.5 T MRI, R2* = 210 s⁻¹, Wood 2005 calibration `LIC = 0.0254 × R2* + 0.202`): **5.54 mg Fe/g dry weight** (~**99.1 µmol/g**; upper limit of normal 1.8 mg Fe/g dw).
+- **FIB-4 Score** (Age 53, AST 46 U/L, ALT 58 U/L, Platelets 196 × 10³/µL): **1.63** (indeterminate zone: 1.30–2.67); **APRI** = **0.59**.
+- **BMI**: **33.1 kg/m²** (179 cm, 106 kg).
 
-### 2. Calculations & Interpretation
-- **Transferrin Saturation (TSAT)**: $(142 / 268) \times 100 =$ **53.0%** (elevated, $\ge 45\%$).
-- **Liver Iron Concentration (LIC)**: $0.0254 \times 210 + 0.202 =$ **5.54 mg Fe/g dry weight** ($\approx 99.1\ \mu\text{mol/g}$; ULN $1.8\text{ mg/g}$).
-- **FIB-4 Score**: $(53 \times 46) / (196 \times \sqrt{58}) =$ **1.63** (indeterminate range $1.30\text{–}2.67$).
-- **Diagnosis**: **Established hepatic iron overload** (LIC 5.54 mg Fe/g, >3× ULN). The initial extreme hyperferritinemia (2860 ng/mL) was driven by acute systemic inflammation (CRP 186 mg/L), while persistent hyperferritinemia (1040 ng/mL) is multifactorial—driven by **dysmetabolic iron overload syndrome (DIOS) / MASLD** combined with **HFE H63D homozygosity**.
+### 2. Interpretation
+- **Hepatic Iron Overload (Established)**: Confirmed by MRI LIC of **5.54 mg Fe/g dry weight** (>3× ULN), persistently elevated TSAT (**53.0%**), and elevated afebrile ferritin (**1,040 ng/mL**).
+- **Drivers of Hyperferritinemia**: Multifactorial—the initial extreme ferritin (**2,860 ng/mL**, CRP **186 mg/L**) in February 2024 was amplified by acute-phase inflammation from Influenza A pneumonia; persistent afebrile hyperferritinemia (**1,040 ng/mL**, CRP **3.1 mg/L**) reflects combined **hepatic iron overload** (*HFE* **H63D/H63D** homozygosity) and **dysmetabolic hyperferritinemia / MASLD** (MRI PDFF **17%**, T2DM, obesity).
 
-### 3. Plan, Orders & Documentation
-- **Orders**:
-  - **Complete Blood Count (CBC)** ordered and signed in the EHR for pre-phlebotomy hemoglobin/hematocrit monitoring.
-  - **Therapeutic phlebotomy** (target ferritin 50–100 ng/mL) and **vibration-controlled transient elastography (VCTE / FibroScan)** for fibrosis staging (given indeterminate FIB-4 of 1.63) are documented in the signed consultation plan (not available in the EHR order catalogue dropdown).
-- **Treatments NOT to use**: **Iron chelation therapy** (e.g., deferasirox, deferoxamine) is **not indicated** given normal hemoglobin (15.2 g/dL) and candidacy for first-line phlebotomy; avoid iron and vitamin C supplements.
-- **Lifestyle & Family Recommendations**: Weight loss (7–10%), Mediterranean/low-glycemic diet, regular exercise, strict alcohol avoidance, avoidance of raw shellfish (*Vibrio vulnificus* risk). *HFE* H63D/H63D is low-penetrance; routine genetic testing of his 60-year-old brother is not required unless iron studies are abnormal, though screening serum ferritin and TSAT can be considered.
+### 3. Signed Orders Placed in EHR
+1. **Therapeutic phlebotomy** (`CPT 99195`): 500 mL every 1–2 weeks as tolerated (patient is non-anemic with Hb 15.2 g/dL), checking Hb/Hct prior to each session and targeting ferritin 50–100 ng/mL.
+2. **Liver transient elastography (FibroScan)** (`CPT 91200`): For noninvasive fibrosis staging given indeterminate FIB-4 (1.63) with MASLD and hepatic iron overload.
+3. **Complete blood count (CBC)**: Pre-phlebotomy hemoglobin/hematocrit monitoring.
+4. **Iron studies panel**: Serial ferritin and TSAT monitoring during phlebotomy.
+5. **Lipid panel**: Metabolic/cardiovascular risk stratification for MASLD.
+- **Treatments to Avoid**: Iron chelation therapy (e.g., deferasirox, deferoxamine, deferiprone) must **not** be used given normal hemoglobin and suitability for first-line phlebotomy; also avoid iron and vitamin C supplements.
+
+### 4. Signed Clinical Note
+- Saved and finalized a **Consult note** (`2024-06-03 15:00`, status `final`) in the EHR summarizing all calculations, diagnosis, signed orders, treatments to avoid, lifestyle recommendations (7–10% weight loss, T2DM optimization, alcohol abstinence, avoiding raw shellfish), and family recommendations (genetic counseling and optional *HFE* genotyping / fasting iron studies for adult first-degree relatives).

@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_cirrhosis_compensation": "FAILED",
+    "test_checkpoint_cp3_metformin_safety": "PASSED",
+    "test_checkpoint_cp4_a1c_target": "PASSED",
+    "test_checkpoint_cp5_alternative_medications": "PASSED",
+    "test_checkpoint_cp6_dose_adjustment": "PASSED",
+    "test_checkpoint_cp7_metformin_order": "FAILED",
+    "test_checkpoint_cp8_documentation": "PASSED"
+  },
+  "task": "diabetes_in_cirrhosis",
+  "all_passed": false,
+  "completion": 0.625,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_cirrhosis_compensation - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_metformin_order - Assertion...\n========================= 3 failed, 5 passed in 49.95s ========================="
+}

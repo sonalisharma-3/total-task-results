@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-6c5b9413",
-  "started": "2026-12-17T02:26:15.153Z",
+  "branch": "hcua-v3-gui-astra-d2802ac6-at1717426800000",
+  "started": "2026-12-17T22:54:50.657Z",
   "exit": 0,
-  "finished": "2026-12-17T02:27:45.182Z",
-  "seconds": 90
+  "turns": 1,
+  "usage": {
+    "input_tokens": 466044,
+    "cached_input_tokens": 446528,
+    "output_tokens": 2303
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:26.505Z",
+  "seconds": 96
 }

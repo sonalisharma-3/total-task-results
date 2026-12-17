@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-78c0272b",
-  "started": "2026-12-17T02:28:57.584Z",
+  "branch": "hcua-v3-gui-neon-efe5d628-at1717426800000",
+  "started": "2026-12-17T23:16:08.705Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:32:34.470Z",
-  "seconds": 217
+  "stop": "final",
+  "turns": 50,
+  "usage": {
+    "input_tokens": 681436,
+    "output_tokens": 3453,
+    "cached_tokens": 357541,
+    "thoughts_tokens": 5738,
+    "total_tokens": 690627
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:20:46.562Z",
+  "seconds": 278
 }

@@ -1,3 +1,1 @@
-The signed ID consult note is saved in the chart. It records the exposure and symptoms, recommends distinct confirmatory *T. cruzi* serologic assays and cardiac assessment, defers antiparasitic treatment until after pregnancy, and includes recommendations for her son and the newborn.
-
-I could not place a signed diagnostic order: the EHR’s order composer accepted typed test names but did not add them to the chart. The inbox showed no patient messages or referral item to mark done.
+I signed in as a physician, but couldn’t complete the chart work: the patient search for `sr-242` showed no result, and the dashboard inbox counter showed 0. I couldn’t review the patient’s exposure history, symptoms, pregnancy status, or screening result, so I didn’t place orders or document a clinical plan without those details. No work was saved and no inbox item was marked done.

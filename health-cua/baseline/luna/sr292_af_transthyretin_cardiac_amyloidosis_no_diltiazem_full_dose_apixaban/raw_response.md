@@ -1,3 +1,1 @@
-I reviewed the primary care note, labs, and scanned cardiology record. The outside record shows findings strongly suggestive of cardiac amyloidosis, with monoclonal protein testing still pending. I signed the e-consult note documenting the AF stroke risk, apixaban 5 mg twice daily rationale, rate-control cautions, and follow-up. I also created the urgent cardiology/amyloidosis coordination task and marked it done in the inbox.
-
-**The apixaban order was not placed.** The EHR rejected the medication text because it required selecting a formulary entry, and I could not complete that selection through the available interface. No medication order was signed.
+I signed in as a physician, but couldn’t complete the chart review or place orders: the patient search for MRN SYN-0049259 showed no results, and the inbox counter showed 0. No clinical note or orders were created.

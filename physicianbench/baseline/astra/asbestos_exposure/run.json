@@ -1,11 +1,23 @@
 {
+  "at": 1664780400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "asbestos_exposure",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-ffe26655",
-  "started": "2026-12-17T03:24:31.126Z",
+  "branch": "pb-v3-gui-astra-65a5ecbf-at1664780400000",
+  "started": "2026-12-17T23:15:02.350Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:26:37.615Z",
-  "seconds": 126
+  "turns": 1,
+  "usage": {
+    "input_tokens": 563627,
+    "cached_input_tokens": 548588,
+    "output_tokens": 2780
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:17:22.416Z",
+  "seconds": 140
 }

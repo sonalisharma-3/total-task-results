@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-e9d81cbe-at1717426800000",
+  "started": "2026-12-17T23:04:12.574Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 49,
+  "cost_usd": 2.1577529999999996,
+  "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 73117,
+    "cache_read_input_tokens": 2659325,
+    "output_tokens": 11388,
+    "output_tokens_details": {
+      "thinking_tokens": 1847
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 73117,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1106,
+        "cache_read_input_tokens": 110868,
+        "cache_creation_input_tokens": 1445,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1445
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:06:16.234Z",
+  "seconds": 124
+}

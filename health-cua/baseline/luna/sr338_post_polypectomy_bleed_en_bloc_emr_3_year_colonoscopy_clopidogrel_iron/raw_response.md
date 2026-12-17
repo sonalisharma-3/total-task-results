@@ -1,3 +1,1 @@
-I signed the follow-up note, placed a signed CBC order with the July 1 follow-up date in its reason, created the follow-up coordination task, and marked that inbox item done.
-
-I could not complete all the requested orders. The EHR rejected the clopidogrel prescription because it required a formulary selection that I could not make through the interface. I also did not place signed iron-study or colonoscopy orders. The note records the clinical plan and follow-up dates, but those items still need orders entered.
+I signed in as a physician, but the patient search returned no chart for `sr-338`; the patient list showed unrelated records, so I couldn’t review the clinical documents or safely determine the orders and follow-up plan. I haven’t placed orders or signed a note. The requested work remains incomplete.

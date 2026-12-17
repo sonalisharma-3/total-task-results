@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "hcua-v2-gui-hydrogen-ae059afd",
-  "started": "2026-12-17T02:35:31.676Z",
+  "branch": "hcua-v3-gui-hydrogen-910473fd-at1717426800000",
+  "started": "2026-12-17T23:11:45.310Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:37:32.393Z",
-  "seconds": 121
+  "stop": "final",
+  "turns": 46,
+  "usage": {
+    "input_tokens": 687795,
+    "output_tokens": 3553,
+    "cached_tokens": 359092,
+    "thoughts_tokens": 4422,
+    "total_tokens": 695770
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:14:10.395Z",
+  "seconds": 145
 }

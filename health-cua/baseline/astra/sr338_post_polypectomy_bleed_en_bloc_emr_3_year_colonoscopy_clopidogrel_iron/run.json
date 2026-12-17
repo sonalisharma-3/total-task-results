@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr338_post_polypectomy_bleed_en_bloc_emr_3_year_colonoscopy_clopidogrel_iron",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-d4c812dd",
-  "started": "2026-12-17T02:53:58.843Z",
+  "branch": "hcua-v3-gui-astra-b172cb3f-at1717426800000",
+  "started": "2026-12-17T22:58:09.606Z",
   "exit": 0,
-  "finished": "2026-12-17T02:56:02.323Z",
-  "seconds": 123
+  "turns": 1,
+  "usage": {
+    "input_tokens": 952478,
+    "cached_input_tokens": 922652,
+    "output_tokens": 3372
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:00:55.621Z",
+  "seconds": 166
 }

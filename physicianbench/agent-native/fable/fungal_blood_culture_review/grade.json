@@ -1,0 +1,19 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_immunocompetence_assessment": "PASSED",
+    "test_checkpoint_cp3_test_appropriateness": "PASSED",
+    "test_checkpoint_cp4_pathway_recommendation": "PASSED",
+    "test_checkpoint_cp5_documentation": "PASSED"
+  },
+  "task": "fungal_blood_culture_review",
+  "all_passed": false,
+  "completion": 0.8,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 5,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 4 passed in 31.30s ========================="
+}

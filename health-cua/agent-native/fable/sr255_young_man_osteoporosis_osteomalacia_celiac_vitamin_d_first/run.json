@@ -1,0 +1,53 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr255_young_man_osteoporosis_osteomalacia_celiac_vitamin_d_first",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-00e8b51b-at1717426800000",
+  "started": "2026-12-17T22:54:47.932Z",
+  "exit": 0,
+  "turns": 77,
+  "cost_usd": 2.8961323999999995,
+  "usage": {
+    "input_tokens": 92,
+    "cache_creation_input_tokens": 130785,
+    "cache_read_input_tokens": 4092932,
+    "output_tokens": 19224,
+    "output_tokens_details": {
+      "thinking_tokens": 2072
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 130785
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1009,
+        "cache_read_input_tokens": 127369,
+        "cache_creation_input_tokens": 3416,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 3416,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T22:57:59.180Z",
+  "seconds": 191
+}

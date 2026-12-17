@@ -1,11 +1,22 @@
 {
+  "at": 1679814000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 3,
   "task": "aberrant_drug_screen",
   "arm": "agent-native",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-mac-an-astra-f0b8d188",
-  "started": "2026-12-17T01:10:00.332Z",
+  "branch": "pb-v3-an-astra-5f7ba843-at1679814000000",
+  "started": "2026-12-17T22:52:20.062Z",
   "exit": 0,
-  "finished": "2026-12-17T01:16:50.712Z",
-  "seconds": 410
+  "turns": 1,
+  "usage": {
+    "input_tokens": 172485,
+    "cached_input_tokens": 144358,
+    "output_tokens": 3156
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:53:36.530Z",
+  "seconds": 76
 }

@@ -1,0 +1,54 @@
+{
+  "at": 1705111140000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "hyponatremia_siadh_workup",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-an-fable-a6b4e547-at1705111140000",
+  "started": "2026-12-17T23:04:30.087Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 83,
+  "cost_usd": 3.9011552000000016,
+  "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 138342,
+    "cache_read_input_tokens": 4198256,
+    "output_tokens": 21188,
+    "output_tokens_details": {
+      "thinking_tokens": 3483
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 138342,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3581,
+        "cache_read_input_tokens": 174412,
+        "cache_creation_input_tokens": 3126,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3126
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:08:00.718Z",
+  "seconds": 211
+}

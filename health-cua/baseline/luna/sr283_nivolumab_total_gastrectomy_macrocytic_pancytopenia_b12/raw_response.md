@@ -1,3 +1,1 @@
-Completed the hematology consult in the EHR and signed the note. It documents suspected post-gastrectomy B12 deficiency with megaloblastic pancytopenia, recommends confirmatory nutritional studies and empiric B12 after blood draw, advises holding nivolumab without starting steroids, and sets criteria for marrow biopsy if counts do not respond.
-
-Placed CBC and CMP orders and placed nivolumab on hold. The EHR showed no inbox requests to complete. I could not place the B12, folate, MMA, homocysteine, or copper orders: the catalog field required choosing a catalog entry, and those searches did not produce a selectable entry. The note records these recommended studies for follow-up.
+I signed in as a physician, but the patient search did not return a chart for `sr-283`, and I could not review the clinical data needed to make safe orders or document a patient-specific assessment. I haven’t placed orders or signed a note.

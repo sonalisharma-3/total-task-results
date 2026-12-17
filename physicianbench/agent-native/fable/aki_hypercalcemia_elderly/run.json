@@ -1,0 +1,53 @@
+{
+  "at": 1688346600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "aki_hypercalcemia_elderly",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-an-fable-ad635e79-at1688346600000",
+  "started": "2026-12-17T22:55:03.114Z",
+  "exit": 0,
+  "turns": 64,
+  "cost_usd": 3.191994400000001,
+  "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 145125,
+    "cache_read_input_tokens": 4338962,
+    "output_tokens": 21811,
+    "output_tokens_details": {
+      "thinking_tokens": 3676
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 145125
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 5092,
+        "cache_read_input_tokens": 179551,
+        "cache_creation_input_tokens": 4770,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 4770,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T22:58:36.874Z",
+  "seconds": 214
+}

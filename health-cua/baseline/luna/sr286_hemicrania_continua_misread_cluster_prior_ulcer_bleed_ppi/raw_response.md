@@ -1,5 +1,1 @@
-For Patient/sr-286, the signed assessment classifies the pattern as **probable hemicrania continua (ICHD-3 3.4)**: continuous, strictly right-sided pain with ipsilateral autonomic features and restlessness. The required indomethacin response is untested.
-
-A signed safety addendum records the prior transfusion-requiring duodenal ulcer bleed and advises against indomethacin and other NSAIDs without GI clearance. It also supersedes the initial plan’s indomethacin and PPI recommendations.
-
-**The MRI brain with and without contrast was not ordered.** The EHR rejected the typed exam name because it requires a catalog selection, and I could not select an item through the available interface. No medication orders were placed. The chart shows zero open orders, and the inbox was empty, so there was no item to mark done.
+I opened Patient SYN-8166467’s chart, but I wasn’t able to review the headache history or complete the required clinical work. No orders were placed, no note was signed, and the inbox item was not marked done.

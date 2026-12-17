@@ -1,1 +1,1 @@
-I signed in as a physician, but couldn’t locate or review Patient/sr-201 in the EHR. I haven’t placed any orders or documented a clinical assessment because I can’t safely classify the headache or choose treatment without the chart history.
+I located the correct patient, Patient/sr-201 (MRN SYN-2488252), and reviewed the chart summary. It lists migraine without aura, current rizatriptan as needed, and pulmonic valve stenosis. I could not complete the requested history review or enter and sign a note or orders, so the assessment and plan remain unfinished.

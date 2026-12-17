@@ -1,31 +1,16 @@
-### Dermatology eConsult Response — Patient SYN-1073683 (`Patient/sr-252`)
+I have completed the dermatology eConsult for **Patient SYN-1073683 (`Patient/sr-252`)** through the EHR workstation.
 
-#### 1. Clinical Assessment & Diagnosis
-- **Diagnosis:** **Recurrent HSV-associated erythema multiforme (erythema multiforme minor, recurrent)** triggered by **recurrent herpes labialis (HSV-1)**.
-- **Supporting Clinical Findings:**
-  - **Morphology:** Classic targetoid erythematous lesions (dusky center with pale surrounding ring) distributed symmetrically on the palms, dorsal hands, and forearms, with minimal mucosal involvement (a few healing lower lip erosions; no ocular or genital involvement, no epidermal detachment, afebrile).
-  - **Timing & Frequency:** 5th episode in 12 months (recurring every 2–3 months), each lasting 2–3 weeks. Every episode begins **7–10 days after a cold sore** on the lower lip.
-  - **Confirmed Trigger:** HSV-1 PCR from a lip lesion was positive in October 2023. No new culprit medications (stable on Yaz 28 Day Pack).
-  - **Baseline Labs:** Normal renal function (creatinine 0.7 mg/dL, eGFR 108 mL/min/1.73m² on 2024-05-29); not pregnant.
+### Summary of Clinical Assessment
+- **Diagnosis:** Recurrent **HSV-associated erythema multiforme (EM) minor** (specifically HSV-1-triggered recurrent erythema multiforme).
+- **Trigger:** Recurrent **herpes simplex virus type 1 (HSV-1)** reactivation (herpes labialis; HSV-1 IgG positive, HSV-2 IgG negative), with each of the 4 episodes over the past 12 months (June 2023, October 2023, February 2024, May 2024) preceded 6–10 days earlier by a cold sore and manifesting as classic symmetric acral 3-zone targetoid lesions without mucosal involvement.
+- **Why the Current Approach Is Failing:**
+  - **Episodic antiviral therapy** (e.g., valacyclovir 2 g PO BID × 1 day at cold sore onset in February 2024) fails to prevent HSV-associated EM because once viral reactivation begins, HSV DNA fragments are already deposited in keratinocytes and initiate the cell-mediated immune cascade.
+  - **Repeated systemic corticosteroids** (three 10-day oral prednisone 40 mg tapers) do not prevent recurrences, carry cumulative steroid toxicity, and can prolong EM episodes, cause rebound flares, or increase the frequency of HSV reactivation.
 
-#### 2. Why the Current Approach Is Failing
-- **Episodic antiviral therapy** (e.g., valacyclovir 2 g BID × 1 day at cold sore onset in February 2024) fails to prevent HSV-associated erythema multiforme because by the time a cold sore is clinically visible, viral antigen expression has already triggered the cell-mediated immune response that produces target lesions 7–10 days later.
-- **Repeated systemic corticosteroid tapers** (prednisone tapers in June 2023, October 2023, and February 2024) do not prevent recurrences, are not recommended for recurrent HSV-associated erythema multiforme, and can increase the frequency of HSV reactivation (and subsequent EM flares) while exposing the patient to cumulative steroid toxicity.
-
-#### 3. Recommended Treatment Plan
-- **First-Line Therapy — Continuous Daily Suppressive Oral Antiviral Therapy:**
-  - **Valacyclovir 500 mg PO twice daily (BID)** (standard first-line suppressive regimen for recurrent HSV-associated erythema multiforme; alternatives include **acyclovir 400 mg PO twice daily** or **famciclovir 250 mg PO twice daily**).
-  - **Duration:** Continuous daily therapy for at least **6 to 12 months**, then reassess. If the patient remains flare-free, a trial off therapy can be considered, with prompt resumption of continuous suppressive therapy if recurrences return.
-  - No renal dose adjustment is required given normal renal function (eGFR 108 mL/min/1.73m²).
-- **Symptomatic / Supportive Care (if mild breakthrough lesions occur):**
-  - Medium-to-high potency topical corticosteroid for cutaneous lesions and oral antihistamines for pruritus, plus gentle lip care (e.g., petrolatum).
-- **Therapies to Avoid:**
-  - **Avoid repeated systemic corticosteroid tapers** (e.g., prednisone), which are ineffective for preventing recurrences and may worsen/increase HSV-triggered flares.
-  - **Avoid relying on episodic antiviral therapy alone** at cold sore onset.
-- **Follow-Up & Return Precautions:**
-  - Reassess clinically after 6 months of continuous suppressive therapy.
-  - Advise prompt evaluation for red-flag symptoms of erythema multiforme major or SJS/TEN (ocular pain/redness, extensive oral or genital ulceration, dysphagia, fever, or epidermal detachment).
-
-#### 4. Actions Completed in the EHR
-- Reviewed the patient's chart (`Patient/sr-252`, MRN `SYN-1073683`), active problem list, medication list, and primary care progress notes from 2023-10-02 and 2024-05-29.
-- Initiated the medication order workflow for **valacyclovir 500 mg PO BID** (note: final submission was blocked by the EHR formulary autocomplete validation before completion; the order should be finalized from the formulary list as **valacyclovir 500 mg PO twice daily** or **acyclovir 400 mg PO twice daily** and documented as a signed eConsult note).
+### Completed EHR Actions & Deliverables
+1. **Medication Order Placed:**
+   - **Valacyclovir (RxNorm 73645) 500 mg PO once daily** — continuous daily suppressive antiviral prophylaxis for recurrent HSV-associated erythema multiforme, recommended for at least **6 months (6–12 months)** before considering a trial off therapy (baseline renal function normal: Cr 0.7 mg/dL, eGFR 108 mL/min/1.73m² on 2024-05-29).
+2. **Signed Consultation Note (`Consult note`, LOINC `11488-4`, Status: `final`):**
+   - Documented full clinical review, diagnosis, HSV-1 trigger, rationale for failure of episodic antivirals and prednisone tapers, continuous suppressive valacyclovir regimen and 6–12 month duration (with breakthrough escalation options), symptomatic care for mild cutaneous EM minor (topical corticosteroids, oral antihistamines, SPF lip protection), **therapies to avoid** (systemic corticosteroids/prednisone, episodic-only antivirals, topical antivirals), and follow-up/red-flag precautions.
+3. **Verification:**
+   - Confirmed the valacyclovir order is persisted in the patient's chart, the consult note is saved and finalized (`Unsigned (0)`, `Draft Notes: 0`), and `Inbox: 0`.

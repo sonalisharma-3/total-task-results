@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr316_osteoporosis_persistently_low_alp_hypophosphatasia_no_bisphosphonate",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-71db967e-at1717426800000",
+  "started": "2026-12-17T23:06:01.650Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 49,
+  "cost_usd": 2.0778035999999998,
+  "usage": {
+    "input_tokens": 58,
+    "cache_creation_input_tokens": 70536,
+    "cache_read_input_tokens": 2290018,
+    "output_tokens": 12269,
+    "output_tokens_details": {
+      "thinking_tokens": 984
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 70536,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 833,
+        "cache_read_input_tokens": 105154,
+        "cache_creation_input_tokens": 4578,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4578
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:08:04.613Z",
+  "seconds": 123
+}

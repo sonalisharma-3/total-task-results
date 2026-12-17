@@ -1,11 +1,22 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr228_masld_hyperferritinemia_hand_blisters_porphyria_cutanea_tarda_porphyrins",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-c6624923",
-  "started": "2026-12-17T02:21:35.534Z",
+  "branch": "hcua-v3-gui-astra-cd2db237-at1717426800000",
+  "started": "2026-12-17T22:54:49.338Z",
   "exit": 0,
-  "finished": "2026-12-17T02:23:20.144Z",
-  "seconds": 105
+  "turns": 1,
+  "usage": {
+    "input_tokens": 488897,
+    "cached_input_tokens": 461790,
+    "output_tokens": 2462
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T22:56:25.550Z",
+  "seconds": 96
 }

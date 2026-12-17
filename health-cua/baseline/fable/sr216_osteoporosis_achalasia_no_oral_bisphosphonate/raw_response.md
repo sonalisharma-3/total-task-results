@@ -1,0 +1,10 @@
+Zoledronic acid 5 mg IV once yearly is ordered and the consult note is signed for Patient/sr-216. The order shows as "pending-verification / Awaiting pharmacy", which is where this EHR puts a placed medication order.
+
+- **Indication:** DXA on 2024-05-20 shows T-scores of −2.9 at the lumbar spine and −2.6 at the femoral neck, with FRAX hip risk 3.4% and major osteoporotic risk 17%. There are no vertebral fractures; her mother had a hip fracture and she had one fall in the past year.
+- **Why IV zoledronic acid:** she has Type II achalasia with delayed esophageal emptying, which rules out oral bisphosphonates. Kidney function (eGFR 77), calcium (9.4), PTH (42) and vitamin D (38 ng/mL) are all fine for an infusion, and her dental exam is up to date with no extractions planned.
+- **Alternatives:** denosumab is documented as the fallback; anabolic agents, romosozumab and raloxifene are documented as not preferred.
+- **Order as entered:** the frequency list has no yearly option, so the structured frequency is "once" and the instructions state once yearly (every 12 months), infused over at least 15 minutes.
+- **Calcium and vitamin D:** no change and no new orders. Her intake is about 1200 mg calcium a day (diet plus calcium citrate 600 mg) and vitamin D is replete on 2000 IU daily.
+- **Note:** "Endocrinology consult - Osteoporosis treatment initiation", signed; the Notes tab shows 4 notes, 0 unsigned. It covers the indication, agent choice, counselling and monitoring (creatinine, calcium and vitamin D before each infusion, repeat DXA in 1–2 years, drug-holiday review after 3 infusions, 12-month follow-up).
+
+I did not place the monitoring labs, repeat DXA or follow-up visit as orders; they are in the note's plan only. The inbox showed 0 items, so there was nothing to mark done. I did not write the optional `/workspace/output/osteoporosis_plan.txt`, since the signed note covers that deliverable.

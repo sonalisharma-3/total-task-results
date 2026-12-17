@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "hcua-v2-gui-luna-751ff317",
-  "started": "2026-12-17T02:28:57.086Z",
+  "branch": "hcua-v3-gui-luna-61ce88fe-at1717426800000",
+  "started": "2026-12-17T23:14:15.718Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:31:06.535Z",
-  "seconds": 129
+  "turns": 1,
+  "usage": {
+    "input_tokens": 144566,
+    "cached_input_tokens": 132664,
+    "output_tokens": 484
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:14:43.383Z",
+  "seconds": 28
 }

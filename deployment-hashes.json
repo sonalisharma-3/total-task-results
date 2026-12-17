@@ -1,0 +1,67 @@
+{
+  "verified_at": "2026-12-17",
+  "local_source": {
+    "repo": "/Users/sonali/Downloads/healthcare-insilico-baseline",
+    "web/ehr/chart.js": "03bd9d785832418d4fd300a39a2c26430d8a3a05969eb6b2e4ee9914a5458720",
+    "web/shared/order-picker.js": "c6941bb19dcf3bc72ab6c681a857f7071f5ce9f115356842610f833f953f979e",
+    "server/lib/catalog.mjs": "03eec7479215b59e19aad8a871d864d541506f3f4e81c7bb1d0afca736c9729f"
+  },
+  "vm1_ext_bench_vm": {
+    "git_head": "dbe712c",
+    "ports": {
+      "5200": {
+        "ehr/chart.js": "03bd9d785832418d4fd300a39a2c26430d8a3a05969eb6b2e4ee9914a5458720",
+        "shared/order-picker.js": "c6941bb19dcf3bc72ab6c681a857f7071f5ce9f115356842610f833f953f979e",
+        "catalog_counts": {
+          "medications": 151,
+          "labs": 76,
+          "imaging": 22,
+          "procedures": 26,
+          "panels": 6
+        },
+        "matches_local": true
+      }
+    }
+  },
+  "vm2_ext_bench_vm_2": {
+    "git_head": "dbe712c",
+    "ports": {
+      "5200": {
+        "ehr/chart.js": "03bd9d785832418d4fd300a39a2c26430d8a3a05969eb6b2e4ee9914a5458720",
+        "shared/order-picker.js": "c6941bb19dcf3bc72ab6c681a857f7071f5ce9f115356842610f833f953f979e",
+        "catalog_counts": {
+          "medications": 151,
+          "labs": 76,
+          "imaging": 22,
+          "procedures": 26,
+          "panels": 6
+        },
+        "matches_local": true
+      },
+      "5201": {
+        "ehr/chart.js": "03bd9d785832418d4fd300a39a2c26430d8a3a05969eb6b2e4ee9914a5458720",
+        "shared/order-picker.js": "c6941bb19dcf3bc72ab6c681a857f7071f5ce9f115356842610f833f953f979e",
+        "catalog_counts": {
+          "medications": 151,
+          "labs": 76,
+          "imaging": 22,
+          "procedures": 26,
+          "panels": 6
+        },
+        "matches_local": true
+      },
+      "5202": {
+        "ehr/chart.js": "03bd9d785832418d4fd300a39a2c26430d8a3a05969eb6b2e4ee9914a5458720",
+        "shared/order-picker.js": "c6941bb19dcf3bc72ab6c681a857f7071f5ce9f115356842610f833f953f979e",
+        "catalog_counts": {
+          "medications": 151,
+          "labs": 76,
+          "imaging": 22,
+          "procedures": 26,
+          "panels": 6
+        },
+        "matches_local": true
+      }
+    }
+  }
+}

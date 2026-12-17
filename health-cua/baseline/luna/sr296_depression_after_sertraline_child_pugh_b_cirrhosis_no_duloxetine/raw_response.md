@@ -1,3 +1,1 @@
-The signed psychiatry e-consult note is saved in Patient/sr-296’s chart. It documents the history, lab trends, medication recommendation, dose limits, agents to avoid, pain plan, and follow-up.
-
-I could not place the medication orders: the EHR rejected the typed drug names because it requires selecting a medication from its formulary list, and no selectable formulary option appeared. No orders were signed. The inbox had no follow-up request to mark done.
+I signed in as a physician, but the patient search did not return a chart or other results for `sr-296`. I couldn’t review the clinical history or safely choose and sign orders without the chart details, so no orders or note were created and no inbox item was marked done.

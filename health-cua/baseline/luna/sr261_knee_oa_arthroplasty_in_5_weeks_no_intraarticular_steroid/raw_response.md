@@ -1,3 +1,1 @@
-The signed assessment and plan is saved in Patient/sr-261’s chart. It documents the CKD rationale for avoiding oral NSAIDs, duloxetine titration and monitoring, and deferring the injection because TKA is scheduled for July 8.
-
-I could not complete the medication order: the EHR prescribing form rejected the duloxetine entries because it requires an exact formulary selection. I also found no item in the inbox or “Follow-ups and requests” folder to mark done.
+I signed in as a physician, but couldn’t locate or open the patient chart: searching for `sr-261` did not return a result. I haven’t placed an order, signed a note, or marked an inbox item done.
