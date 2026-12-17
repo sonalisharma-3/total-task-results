@@ -1,0 +1,63 @@
+{
+  "task": "REASONING-61",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-reasoning-61-607a2a",
+  "started": "2026-12-17T22:12:56.943Z",
+  "setup": "branch sandbox-e150-an-fable-reasoning-61-607a2a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 37,
+  "turns": 8,
+  "cost_usd": 0.3733623999999999,
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 16260,
+    "cache_read_input_tokens": 239812,
+    "output_tokens": 1629,
+    "output_tokens_details": {
+      "thinking_tokens": 265
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 16260,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 26,
+        "cache_read_input_tokens": 55219,
+        "cache_creation_input_tokens": 1945,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1945
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__meds_administrations": 1,
+    "mcp__agentnative__agent_context": 1,
+    "mcp__agentnative__record_query": 2,
+    "mcp__agentnative__records_inspect": 1,
+    "mcp__agentnative__medication_ledger": 1,
+    "mcp__agentnative__write_commit": 1
+  },
+  "tool_calls_total": 7,
+  "answer_parsed": true
+}

@@ -1,0 +1,58 @@
+{
+  "task": "REASONING-27",
+  "category": "REASONING",
+  "family": "RULE-HBDROP",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-reasoning-27-389168",
+  "started": "2026-12-17T22:12:44.511Z",
+  "setup": "branch sandbox-e150-an-fable-reasoning-27-389168 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 52,
+  "turns": 2,
+  "cost_usd": 0.1585642,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 11673,
+    "cache_read_input_tokens": 86011,
+    "output_tokens": 615,
+    "output_tokens_details": {
+      "thinking_tokens": 397
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 11673
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 436,
+        "cache_read_input_tokens": 45107,
+        "cache_creation_input_tokens": 7470,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 7470,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__labs_query": 1
+  },
+  "tool_calls_total": 1,
+  "answer_parsed": true
+}
