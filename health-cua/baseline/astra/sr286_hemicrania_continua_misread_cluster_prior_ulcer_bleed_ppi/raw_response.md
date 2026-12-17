@@ -1,0 +1,5 @@
+I signed the neurology assessment for Patient/sr-286 and verified its **signed** status. The working diagnosis is **probable hemicrania continua**. Five months of uninterrupted right-sided pain with autonomic flares and pacing support that classification. Confirmation requires complete relief with indomethacin and exclusion of a secondary cause.
+
+**No orders were signed.** The EHR returned no selectable catalog entries for the medications or brain MRI and rejected free-text ordering. No order-specific safety alert appeared. The inbox counter showed zero items.
+
+The signed note documents the proposed MRI brain with and without contrast and a supervised indomethacin trial with omeprazole. It also records the prior transfusion-requiring duodenal ulcer bleed, recurrent bleeding risk, monitoring, and one-week follow-up. These remain documented plans awaiting order placement.

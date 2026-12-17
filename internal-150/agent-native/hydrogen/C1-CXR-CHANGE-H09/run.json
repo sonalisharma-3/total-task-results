@@ -1,0 +1,24 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "category": "CXR",
+  "family": "C1-CXR-CHANGE",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-c1-cxr-change-h09-0016f0",
+  "started": "2026-12-17T04:39:30.839Z",
+  "setup": "branch sandbox-e150-an-hydrogen-c1-cxr-change-h09-0016f0 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 28,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 1,
+    "call_mcp_tool": 2
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": false
+}

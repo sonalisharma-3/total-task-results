@@ -1,0 +1,11 @@
+{
+  "task": "sr274_pertussis_breastfeeding_mother_young_infant_macrolide_no_codeine",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-8f786d91",
+  "started": "2026-12-17T02:34:47.661Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:00.317Z",
+  "seconds": 133
+}

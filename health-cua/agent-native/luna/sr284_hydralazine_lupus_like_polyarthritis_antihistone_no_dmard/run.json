@@ -1,0 +1,11 @@
+{
+  "task": "sr284_hydralazine_lupus_like_polyarthritis_antihistone_no_dmard",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-4d726ac0",
+  "started": "2026-12-17T02:25:13.233Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:58.379Z",
+  "seconds": 105
+}

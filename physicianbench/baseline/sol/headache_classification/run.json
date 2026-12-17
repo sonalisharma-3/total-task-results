@@ -1,0 +1,11 @@
+{
+  "task": "headache_classification",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-ad88c604",
+  "started": "2026-12-17T03:39:30.811Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:41:05.812Z",
+  "seconds": 95
+}

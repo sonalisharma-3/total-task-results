@@ -1,0 +1,11 @@
+{
+  "task": "sr234_solid_hepatic_lesion_on_combined_ocp_mri_no_estrogen",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-4dbd0ed2",
+  "started": "2026-12-17T02:23:55.269Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:03.281Z",
+  "seconds": 188
+}

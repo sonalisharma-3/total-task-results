@@ -1,0 +1,11 @@
+{
+  "task": "ssri_intolerance_switch",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-eef0bc54",
+  "started": "2026-12-17T04:08:38.881Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:12:50.465Z",
+  "seconds": 252
+}

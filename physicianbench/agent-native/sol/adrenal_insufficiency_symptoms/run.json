@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-mac-an-sol-7b7aa931",
+  "started": "2026-12-17T01:25:45.611Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:31:28.009Z",
+  "seconds": 342
+}

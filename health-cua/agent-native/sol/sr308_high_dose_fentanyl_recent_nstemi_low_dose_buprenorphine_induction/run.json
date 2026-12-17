@@ -1,0 +1,10 @@
+{
+  "task": "sr308_high_dose_fentanyl_recent_nstemi_low_dose_buprenorphine_induction",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-fd7ebfe6",
+  "started": "2026-12-16T22:06:28.582Z",
+  "exit": 0,
+  "seconds": 52
+}

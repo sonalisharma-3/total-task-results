@@ -1,0 +1,3 @@
+The assessment and plan are saved as a signed note in the chart. It documents the aquarium exposure, prior visits and aspirates, the concern for *M. marinum* and other indolent infections, specimen handling, and recommendations to withhold empiric antibiotics and avoid corticosteroid injection while the patient is stable.
+
+I could not place the diagnostic orders: the EHR requires a catalog selection, and it rejected the free-text culture entry. No orders were signed. The inbox counter showed 0, so there was no inbox item available to mark done.

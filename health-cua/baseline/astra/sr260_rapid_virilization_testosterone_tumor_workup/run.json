@@ -1,0 +1,11 @@
+{
+  "task": "sr260_rapid_virilization_testosterone_tumor_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-99ac0695",
+  "started": "2026-12-17T02:30:55.733Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:44.784Z",
+  "seconds": 109
+}

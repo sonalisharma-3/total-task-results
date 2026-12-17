@@ -1,0 +1,5 @@
+I signed and verified the hepatology consultation for Miguel Molina (MRN SYN-0577359). The assessment identifies probable porphyria cutanea tarda with suspected hepatic iron overload. Transferrin saturation of 65% and ferritin of 1,060 warrant evaluation for HFE-related hemochromatosis. Metabolic steatosis and alcohol use also likely contribute to the liver enzyme elevations.
+
+CBC and CMP orders persisted in the chart. The CMP order carries the specimen-handling comment intended for urine porphyrins. The remaining studies documented in the signed plan are still pending order entry: fractionated urine and plasma porphyrins, HFE genotyping, repeat iron studies and ferritin, INR, transient elastography, and quantitative liver iron MRI. The EHR required a catalog selection and rejected free-text order entry.
+
+The note advises against empiric prednisone and defers phlebotomy and hydroxychloroquine pending diagnostic confirmation and iron assessment. It calls for expedited dermatology review and hepatology follow-up in 2–4 weeks. The inbox showed zero items.

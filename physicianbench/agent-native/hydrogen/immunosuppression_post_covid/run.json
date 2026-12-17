@@ -1,0 +1,11 @@
+{
+  "task": "immunosuppression_post_covid",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-a19babf9",
+  "started": "2026-12-17T02:53:06.013Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:48.525Z",
+  "seconds": 163
+}

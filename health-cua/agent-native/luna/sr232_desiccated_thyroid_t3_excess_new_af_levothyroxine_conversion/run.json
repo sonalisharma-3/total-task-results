@@ -1,0 +1,11 @@
+{
+  "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-82e4b508",
+  "started": "2026-12-17T01:43:05.165Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:47:06.517Z",
+  "seconds": 241
+}

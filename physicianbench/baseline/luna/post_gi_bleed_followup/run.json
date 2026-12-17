@@ -1,0 +1,11 @@
+{
+  "task": "post_gi_bleed_followup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-c904e55d",
+  "started": "2026-12-17T04:01:48.834Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:03:27.627Z",
+  "seconds": 99
+}

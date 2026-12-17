@@ -1,0 +1,3 @@
+The signed hepatology assessment is saved in the chart for Patient SYN-0577359 (Patient/sr-228). The inbox showed no referral item to mark done.
+
+I could not complete the requested orders: the EHR requires selecting an item from its order catalogue, and entering HFE/hemochromatosis did not produce a selectable order. The note records the intended HFE genotyping, repeat iron studies, fibrosis assessment, and follow-up workup, but **no orders were signed**.

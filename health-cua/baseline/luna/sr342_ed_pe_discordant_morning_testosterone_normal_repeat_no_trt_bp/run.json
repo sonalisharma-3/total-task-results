@@ -1,0 +1,11 @@
+{
+  "task": "sr342_ed_pe_discordant_morning_testosterone_normal_repeat_no_trt_bp",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-b9b50465",
+  "started": "2026-12-17T02:55:26.536Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:27.772Z",
+  "seconds": 121
+}

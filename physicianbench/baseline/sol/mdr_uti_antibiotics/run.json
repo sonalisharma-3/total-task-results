@@ -1,0 +1,11 @@
+{
+  "task": "mdr_uti_antibiotics",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-cdc6a1cc",
+  "started": "2026-12-17T03:49:55.199Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:51:25.318Z",
+  "seconds": 90
+}

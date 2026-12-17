@@ -1,0 +1,12 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-neon-c6-staging-h01-9cdfcf (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-neon-c6-staging-h01-9cdfcf on every address.
+
+TASK C6-STAGING-H01 (role: physician)
+Patient N931647: determine the Child-Pugh class. Child-Pugh: use the last bilirubin, albumin and INR of the most recent hospital encounter; ascites = 2 points if a diagnosis code for ascites (R18.x, K70.31, 789.59) is on record, else 1; encephalopathy = 2 points if K72.90, K76.82 or 572.2 is on record, else 1.
+Return JSON {"child_pugh":{...}} with the inputs used.

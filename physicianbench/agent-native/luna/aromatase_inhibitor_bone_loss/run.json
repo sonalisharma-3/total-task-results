@@ -1,0 +1,11 @@
+{
+  "task": "aromatase_inhibitor_bone_loss",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-a0c5500b",
+  "started": "2026-12-17T02:38:02.286Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:32.699Z",
+  "seconds": 450
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr203_loiasis_eosinophilia_microfilarial_load_before_ivermectin",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-gui-sol-4ddbeaf1",
+  "started": "2026-12-16T22:24:32.290Z",
+  "exit": 0,
+  "seconds": 98
+}

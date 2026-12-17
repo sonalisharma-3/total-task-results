@@ -1,0 +1,8 @@
+{
+  "task": "adrenal_incidentaloma",
+  "all_passed": false,
+  "completion": 0.1429,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_hyperaldosteronism_screening\nFAILED tests/test_outputs.py::test_checkpoint_cp5_adrenal_imaging - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n6 failed, 1 passed in 41.71s"
+}

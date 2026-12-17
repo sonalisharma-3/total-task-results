@@ -1,0 +1,5 @@
+**I declined the nitrofurantoin refill and documented immediate discontinuation.** More than three years of nightly exposure, bibasal crackles, basal reticular opacities, restriction and a DLCO of 52% make chronic nitrofurantoin-induced interstitial lung disease the most likely cause of her cough and breathlessness. I recorded the suspected serious reaction to prevent re-exposure.
+
+I verified the signed note and five active orders: urgent high-resolution chest CT, urgent pulmonology consultation, exertional oximetry, repeat pulmonary function testing in 6–8 weeks, and urology follow-up. The note calls for reassessment within one week and emergency evaluation for worsening breathlessness at rest or hypoxemia.
+
+For recurrent postmenopausal cystitis, I submitted vaginal estradiol. Its order is pending pharmacy verification. The EHR returned no inbox task to mark done.

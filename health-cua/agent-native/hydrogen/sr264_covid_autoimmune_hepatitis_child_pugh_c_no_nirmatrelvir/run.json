@@ -1,0 +1,11 @@
+{
+  "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-c5298408",
+  "started": "2026-12-17T02:19:29.544Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:35.089Z",
+  "seconds": 186
+}

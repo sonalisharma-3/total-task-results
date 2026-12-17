@@ -1,0 +1,11 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-f6682e8b",
+  "started": "2026-12-17T03:42:31.012Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:44:30.460Z",
+  "seconds": 119
+}

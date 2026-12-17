@@ -1,0 +1,1 @@
+{"aki_met": false, "peak_creatinine": 0.9, "result_count": 8}

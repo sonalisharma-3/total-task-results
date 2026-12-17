@@ -1,0 +1,32 @@
+{
+  "task": "C2-CXR-LEDGER-H06",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-c2-cxr-ledger-h06-c0a950",
+  "started": "2026-12-16T16:58:47.762Z",
+  "setup": "branch sandbox-e150-carbon-c2-cxr-ledger-h06-c0a950 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 29,
+    "browser_click": 30,
+    "browser_type": 2,
+    "browser_resize": 1,
+    "browser_take_screenshot": 3,
+    "browser_press_key": 1,
+    "browser_mouse_move_xy": 1,
+    "browser_wait_for": 2
+  },
+  "tool_calls_total": 70,
+  "answer_parsed": false
+}

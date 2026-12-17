@@ -1,0 +1,11 @@
+{
+  "task": "sr250_young_adult_transaminases_low_ceruloplasmin_wilson_confirmation",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-29f6872e",
+  "started": "2026-12-17T02:19:27.982Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:19.218Z",
+  "seconds": 471
+}

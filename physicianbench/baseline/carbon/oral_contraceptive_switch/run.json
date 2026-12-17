@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-2187b5c7",
+  "started": "2026-12-17T02:55:49.821Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:03:03.128Z",
+  "seconds": 433
+}

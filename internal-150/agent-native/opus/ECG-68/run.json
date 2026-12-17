@@ -1,0 +1,26 @@
+{
+  "task": "ECG-68",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-opus-ecg-68-df5302",
+  "started": "2026-12-16T21:46:48.396Z",
+  "setup": "branch sandbox-e150-an-opus-ecg-68-df5302 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 19,
+  "turns": 4,
+  "cost_usd": 0.09065720000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__ecg_list_and_triage": 1,
+    "mcp__agentnative__ecg_analyze": 1,
+    "mcp__agentnative__ecg_interpret": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

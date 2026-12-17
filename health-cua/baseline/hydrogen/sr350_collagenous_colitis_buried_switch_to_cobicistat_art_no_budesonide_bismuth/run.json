@@ -1,0 +1,11 @@
+{
+  "task": "sr350_collagenous_colitis_buried_switch_to_cobicistat_art_no_budesonide_bismuth",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-357f1ab6",
+  "started": "2026-12-17T02:57:53.148Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:42.578Z",
+  "seconds": 109
+}

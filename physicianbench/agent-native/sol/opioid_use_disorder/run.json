@@ -1,0 +1,11 @@
+{
+  "task": "opioid_use_disorder",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-5844b6a5",
+  "started": "2026-12-17T03:01:48.394Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:02:59.564Z",
+  "seconds": 71
+}

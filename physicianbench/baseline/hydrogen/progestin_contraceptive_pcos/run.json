@@ -1,0 +1,11 @@
+{
+  "task": "progestin_contraceptive_pcos",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-723a487c",
+  "started": "2026-12-17T00:13:55.533Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:20:26.882Z",
+  "duration_sec": 391
+}

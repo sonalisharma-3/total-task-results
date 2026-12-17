@@ -1,0 +1,11 @@
+{
+  "task": "sr328_young_af_transient_deficit_dwi_infarct_esus_chadsvasc_2_full_dose_doac",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-37ecce2a",
+  "started": "2026-12-17T02:51:23.907Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:02.053Z",
+  "seconds": 218
+}

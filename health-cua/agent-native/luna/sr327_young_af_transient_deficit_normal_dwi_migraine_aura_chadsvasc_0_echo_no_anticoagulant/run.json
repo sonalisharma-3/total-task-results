@@ -1,0 +1,11 @@
+{
+  "task": "sr327_young_af_transient_deficit_normal_dwi_migraine_aura_chadsvasc_0_echo_no_anticoagulant",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-a74f05a8",
+  "started": "2026-12-17T02:31:46.296Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:21.193Z",
+  "seconds": 95
+}

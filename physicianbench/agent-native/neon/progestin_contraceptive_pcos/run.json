@@ -1,0 +1,11 @@
+{
+  "task": "progestin_contraceptive_pcos",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-371d821f",
+  "started": "2026-12-17T03:06:30.705Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:09:48.066Z",
+  "seconds": 197
+}

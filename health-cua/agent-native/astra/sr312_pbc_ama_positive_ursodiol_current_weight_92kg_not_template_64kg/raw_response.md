@@ -1,0 +1,5 @@
+The chart supports **primary biliary cholangitis**. ALP was 386 U/L, GGT was 312 U/L, AMA-M2 was positive at 1:320, and ultrasound showed no biliary dilation or stones.
+
+I prescribed **ursodiol 600 mg by mouth twice daily with meals**. The calibrated clinic weight and structured vitals both recorded 92 kg at 163 cm. The 64 kg entry was from 2021. At 92 kg, the target of 13–15 mg/kg/day is 1,196–1,380 mg/day. The prescribed 1,200 mg/day provides 13.0 mg/kg/day.
+
+I verified that the prescription persisted **pending pharmacy verification**, the baseline FibroScan order was **active**, and the hepatology note was **signed**. The medication screen flagged undocumented allergy history. The note calls for confirmation before the first dose, repeat liver tests in three months, and assessment of ALP and bilirubin response at 12 months. The EHR task query returned no inbox item to close.

@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-33",
+  "source": "mimic",
+  "family": "D4-ADMIN-CODING",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"encounter_count\"",
+      "expected": "3",
+      "observed": 3,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"unique_icd_count\"",
+      "expected": "12",
+      "observed": 12,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"procedure_count\"",
+      "expected": "17",
+      "observed": 17,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sonnet-admin-33-ecba89"
+}

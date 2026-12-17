@@ -1,0 +1,13 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-neon-reasoning-27-20e917 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-neon-reasoning-27-20e917 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-neon-reasoning-27-20e917" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+
+TASK REASONING-27 (role: physician)
+Patient N931643 (Aphasia): for the hospital stay from 2154-04-25 to 2154-05-02 (UTC dates, inclusive; use every result timed inside those days), apply this rule: significant hemoglobin drop: the lowest hemoglobin (lab name "Hemoglobin") in the window is at least 2.0 g/dL below the first hemoglobin in the window. Is the rule met? Also give the lowest hemoglobin in that window (g/dL) and how many of those results fall in the window.
+Return JSON: {"hb_drop_met": true|false, "lowest_hemoglobin": number, "result_count": integer}.

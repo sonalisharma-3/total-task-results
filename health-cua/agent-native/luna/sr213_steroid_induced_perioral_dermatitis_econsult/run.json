@@ -1,0 +1,10 @@
+{
+  "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-24faf719",
+  "started": "2026-12-16T22:10:19.579Z",
+  "exit": 0,
+  "seconds": 89
+}

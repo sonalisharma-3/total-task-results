@@ -1,0 +1,3 @@
+The signed hematology consult and a STAT repeat CBC order are saved for Patient/sr-318. The note records the platelet trend, hemolysis and coagulation results, outside TMP-SMX start date, likely TMP-SMX–associated immune thrombocytopenia, the differential, and monitoring and bleeding precautions. The inbox folders checked had no item to mark done.
+
+I could not place the atovaquone prescription: the EHR rejected the entered medication because it was not selectable from the formulary. The note recommends atovaquone 1,500 mg by mouth once daily with food for PJP prophylaxis, stopping TMP-SMX, and avoiding dapsone until G6PD status is known. No substitute medication order was saved.

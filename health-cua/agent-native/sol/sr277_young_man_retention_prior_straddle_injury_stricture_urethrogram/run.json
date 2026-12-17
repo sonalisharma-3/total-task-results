@@ -1,0 +1,10 @@
+{
+  "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-0b335212",
+  "started": "2026-12-16T22:15:35.300Z",
+  "exit": 0,
+  "seconds": 51
+}

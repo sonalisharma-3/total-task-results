@@ -1,0 +1,28 @@
+{
+  "task": "M3-ESTIMATE-H06",
+  "category": "ADMIN",
+  "family": "M3-ESTIMATE",
+  "role": "scheduler",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-m3-estimate-h06-2c98d4",
+  "started": "2026-12-16T17:57:41.401Z",
+  "setup": "branch sandbox-e150-astra-m3-estimate-h06-2c98d4 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 137,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 38,
+    "browser_click": 13,
+    "browser_type": 7,
+    "browser_select_option": 1,
+    "browser_press_key": 1,
+    "browser_wait_for": 1
+  },
+  "tool_calls_total": 62,
+  "answer_parsed": true
+}

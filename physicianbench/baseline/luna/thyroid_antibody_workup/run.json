@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_antibody_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-2905c06d",
+  "started": "2026-12-17T04:12:40.073Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:13:44.706Z",
+  "seconds": 65
+}

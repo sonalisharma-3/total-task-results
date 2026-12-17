@@ -1,0 +1,8 @@
+{
+  "task": "endocrine_lab_abnormality",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_pth_interpretation - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_bone_health_assessment - As...\n3 failed, 4 passed in 57.01s"
+}

@@ -1,0 +1,5 @@
+**Assessment completed.** The near-daily hives for five months meet the duration and frequency criteria for chronic urticaria, but the lesions lasting 2–4 days, burning, leaving purpura or bruising, and occurring with arthralgias, low C3/C4, and elevated ESR/CRP raise strong concern for hypocomplementemic urticarial vasculitis. The chart does not establish that diagnosis; biopsy and systemic evaluation are needed before treating this as uncomplicated CSU.
+
+I reviewed both existing notes, including the nurse lesion-check note, and all 11 lab results. I entered and verified active CBC and CMP orders, and saved the specialist assessment as a **final signed note**.
+
+The order catalog did not offer skin biopsy, urinalysis, urine protein/creatinine, complement, autoimmune serology, or specialty referral orderables. Those recommendations and the need to coordinate them through dermatology/rheumatology are documented in the note; they are **not entered as orders**. The chart contained no Task/inbox item to mark done.

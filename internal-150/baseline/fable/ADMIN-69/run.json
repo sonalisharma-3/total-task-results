@@ -1,0 +1,33 @@
+{
+  "task": "ADMIN-69",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-admin-69-b5fd95",
+  "started": "2026-12-16T08:47:25.350Z",
+  "setup": "branch sandbox-e150-fable-admin-69-b5fd95 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 1039,
+  "turns": 123,
+  "cost_usd": 2.4369492,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 27,
+    "mcp__browser__browser_click": 13,
+    "mcp__browser__browser_wait_for": 36,
+    "mcp__browser__browser_take_screenshot": 9,
+    "mcp__browser__browser_mouse_click_xy": 1,
+    "mcp__browser__browser_type": 5,
+    "mcp__browser__browser_find": 24,
+    "mcp__browser__browser_mouse_move_xy": 1,
+    "mcp__browser__browser_tabs": 4
+  },
+  "tool_calls_total": 122,
+  "answer_parsed": true
+}

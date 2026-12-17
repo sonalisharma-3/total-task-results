@@ -1,0 +1,11 @@
+{
+  "task": "opioid_taper_chronic_pain",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-989edfb0",
+  "started": "2026-12-16T23:35:29.578Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:46:27.104Z",
+  "duration_sec": 658
+}

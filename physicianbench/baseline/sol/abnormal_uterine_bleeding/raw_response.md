@@ -1,0 +1,19 @@
+## Gynecology e-consult · 6 February 2022
+
+I signed the EHR consult note for MRN2970753705 and placed a CBC order. Pelvic ultrasound remains pending because the EHR order catalog did not return a selectable pelvic ultrasound entry. Urine hCG is recommended and remains unordered.
+
+### Assessment
+
+This 24-year-old premenopausal patient (DOB 19 February 1997) has recurrent midcycle spotting since 7 July 2021, documented over three recent cycles. The bleeding has increased and can last up to seven days, though it remains light enough that she does not use pads or tampons. She reports no lifetime sexual activity or hormonal contraception, increased work stress, and no new or worsening acne, hirsutism, or headaches. BMI was approximately 20.4. Relevant history includes acne treated with topical medications and no tobacco use.
+
+The 3 February pelvic exam documented a normal-appearing cervix and vagina, scant white discharge, and no cervical motion tenderness. Her first Pap was collected that day after an earlier deferral during menses. The final cytology and any gonorrhea/chlamydia screening result still need verification. October 2021 TSH was 1.54 µIU/mL and prolactin was 19.57 ng/mL, both normal. August 2021 hemoglobin was 13.81 g/dL. I found no current pregnancy test or prior pelvic imaging.
+
+The midcycle timing is compatible with ovulatory spotting. The increasing duration and recurrent pattern warrant evaluation for an endometrial or endocervical polyp or a submucosal fibroid. The normal exam and reported exposure history make cervicitis and pregnancy unlikely. Thyroid dysfunction, hyperprolactinemia, and PCOS are less likely given the available labs and history. Endometrial hyperplasia or malignancy is low probability at her age and with the risk factors documented.
+
+### Management plan
+
+1. **Obtain a routine complete pelvic ultrasound**, ideally just after menses. Request transabdominal and transvaginal imaging with consent and as tolerated. Evaluate the endometrium, cervical canal, myometrium, and adnexa for focal lesions. If she declines transvaginal imaging, proceed transabdominally and explain that small intracavitary lesions can be missed.
+2. **Complete the initial laboratory assessment.** Obtain urine hCG after confirming pregnancy exposure history confidentially. Review the ordered CBC, including hemoglobin and platelet count, given the progression and age of the prior result. Add ferritin if anemia, fatigue, or heavier blood loss develops. Repeat TSH or prolactin, broader endocrine testing, and coagulation studies can be guided by new symptoms, irregular cycles, or a positive bleeding history. Test for gonorrhea and chlamydia if exposure or findings suggest cervicitis.
+3. **Track bleeding and review in 4–6 weeks.** Record menstrual dates, spotting days, and bleeding volume. Review ultrasound, CBC, and final Pap. Observation is reasonable if the evaluation is reassuring and symptoms are tolerable. If spotting is bothersome, offer combined oral contraception for ovulation suppression after pregnancy exclusion, blood pressure and estrogen contraindication review, and discussion of patient preferences. An oral progestin is an option if estrogen is unsuitable. Hormonal treatment was deferred pending that discussion.
+4. **Escalate if bleeding persists.** If ultrasound is limited or unrevealing and spotting continues, consider saline infusion sonohysterography or office hysteroscopy. A focal intracavitary lesion can be removed hysteroscopically and sent for pathology. Consider endometrial sampling for persistent bleeding despite evaluation or treatment, risk factors for prolonged unopposed estrogen, or concerning imaging.
+5. **Urgent evaluation** for bleeding that soaks a pad hourly for two consecutive hours, presyncope or syncope, severe pelvic pain, or bleeding with a positive pregnancy test.

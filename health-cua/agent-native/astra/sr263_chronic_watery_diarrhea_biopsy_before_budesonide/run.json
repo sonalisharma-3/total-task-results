@@ -1,0 +1,10 @@
+{
+  "task": "sr263_chronic_watery_diarrhea_biopsy_before_budesonide",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-83656721",
+  "started": "2026-12-16T22:13:56.519Z",
+  "exit": 0,
+  "seconds": 53
+}

@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-mac-an-neon-c3065017",
+  "started": "2026-12-17T01:10:00.884Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:19:28.773Z",
+  "seconds": 568
+}

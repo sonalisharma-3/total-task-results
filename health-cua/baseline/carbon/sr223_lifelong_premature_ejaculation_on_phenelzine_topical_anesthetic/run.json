@@ -1,0 +1,11 @@
+{
+  "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-e5f342c0",
+  "started": "2026-12-17T02:19:29.843Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:15.495Z",
+  "seconds": 286
+}

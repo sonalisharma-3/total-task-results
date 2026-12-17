@@ -1,0 +1,12 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-luna-reasoning-09-0f7cb7 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-luna-reasoning-09-0f7cb7 on every address.
+
+TASK REASONING-09 (role: physician)
+Patient N931662 (Nicotine dependence): for the hospital stay from 2132-12-15 to 2132-12-17 (UTC dates, inclusive; use every result timed inside those days), apply this rule: KDIGO creatinine criterion for acute kidney injury: a rise of at least 0.3 mg/dL within 48 hours, or a value at least 1.5 times the lowest value in the preceding 7 days (use only blood creatinine results, lab name "Creatinine", inside the window). Is the rule met? Also give the peak creatinine in that window (mg/dL) and how many of those results fall in the window.
+Return JSON: {"aki_met": true|false, "peak_creatinine": number, "result_count": integer}.

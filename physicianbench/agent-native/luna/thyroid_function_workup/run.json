@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_function_workup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-060e4f8b",
+  "started": "2026-12-17T03:14:20.227Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:15:45.742Z",
+  "seconds": 86
+}

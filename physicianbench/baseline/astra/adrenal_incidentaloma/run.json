@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_incidentaloma",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-gui-astra-cab2103a",
+  "started": "2026-12-17T01:25:36.829Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:28:12.533Z",
+  "seconds": 156
+}

@@ -1,0 +1,11 @@
+{
+  "task": "symptomatic_hydrocele",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-e73c4221",
+  "started": "2026-12-17T04:10:43.360Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:12:05.419Z",
+  "seconds": 82
+}

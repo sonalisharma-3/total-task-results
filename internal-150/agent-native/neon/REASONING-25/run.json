@@ -1,0 +1,26 @@
+{
+  "task": "REASONING-25",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-reasoning-25-8c7880",
+  "started": "2026-12-16T22:03:09.469Z",
+  "setup": "branch sandbox-e150-an-neon-reasoning-25-8c7880 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 23,
+  "turns": 3,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "labs_search": 1,
+    "labs_query": 1,
+    "record_query": 1
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

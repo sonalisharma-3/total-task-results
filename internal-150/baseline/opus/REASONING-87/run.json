@@ -1,0 +1,32 @@
+{
+  "task": "REASONING-87",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-reasoning-87-b9547f",
+  "started": "2026-12-16T20:04:54.481Z",
+  "setup": "branch sandbox-e150-opus-reasoning-87-b9547f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 747,
+  "turns": 76,
+  "cost_usd": 0.6075844000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 8,
+    "mcp__browser__browser_snapshot": 16,
+    "mcp__browser__browser_find": 7,
+    "mcp__browser__browser_click": 4,
+    "mcp__browser__browser_wait_for": 28,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_take_screenshot": 7,
+    "mcp__browser__browser_mouse_click_xy": 1,
+    "mcp__browser__browser_tabs": 2
+  },
+  "tool_calls_total": 75,
+  "answer_parsed": false
+}

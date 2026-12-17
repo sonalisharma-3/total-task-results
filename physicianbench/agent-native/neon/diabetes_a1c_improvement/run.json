@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_a1c_improvement",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-51930b9c",
+  "started": "2026-12-16T22:50:25.990Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:56:20.371Z",
+  "duration_sec": 354
+}

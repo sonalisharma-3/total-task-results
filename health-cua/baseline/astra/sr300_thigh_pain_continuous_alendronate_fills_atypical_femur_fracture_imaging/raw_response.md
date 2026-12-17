@@ -1,0 +1,5 @@
+I signed the rheumatology consult for MRN SYN-5506238. The primary concern is an **evolving atypical right femoral stress fracture**, with possible left-sided involvement. The April 26 addendum describes new lateral subtrochanteric beaking, and pharmacy records plus the patient’s account confirm about 12 years of continuous alendronate exposure. Hip osteoarthritis alone does not adequately explain the focal thigh pain.
+
+I documented stopping alendronate, declining renewal, protecting weight bearing, deferring the hip injection, and continuing acetaminophen up to 3 g/day. Systemic NSAIDs should be avoided given the prior ulcer hemorrhage, CKD, and heart failure.
+
+**The signed-order deliverable remains incomplete.** The EHR required a catalogue selection and did not return a femur imaging entry. I verified an urgent care-coordination task requesting same-day bilateral full-length femur radiographs, orthopedic fracture assessment, and confirmation that mail-order refills are canceled. The imaging and referral remain pending, and pharmacy cancellation is unconfirmed. I left the task open because those actions still require follow-through.

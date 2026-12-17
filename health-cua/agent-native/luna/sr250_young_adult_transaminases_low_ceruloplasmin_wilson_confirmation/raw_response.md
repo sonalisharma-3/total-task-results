@@ -1,0 +1,5 @@
+The chart strongly suggests **Wilson disease**: ceruloplasmin 8 mg/dL, low alkaline phosphatase, persistent transaminitis, mild bilirubin/INR elevation, thrombocytopenia with splenomegaly, new tremor and cognitive slowing, and a sibling’s unexplained fatal liver failure. The ultrasound shows coarse liver texture and mild splenomegaly without ascites or biliary dilation. Viral, autoimmune, iron and celiac studies were reported negative.
+
+I placed six urgent active orders: CBC, CMP, serum copper, 24-hour urine copper with collection adequacy, ATP7B sequencing with deletion/duplication analysis, and ophthalmology slit-lamp examination. The signed consult note documents the differential, confirmatory plan, medication reconciliation, and decision not to start chelation or zinc before urgent specialist assessment. It recommends **same-day emergency department evaluation**.
+
+I verified the note is final and the six orders are active. The workstation inbox showed zero items and no patient messages, so there was nothing to mark done.

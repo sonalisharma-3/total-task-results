@@ -1,0 +1,11 @@
+{
+  "task": "cardiac_valve_mass",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-cf939847",
+  "started": "2026-12-17T03:27:08.249Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:30:36.947Z",
+  "seconds": 209
+}

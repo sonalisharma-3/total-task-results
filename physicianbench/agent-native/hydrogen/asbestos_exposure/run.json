@@ -1,0 +1,11 @@
+{
+  "task": "asbestos_exposure",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-428506ae",
+  "started": "2026-12-16T22:25:00.719Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:35:25.829Z",
+  "duration_sec": 625
+}

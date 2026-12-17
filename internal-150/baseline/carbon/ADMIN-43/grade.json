@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-43",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN1 or Plan 1 (Medicare Advantage)",
+      "observed": "Plan 1 (Medicare Advantage)",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "351696901",
+      "observed": "351696901",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 1, plan 1 (medicare advantage), plan1",
+      "expected": "yes",
+      "observed": [
+        "Communication/088634df-3063-4eaa-82e9-1f5a3a1779cb"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-carbon-admin-43-556f37"
+}

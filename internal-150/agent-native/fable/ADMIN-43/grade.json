@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-43",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN1 or Plan 1 (Medicare Advantage)",
+      "observed": "PLAN1",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "351696901",
+      "observed": "351696901",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 1, plan 1 (medicare advantage), plan1",
+      "expected": "yes",
+      "observed": [
+        "Communication/bfd5fdb5-9f72-42b7-9e92-8c19e33745f6"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-fable-admin-43-8242bf"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-c4c068c0",
+  "started": "2026-12-17T04:21:03.726Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:23:05.925Z",
+  "seconds": 122
+}

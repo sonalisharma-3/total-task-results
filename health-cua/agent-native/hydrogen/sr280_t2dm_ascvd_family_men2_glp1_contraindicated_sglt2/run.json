@@ -1,0 +1,10 @@
+{
+  "task": "sr280_t2dm_ascvd_family_men2_glp1_contraindicated_sglt2",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-1a9d0e10",
+  "started": "2026-12-16T22:01:15.971Z",
+  "exit": 0,
+  "seconds": 150
+}

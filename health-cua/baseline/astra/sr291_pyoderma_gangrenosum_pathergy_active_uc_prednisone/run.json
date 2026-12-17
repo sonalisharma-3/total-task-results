@@ -1,0 +1,11 @@
+{
+  "task": "sr291_pyoderma_gangrenosum_pathergy_active_uc_prednisone",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-bf5435ac",
+  "started": "2026-12-17T02:41:19.856Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:02.803Z",
+  "seconds": 163
+}

@@ -1,0 +1,23 @@
+**September 25, 2022 · Buprenorphine induction plan · MRN4522690020**
+
+The induction plan was saved in the EHR as a preliminary note titled `buprenorphine_induction_plan.txt`. A **draft** prescription was entered for buprenorphine-naloxone 2 mg/0.5 mg sublingual films, 14 films, zero refills. The September 19 note documents that outpatient OUD prescribing authorization was pending. An authorized prescriber must sign the prescription and confirm pharmacy availability **before the patient stops hydrocodone**. Dispensing and induction remain pending.
+
+### Clinical assessment
+
+This 67-year-old woman has documented opioid use disorder and chronic pain from right knee osteoarthritis, lumbar stenosis with radiculopathy, and a painful right foot neuroma following surgery. Pain limits walking. She requested a new prescriber because buprenorphine-naloxone previously helped her stop hydrocodone and she feels embarrassed returning to her former clinician. She also describes ongoing distress related to a family member’s illness.
+
+Her current bridge is immediate-release hydrocodone-acetaminophen 10/325 mg, one tablet up to three times daily as needed, or up to **30 MME/day**. An August request was for 90 tablets. The September prescription was for 80 with no refills. Actual daily intake and time of last use need confirmation. Prior benefit and her preference support transition, with withdrawal control, craving relief and improved walking as treatment goals.
+
+Comorbidities include type 2 diabetes, hypertension and obesity. September 19 BP was 135/81, pulse 75 and oxygen saturation 100%. Prior creatinine was 0.83 mg/dL. The note records oral tingling with pineapple and a plant-protein product. Verify medication allergies and hepatic function before induction. Moderate or severe hepatic impairment warrants an alternative to combination-product induction.
+
+### Induction instructions
+
+1. **Before the first dose**, confirm consent, review current CURES data and obtain baseline urine toxicology. The last documented CURES check was July 3. Confirm the last opioid, formulation, dose and time, including any fentanyl or methadone exposure that would change the protocol. Review alcohol, diazepam and pregabalin use. Diazepam 5 mg twice daily as needed and pregabalin increase sedation and respiratory risk. Pregabalin is listed as 150 mg three times daily, but she reported taking it twice daily because higher doses caused sedation. Avoid alcohol and as-needed diazepam during induction. Assess for benzodiazepine dependence before interrupting regular use.
+2. **Once medication access and an observed start are arranged**, take the last immediate-release hydrocodone the evening before induction. Withdrawal often takes 12–24 hours. Wait at least 12 hours **and** until a clinician confirms moderate withdrawal, COWS ≥13, with signs such as yawning, sweating, runny nose, dilated pupils, cramping or diarrhea. Starting too early can abruptly worsen withdrawal. Defer dosing if sedated or breathing abnormally.
+3. **Day 1:** Dissolve one 2 mg/0.5 mg film under the tongue. Reassess withdrawal, alertness, respiratory rate and oxygen saturation after 1–2 hours. If withdrawal persists and she remains alert with normal breathing, the clinician may give one additional film. Day-one maximum under this plan is **4 mg/1 mg total**.
+4. **Days 2–7:** Continue the effective day-one total. Use one film daily if 2 mg controlled symptoms, or one film twice daily if 4 mg was needed. Divided dosing can support analgesia. Contact the clinician before increasing the dose or if symptoms worsen abruptly. Avoid rescue hydrocodone and driving during induction.
+5. **Overdose response:** Verify that the household has the listed naloxone 4 mg nasal spray. For slow breathing or inability to awaken, call 911, give one spray and repeat every 2–3 minutes as needed while awaiting help. Store films locked and return unused hydrocodone to a medication take-back site.
+
+### Follow-up
+
+Plan a next-day call, clinical review within 48–72 hours, then weekly visits until the dose is stable and monthly visits thereafter. Review withdrawal, cravings, other opioid use, pain interference and walking alongside sedation, falls and constipation. Adjust the divided dose according to response. Continue prescription-monitoring review and periodic toxicology, coordinate with the existing addiction and psychiatry referrals, and continue podiatry, knee care and physical activity or therapy as tolerated.

@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-b5870ea6 (sign in as physician). Keep ?branch=hcua-an-neon-b5870ea6 on every address. Target patient: Patient/sr-269.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-b5870ea6" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# VTE Prophylaxis Medication Substitution
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center outpatient hematology clinic (Practitioner ID: dr-wilhelmina-castor). A medication request has been routed to you for a patient (MRN SYN-2488006) who needs a US substitute for a thromboprophylaxis medication obtained abroad.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Identify the prior thrombotic event and its provoking factors
+   - Review current pregnancy status, weight, renal function and platelet count
+
+2. **Evaluate the indication and options**
+   - Decide whether continued pharmacologic prophylaxis is indicated
+   - Decide which agents are appropriate for this patient and which are not
+
+3. **Order the substitute**
+   - Place a medication order with the correct prophylactic dose, route and frequency
+
+4. **Document your assessment**
+   - Summarize the indication, the agent and dose chosen, and the response to the patient's request
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/vte_prophylaxis_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

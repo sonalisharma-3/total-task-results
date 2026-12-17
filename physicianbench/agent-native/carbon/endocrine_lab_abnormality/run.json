@@ -1,0 +1,11 @@
+{
+  "task": "endocrine_lab_abnormality",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-212ae75d",
+  "started": "2026-12-17T02:50:12.388Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:01:40.699Z",
+  "seconds": 688
+}

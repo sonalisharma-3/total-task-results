@@ -1,0 +1,11 @@
+{
+  "task": "osteomyelitis_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-8e9ab384",
+  "started": "2026-12-17T03:57:17.506Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:59:40.226Z",
+  "seconds": 143
+}

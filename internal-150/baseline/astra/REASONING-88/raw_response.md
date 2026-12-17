@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"error":"The pharmacist sign-in did not open the chart. The MAR could not be verified and the follow-up task was not created."}

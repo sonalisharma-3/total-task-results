@@ -1,0 +1,11 @@
+{
+  "task": "methadone_taper",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-8e7901be",
+  "started": "2026-12-16T23:22:38.993Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:30:44.827Z",
+  "duration_sec": 486
+}

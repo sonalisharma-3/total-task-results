@@ -1,0 +1,11 @@
+{
+  "task": "sr273_sheep_farming_enlarging_multiseptated_liver_cyst_echinococcus_serology_no_aspiration",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-1a42c7c3",
+  "started": "2026-12-17T02:19:31.933Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:02.735Z",
+  "seconds": 511
+}

@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-an-luna-19122999",
+  "started": "2026-12-17T01:16:02.422Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:25:45.760Z",
+  "seconds": 583
+}

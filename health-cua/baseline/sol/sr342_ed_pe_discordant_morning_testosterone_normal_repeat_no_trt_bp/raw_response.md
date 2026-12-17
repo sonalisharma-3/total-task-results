@@ -1,0 +1,5 @@
+I signed and verified the visit note for Wilmer Schuster (MRN SYN-4254987). Fasting morning testosterone was 238 ng/dL on May 14 and 498 ng/dL on May 28. The normal repeat means he does not meet the diagnostic criteria for hypogonadism, so I did not order testosterone therapy.
+
+I placed the lipid panel order for cardiovascular risk reassessment. The signed note documents the treatment plan and counseling, including behavioral measures for lifelong premature ejaculation.
+
+The EHR formulary did not return selectable entries for sildenafil or amlodipine, so those prescriptions remain unsigned and unplaced. I documented the June 17 blood pressure review and July 1–15 sexual health follow-up, but the booking dialog did not list the target patient. I found no inbox item for this visit to mark done.

@@ -1,0 +1,5 @@
+Ordered **molnupiravir 800 mg by mouth every 12 hours for 5 days**, starting June 3, for Cristobal Valenzuela. I verified the physician order and the signed infectious diseases consultation in the EHR.
+
+He was on symptom day 3, with SpO₂ 95% on room air and adequate oral intake. His age and profound B-cell depletion on obinutuzumab place him at high risk for progression. Carbamazepine was stopped only six days earlier, so residual enzyme induction could make nirmatrelvir/ritonavir ineffective. The outside hospital documented remdesivir anaphylaxis requiring epinephrine. I added that reaction to the structured allergy list.
+
+The note documents follow-up within 24 hours and emergency precautions for worsening breathlessness, sustained SpO₂ below 94%, chest pain, confusion, or inability to hydrate. I found no patient inbox thread to mark done.

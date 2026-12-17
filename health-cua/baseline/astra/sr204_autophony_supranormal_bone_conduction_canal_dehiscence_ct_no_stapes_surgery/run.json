@@ -1,0 +1,10 @@
+{
+  "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-gui-astra-13767cb3",
+  "started": "2026-12-16T22:24:33.240Z",
+  "exit": 0,
+  "seconds": 123
+}

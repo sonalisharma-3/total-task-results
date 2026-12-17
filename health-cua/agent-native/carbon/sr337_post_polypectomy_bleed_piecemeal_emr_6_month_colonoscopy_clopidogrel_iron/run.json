@@ -1,0 +1,11 @@
+{
+  "task": "sr337_post_polypectomy_bleed_piecemeal_emr_6_month_colonoscopy_clopidogrel_iron",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-25bd9573",
+  "started": "2026-12-17T02:37:43.996Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:05.540Z",
+  "seconds": 382
+}

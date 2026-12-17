@@ -1,0 +1,11 @@
+{
+  "task": "sr215_ssri_sexual_dysfunction_remote_bulimia_no_bupropion",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-a835f2be",
+  "started": "2026-12-17T02:13:07.927Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:15:18.610Z",
+  "seconds": 131
+}

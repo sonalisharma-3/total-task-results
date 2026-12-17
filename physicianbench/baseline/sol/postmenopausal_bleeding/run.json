@@ -1,0 +1,11 @@
+{
+  "task": "postmenopausal_bleeding",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-28f79efb",
+  "started": "2026-12-17T04:01:51.916Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:02:53.983Z",
+  "seconds": 62
+}

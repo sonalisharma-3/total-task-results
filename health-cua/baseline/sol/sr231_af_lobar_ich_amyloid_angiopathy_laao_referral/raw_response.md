@@ -1,0 +1,3 @@
+Signed and verified the cardiology note for Patient/sr-231. It documents a CHA₂DS₂-VASc score of 4 and defers long-term anticoagulation because prior spontaneous lobar intracerebral hemorrhage and probable cerebral amyloid angiopathy confer a high risk of recurrent hemorrhage. The plan continues metoprolol succinate 25 mg daily for rate control.
+
+The EHR did not accept a signed referral order. I created a care coordination task to arrange Structural Heart/EP evaluation for left atrial appendage occlusion and stroke neurology review of whether short-term postimplant antithrombotic therapy is feasible. The EHR confirmed task creation. No inbox item was available to mark done.

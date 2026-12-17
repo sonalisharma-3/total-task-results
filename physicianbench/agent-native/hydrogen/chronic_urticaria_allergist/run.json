@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_allergist",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-17614300",
+  "started": "2026-12-16T22:41:48.238Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:49:42.413Z",
+  "duration_sec": 474
+}

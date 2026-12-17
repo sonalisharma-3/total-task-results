@@ -1,0 +1,27 @@
+{
+  "task": "C7-CAUSAL-H10",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-c7-causal-h10-b35b59",
+  "started": "2026-12-16T09:41:44.336Z",
+  "setup": "branch sandbox-e150-sol-c7-causal-h10-b35b59 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 304,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 62,
+    "browser_click": 19,
+    "browser_type": 1,
+    "browser_press_key": 1,
+    "browser_wait_for": 24
+  },
+  "tool_calls_total": 108,
+  "answer_parsed": true
+}

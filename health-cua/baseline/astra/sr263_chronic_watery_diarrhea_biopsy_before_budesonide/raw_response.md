@@ -1,0 +1,5 @@
+I signed the gastroenterology assessment for MRN SYN-7953087. Microscopic colitis is the leading diagnosis. Her prior normal colonoscopy had no biopsies, and the negative infectious and celiac testing does not explain her nocturnal watery diarrhea and weight loss.
+
+**The colonoscopy order remains unsigned.** The EHR required a catalog selection and returned no colonoscopy item. I verified an open GI scheduling task requesting expedited ileocolonoscopy with separate right- and left-colon biopsies even if the mucosa appears normal.
+
+The task also asks triage to relay the interim plan of oral hydration, intermittent loperamide per label, avoidance of ibuprofen, and deferral of budesonide pending histology. Patient contact is unconfirmed. The scheduling task was the only inbox item, and I left it open because scheduling is pending.

@@ -1,0 +1,11 @@
+{
+  "task": "aberrant_drug_screen",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-mac-gui-neon-e1f6c28e",
+  "started": "2026-12-17T01:11:30.564Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:20:01.702Z",
+  "seconds": 511
+}

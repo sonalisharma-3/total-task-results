@@ -1,0 +1,5 @@
+Selected **Paxlovid** and entered the physician order for nirmatrelvir 300 mg plus ritonavir 100 mg by mouth twice daily for 5 days, starting June 3. The EHR confirmed that the order persisted in **pending pharmacy verification** status. It did not reach active status.
+
+The patient was on day 3 of PCR-confirmed COVID-19 and stable on room air. Age, anti-CD20 therapy, absent circulating B cells, and low IgG put him at high risk for progression. Kidney function supported standard dosing. Carbamazepine was discontinued in January, and the current medication list showed no clinically significant interaction with Paxlovid.
+
+I signed and verified the infectious diseases note. It documents the outside hospital’s record of remdesivir anaphylaxis, why molnupiravir and dexamethasone were not selected, and return precautions. No inbox task was visible through the EHR tools, and the browser was unavailable, so inbox completion could not be verified.

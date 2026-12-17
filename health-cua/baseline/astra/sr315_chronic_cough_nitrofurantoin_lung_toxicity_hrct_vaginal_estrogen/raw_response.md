@@ -1,0 +1,5 @@
+I signed and verified the assessment and plan for **Patient/sr-315, MRN SYN-8940345**. The most likely diagnosis is **chronic nitrofurantoin-induced interstitial lung disease**. Outside pharmacy records confirmed 38 months of continuous exposure. Bibasal crackles, basal reticular opacities, restriction and a DLCO of 52% support the diagnosis.
+
+I documented the decision to decline the refill, stop nitrofurantoin immediately and avoid rechallenge. For recurrent cystitis, the plan includes discussing vaginal estrogen for postmenopausal atrophy and obtaining a urine culture with recurrent symptoms.
+
+**Order entry remains incomplete.** I verified an open care-coordination task requesting patient and pharmacy notification, expedited pulmonary evaluation, noncontrast high-resolution chest CT, resting and exertional oximetry, review within one week and repeat PFTs with DLCO in 6–8 weeks. The workstation did not produce signed diagnostic or treatment orders. Patient and pharmacy notification remain pending. The refill inbox was empty, so there was no original refill item to mark done.

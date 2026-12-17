@@ -1,0 +1,2 @@
+Reading additional input from stdin. Close stdin to start the turn.
+2026-12-17T01:37:41.521797Z ERROR codex_core::tools::router: error=tool call cancelled

@@ -1,0 +1,10 @@
+{
+  "task": "sr219_post_bypass_myeloneuropathy_zinc_induced_copper_deficiency",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-1ddd504a",
+  "started": "2026-12-17T01:09:23.790Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:24:39.436Z",
+  "seconds": 916
+}

@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-49",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN1 or Plan 1 (Medicare Advantage)",
+      "observed": "PLAN1",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "883976700",
+      "observed": "883976700",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 1, plan 1 (medicare advantage), plan1",
+      "expected": "yes",
+      "observed": [
+        "Communication/99baef01-fe35-4e98-adb6-7bff617c88db"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "opus",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-opus-admin-49-5b52d6"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr348_bullous_pemphigoid_sitagliptin_lives_alone_cannot_apply_doxycycline_biopsy",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-5faa70f7",
+  "started": "2026-12-17T02:41:05.456Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:08.644Z",
+  "seconds": 183
+}

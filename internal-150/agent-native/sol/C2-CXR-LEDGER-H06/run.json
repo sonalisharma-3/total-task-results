@@ -1,0 +1,27 @@
+{
+  "task": "C2-CXR-LEDGER-H06",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-c2-cxr-ledger-h06-935f98",
+  "started": "2026-12-16T21:21:47.899Z",
+  "setup": "branch sandbox-e150-an-sol-c2-cxr-ledger-h06-935f98 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 50,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "imaging_studies": 1,
+    "browser_snapshot": 1,
+    "imaging_render": 2,
+    "browser_click": 1,
+    "imaging_report": 1
+  },
+  "tool_calls_total": 7,
+  "answer_parsed": true
+}

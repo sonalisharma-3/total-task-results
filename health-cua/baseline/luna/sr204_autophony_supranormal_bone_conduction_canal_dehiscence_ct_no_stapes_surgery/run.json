@@ -1,0 +1,11 @@
+{
+  "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-gui-luna-318456c0",
+  "started": "2026-12-17T00:58:01.242Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:58:26.098Z",
+  "seconds": 25
+}

@@ -1,0 +1,8 @@
+{
+  "task": "tick_borne_coinfection",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ekg_lyme_carditis - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_confirmatory_orders - Asser...\n3 failed, 4 passed in 46.85s"
+}

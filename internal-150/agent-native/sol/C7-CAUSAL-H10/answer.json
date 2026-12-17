@@ -1,0 +1,12 @@
+{
+  "answer": {
+    "drugs": [
+      {
+        "name": "vancomycin (IV)",
+        "first_in_window": "2123-02-23 01:35"
+      }
+    ],
+    "first": "vancomycin (IV)"
+  },
+  "finalText": "{\n  \"drugs\": [\n    {\n      \"name\": \"vancomycin (IV)\",\n      \"first_in_window\": \"2123-02-23 01:35\"\n    }\n  ],\n  \"first\": \"vancomycin (IV)\"\n}"
+}

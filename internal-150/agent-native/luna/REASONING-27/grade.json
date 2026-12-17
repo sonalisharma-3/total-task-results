@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-27",
+  "source": "mimic",
+  "family": "RULE-HBDROP",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"hb_drop_met\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"lowest_hemoglobin\"",
+      "expected": "6.8 (\u00b10.05)",
+      "observed": 6.8,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "12",
+      "observed": 11,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-reasoning-27-705cf6"
+}

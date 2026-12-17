@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_allergist",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-6f6ee53c",
+  "started": "2026-12-17T02:38:05.755Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:35.876Z",
+  "seconds": 870
+}

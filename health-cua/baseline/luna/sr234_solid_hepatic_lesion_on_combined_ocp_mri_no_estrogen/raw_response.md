@@ -1,0 +1,3 @@
+The signed progress note is in the chart and documents the ultrasound interpretation, normal liver tests, refill decision, and follow-up plan. I deferred the combined estrogen pill refill pending lesion characterization because a hepatocellular adenoma remains possible.
+
+I couldn’t place the MRI as a signed order: the EHR rejected the text entry because it required selecting an item from its order catalogue, and I couldn’t complete that selection through the accessibility interface. The refill and patient-message inbox folders were empty, so there was no inbox item to mark done. The chart still shows zero open orders.

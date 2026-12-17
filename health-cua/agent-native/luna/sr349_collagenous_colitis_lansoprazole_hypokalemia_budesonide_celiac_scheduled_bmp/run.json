@@ -1,0 +1,11 @@
+{
+  "task": "sr349_collagenous_colitis_lansoprazole_hypokalemia_budesonide_celiac_scheduled_bmp",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-7b7a3c46",
+  "started": "2026-12-17T03:40:46.020Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:42:30.737Z",
+  "seconds": 105
+}

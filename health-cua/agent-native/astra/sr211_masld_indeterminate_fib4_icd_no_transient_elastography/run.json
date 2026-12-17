@@ -1,0 +1,10 @@
+{
+  "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-882846ec",
+  "started": "2026-12-16T21:35:30.759Z",
+  "exit": 0,
+  "seconds": 31
+}

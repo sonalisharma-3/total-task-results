@@ -1,0 +1,10 @@
+{
+  "task": "sr341_ed_pe_two_low_morning_testosterone_trt_baseline_psa_scheduled_hct_bp",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-25fb89ba",
+  "started": "2026-12-16T22:32:53.422Z",
+  "exit": 0,
+  "seconds": 59
+}

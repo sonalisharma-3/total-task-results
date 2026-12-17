@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-4a175f71",
+  "started": "2026-12-17T04:20:34.040Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:22:33.294Z",
+  "seconds": 119
+}

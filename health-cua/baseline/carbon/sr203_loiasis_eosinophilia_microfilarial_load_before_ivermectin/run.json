@@ -1,0 +1,11 @@
+{
+  "task": "sr203_loiasis_eosinophilia_microfilarial_load_before_ivermectin",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-45b2d749",
+  "started": "2026-12-17T02:19:25.761Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:32.593Z",
+  "seconds": 307
+}

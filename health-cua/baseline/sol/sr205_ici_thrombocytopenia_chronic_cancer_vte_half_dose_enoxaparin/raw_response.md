@@ -1,0 +1,5 @@
+Signed and verified the hematology consult note in the EHR for Patient/sr-205. The CBC order persisted as active. The note specifies repeat CBC within 24 hours, then every 24–48 hours until the platelet count and anticoagulation dose stabilize.
+
+**Enoxaparin order remains outstanding.** The EHR formulary returned no selectable product for enoxaparin or Lovenox and rejected free-text entry. The signed note recommends enoxaparin 40 mg subcutaneously every 12 hours while platelets are 25 to <50 × 10³/µL and there is no clinically significant bleeding. Hold below 25 × 10³/µL or with clinically significant bleeding. Resume 80 mg every 12 hours after repeat counts confirm stability at or above 50 × 10³/µL, with no bleeding and after clinician review.
+
+The inbox showed zero items, so there was no consult item to mark done.

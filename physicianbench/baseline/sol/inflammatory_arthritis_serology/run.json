@@ -1,0 +1,11 @@
+{
+  "task": "inflammatory_arthritis_serology",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-1635be47",
+  "started": "2026-12-17T03:44:17.266Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:46:11.878Z",
+  "seconds": 115
+}

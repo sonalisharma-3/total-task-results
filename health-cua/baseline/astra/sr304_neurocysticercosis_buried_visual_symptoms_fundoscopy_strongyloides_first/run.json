@@ -1,0 +1,11 @@
+{
+  "task": "sr304_neurocysticercosis_buried_visual_symptoms_fundoscopy_strongyloides_first",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-8c23f330",
+  "started": "2026-12-17T02:44:52.330Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:54.448Z",
+  "seconds": 122
+}

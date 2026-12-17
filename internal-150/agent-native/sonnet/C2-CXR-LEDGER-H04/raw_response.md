@@ -1,0 +1,3 @@
+```json
+{"devices":[{"device":"surgical_clips","tip_or_position":"mediastinal/sternal region, seen on the lateral view as fine metallic linear densities","change":"unchanged"},{"device":"chest_tube","tip_or_position":"none visible; the left chest tube seen on 2019-06-11 is no longer present","change":"removed"}],"regions_of_abnormality":3,"regions":["left upper zone pneumothorax (apical, pleural)","right upper zone apical opacity/wall thickening (prior upper lobe resection, bullous change)","left lower zone retrocardiac opacity (atelectasis or consolidation)"],"urgent":false}
+```

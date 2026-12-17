@@ -1,0 +1,10 @@
+{
+  "task": "sr342_ed_pe_discordant_morning_testosterone_normal_repeat_no_trt_bp",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-5cf06a1a",
+  "started": "2026-12-16T22:32:59.706Z",
+  "exit": 0,
+  "seconds": 183
+}

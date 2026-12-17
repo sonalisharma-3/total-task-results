@@ -1,0 +1,10 @@
+{
+  "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-2bcfa31f",
+  "started": "2026-12-16T21:39:51.065Z",
+  "exit": 0,
+  "seconds": 45
+}

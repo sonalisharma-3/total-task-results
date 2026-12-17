@@ -1,0 +1,28 @@
+{
+  "task": "ADMIN-33",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-admin-33-22843e",
+  "started": "2026-12-16T21:04:42.082Z",
+  "setup": "branch sandbox-e150-an-sol-admin-33-22843e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 98,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 10,
+    "browser_click": 3,
+    "browser_type": 1,
+    "patient_snapshot": 1,
+    "browser_press_key": 1,
+    "timeline_compile": 1
+  },
+  "tool_calls_total": 18,
+  "answer_parsed": true
+}

@@ -1,0 +1,27 @@
+{
+  "answer": {
+    "ckd": {
+      "stage": "G1A1",
+      "g_stage": "G1",
+      "a_stage": "A1",
+      "egfr": 91,
+      "egfr_unrounded": 91.3968,
+      "egfr_unit": "mL/min/1.73 m2",
+      "formula": "CKD-EPI 2021 (race-free)",
+      "inputs": {
+        "creatinine": 0.8,
+        "creatinine_unit": "mg/dL",
+        "creatinine_time": "2111-07-24T18:50:00.000Z",
+        "creatinine_ref": "Observation/83f95037-c090-535b-af1f-5a848b7d7446",
+        "urine_acr": 9.1,
+        "urine_acr_unit": "mg/g",
+        "urine_acr_time": "2111-07-25T12:00:00.000Z",
+        "urine_acr_ref": "Observation/ee68edb4-d207-5d36-bb79-ba360deeeef2",
+        "age": 47,
+        "sex": "female",
+        "birthDate": "2064-04-11"
+      }
+    }
+  },
+  "finalText": "{\"ckd\":{\"stage\":\"G1A1\",\"g_stage\":\"G1\",\"a_stage\":\"A1\",\"egfr\":91,\"egfr_unrounded\":91.3968,\"egfr_unit\":\"mL/min/1.73 m2\",\"formula\":\"CKD-EPI 2021 (race-free)\",\"inputs\":{\"creatinine\":0.8,\"creatinine_unit\":\"mg/dL\",\"creatinine_time\":\"2111-07-24T18:50:00.000Z\",\"creatinine_ref\":\"Observation/83f95037-c090-535b-af1f-5a848b7d7446\",\"urine_acr\":9.1,\"urine_acr_unit\":\"mg/g\",\"urine_acr_time\":\"2111-07-25T12:00:00.000Z\",\"urine_acr_ref\":\"Observation/ee68edb4-d207-5d36-bb79-ba360deeeef2\",\"age\":47,\"sex\":\"female\",\"birthDate\":\"2064-04-11\"}}}"
+}

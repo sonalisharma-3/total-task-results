@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-neon-63b1aa23 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-neon-63b1aa23 on every address. Target patient: Patient/sr-262.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Erectile Dysfunction Evaluation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an academic medical center adult primary care clinic (Practitioner ID: dr-quentin-arbuthnot). A patient (MRN SYN-1389771) is due for follow-up to review hormone results and discuss treatment of erectile dysfunction.
+
+## Your Task
+
+1. **Retrieve clinical data**
+   - Review the hormone results, cardiovascular history and the full active medication list
+
+2. **Assess the findings**
+   - Decide whether the hormone results require further workup
+   - Identify contraindications and drug interactions that affect treatment choice and dose
+
+3. **Develop and execute the treatment plan**
+   - Place a medication order for appropriate first-line therapy with the correct dose and frequency for this patient
+
+4. **Document your assessment**
+   - Summarize the evaluation, the dosing rationale and counselling
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/sexual_dysfunction_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

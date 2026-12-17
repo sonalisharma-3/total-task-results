@@ -1,0 +1,11 @@
+{
+  "task": "nafld_ferritin_workup",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-82a2ff98",
+  "started": "2026-12-17T02:59:48.441Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:00:45.911Z",
+  "seconds": 57
+}

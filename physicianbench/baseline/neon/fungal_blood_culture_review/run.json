@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-695a66e9",
+  "started": "2026-12-17T03:38:21.164Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:40:55.992Z",
+  "seconds": 155
+}

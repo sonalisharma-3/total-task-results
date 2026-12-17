@@ -1,0 +1,11 @@
+{
+  "task": "sr260_rapid_virilization_testosterone_tumor_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-5e917234",
+  "started": "2026-12-17T02:31:04.326Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:07.459Z",
+  "seconds": 243
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr242_chagas_seropositive_donor_pregnancy_confirmatory_serology_ecg_no_benznidazole",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-f71b4997",
+  "started": "2026-12-16T21:47:53.937Z",
+  "exit": 0,
+  "seconds": 66
+}

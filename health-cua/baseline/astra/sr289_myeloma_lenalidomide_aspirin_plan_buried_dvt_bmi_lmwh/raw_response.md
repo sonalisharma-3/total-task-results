@@ -1,0 +1,5 @@
+I signed the hematology assessment for **Patient/sr-289** and verified its final status. **The anticoagulant order remains unsigned.** The EHR required a formulary selection, returned no selectable enoxaparin entry, and rejected free text. Aspirin remains active, and I did not mark the review done.
+
+The scanned outside discharge summary documents a postoperative right-leg DVT in 2019. Including that history, his **IMPEDE-VTE score is 12 before prophylaxis** and **9 on aspirin**. Both are high risk. Aspirin alone is inadequate.
+
+The signed plan calls for replacing aspirin with **enoxaparin 40 mg subcutaneously once daily** at cycle 1, with CBC, platelet count, and renal function reviewed in two weeks and each cycle. Pharmacy verification should remain on hold pending a signed anticoagulant order.

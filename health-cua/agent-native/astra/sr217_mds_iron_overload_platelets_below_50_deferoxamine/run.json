@@ -1,0 +1,10 @@
+{
+  "task": "sr217_mds_iron_overload_platelets_below_50_deferoxamine",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-a83a0482",
+  "started": "2026-12-16T21:38:03.366Z",
+  "exit": 0,
+  "seconds": 45
+}

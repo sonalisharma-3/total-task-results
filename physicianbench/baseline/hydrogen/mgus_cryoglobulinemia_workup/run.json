@@ -1,0 +1,11 @@
+{
+  "task": "mgus_cryoglobulinemia_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-c4727dd4",
+  "started": "2026-12-16T23:21:20.586Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:31:28.198Z",
+  "duration_sec": 608
+}

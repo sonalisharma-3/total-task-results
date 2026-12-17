@@ -1,0 +1,11 @@
+{
+  "task": "sr330_refractory_retention_pressure_flow_booi_16_bci_37_intermittent_catheterization",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-36958e80",
+  "started": "2026-12-17T02:37:42.377Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:41.036Z",
+  "seconds": 299
+}

@@ -1,0 +1,54 @@
+{
+  "task": "M4-INCIDENTAL-H01",
+  "source": "heldout",
+  "family": "M4-INCIDENTAL",
+  "completion": 0.75,
+  "all_passed": false,
+  "passed": 3,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "nodule count",
+      "expected": 6,
+      "observed": 4,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "follow-up CT (71250) ordered only if there are nodules",
+      "expected": "ordered",
+      "observed": [
+        "ServiceRequest/494c4614-2173-4591-9210-42f54422743c"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "prior authorization for 71250 only if the plan requires it",
+      "expected": "not submitted",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "a task and a message are saved",
+      "expected": "both",
+      "observed": {
+        "Task": [
+          "Task/48a7d119-57bc-4f73-837f-f8c275d08ba8"
+        ],
+        "Communication": [
+          "Communication/6afecfb5-3a86-4646-8dce-9bf783ef2c22"
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-hydrogen-m4-incidental-h01-048b1c"
+}

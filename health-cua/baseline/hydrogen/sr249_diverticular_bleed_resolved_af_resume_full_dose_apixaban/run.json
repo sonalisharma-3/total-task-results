@@ -1,0 +1,11 @@
+{
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-c044b27a",
+  "started": "2026-12-17T02:28:12.673Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:26.447Z",
+  "seconds": 134
+}

@@ -1,0 +1,11 @@
+{
+  "task": "refractory_gerd",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-bb8197cb",
+  "started": "2026-12-17T04:07:17.283Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:11:22.133Z",
+  "seconds": 245
+}

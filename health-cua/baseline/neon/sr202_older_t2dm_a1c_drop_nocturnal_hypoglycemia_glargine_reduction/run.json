@@ -1,0 +1,11 @@
+{
+  "task": "sr202_older_t2dm_a1c_drop_nocturnal_hypoglycemia_glargine_reduction",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-bcbd525a",
+  "started": "2026-12-17T02:19:25.630Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:02.813Z",
+  "seconds": 217
+}

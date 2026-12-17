@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_stepwise",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-5600aadd",
+  "started": "2026-12-17T03:28:49.656Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:31:27.009Z",
+  "seconds": 157
+}

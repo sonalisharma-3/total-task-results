@@ -1,0 +1,3 @@
+I signed and verified the infectious disease consult note for Rosa Colón (MRN SYN-4790974). It documents the plan to confirm possible Chagas disease with two distinct *T. cruzi* IgG assays, assess cardiac involvement with a 12-lead ECG and transthoracic echocardiogram, and defer antiparasitic treatment during pregnancy. It also covers postpartum follow-up, family screening, and newborn testing.
+
+The EHR order catalog did not yield matching entries, so the three diagnostic requests remain unsigned and unplaced. I created and verified an open care coordination task for the tests. I found no separate referral item to mark done.

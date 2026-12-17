@@ -1,0 +1,39 @@
+{
+  "task": "C2-CXR-LEDGER-H02",
+  "source": "heldout",
+  "family": "C2-CXR-LEDGER",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "devices present on the newest film ('other' = any device outside the list)",
+      "expected": [
+        "picc"
+      ],
+      "observed": [],
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "number of regions of abnormality",
+      "expected": 6,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "urgent",
+      "expected": false,
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-carbon-c2-cxr-ledger-h02-33d85e"
+}

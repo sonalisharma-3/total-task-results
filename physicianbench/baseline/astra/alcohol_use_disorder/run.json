@@ -1,0 +1,11 @@
+{
+  "task": "alcohol_use_disorder",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-gui-astra-8d134dea",
+  "started": "2026-12-17T01:52:56.086Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:59:30.231Z",
+  "seconds": 394
+}

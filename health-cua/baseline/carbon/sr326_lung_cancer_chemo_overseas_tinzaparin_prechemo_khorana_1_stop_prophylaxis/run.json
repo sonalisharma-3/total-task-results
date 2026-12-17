@@ -1,0 +1,10 @@
+{
+  "task": "sr326_lung_cancer_chemo_overseas_tinzaparin_prechemo_khorana_1_stop_prophylaxis",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-gui-carbon-caccf1a5",
+  "started": "2026-12-16T23:09:07.193Z",
+  "exit": 0,
+  "seconds": 478
+}

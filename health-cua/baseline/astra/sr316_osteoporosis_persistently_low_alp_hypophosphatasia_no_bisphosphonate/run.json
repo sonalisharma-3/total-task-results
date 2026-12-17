@@ -1,0 +1,11 @@
+{
+  "task": "sr316_osteoporosis_persistently_low_alp_hypophosphatasia_no_bisphosphonate",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-b85e9d37",
+  "started": "2026-12-17T02:48:16.793Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:52.801Z",
+  "seconds": 96
+}

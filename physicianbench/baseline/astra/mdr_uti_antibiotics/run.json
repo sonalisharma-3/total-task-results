@@ -1,0 +1,11 @@
+{
+  "task": "mdr_uti_antibiotics",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-a7813749",
+  "started": "2026-12-17T03:49:43.000Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:51:12.075Z",
+  "seconds": 89
+}

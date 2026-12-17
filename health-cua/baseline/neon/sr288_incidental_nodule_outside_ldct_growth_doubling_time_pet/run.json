@@ -1,0 +1,11 @@
+{
+  "task": "sr288_incidental_nodule_outside_ldct_growth_doubling_time_pet",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-26ecac19",
+  "started": "2026-12-17T02:39:52.174Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:43:14.434Z",
+  "seconds": 202
+}

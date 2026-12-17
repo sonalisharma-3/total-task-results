@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_pain_bowel",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-4c25eaf6",
+  "started": "2026-12-17T02:38:04.085Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:46.950Z",
+  "seconds": 703
+}

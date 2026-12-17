@@ -1,0 +1,5 @@
+Signed and verified the cardiology assessment for **Patient/sr-231, MRN SYN-0783781**. The patch confirmed paroxysmal AF with a 31% burden and a longest episode of 41 hours. **CHA₂DS₂-VASc is 4** from age, hypertension, and diabetes.
+
+I documented the decision to avoid chronic oral anticoagulation. The prior spontaneous lobar hemorrhage, 14 strictly lobar microbleeds, and disseminated cortical superficial siderosis indicate probable cerebral amyloid angiopathy with high recurrent hemorrhage risk. I continued the existing metoprolol succinate 25 mg daily for rate control.
+
+The EHR confirmed creation of a **structural heart referral task for left atrial appendage occlusion evaluation**, including coordination with stroke neurology about postimplant antithrombotic therapy. A separately signed referral order could not be verified. The inbox showed zero items.

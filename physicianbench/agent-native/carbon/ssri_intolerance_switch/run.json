@@ -1,0 +1,11 @@
+{
+  "task": "ssri_intolerance_switch",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-9a66b16e",
+  "started": "2026-12-17T03:11:06.052Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:18:41.953Z",
+  "seconds": 456
+}

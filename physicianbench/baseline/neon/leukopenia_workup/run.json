@@ -1,0 +1,11 @@
+{
+  "task": "leukopenia_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-ad1afbef",
+  "started": "2026-12-16T23:10:52.904Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:18:26.640Z",
+  "duration_sec": 454
+}

@@ -1,0 +1,11 @@
+{
+  "task": "post_gi_bleed_followup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-3b8c6e42",
+  "started": "2026-12-17T03:04:35.319Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:09:28.763Z",
+  "seconds": 293
+}

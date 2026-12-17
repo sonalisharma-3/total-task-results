@@ -1,0 +1,11 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-986f3519",
+  "started": "2026-12-17T01:43:04.245Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:46:46.053Z",
+  "seconds": 222
+}

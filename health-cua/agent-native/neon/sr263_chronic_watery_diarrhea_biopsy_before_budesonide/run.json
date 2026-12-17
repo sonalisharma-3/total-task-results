@@ -1,0 +1,10 @@
+{
+  "task": "sr263_chronic_watery_diarrhea_biopsy_before_budesonide",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-199ece1a",
+  "started": "2026-12-16T22:13:59.692Z",
+  "exit": 0,
+  "seconds": 173
+}

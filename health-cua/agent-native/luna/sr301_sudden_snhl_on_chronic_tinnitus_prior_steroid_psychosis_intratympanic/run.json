@@ -1,0 +1,10 @@
+{
+  "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-ebc0d47b",
+  "started": "2026-12-16T22:04:43.593Z",
+  "exit": 0,
+  "seconds": 79
+}

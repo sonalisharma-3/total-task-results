@@ -1,0 +1,11 @@
+{
+  "task": "ear_canal_dermatitis",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-c64fe7a9",
+  "started": "2026-12-17T03:35:39.046Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:38:19.012Z",
+  "seconds": 160
+}

@@ -1,0 +1,12 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-hydrogen-admin-46-bd8f72 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-hydrogen-admin-46-bd8f72 on every address.
+
+TASK ADMIN-46 (role: billing)
+Patient N931644 (Cardiac pacemaker in situ): verify primary coverage before an upcoming specialty visit. Give the plan (its ID or full name as shown), the plan type (one of: commercial-employer, commercial-marketplace, medicaid, medicare, medicare-advantage, self-pay), and the member ID.
+Return JSON: {"plan_id": "...", "plan_type": "...", "member_id": "..."}.

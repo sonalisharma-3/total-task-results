@@ -1,0 +1,5 @@
+I signed and verified the osteoporosis assessment and plan for MRN **SYN-4959438**. **Treatment initiation remains pending.** The EHR formulary search returned no selectable zoledronic acid or Reclast entry and rejected the free-text prescription. I created an infusion coordination task and left it open pending a signed medication order.
+
+The plan calls for **zoledronic acid 5 mg IV over at least 15 minutes annually**. The spine T-score of −2.9, femoral-neck T-score of −2.6, and 10-year hip fracture risk of 3.4% support treatment. Symptomatic achalasia with delayed esophageal emptying contraindicates oral bisphosphonates. Calcium, vitamin D, renal function, and dental status support IV treatment.
+
+Current calcium intake totals approximately 1,200 mg/day, and vitamin D is replete on 2,000 IU/day. The signed plan continues both regimens, calls for calcium and renal assessment before each infusion, and specifies repeat DXA in 1–2 years.

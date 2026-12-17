@@ -1,0 +1,8 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "all_passed": true,
+  "completion": 1.0,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 5,
+  "pytest_summary": ".....                                                                    [100%]\n5 passed in 45.30s"
+}

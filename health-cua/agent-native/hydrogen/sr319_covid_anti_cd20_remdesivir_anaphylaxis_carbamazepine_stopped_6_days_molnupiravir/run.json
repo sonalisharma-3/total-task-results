@@ -1,0 +1,11 @@
+{
+  "task": "sr319_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_6_days_molnupiravir",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-98697cb4",
+  "started": "2026-12-17T02:29:59.885Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:38.171Z",
+  "seconds": 158
+}

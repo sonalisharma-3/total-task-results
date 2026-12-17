@@ -1,0 +1,11 @@
+{
+  "task": "new_onset_afib_young",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-1df2d18b",
+  "started": "2026-12-17T03:54:43.143Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:55:54.144Z",
+  "seconds": 71
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr330_refractory_retention_pressure_flow_booi_16_bci_37_intermittent_catheterization",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-gui-hydrogen-b3146a63",
+  "started": "2026-12-16T23:09:19.898Z",
+  "exit": 0,
+  "seconds": 231
+}

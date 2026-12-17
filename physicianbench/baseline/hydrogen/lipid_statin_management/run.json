@@ -1,0 +1,11 @@
+{
+  "task": "lipid_statin_management",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-4510eaeb",
+  "started": "2026-12-17T03:46:32.917Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:48:15.988Z",
+  "seconds": 103
+}

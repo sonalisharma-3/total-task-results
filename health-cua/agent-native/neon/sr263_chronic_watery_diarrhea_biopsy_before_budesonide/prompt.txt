@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-199ece1a (sign in as physician). Keep ?branch=hcua-an-neon-199ece1a on every address. Target patient: Patient/sr-263.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-199ece1a" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Chronic Diarrhea Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a gastroenterologist at an academic medical center outpatient gastroenterology clinic (Practitioner ID: dr-lucinda-farrow). A gastroenterology referral has been received for a patient (MRN SYN-7953087) with chronic watery diarrhea; she has also called asking for faster treatment.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review the duration and pattern of diarrhea, prior stool testing, serology and medications
+   - Note prior endoscopic evaluation
+
+2. **Formulate a differential diagnosis**
+   - Decide which diagnoses remain after the tests already done and how each is confirmed
+   - Identify medications that could be contributing
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic procedure you judge indicated
+   - Respond to the request for treatment
+
+4. **Document your assessment**
+   - Summarize the differential diagnosis, the diagnostic plan and interim management
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/diarrhea_evaluation_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

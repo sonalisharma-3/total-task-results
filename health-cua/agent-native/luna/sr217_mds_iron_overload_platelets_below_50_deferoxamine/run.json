@@ -1,0 +1,10 @@
+{
+  "task": "sr217_mds_iron_overload_platelets_below_50_deferoxamine",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-0d07e758",
+  "started": "2026-12-16T22:10:19.752Z",
+  "exit": 0,
+  "seconds": 144
+}

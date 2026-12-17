@@ -1,0 +1,5 @@
+Ordered **therapeutic phlebotomy of 450 mL every two weeks for up to six sessions** for Alfonso Escobar (MRN SYN-0079852). MRI confirmed substantial hepatic iron overload at 10.4 mg Fe/g dry weight. He remains in MDS remission, has been transfusion independent since March 2023, and has a hemoglobin of 13.8 g/dL. These findings favor phlebotomy. His eGFR of 36 contraindicates deferasirox.
+
+Ordered a CBC before each session and ferritin and a comprehensive metabolic panel every four weeks. The phlebotomy order specifies pre- and post-procedure vital signs and directs staff to hold treatment and contact hematology for hemoglobin below 11 g/dL, symptomatic anemia, hypotension, or orthostasis. Reassess at three months before renewing treatment.
+
+Verified that all four orders were active and the hematology note was finalized. The EHR task queue contained no inbox item to close.

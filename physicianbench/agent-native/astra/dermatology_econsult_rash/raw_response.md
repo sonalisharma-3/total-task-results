@@ -1,0 +1,15 @@
+**Dermatology e-consult · 8 April 2023 · MRN8166025032**
+
+**Assessment.** I favor **superficial erythema annulare centrifugum**. The PCP describes a solitary, round, 3–4 cm erythematous patch on the right upper back. The most informative feature is the peripheral scale that faces inward, consistent with trailing scale. The center remains red. The 65-year-old patient first felt a pinching or biting sensation about a year ago. The patch appeared 6–9 months later and now itches, with intermittent pain. There are no other lesions, similarly affected contacts, systemic symptoms, vesicles, or purulence. This assessment is based on the PCP’s description.
+
+**Relevant chart history.** She has hand eczema, allergic rhinitis, type 2 diabetes with retinopathy, hypertension, postsurgical hypothyroidism, dyslipidemia, and cervical radiculitis. Medication orders include empagliflozin/metformin XR, glimepiride, sitagliptin, atorvastatin, and valsartan. Multiple valsartan strengths are listed, so the current dose is unclear. Allergy status is undocumented.
+
+**Differential.** Nummular dermatitis is plausible given the coin shape, itch, and eczema history. Minimal relief from OTC hydrocortisone does not exclude an inflammatory eruption on the trunk. Tinea corporis is less likely given the persistent central erythema and lack of response to several weeks of ketoconazole. A KOH scraping can help resolve that uncertainty before steroid treatment. Notalgia paresthetica could explain the unilateral dysesthesia preceding the eruption, although it explains the scaly rim less well. A persistent solitary plaque also warrants exclusion of squamous cell carcinoma in situ or superficial basal cell carcinoma if it fails to clear.
+
+**Treatment and follow-up**
+
+1. Stop ketoconazole and OTC hydrocortisone. Photograph and measure the lesion. If feasible, obtain a KOH scraping from the scaly edge before the first steroid application. If positive, treat for dermatophytosis and withhold steroid monotherapy.
+2. If KOH is negative or clinical suspicion for tinea remains low, apply **triamcinolone acetonide 0.1% ointment** in a thin layer to the back lesion twice daily for up to **14 days**, stopping sooner if clear. Use a bland moisturizer. Avoid occlusion and application to the face or skin folds. Prolonged use can thin the skin. The EHR prescription was placed for **15 g, no refills**.
+3. **PCP reassessment in two weeks.** Compare size, scale, and symptoms with baseline. If the lesion persists, enlarges, or recurs, stop empiric steroid and arrange in-person dermatology assessment for dermoscopy, fungal studies, and possible biopsy of the active edge. Expedite review for bleeding, ulceration, or induration. Seek same-day care for rapidly spreading redness, increasing pain, drainage, or fever.
+
+The consultation note was saved in the EHR under Dr. Jessica Stewart with preliminary status.

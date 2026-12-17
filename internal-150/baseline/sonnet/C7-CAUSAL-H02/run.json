@@ -1,0 +1,32 @@
+{
+  "task": "C7-CAUSAL-H02",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-c7-causal-h02-60b55e",
+  "started": "2026-12-16T17:08:00.128Z",
+  "setup": "branch sandbox-e150-sonnet-c7-causal-h02-60b55e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 280,
+  "turns": 94,
+  "cost_usd": 0.7740894999999999,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 6,
+    "mcp__browser__browser_click": 13,
+    "mcp__browser__browser_type": 5,
+    "mcp__browser__browser_find": 20,
+    "mcp__browser__browser_take_screenshot": 23,
+    "mcp__browser__browser_mouse_click_xy": 16,
+    "mcp__browser__browser_mouse_wheel": 8,
+    "mcp__browser__browser_screenshot": 1
+  },
+  "tool_calls_total": 93,
+  "answer_parsed": true
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-d1200fa3",
+  "started": "2026-12-16T22:13:47.493Z",
+  "exit": 0,
+  "seconds": 36
+}

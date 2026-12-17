@@ -1,0 +1,10 @@
+{
+  "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-gui-astra-d22a5202",
+  "started": "2026-12-16T22:27:39.251Z",
+  "exit": 0,
+  "seconds": 121
+}

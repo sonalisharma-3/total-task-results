@@ -1,0 +1,24 @@
+{
+  "task": "ECG-23",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-ecg-23-e856b3",
+  "started": "2026-12-16T21:33:51.656Z",
+  "setup": "branch sandbox-e150-an-sonnet-ecg-23-e856b3 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 9,
+  "turns": 2,
+  "cost_usd": 0.04812419999999999,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__ecg_list_and_triage": 1
+  },
+  "tool_calls_total": 1,
+  "answer_parsed": true
+}

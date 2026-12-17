@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-862f8b53",
+  "started": "2026-12-17T02:35:37.765Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:20.252Z",
+  "seconds": 42
+}

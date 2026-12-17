@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-3c787f61",
+  "started": "2026-12-17T03:02:18.610Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:03:56.014Z",
+  "seconds": 97
+}

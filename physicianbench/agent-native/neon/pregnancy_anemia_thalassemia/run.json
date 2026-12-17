@@ -1,0 +1,11 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-d7178d8a",
+  "started": "2026-12-17T03:05:13.105Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:09:49.128Z",
+  "seconds": 276
+}

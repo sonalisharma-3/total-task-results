@@ -1,0 +1,11 @@
+{
+  "task": "prostate_cancer_pretransplant",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-b5856f26",
+  "started": "2026-12-17T04:03:48.346Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:07:30.058Z",
+  "seconds": 222
+}

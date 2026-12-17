@@ -1,0 +1,11 @@
+{
+  "task": "premenopausal_osteoporosis_hpt",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-c99917c1",
+  "started": "2026-12-17T03:05:40.889Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:14:44.301Z",
+  "seconds": 543
+}

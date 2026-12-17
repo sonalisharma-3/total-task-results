@@ -1,0 +1,11 @@
+{
+  "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-2e4e53b1",
+  "started": "2026-12-17T02:25:57.882Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:50.387Z",
+  "seconds": 113
+}

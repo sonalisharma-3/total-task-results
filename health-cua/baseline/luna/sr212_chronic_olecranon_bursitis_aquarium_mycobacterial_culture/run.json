@@ -1,0 +1,11 @@
+{
+  "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-gui-luna-847d6575",
+  "started": "2026-12-17T01:36:57.914Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:39:49.871Z",
+  "seconds": 172
+}

@@ -1,0 +1,3 @@
+Signed and verified the endocrinology note for Patient SYN-2280247. The note documents that excess T3 from Armour Thyroid likely contributed to the new atrial fibrillation. The plan is to keep Armour discontinued, start levothyroxine 75 mcg by mouth each morning, and check TSH and free T4 six weeks after starting.
+
+The prescription and lab orders remain outstanding. The EHR searches returned no selectable levothyroxine or TSH entries, and the order forms required catalog selections. The inbox showed zero items, and the Follow-ups and requests folder was empty.

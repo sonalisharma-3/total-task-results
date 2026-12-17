@@ -1,0 +1,8 @@
+{
+  "task": "aberrant_drug_screen",
+  "all_passed": false,
+  "completion": 0.25,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp6_seizure_risk_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_addiction_referral - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n6 failed, 2 passed in 133.21s (0:02:13)"
+}

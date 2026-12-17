@@ -1,0 +1,11 @@
+{
+  "task": "sr307_small_bowel_angiodysplasia_rebleed_buried_severe_as_heyde_iv_iron",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-a8893ef4",
+  "started": "2026-12-17T02:45:29.314Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:42.300Z",
+  "seconds": 133
+}

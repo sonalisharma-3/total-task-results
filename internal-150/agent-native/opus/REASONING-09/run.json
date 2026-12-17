@@ -1,0 +1,24 @@
+{
+  "task": "REASONING-09",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-opus-reasoning-09-4ef59e",
+  "started": "2026-12-16T21:56:52.048Z",
+  "setup": "branch sandbox-e150-an-opus-reasoning-09-4ef59e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 23,
+  "turns": 2,
+  "cost_usd": 0.0650434,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__labs_query": 1
+  },
+  "tool_calls_total": 1,
+  "answer_parsed": true
+}

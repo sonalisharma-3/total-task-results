@@ -1,0 +1,26 @@
+{
+  "task": "ADMIN-09",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-admin-09-07f623",
+  "started": "2026-12-16T20:59:14.929Z",
+  "setup": "branch sandbox-e150-an-sonnet-admin-09-07f623 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 9,
+  "turns": 4,
+  "cost_usd": 0.029067700000000002,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__patient_resolve": 1,
+    "mcp__agentnative__problems_consolidate": 1,
+    "mcp__agentnative__record_query": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

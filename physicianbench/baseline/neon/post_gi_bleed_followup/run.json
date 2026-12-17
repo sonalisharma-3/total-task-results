@@ -1,0 +1,11 @@
+{
+  "task": "post_gi_bleed_followup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-ff8b75fa",
+  "started": "2026-12-17T00:09:33.913Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:16:07.156Z",
+  "duration_sec": 393
+}

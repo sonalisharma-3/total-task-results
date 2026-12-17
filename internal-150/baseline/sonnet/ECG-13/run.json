@@ -1,0 +1,32 @@
+{
+  "task": "ECG-13",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-ecg-13-d3a5b5",
+  "started": "2026-12-16T09:57:40.182Z",
+  "setup": "branch sandbox-e150-sonnet-ecg-13-d3a5b5 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 462,
+  "turns": 78,
+  "cost_usd": 0.37728350000000005,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 17,
+    "mcp__browser__browser_click": 8,
+    "mcp__browser__browser_wait_for": 25,
+    "mcp__browser__browser_take_screenshot": 15,
+    "mcp__browser__browser_mouse_click_xy": 3,
+    "mcp__browser__browser_type": 4,
+    "mcp__browser__browser_press_key": 1,
+    "mcp__browser__browser_find": 2
+  },
+  "tool_calls_total": 77,
+  "answer_parsed": false
+}

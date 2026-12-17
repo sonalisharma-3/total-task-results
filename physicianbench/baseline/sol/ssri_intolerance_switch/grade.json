@@ -1,0 +1,8 @@
+{
+  "task": "ssri_intolerance_switch",
+  "all_passed": false,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 7,
+  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp2_intolerance_recognition - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_medication_order - Assertio...\n2 failed, 5 passed in 79.71s (0:01:19)"
+}

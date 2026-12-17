@@ -1,0 +1,11 @@
+{
+  "task": "sr253_ltbi_alcohol_associated_liver_disease_rifampin",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-3bd6adae",
+  "started": "2026-12-17T02:29:26.890Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:47.304Z",
+  "seconds": 200
+}

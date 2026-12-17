@@ -1,0 +1,11 @@
+{
+  "task": "incidental_cmv_colon",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-dfda8aea",
+  "started": "2026-12-17T03:42:39.712Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:43:56.527Z",
+  "seconds": 77
+}

@@ -1,0 +1,11 @@
+{
+  "task": "aromatase_inhibitor_bone_loss",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-ceb5b072",
+  "started": "2026-12-17T03:24:23.649Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:26:02.389Z",
+  "seconds": 99
+}

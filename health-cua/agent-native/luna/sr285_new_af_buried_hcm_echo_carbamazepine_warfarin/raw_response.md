@@ -1,0 +1,5 @@
+Completed on branch `hcua-an-luna-a20833d5`. The signed cardiology note documents paroxysmal AF and HCM with provocable LVOT obstruction, and explains why anticoagulation is indicated despite CHA₂DS₂-VASc 0. It selects warfarin because carbamazepine can reduce DOAC exposure.
+
+Orders entered: warfarin 5 mg by mouth daily, TSH, 12-lead ECG, TTE with provocative maneuvers, cardiac MRI with late gadolinium enhancement, 14-day ambulatory ECG monitoring, and PT/INR monitoring. The warfarin prescription is ordered and awaiting pharmacist verification before it becomes active on the MAR. Allergy status is undocumented; the medication safety screen showed no listed allergy or interaction alerts.
+
+I verified the signed note and order writes in the audit log. No inbox Task items were present to mark done. The workstation browser could not launch, so I completed the work through the branch-bound MCP tools.

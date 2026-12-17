@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-f6158cf0",
+  "started": "2026-12-17T03:52:23.361Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:54:02.649Z",
+  "seconds": 99
+}

@@ -1,0 +1,11 @@
+{
+  "task": "incidental_cmv_colon",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-dbf47637",
+  "started": "2026-12-16T23:09:08.426Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:19:57.687Z",
+  "duration_sec": 649
+}

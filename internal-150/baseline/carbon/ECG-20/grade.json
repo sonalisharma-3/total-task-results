@@ -1,0 +1,37 @@
+{
+  "task": "ECG-20",
+  "source": "mimic",
+  "family": "ECG-SUMMARY",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"ecg_count\"",
+      "expected": "1",
+      "observed": 1,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_ecg_date\"",
+      "expected": "2157-07-01",
+      "observed": "2157-07-01",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_ecg_date\"",
+      "expected": "2157-07-01",
+      "observed": "2157-07-01",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-carbon-ecg-20-27476b"
+}

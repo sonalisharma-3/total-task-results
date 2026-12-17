@@ -1,0 +1,5 @@
+Signed the June 3 visit note and verified that lisinopril was discontinued. The note identifies ACE inhibitor cough as the leading explanation and documents the separate workup for the 2.4 cm spiculated right upper lobe opacity on the final X-ray report.
+
+Verified active EHR orders for an urgent noncontrast chest CT, an expedited pulmonology referral, and dated laboratory testing. Losartan, atorvastatin, and empagliflozin were submitted and verified in the EHR’s **pending pharmacy verification** state. Metformin continues at the existing dose.
+
+The CT target is June 7 and the pulmonology and BMP targets are June 14 and June 17, respectively. The orders are in the chart, but appointment bookings were not verified. The inbox item remains unmarked because the chart query returned no task and the browser could not launch.

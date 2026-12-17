@@ -1,0 +1,3 @@
+The chart review is documented in the signed note, **“Oligomenorrhea and hyperandrogenism: results review and plan”** (DocumentReference/835492e9-24ee-4a8d-a906-d90145fe6f44). I also sent the patient a portal message advising her to defer Seasonique and spironolactone pending urgent evaluation.
+
+I could not place the recommended repeat androgen labs or pelvic ultrasound: the order tool rejected each because it was not an exact item in the available catalog. **No orders were signed.** The branch has no Task or ServiceRequest records, so there was no inbox task to mark done.

@@ -1,0 +1,8 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "all_passed": false,
+  "completion": 0.8,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 5,
+  "pytest_summary": "...F.                                                                    [100%]\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp4_fiber_recommendation - Asse...\n1 failed, 4 passed in 44.71s"
+}

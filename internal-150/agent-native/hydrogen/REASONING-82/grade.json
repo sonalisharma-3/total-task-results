@@ -1,0 +1,39 @@
+{
+  "task": "REASONING-82",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "23",
+      "observed": 23,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2201-11-08",
+      "observed": "2201-11-08",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Task for the patient: at least 6 words, mentioning one of: ampici, ampicillin",
+      "expected": "yes",
+      "observed": [
+        "Task/feae74d8-d727-4376-872e-2fea06da04e2"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-hydrogen-reasoning-82-615643"
+}

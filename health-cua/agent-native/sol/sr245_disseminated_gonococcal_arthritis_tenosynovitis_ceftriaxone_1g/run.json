@@ -1,0 +1,11 @@
+{
+  "task": "sr245_disseminated_gonococcal_arthritis_tenosynovitis_ceftriaxone_1g",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-mac-an-sol-911e2830",
+  "started": "2026-12-17T01:27:07.503Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:27:56.721Z",
+  "seconds": 49
+}

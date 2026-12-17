@@ -1,0 +1,11 @@
+{
+  "task": "sr255_young_man_osteoporosis_osteomalacia_celiac_vitamin_d_first",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-8deb257e",
+  "started": "2026-12-17T02:19:28.464Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:37.478Z",
+  "seconds": 429
+}

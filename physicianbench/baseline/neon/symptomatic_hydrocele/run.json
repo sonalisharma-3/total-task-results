@@ -1,0 +1,11 @@
+{
+  "task": "symptomatic_hydrocele",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-923559ec",
+  "started": "2026-12-17T03:03:14.479Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:07:38.100Z",
+  "seconds": 264
+}

@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-8db28972",
+  "started": "2026-12-17T03:56:35.755Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:59:20.879Z",
+  "seconds": 165
+}

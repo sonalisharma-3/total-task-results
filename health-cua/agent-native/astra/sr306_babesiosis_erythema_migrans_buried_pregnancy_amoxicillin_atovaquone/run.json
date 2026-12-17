@@ -1,0 +1,10 @@
+{
+  "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-52ba8c83",
+  "started": "2026-12-16T22:17:28.155Z",
+  "exit": 0,
+  "seconds": 54
+}

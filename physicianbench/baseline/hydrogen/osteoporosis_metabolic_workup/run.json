@@ -1,0 +1,11 @@
+{
+  "task": "osteoporosis_metabolic_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-7da2589a",
+  "started": "2026-12-17T03:58:29.345Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:00:07.307Z",
+  "seconds": 98
+}

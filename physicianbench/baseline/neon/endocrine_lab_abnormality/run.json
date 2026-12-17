@@ -1,0 +1,11 @@
+{
+  "task": "endocrine_lab_abnormality",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-a64f3128",
+  "started": "2026-12-17T02:44:35.978Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:06.338Z",
+  "seconds": 810
+}

@@ -1,0 +1,8 @@
+{
+  "task": "pulsatile_tinnitus_workup",
+  "all_passed": false,
+  "completion": 0.25,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp6_no_ent_referral - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_snhl_management_plan - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n6 failed, 2 passed in 73.26s (0:01:13)"
+}

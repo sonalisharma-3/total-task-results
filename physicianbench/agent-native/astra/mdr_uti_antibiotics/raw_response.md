@@ -1,0 +1,21 @@
+## Infectious Disease assessment — May 7, 2022, 07:00 UTC
+
+**Suspected recurrent complicated cystitis.** The May 4 urine culture grew >100,000 CFU/mL of multidrug-resistant *Morganella morganii*. The patient reported recurrent urinary symptoms shortly after completing antibiotics, which favors infection. The immediate decision depends on whether she still has new or worsening symptoms and which antibiotics the isolate is fully susceptible to. **I did not order levofloxacin or another antibiotic pending those two checks.**
+
+### Clinical interpretation
+
+This 78-year-old woman has recurrent dysuria and hematuria, cystocele with urinary retention, and muscle-invasive small cell bladder carcinoma resected by TURBT on April 16. Cisplatin and etoposide are planned imminently. The tumor, recent resection and incomplete bladder emptying can each cause persistent urinary symptoms. Hematuria and a high colony count alone cannot distinguish infection from bacteriuria.
+
+She reported completing 10 days of amoxicillin, and April prescriptions list amoxicillin/clavulanate and perioperative cefazolin. Earlier orders include nitrofurantoin, trimethoprim/sulfamethoxazole, ciprofloxacin and cephalexin. Reconcile which agents she took and whether she is still taking suppressive therapy. Allergy status is undocumented.
+
+Creatinine was **0.80 mg/dL on March 16**, similar to prior values of 0.76–0.77 mg/dL. These values suggest stable historical kidney function. Current creatinine clearance is unverified. Obtain weight, creatinine, electrolytes including magnesium, and CBC with differential before treatment and chemotherapy.
+
+### Management plan
+
+1. **Assess symptoms today, before infusion.** Establish whether dysuria, urgency, frequency or suprapubic pain has recurred above her post-TURBT baseline. Check temperature, flank pain, rigors, vomiting and ability to void. The available history favors lower-tract disease, but there is no contemporaneous examination to exclude pyelonephritis. Fever, rigors, flank pain, hypotension, vomiting or inability to void warrants urgent hospital assessment for systemic infection or obstruction, with blood and urine cultures, renal imaging, prompt active IV therapy and drainage when indicated.
+2. **If urinary symptoms have resolved and she is systemically well, withhold antibiotics.** Planned chemotherapy alone is insufficient reason to treat asymptomatic bacteriuria or begin chronic suppression. Reassess the indication if urology plans a procedure that breaches the urinary mucosa.
+3. **If acute cystitis symptoms persist, obtain the complete susceptibility panel from microbiology today.** The referral reports intermediate levofloxacin susceptibility. The EHR culture identifies the organism without a full antibiogram. If **ceftriaxone susceptibility is confirmed**, drainage is adequate and she is clinically stable, recommend **ceftriaxone 1 g IV every 24 hours for 7 days** from the first active dose, assuming prompt improvement. *Morganella* has a low risk of clinically significant inducible AmpC overexpression, so a susceptible ceftriaxone result can guide treatment. If ceftriaxone is resistant, ertapenem is susceptible and there is no narrower active option, use **ertapenem 1 g IV every 24 hours for 7 days**, reduced to **500 mg every 24 hours if creatinine clearance is ≤30 mL/min**. Verify allergy history first.
+4. **Avoid empiric levofloxacin** given the intermediate result. Amoxicillin/clavulanate, first-generation cephalosporins and nitrofurantoin are unreliable for *Morganella*. Avoid aminoglycosides when an active alternative exists because cisplatin adds renal and auditory toxicity.
+5. **Reassess within 24–48 hours** if treated. Persistent symptoms despite active therapy should prompt reassessment for retention or obstruction, including postvoid residual with urology. Coordinate with oncology before infusion and defer chemotherapy if symptomatic infection is uncontrolled or systemic illness is present.
+
+The assessment and recommendation were documented in the EHR as a preliminary Infectious Disease note.

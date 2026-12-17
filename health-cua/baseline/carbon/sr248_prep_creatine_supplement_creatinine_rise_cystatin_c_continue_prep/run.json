@@ -1,0 +1,11 @@
+{
+  "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-4de19c2e",
+  "started": "2026-12-17T02:27:58.746Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:06.674Z",
+  "seconds": 488
+}

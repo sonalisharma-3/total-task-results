@@ -1,0 +1,30 @@
+{
+  "task": "C6-STAGING-H01",
+  "category": "REASONING",
+  "family": "C6-STAGING",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-c6-staging-h01-b59eea",
+  "started": "2026-12-16T09:10:45.205Z",
+  "setup": "branch sandbox-e150-opus-c6-staging-h01-b59eea ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 94,
+  "turns": 35,
+  "cost_usd": 0.379493,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 10,
+    "mcp__browser__browser_click": 9,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 8,
+    "mcp__browser__browser_take_screenshot": 2,
+    "mcp__browser__browser_mouse_click_xy": 2
+  },
+  "tool_calls_total": 34,
+  "answer_parsed": true
+}

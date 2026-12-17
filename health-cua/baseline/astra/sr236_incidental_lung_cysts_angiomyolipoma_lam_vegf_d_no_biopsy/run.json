@@ -1,0 +1,11 @@
+{
+  "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-fedb8213",
+  "started": "2026-12-17T02:24:28.702Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:41.299Z",
+  "seconds": 133
+}

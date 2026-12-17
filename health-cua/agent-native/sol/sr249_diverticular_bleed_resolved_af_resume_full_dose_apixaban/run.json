@@ -1,0 +1,10 @@
+{
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-adca6bed",
+  "started": "2026-12-16T21:50:43.268Z",
+  "exit": 0,
+  "seconds": 36
+}

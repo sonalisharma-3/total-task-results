@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_mood_support",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-065c1abf",
+  "started": "2026-12-17T03:25:43.915Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:26:58.842Z",
+  "seconds": 75
+}

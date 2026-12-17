@@ -1,0 +1,11 @@
+{
+  "task": "methadone_taper",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-3788c47f",
+  "started": "2026-12-17T02:57:44.334Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:13.861Z",
+  "seconds": 90
+}

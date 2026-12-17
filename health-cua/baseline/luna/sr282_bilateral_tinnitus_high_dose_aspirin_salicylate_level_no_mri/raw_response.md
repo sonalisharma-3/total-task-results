@@ -1,0 +1,3 @@
+Completed the assessment for Patient SYN-7045057 (sr-282). The signed note documents symmetric bilateral sensorineural hearing loss, likely aspirin related tinnitus, and that imaging is not indicated given the symmetric, nonpulsatile symptoms and normal neurologic exam.
+
+I stopped the aspirin order and signed a CMP order to assess electrolytes, bicarbonate, and renal function. The order catalog did not return a salicylate test when searched, so I could not place that test. The inbox had no routed item to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "trd_augmentation",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-7702aff1",
+  "started": "2026-12-17T03:16:03.677Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:21:59.991Z",
+  "seconds": 356
+}

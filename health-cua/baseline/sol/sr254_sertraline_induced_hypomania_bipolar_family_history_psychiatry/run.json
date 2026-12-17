@@ -1,0 +1,11 @@
+{
+  "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-924c3636",
+  "started": "2026-12-17T02:29:40.072Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:13.202Z",
+  "seconds": 93
+}

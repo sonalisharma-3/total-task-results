@@ -1,0 +1,11 @@
+{
+  "task": "quantiferon_renal_tb",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-2f93a364",
+  "started": "2026-12-17T03:08:39.606Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:10:26.030Z",
+  "seconds": 106
+}

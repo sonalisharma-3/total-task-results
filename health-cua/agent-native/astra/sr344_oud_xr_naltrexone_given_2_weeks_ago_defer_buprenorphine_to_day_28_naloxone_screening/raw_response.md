@@ -1,0 +1,5 @@
+**Buprenorphine/naloxone was deferred on June 3.** The outside records confirm extended-release naltrexone 380 mg IM injections on April 22 and May 20. Only 14 days had elapsed since the second injection, so opioid blockade was likely still active. He reported last using IV fentanyl around April 12. His COWS was 1, and today’s urine screen was negative for fentanyl, other opioids, and benzodiazepines.
+
+**Follow-up was booked for June 17, 2024, at 15:00 UTC**, 28 days after the last injection. The prescription specifies buprenorphine/naloxone 2 mg/0.5 mg sublingually once daily, beginning only after reassessment, with the first dose observed given his reduced tolerance.
+
+I placed and verified physician orders for buprenorphine/naloxone, intranasal naloxone, fourth-generation HIV screening, and hepatitis C antibody with reflex RNA. The signed visit note documents overdose response, sterile injection supplies, prior hepatitis A and B immunity, and instructions to call before starting if opioid use resumes. The EHR confirmed the note as final and the appointment as booked. The patient message inbox showed no thread to close.

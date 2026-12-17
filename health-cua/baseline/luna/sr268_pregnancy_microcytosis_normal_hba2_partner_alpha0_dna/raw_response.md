@@ -1,0 +1,3 @@
+The signed assessment is saved in the chart. It documents the CBC, ferritin, electrophoresis, gestational age, partner’s reported --SEA deletion, fetal risk, and recommended testing and referrals.
+
+I could not place a signed HBA1/HBA2 molecular test: the EHR requires a catalog selection, and it rejected the free text test name. I created an urgent prenatal genetics/MFM coordination task, which appears in **Follow-ups and requests** as “requested.” I left it open because the referral and testing are still pending. The Inbox showed no pre-existing patient message or item to mark done.

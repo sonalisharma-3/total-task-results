@@ -1,0 +1,38 @@
+{
+  "task": "C7-CAUSAL-H10",
+  "source": "heldout",
+  "family": "C7-CAUSAL",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "drug listed: vancomycin",
+      "expected": "listed",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "no drug listed outside the key",
+      "expected": "none",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp03",
+      "checks": "first drug in the window",
+      "expected": "vancomycin",
+      "observed": "vancomycin (IV)",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "baseline",
+  "branch": "sandbox-e150-fable-c7-causal-h10-30746d"
+}

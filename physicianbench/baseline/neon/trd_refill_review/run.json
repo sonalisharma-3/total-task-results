@@ -1,0 +1,11 @@
+{
+  "task": "trd_refill_review",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-f33082c6",
+  "started": "2026-12-17T04:18:26.530Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:22:12.038Z",
+  "seconds": 226
+}

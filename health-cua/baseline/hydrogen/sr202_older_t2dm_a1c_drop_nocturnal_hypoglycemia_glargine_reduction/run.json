@@ -1,0 +1,10 @@
+{
+  "task": "sr202_older_t2dm_a1c_drop_nocturnal_hypoglycemia_glargine_reduction",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-gui-hydrogen-820f7f05",
+  "started": "2026-12-17T01:03:28.058Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:16:22.465Z",
+  "seconds": 774
+}

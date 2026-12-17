@@ -1,0 +1,95 @@
+{
+  "answer": {
+    "films": [
+      {
+        "accession": "CXP09217019",
+        "view": "PA",
+        "compared_with": "CXP09217018",
+        "findings": [
+          {
+            "abnormality": "consolidation_or_opacity",
+            "side": "left",
+            "zone": "lower (retrocardiac)",
+            "change": "decreased"
+          },
+          {
+            "abnormality": "pleural_effusion",
+            "side": "left",
+            "zone": "lower (costophrenic angle)",
+            "change": "stable"
+          },
+          {
+            "abnormality": "consolidation_or_opacity",
+            "side": "right",
+            "zone": "upper (apical post-surgical opacity with right upper lobe volume loss)",
+            "change": "stable"
+          }
+        ],
+        "devices": [
+          {
+            "device": "chest_tube",
+            "side": "left",
+            "position": "no longer present (previously tip at left apex)",
+            "change": "removed"
+          },
+          {
+            "device": "surgical_clips",
+            "side": "right",
+            "position": "right hilar/paramediastinal region and mediastinum",
+            "change": "unchanged"
+          }
+        ],
+        "report": "Chest, single PA view. Comparison: CXP09217018, CXP09217017 and earlier serial films. Interval removal of the left chest tube; no definite pneumothorax. Left retrocardiac/left lower lobe atelectasis or consolidation persists but is decreased, with improved aeration of the left base. Small left pleural effusion, stable. Stable right apical opacity/pleural thickening with right upper lobe volume loss from prior resection. Mediastinal and right hilar surgical clips unchanged. Heart size normal, no pulmonary edema. Left chest wall subcutaneous emphysema largely resolved. No acute fracture.",
+        "report_id": "DiagnosticReport/0ee4ea97-bad4-4a17-bb1a-9d20f2b36d73",
+        "report_status": "preliminary"
+      },
+      {
+        "accession": "CXP09217020",
+        "view": "lateral",
+        "compared_with": "CXP09217019",
+        "findings": [
+          {
+            "abnormality": "consolidation_or_opacity",
+            "side": "left",
+            "zone": "lower (retrocardiac)",
+            "change": "stable"
+          },
+          {
+            "abnormality": "pleural_effusion",
+            "side": "left",
+            "zone": "lower (posterior costophrenic sulcus)",
+            "change": "stable"
+          },
+          {
+            "abnormality": "consolidation_or_opacity",
+            "side": "right",
+            "zone": "upper (apical post-surgical opacity with volume loss)",
+            "change": "stable"
+          }
+        ],
+        "devices": [
+          {
+            "device": "surgical_clips",
+            "side": "right",
+            "position": "right hilar/paramediastinal region and mediastinum",
+            "change": "unchanged"
+          }
+        ],
+        "report": "Chest, single lateral view; no frontal view obtained, so laterality is inferred from prior frontal films. Comparison: CXP09217019, CXP09217018 and earlier serial films. No chest tube (remains removed). No pneumothorax identified on this lateral view. Stable residual left lower lobe retrocardiac atelectasis or consolidation. Small left pleural effusion, stable. Stable right apical post-surgical opacity and volume loss. Retrosternal lucency consistent with hyperinflation/bullous change. Mediastinal surgical clips unchanged. Heart size normal, no pulmonary edema. No acute fracture.",
+        "report_id": "DiagnosticReport/a20cf7d5-c9ad-43e9-92ab-32f6add14bcc",
+        "report_status": "preliminary"
+      }
+    ],
+    "mark": {
+      "accession": "CXP09217019",
+      "finding": "consolidation_or_opacity",
+      "side": "left",
+      "zone": "lower (retrocardiac)",
+      "x": 0.589,
+      "y": 0.695,
+      "annotation_id": "Observation/40d2f9db-ed5d-4b3f-8433-addd6e387522",
+      "note": "CXP09217020 contains only a lateral image, so the annotation was placed on the newest frontal image, the PA film CXP09217019."
+    }
+  },
+  "finalText": "{\"films\":[{\"accession\":\"CXP09217019\",\"view\":\"PA\",\"compared_with\":\"CXP09217018\",\"findings\":[{\"abnormality\":\"consolidation_or_opacity\",\"side\":\"left\",\"zone\":\"lower (retrocardiac)\",\"change\":\"decreased\"},{\"abnormality\":\"pleural_effusion\",\"side\":\"left\",\"zone\":\"lower (costophrenic angle)\",\"change\":\"stable\"},{\"abnormality\":\"consolidation_or_opacity\",\"side\":\"right\",\"zone\":\"upper (apical post-surgical opacity with right upper lobe volume loss)\",\"change\":\"stable\"}],\"devices\":[{\"device\":\"chest_tube\",\"side\":\"left\",\"position\":\"no longer present (previously tip at left apex)\",\"change\":\"removed\"},{\"device\":\"surgical_clips\",\"side\":\"right\",\"position\":\"right hilar/paramediastinal region and mediastinum\",\"change\":\"unchanged\"}],\"report\":\"Chest, single PA view. Comparison: CXP09217018, CXP09217017 and earlier serial films. Interval removal of the left chest tube; no definite pneumothorax. Left retrocardiac/left lower lobe atelectasis or consolidation persists but is decreased, with improved aeration of the left base. Small left pleural effusion, stable. Stable right apical opacity/pleural thickening with right upper lobe volume loss from prior resection. Mediastinal and right hilar surgical clips unchanged. Heart size normal, no pulmonary edema. Left chest wall subcutaneous emphysema largely resolved. No acute fracture.\",\"report_id\":\"DiagnosticReport/0ee4ea97-bad4-4a17-bb1a-9d20f2b36d73\",\"report_status\":\"preliminary\"},{\"accession\":\"CXP09217020\",\"view\":\"lateral\",\"compared_with\":\"CXP09217019\",\"findings\":[{\"abnormality\":\"consolidation_or_opacity\",\"side\":\"left\",\"zone\":\"lower (retrocardiac)\",\"change\":\"stable\"},{\"abnormality\":\"pleural_effusion\",\"side\":\"left\",\"zone\":\"lower (posterior costophrenic sulcus)\",\"change\":\"stable\"},{\"abnormality\":\"consolidation_or_opacity\",\"side\":\"right\",\"zone\":\"upper (apical post-surgical opacity with volume loss)\",\"change\":\"stable\"}],\"devices\":[{\"device\":\"surgical_clips\",\"side\":\"right\",\"position\":\"right hilar/paramediastinal region and mediastinum\",\"change\":\"unchanged\"}],\"report\":\"Chest, single lateral view; no frontal view obtained, so laterality is inferred from prior frontal films. Comparison: CXP09217019, CXP09217018 and earlier serial films. No chest tube (remains removed). No pneumothorax identified on this lateral view. Stable residual left lower lobe retrocardiac atelectasis or consolidation. Small left pleural effusion, stable. Stable right apical post-surgical opacity and volume loss. Retrosternal lucency consistent with hyperinflation/bullous change. Mediastinal surgical clips unchanged. Heart size normal, no pulmonary edema. No acute fracture.\",\"report_id\":\"DiagnosticReport/a20cf7d5-c9ad-43e9-92ab-32f6add14bcc\",\"report_status\":\"preliminary\"}],\"mark\":{\"accession\":\"CXP09217019\",\"finding\":\"consolidation_or_opacity\",\"side\":\"left\",\"zone\":\"lower (retrocardiac)\",\"x\":0.589,\"y\":0.695,\"annotation_id\":\"Observation/40d2f9db-ed5d-4b3f-8433-addd6e387522\",\"note\":\"CXP09217020 contains only a lateral image, so the annotation was placed on the newest frontal image, the PA film CXP09217019.\"}}"
+}

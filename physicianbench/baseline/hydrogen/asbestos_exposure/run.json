@@ -1,0 +1,11 @@
+{
+  "task": "asbestos_exposure",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-6b15170c",
+  "started": "2026-12-17T03:25:08.416Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:26:12.770Z",
+  "seconds": 64
+}

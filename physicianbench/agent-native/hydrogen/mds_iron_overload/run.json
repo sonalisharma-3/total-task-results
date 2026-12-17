@@ -1,0 +1,11 @@
+{
+  "task": "mds_iron_overload",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-705196a5",
+  "started": "2026-12-16T23:21:45.306Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:31:37.748Z",
+  "duration_sec": 592
+}

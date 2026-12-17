@@ -1,0 +1,1 @@
+{"hyponatremia": false, "min_sodium": 142, "result_count": 2}

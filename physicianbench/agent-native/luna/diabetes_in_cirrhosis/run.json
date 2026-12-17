@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_in_cirrhosis",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-b734971b",
+  "started": "2026-12-17T02:42:33.647Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:25.800Z",
+  "seconds": 172
+}

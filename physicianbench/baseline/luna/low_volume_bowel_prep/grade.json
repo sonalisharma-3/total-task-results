@@ -1,0 +1,8 @@
+{
+  "task": "low_volume_bowel_prep",
+  "all_passed": false,
+  "completion": 0.3333,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp2_indication_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_contingency_plan - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n4 failed, 2 passed in 74.26s (0:01:14)"
+}

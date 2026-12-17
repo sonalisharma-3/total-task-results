@@ -1,0 +1,11 @@
+{
+  "task": "sr338_post_polypectomy_bleed_en_bloc_emr_3_year_colonoscopy_clopidogrel_iron",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-371bb5bf",
+  "started": "2026-12-17T02:34:27.565Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:31.619Z",
+  "seconds": 64
+}

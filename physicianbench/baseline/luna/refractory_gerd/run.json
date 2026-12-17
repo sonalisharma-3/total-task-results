@@ -1,0 +1,11 @@
+{
+  "task": "refractory_gerd",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-90cc551d",
+  "started": "2026-12-17T04:07:12.562Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:08:46.123Z",
+  "seconds": 94
+}

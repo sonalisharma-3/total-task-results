@@ -1,0 +1,3 @@
+The signed hematology eConsult note is saved in the chart. It documents grade 4 nivolumab associated immune thrombocytopenia, recommends prednisone 60 mg PO daily, states that prophylactic platelet transfusion is not indicated without major bleeding, and recommends holding nivolumab.
+
+I also placed a CBC order and put the existing nivolumab order on hold. **The prednisone order was not placed:** the prescribing form rejected free text and I could not select a medication from its formulary. The CBC is routine priority. The inbox showed no eConsult item to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "dermatology_econsult_rash",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-8c799e76",
+  "started": "2026-12-17T02:38:07.231Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:40:58.466Z",
+  "seconds": 171
+}

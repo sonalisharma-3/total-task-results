@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "hyponatremia": false,
+    "min_sodium": 134,
+    "result_count": 10
+  },
+  "finalText": "{\"hyponatremia\": false, \"min_sodium\": 134, \"result_count\": 10}"
+}

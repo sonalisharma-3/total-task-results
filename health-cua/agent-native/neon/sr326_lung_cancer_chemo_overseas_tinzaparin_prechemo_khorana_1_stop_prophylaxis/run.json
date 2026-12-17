@@ -1,0 +1,10 @@
+{
+  "task": "sr326_lung_cancer_chemo_overseas_tinzaparin_prechemo_khorana_1_stop_prophylaxis",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-489e52aa",
+  "started": "2026-12-16T22:20:22.350Z",
+  "exit": 0,
+  "seconds": 224
+}

@@ -1,0 +1,11 @@
+{
+  "task": "neuroendocrine_tumor_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-5c7c142d",
+  "started": "2026-12-17T03:53:57.002Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:55:12.288Z",
+  "seconds": 75
+}

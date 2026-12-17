@@ -1,0 +1,11 @@
+{
+  "task": "ssri_intolerance_switch",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-1c8abfad",
+  "started": "2026-12-17T03:11:29.115Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:14:14.509Z",
+  "seconds": 165
+}

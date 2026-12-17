@@ -1,0 +1,10 @@
+{
+  "task": "sr309_lichen_planus_misread_tinea_corrected_koh_remote_injection_drug_use_hcv_screen",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-4abd4e31",
+  "started": "2026-12-16T22:17:36.563Z",
+  "exit": 0,
+  "seconds": 198
+}

@@ -1,0 +1,29 @@
+{
+  "task": "ECG-10",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-ecg-10-c13852",
+  "started": "2026-12-16T17:15:35.053Z",
+  "setup": "branch sandbox-e150-fable-ecg-10-c13852 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 59,
+  "turns": 31,
+  "cost_usd": 0.5192604000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 11,
+    "mcp__browser__browser_click": 5,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 9,
+    "mcp__browser__browser_wait_for": 3
+  },
+  "tool_calls_total": 30,
+  "answer_parsed": true
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr258_sensory_ataxic_neuropathy_otc_pyridoxine_b6_level",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-b41fca1c",
+  "started": "2026-12-16T22:12:48.574Z",
+  "exit": 0,
+  "seconds": 37
+}

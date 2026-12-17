@@ -1,0 +1,3 @@
+I reviewed the discharge summary and today’s labs, and saved and signed a follow-up note in the chart. It records the decision to resume clopidogrel after 14 days without recurrent bleeding, the blood loss and iron deficiency anemia plan, and the surveillance plan pending confirmation of the colonoscopy and pathology details.
+
+**The task is incomplete:** I did not place or sign medication, laboratory, or procedure orders, and I did not review the neurology, colonoscopy, or pathology report contents. The note is signed, but the follow-up actions it describes are not ordered. The EHR inbox showed zero items, so there was no inbox item to mark done.

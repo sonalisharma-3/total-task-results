@@ -1,0 +1,11 @@
+{
+  "task": "sr335_covid_rituximab_amiodarone_stopped_after_ablation_antiviral_choice_hypogammaglobulinemia_giop",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-e58a9f09",
+  "started": "2026-12-17T02:53:19.959Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:23.800Z",
+  "seconds": 304
+}

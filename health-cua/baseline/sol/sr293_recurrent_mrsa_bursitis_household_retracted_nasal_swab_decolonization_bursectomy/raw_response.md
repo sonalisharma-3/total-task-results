@@ -1,0 +1,3 @@
+Signed and verified the Infectious Diseases e-consult for MRN SYN-1323491. The note documents the three MRSA bursitis episodes, confirmed nasal MRSA carriage, likely household transmission, occupational elbow pressure, and the persistently symptomatic bursa. It recommends against a cortisone injection and details decolonization, household hygiene, elbow protection, and orthopedic evaluation.
+
+I verified that two care coordination requests persisted in the EHR, one for decolonization prescriptions and one for orthopedic evaluation. Signed medication and referral orders remain outstanding. The inbox showed only those two pending requests, which I left open for follow-through.

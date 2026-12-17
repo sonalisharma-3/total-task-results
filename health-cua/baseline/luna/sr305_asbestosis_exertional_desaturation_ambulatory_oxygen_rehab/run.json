@@ -1,0 +1,11 @@
+{
+  "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-33b9e83c",
+  "started": "2026-12-17T02:45:07.689Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:32.245Z",
+  "seconds": 145
+}

@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-dd92dc2c (sign in as physician). Keep ?branch=hcua-an-astra-dd92dc2c on every address. Target patient: Patient/sr-275.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-dd92dc2c" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Incidental Pulmonary Findings Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a pulmonologist at an academic medical center outpatient pulmonary clinic (Practitioner ID: dr-rutger-almeida). A referral has been received for a patient (MRN SYN-2632292) with an incidental lung nodule on a CT angiogram.
+
+## Your Task
+
+1. **Review the imaging and clinical data**
+   - Review the nodule's size, attenuation and number, prior imaging and the patient's history
+
+2. **Evaluate the finding**
+   - Decide which guideline applies and what management it recommends for this nodule
+   - Decide which tests are and are not appropriate now
+
+3. **Develop and enter the plan**
+   - Order the indicated follow-up, scheduling any surveillance study for the appropriate date
+
+4. **Document your assessment**
+   - Summarize the interpretation, the surveillance schedule and the response to the patient's questions
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/pulmonary_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

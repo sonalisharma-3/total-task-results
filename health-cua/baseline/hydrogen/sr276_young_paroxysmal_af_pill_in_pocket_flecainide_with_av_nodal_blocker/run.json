@@ -1,0 +1,11 @@
+{
+  "task": "sr276_young_paroxysmal_af_pill_in_pocket_flecainide_with_av_nodal_blocker",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-c6f73ffb",
+  "started": "2026-12-17T02:35:13.069Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:33.461Z",
+  "seconds": 140
+}

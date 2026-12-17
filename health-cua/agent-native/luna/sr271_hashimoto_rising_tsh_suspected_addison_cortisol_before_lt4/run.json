@@ -1,0 +1,10 @@
+{
+  "task": "sr271_hashimoto_rising_tsh_suspected_addison_cortisol_before_lt4",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-23186836",
+  "started": "2026-12-16T22:15:06.780Z",
+  "exit": 0,
+  "seconds": 85
+}

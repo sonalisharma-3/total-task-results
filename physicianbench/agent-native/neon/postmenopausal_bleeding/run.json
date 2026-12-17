@@ -1,0 +1,11 @@
+{
+  "task": "postmenopausal_bleeding",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-9239b3a2",
+  "started": "2026-12-17T03:05:01.409Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:08:43.895Z",
+  "seconds": 222
+}

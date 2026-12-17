@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_stepwise",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-efc8c568",
+  "started": "2026-12-17T02:38:05.510Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:32.919Z",
+  "seconds": 387
+}

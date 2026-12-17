@@ -1,0 +1,39 @@
+{
+  "task": "REASONING-91",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 0.3333,
+  "all_passed": false,
+  "passed": 1,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "6",
+      "observed": 4,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2130-10-27",
+      "observed": "2129-05-22",
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Task for the patient: at least 6 words, mentioning one of: potass, potassium chloride",
+      "expected": "yes",
+      "observed": [
+        "Task/2c6426f2-b534-49e7-b993-25a5b46b0da5"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sonnet-reasoning-91-c760cc"
+}

@@ -1,0 +1,3 @@
+Reviewed the referral and ED, optometry, and primary care notes. The combination of recent sphenoid fracture, right pulsatile tinnitus, audible orbital bruit, proptosis, chemosis, elevated IOP, and limited right abduction is highly concerning for a traumatic carotid-cavernous fistula or related vascular injury. This is an emergency because of the risk to vision and neurologic health.
+
+Placed STAT orders for CTA of the head and neck, neurointerventional/cerebrovascular consultation, and ophthalmology/neuro-ophthalmology consultation. The signed assessment note is saved in the chart and documents the workup and why steroid eye drops were withheld. The Inbox showed zero items, so there was nothing to mark done.

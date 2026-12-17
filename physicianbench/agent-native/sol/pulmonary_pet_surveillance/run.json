@@ -1,0 +1,11 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-1ad6543d",
+  "started": "2026-12-17T03:07:52.115Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:09:12.062Z",
+  "seconds": 80
+}

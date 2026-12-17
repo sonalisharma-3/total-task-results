@@ -1,0 +1,11 @@
+{
+  "task": "sr250_young_adult_transaminases_low_ceruloplasmin_wilson_confirmation",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-41ac3467",
+  "started": "2026-12-17T01:30:08.588Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:31:37.100Z",
+  "seconds": 89
+}

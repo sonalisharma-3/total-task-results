@@ -1,0 +1,11 @@
+{
+  "task": "mgus_cryoglobulinemia_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-07400dff",
+  "started": "2026-12-17T03:52:20.101Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:56:48.164Z",
+  "seconds": 268
+}

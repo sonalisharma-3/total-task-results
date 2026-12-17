@@ -1,0 +1,7 @@
+Completed the chart review and entered the work on branch `hcua-v2-an-luna-a1673b23`.
+
+At 32w4d, she had fever 38.9°C, pulse 112, and fetal baseline 165 with moderate variability. AST/ALT rose from 701/612 to 1,920/1,486 U/L. Bilirubin was 0.9, INR 1.3, fibrinogen 340, creatinine 0.62, and glucose 92; WBC fell from 3.4 to 2.4 and platelets from 141 to 104. The smear showed no schistocytes, haptoglobin was normal, and urine protein/creatinine was 0.09. Hepatitis A/B/C tests and acetaminophen level were negative; bile acids were 7, and RUQ ultrasound showed no obstruction or vascular abnormality. Urgent care had suspected intrahepatic cholestasis and discussed ursodiol, but she had no pruritus and the bile acids were normal.
+
+I assessed **HSV hepatitis as the leading time-critical diagnosis** given recent painful genital sores, fever, marked aminotransferase elevation with little bilirubin rise, leukopenia, and thrombocytopenia. Entered urgent HSV blood and lesion PCR, cultures, serial CMP/CBC/INR/coagulation and glucose monitoring, lactate, and additional viral and autoimmune testing. Entered acyclovir 780 mg IV every 8 hours (10 mg/kg at 78 kg), with hydration and renal monitoring. The prescription is in the **pharmacy-verification** state and is not yet MAR active.
+
+The assessment and monitoring plan is signed in the EHR, and the write log confirms the note and orders persisted. The Inbox showed 0 items and “Nothing here,” so there was no inbox item to mark done.

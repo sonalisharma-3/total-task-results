@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "child_pugh": {
+      "patient_mrn": "N931703",
+      "most_recent_hospital_encounter": null,
+      "bilirubin": null,
+      "albumin": null,
+      "inr": null,
+      "ascites_diagnosis_code": null,
+      "ascites_points": null,
+      "encephalopathy_diagnosis_code": null,
+      "encephalopathy_points": null,
+      "total_points": null,
+      "class": null,
+      "status": "Unable to determine: the EHR patient and encounter views remained stuck on Loading."
+    }
+  },
+  "finalText": "{\"child_pugh\":{\"patient_mrn\":\"N931703\",\"most_recent_hospital_encounter\":null,\"bilirubin\":null,\"albumin\":null,\"inr\":null,\"ascites_diagnosis_code\":null,\"ascites_points\":null,\"encephalopathy_diagnosis_code\":null,\"encephalopathy_points\":null,\"total_points\":null,\"class\":null,\"status\":\"Unable to determine: the EHR patient and encounter views remained stuck on Loading.\"}}"
+}

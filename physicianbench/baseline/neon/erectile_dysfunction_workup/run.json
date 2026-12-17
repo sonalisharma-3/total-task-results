@@ -1,0 +1,11 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-747477c3",
+  "started": "2026-12-17T03:37:55.110Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:42:57.405Z",
+  "seconds": 302
+}

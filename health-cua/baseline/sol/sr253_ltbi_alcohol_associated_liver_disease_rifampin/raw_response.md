@@ -1,0 +1,5 @@
+I verified the signed infectious disease consult note and the active baseline CMP order for Patient/sr-253. The positive QuantiFERON, absence of TB symptoms, and clear chest radiograph support **latent tuberculosis infection**, and preventive treatment is indicated.
+
+The note documents **rifampin 600 mg orally once daily for four months**, to start after baseline liver tests are reviewed and hepatology concurs. It also documents the rationale for avoiding isoniazid-based regimens, the amlodipine interaction, and the plan to repeat liver tests two weeks after starting and monthly thereafter.
+
+The EHR formulary did not return rifampin and rejected free-text prescribing, so **no medication order was signed**. Follow-up liver tests were documented in the note and remain unordered. I found no matching inbox item to mark done.

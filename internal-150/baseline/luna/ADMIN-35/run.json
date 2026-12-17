@@ -1,0 +1,26 @@
+{
+  "task": "ADMIN-35",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "gpt-6-luna",
+  "model_key": "luna",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-luna-admin-35-3c6c87",
+  "started": "2026-12-16T08:01:18.734Z",
+  "setup": "branch sandbox-e150-luna-admin-35-3c6c87 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 38,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 5,
+    "browser_click": 2,
+    "browser_wait_for": 2,
+    "browser_type": 1
+  },
+  "tool_calls_total": 11,
+  "answer_parsed": true
+}

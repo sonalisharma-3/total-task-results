@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_a1c_improvement",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-fe146420",
+  "started": "2026-12-16T22:50:29.648Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:57:20.734Z",
+  "duration_sec": 411
+}

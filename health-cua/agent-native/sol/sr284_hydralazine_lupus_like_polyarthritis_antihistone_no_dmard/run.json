@@ -1,0 +1,10 @@
+{
+  "task": "sr284_hydralazine_lupus_like_polyarthritis_antihistone_no_dmard",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-c8433f82",
+  "started": "2026-12-16T22:16:03.911Z",
+  "exit": 0,
+  "seconds": 51
+}

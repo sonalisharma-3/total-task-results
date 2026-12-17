@@ -1,0 +1,11 @@
+{
+  "task": "sr316_osteoporosis_persistently_low_alp_hypophosphatasia_no_bisphosphonate",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-6ffa00d5",
+  "started": "2026-12-17T02:48:21.672Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:35.765Z",
+  "seconds": 254
+}

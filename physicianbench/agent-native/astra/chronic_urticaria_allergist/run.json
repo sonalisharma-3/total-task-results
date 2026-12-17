@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_allergist",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-36306020",
+  "started": "2026-12-17T02:19:48.006Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:52.963Z",
+  "seconds": 905
+}

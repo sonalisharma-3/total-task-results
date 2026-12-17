@@ -1,0 +1,11 @@
+{
+  "task": "sr338_post_polypectomy_bleed_en_bloc_emr_3_year_colonoscopy_clopidogrel_iron",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-f5475398",
+  "started": "2026-12-17T02:34:33.984Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:38.368Z",
+  "seconds": 124
+}

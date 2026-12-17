@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_a1c_improvement",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-69afbb36",
+  "started": "2026-12-17T03:32:48.688Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:35:47.480Z",
+  "seconds": 179
+}

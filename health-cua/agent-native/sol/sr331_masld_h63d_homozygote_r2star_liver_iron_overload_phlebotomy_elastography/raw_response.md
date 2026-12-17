@@ -1,0 +1,5 @@
+I signed and verified the hepatology note for Patient/sr-331. I also verified six active physician orders in the EHR for FibroScan, therapeutic phlebotomy, CBC with platelets, ferritin, iron/TIBC, and a hepatic function panel.
+
+The MRI establishes hepatic iron overload at **5.54 mg Fe/g dry weight**. Fasting transferrin saturation was **53.0%**, and FIB-4 was **1.63**, supporting further fibrosis staging. Acute influenza pneumonia explains the initial ferritin spike. The persistent elevation reflects hepatic iron loading and metabolic steatotic liver disease, with possible contribution from the low-penetrance H63D genotype.
+
+The note includes phlebotomy monitoring and hold parameters, lifestyle counseling, and screening recommendations for adult first-degree relatives. The physician inbox showed zero items, so there was nothing to mark done.

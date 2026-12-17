@@ -1,0 +1,1 @@
+{"devices":null,"regions_of_abnormality":null,"regions":null,"urgent":null,"error":"PACS did not display CXP39083018 or CXP39083019. Device changes, abnormal regions, and urgency could not be assessed."}

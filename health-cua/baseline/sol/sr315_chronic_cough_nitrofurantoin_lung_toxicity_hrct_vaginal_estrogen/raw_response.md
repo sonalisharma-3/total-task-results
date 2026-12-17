@@ -1,0 +1,3 @@
+I signed and verified the chronic cough assessment for Emerald Johns (MRN SYN-8940345). It documents suspected nitrofurantoin-induced interstitial lung disease, the decision to decline the refill and stop nitrofurantoin, and the follow-up and recurrent UTI prevention plans.
+
+I created an EHR care coordination task to arrange HRCT, ambulatory oximetry, expedited pulmonology evaluation, and follow-up within 1–2 weeks, and to notify the patient and pharmacy. The order catalog did not accept the HRCT entry, and no diagnostic or treatment orders were signed. The refill folder was empty, so there was no item to mark done. Patient and pharmacy notification remain unverified.

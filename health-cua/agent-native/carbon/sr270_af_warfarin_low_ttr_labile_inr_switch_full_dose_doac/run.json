@@ -1,0 +1,11 @@
+{
+  "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-62522c0c",
+  "started": "2026-12-17T02:19:31.200Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:31.407Z",
+  "seconds": 420
+}

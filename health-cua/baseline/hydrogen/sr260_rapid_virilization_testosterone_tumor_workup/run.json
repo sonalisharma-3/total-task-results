@@ -1,0 +1,11 @@
+{
+  "task": "sr260_rapid_virilization_testosterone_tumor_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-bf326834",
+  "started": "2026-12-17T02:31:07.861Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:54.001Z",
+  "seconds": 106
+}

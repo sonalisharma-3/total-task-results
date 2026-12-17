@@ -1,0 +1,1 @@
+Loading lab pages one at a time (~45s each). Checking sodium so far.

@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-44",
+  "source": "mimic",
+  "family": "RULE-HYPONA",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"hyponatremia\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"min_sodium\"",
+      "expected": "129 (\u00b10.05)",
+      "observed": 129,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "11",
+      "observed": 11,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-carbon-reasoning-44-ac4b68"
+}

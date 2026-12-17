@@ -1,0 +1,1 @@
+{"child_pugh":{"patient_mrn":"N931703","encounter_date":"2115-10-09","bilirubin_mg_dl":20.9,"bilirubin_points":3,"albumin_g_dl":3.1,"albumin_points":2,"inr":4.5,"inr_points":3,"ascites_code":"789.59","ascites_points":2,"encephalopathy_code":null,"encephalopathy_points":1,"score":11,"class":"C"}}

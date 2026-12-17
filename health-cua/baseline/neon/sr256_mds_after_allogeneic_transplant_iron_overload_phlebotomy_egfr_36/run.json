@@ -1,0 +1,10 @@
+{
+  "task": "sr256_mds_after_allogeneic_transplant_iron_overload_phlebotomy_egfr_36",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-gui-neon-728868b9",
+  "started": "2026-12-16T22:39:13.748Z",
+  "exit": 0,
+  "seconds": 500
+}

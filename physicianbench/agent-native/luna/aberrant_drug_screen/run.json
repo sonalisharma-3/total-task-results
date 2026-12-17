@@ -1,0 +1,11 @@
+{
+  "task": "aberrant_drug_screen",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-an-luna-a179a605",
+  "started": "2026-12-17T01:10:00.451Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:12:09.023Z",
+  "seconds": 129
+}

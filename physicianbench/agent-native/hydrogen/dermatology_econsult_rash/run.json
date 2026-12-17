@@ -1,0 +1,11 @@
+{
+  "task": "dermatology_econsult_rash",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-a0982702",
+  "started": "2026-12-16T22:49:21.878Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:56:48.249Z",
+  "duration_sec": 446
+}

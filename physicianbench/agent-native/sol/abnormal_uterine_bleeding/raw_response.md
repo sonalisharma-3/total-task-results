@@ -1,0 +1,23 @@
+## Gynecology e-consult | 6 February 2022, 23:17 UTC
+
+**MRN2970753705 · Teresa Hayes, MD**
+
+I placed active orders for a complete pelvic ultrasound, urine hCG, and CBC. The EHR contains a preliminary consult summary. The complete assessment and plan for `aub_evaluation_note.txt` follows.
+
+### Assessment
+
+This 24-year-old reports intermenstrual spotting beginning July 7, 2021, with midcycle bleeding documented over three recent cycles. The bleeding has increased and now lasts up to seven days, though it still does not require pads or tampons. The last menstrual period is unknown. She reports no prior sexual activity or oral contraceptive use, increased work stress, and no worsening acne, hirsutism, or headaches. BMI was approximately 20.4. Relevant history includes mild spinal curvature and acne treated with topical medications. She does not smoke.
+
+The PCP documented a normal-appearing vulva, vagina, and cervix, scant white discharge, and no cervical motion tenderness. Structured BP was 121/70 mmHg, and the clinic support note recorded a pulse of 104 bpm. Her first ThinPrep Pap was collected February 3–4 after a prior attempt was deferred during menses. Cytology was pending at the consultation cutoff. The report was signed February 9. Two HPV vaccine doses are documented. Verify any separately ordered ancillary results when available.
+
+TSH was normal at 1.54 µIU/mL on October 15, and prolactin was normal at 19.57 ng/mL on October 18. August hemoglobin was 13.81 g/dL and platelets were 369.08 K/µL. No current CBC, pregnancy test, or pelvic imaging was identified before this review.
+
+The midcycle timing is compatible with ovulatory spotting, but the progression and duration warrant evaluation for an endometrial or endocervical polyp or a submucosal fibroid. Stress-related ovulatory dysfunction is possible. Thyroid dysfunction, hyperprolactinemia, and PCOS are less likely given the available labs and history. Pregnancy and cervicitis are unlikely given the reported exposure history and exam. Endometrial hyperplasia or malignancy is low probability at age 24 with the documented history.
+
+### Management plan
+
+1. **Evaluate for structural causes.** Ordered routine complete pelvic ultrasound. Start with transabdominal imaging with a full bladder and add transvaginal imaging with the patient’s consent for better definition of the endometrium and uterine cavity. Use the transabdominal approach alone if she declines internal imaging. Schedule shortly after menses if feasible.
+2. **Complete the initial workup.** Ordered urine hCG for standard pregnancy exclusion and CBC to assess for anemia and thrombocytopenia. Consider ferritin if anemia, iron-deficiency symptoms, or increasing blood loss develops. Repeat endocrine testing, androgen studies, or coagulation studies only if the updated history or results suggest an indication. Confirm LMP, usual cycle regularity, bleeding volume, pregnancy exposure, and personal or family bleeding and endometrial cancer risk. Follow the Pap and any ancillary results. Use targeted STI testing if exposure or cervicitis is identified and testing has not already been performed.
+3. **Manage symptoms according to patient preference.** Track cycle dates, spotting duration, and flow. Observation is reasonable if the evaluation is reassuring and symptoms are tolerable. If spotting remains bothersome, discuss a combined oral contraceptive for ovulation suppression after pregnancy exclusion and review of contraindications, including migraine with aura, VTE history, and hypertension. A progestin-only option is reasonable if estrogen is unsuitable. Hormonal therapy was deferred pending evaluation and discussion.
+4. **Review results in 4–6 weeks, sooner if bleeding worsens.** A focal intracavitary lesion warrants consideration of hysteroscopic evaluation and removal with pathology. If ultrasound is normal or limited and spotting persists, repeat the pelvic examination and consider saline infusion sonohysterography or office hysteroscopy. Defer routine endometrial biopsy initially. Reconsider sampling for persistent unexplained bleeding despite evaluation or treatment, suspicious imaging, or evidence of prolonged unopposed estrogen exposure or hereditary risk.
+5. **Escalate promptly for acute symptoms.** Seek urgent assessment for soaking at least one pad per hour for two consecutive hours, presyncope or syncope, severe pelvic pain, or fever. A positive hCG with bleeding warrants prompt assessment of pregnancy location.

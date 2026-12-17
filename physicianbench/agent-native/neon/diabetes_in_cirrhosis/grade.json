@@ -1,0 +1,8 @@
+{
+  "task": "diabetes_in_cirrhosis",
+  "all_passed": false,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 8,
+  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp2_cirrhosis_compensation - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_metformin_order - Assertion...\n2 failed, 6 passed in 56.50s"
+}

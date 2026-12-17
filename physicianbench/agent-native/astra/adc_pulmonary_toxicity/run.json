@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-an-astra-2d739d21",
+  "started": "2026-12-17T01:12:05.902Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:22:48.837Z",
+  "seconds": 643
+}

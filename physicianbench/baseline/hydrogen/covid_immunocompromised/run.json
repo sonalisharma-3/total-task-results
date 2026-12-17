@@ -1,0 +1,11 @@
+{
+  "task": "covid_immunocompromised",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-dd40ac8e",
+  "started": "2026-12-17T03:31:59.952Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:33:36.150Z",
+  "seconds": 96
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-91a7bc56",
+  "started": "2026-12-17T02:19:27.506Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:21.371Z",
+  "seconds": 234
+}

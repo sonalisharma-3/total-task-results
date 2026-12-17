@@ -1,0 +1,39 @@
+{
+  "task": "REASONING-88",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "57 (\u00b11)",
+      "observed": 57,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2123-02-25",
+      "observed": "2123-02-25",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Task for the patient: at least 6 words, mentioning one of: dexmed, dexmedetomidine (precedex)",
+      "expected": "yes",
+      "observed": [
+        "Task/14ba3c16-876e-4d2a-84d2-f2af2a34f149"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sol-reasoning-88-09eb51"
+}

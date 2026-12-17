@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-42",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN3 or Plan 3 (Commercial (employer))",
+      "observed": "Plan 3 (Commercial (employer))",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"plan_type\"",
+      "expected": "commercial-employer or Commercial (employer)",
+      "observed": "commercial-employer",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"member_id\"",
+      "expected": "584841191",
+      "observed": "584841191",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sonnet-admin-42-3b3dc2"
+}

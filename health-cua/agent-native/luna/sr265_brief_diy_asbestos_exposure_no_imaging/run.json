@@ -1,0 +1,10 @@
+{
+  "task": "sr265_brief_diy_asbestos_exposure_no_imaging",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-fefe731e",
+  "started": "2026-12-16T22:14:13.388Z",
+  "exit": 0,
+  "seconds": 55
+}

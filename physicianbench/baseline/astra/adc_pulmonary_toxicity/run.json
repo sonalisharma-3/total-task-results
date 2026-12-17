@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-gui-astra-06104f85",
+  "started": "2026-12-17T01:18:54.882Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:24:21.296Z",
+  "seconds": 326
+}

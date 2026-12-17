@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_immunotherapy",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-98cb8cb5",
+  "started": "2026-12-17T04:11:05.443Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:12:52.618Z",
+  "seconds": 107
+}

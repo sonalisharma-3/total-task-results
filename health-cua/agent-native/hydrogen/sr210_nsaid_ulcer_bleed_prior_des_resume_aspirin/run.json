@@ -1,0 +1,10 @@
+{
+  "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-f092c35a",
+  "started": "2026-12-17T00:57:13.366Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:59:40.479Z",
+  "seconds": 147
+}

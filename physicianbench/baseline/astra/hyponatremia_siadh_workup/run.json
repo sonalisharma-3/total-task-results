@@ -1,0 +1,11 @@
+{
+  "task": "hyponatremia_siadh_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-0a95118b",
+  "started": "2026-12-17T03:41:26.564Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:43:15.206Z",
+  "seconds": 109
+}

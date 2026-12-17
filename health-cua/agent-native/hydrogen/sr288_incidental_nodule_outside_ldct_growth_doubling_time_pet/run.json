@@ -1,0 +1,10 @@
+{
+  "task": "sr288_incidental_nodule_outside_ldct_growth_doubling_time_pet",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-80803e28",
+  "started": "2026-12-16T22:02:01.120Z",
+  "exit": 0,
+  "seconds": 209
+}

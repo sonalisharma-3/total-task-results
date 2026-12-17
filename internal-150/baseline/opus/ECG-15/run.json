@@ -1,0 +1,32 @@
+{
+  "task": "ECG-15",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-ecg-15-27a70a",
+  "started": "2026-12-16T17:16:53.920Z",
+  "setup": "branch sandbox-e150-opus-ecg-15-27a70a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 176,
+  "turns": 62,
+  "cost_usd": 0.6451989999999999,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 16,
+    "mcp__browser__browser_click": 10,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_find": 13,
+    "mcp__browser__browser_wait_for": 7,
+    "mcp__browser__browser_take_screenshot": 8,
+    "mcp__browser__browser_mouse_click_xy": 2,
+    "mcp__browser__browser_mouse_wheel": 1
+  },
+  "tool_calls_total": 61,
+  "answer_parsed": true
+}

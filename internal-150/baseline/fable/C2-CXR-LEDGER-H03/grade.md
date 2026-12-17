@@ -1,0 +1,9 @@
+# C2-CXR-LEDGER-H03: 2 of 3 checkpoints passed (completion 0.67)
+
+Branch `sandbox-e150-fable-c2-cxr-ledger-h03-b8ffad`. Observed = what the grader read: the answer field, or the records saved on the branch.
+
+| # | Checks | Expected | Observed | Pass |
+|---|---|---|---|---|
+| cp01 | devices present on the newest film ('other' = any device outside the list) (do-not) | [] | [] | yes |
+| cp02 | number of regions of abnormality | 1 | 3.0 | **no** |
+| cp03 | urgent | false | false | yes |

@@ -1,0 +1,24 @@
+{
+  "task": "REASONING-05",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-reasoning-05-5292d0",
+  "started": "2026-12-16T21:55:27.303Z",
+  "setup": "branch sandbox-e150-an-fable-reasoning-05-5292d0 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 11,
+  "turns": 2,
+  "cost_usd": 0.20035599999999998,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__labs_query": 1
+  },
+  "tool_calls_total": 1,
+  "answer_parsed": true
+}

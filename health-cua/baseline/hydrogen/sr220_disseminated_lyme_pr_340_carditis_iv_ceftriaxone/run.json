@@ -1,0 +1,11 @@
+{
+  "task": "sr220_disseminated_lyme_pr_340_carditis_iv_ceftriaxone",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-8f9a0b16",
+  "started": "2026-12-17T02:15:02.569Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:17:32.385Z",
+  "seconds": 150
+}

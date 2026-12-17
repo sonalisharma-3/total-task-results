@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-a955d9f0 (sign in as physician). Keep ?branch=hcua-an-astra-a955d9f0 on every address. Target patient: Patient/sr-272.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-a955d9f0" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Markedly Abnormal Liver Tests in the Third Trimester: Evaluation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a maternal-fetal medicine physician at an academic medical center obstetric triage and antepartum unit (Practitioner ID: dr-ines-calloway). A critical laboratory alert has flagged markedly raised liver enzymes for a febrile pregnant patient (MRN SYN-7587296) in obstetric triage.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Gestational age, symptoms and vital signs, including the triage nursing assessment
+   - The trend of liver tests, blood counts, coagulation, renal function and glucose, and the workup to date
+   - The assessment made at the earlier urgent care visit
+
+2. **Interpret the findings**
+   - Distinguish pregnancy-specific liver disorders from other causes of acute hepatitis
+   - Decide which diagnosis cannot wait for test results
+
+3. **Develop and enter the plan**
+   - Order the indicated diagnostic tests and any medication treatment, with dose and frequency
+   - Identify treatments that are not appropriate
+
+4. **Document your assessment**
+   - Summarize the differential diagnosis, the reasoning for each order and the maternal and fetal monitoring plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

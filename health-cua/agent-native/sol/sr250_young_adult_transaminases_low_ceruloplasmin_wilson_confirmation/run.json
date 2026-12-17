@@ -1,0 +1,10 @@
+{
+  "task": "sr250_young_adult_transaminases_low_ceruloplasmin_wilson_confirmation",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-3761c54d",
+  "started": "2026-12-16T22:10:32.222Z",
+  "exit": 0,
+  "seconds": 54
+}

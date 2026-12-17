@@ -1,0 +1,28 @@
+{
+  "task": "ECG-50",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-ecg-50-e18e49",
+  "started": "2026-12-16T17:35:09.651Z",
+  "setup": "branch sandbox-e150-carbon-ecg-50-e18e49 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 178,
+  "turns": 35,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 15,
+    "browser_click": 6,
+    "browser_type": 3,
+    "browser_wait_for": 8,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 34,
+  "answer_parsed": true
+}

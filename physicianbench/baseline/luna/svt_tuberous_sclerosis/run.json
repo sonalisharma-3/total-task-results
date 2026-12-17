@@ -1,0 +1,11 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-a4f2f54e",
+  "started": "2026-12-17T04:09:53.880Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:12:11.483Z",
+  "seconds": 138
+}

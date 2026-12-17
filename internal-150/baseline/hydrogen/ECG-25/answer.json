@@ -1,0 +1,4 @@
+{
+  "answer": null,
+  "finalText": "Unable to complete the task: after signing in as **Physician** on `http://localhost:5200/?branch=sandbox-e150-hydrogen-ecg-25-d478ee`, all main EHR sections (`Dashboard`, `Patients`, `Schedule`, `Orders`, `Inbox`) and patient search (`N931716`) remain stuck on `Loading…`, and the `Monitoring` and `PACS` application windows render blank iframes. Because the patient chart and ECG recorded `2177-03-26 05:14 (UTC)` cannot be loaded, the atrial fibrillation status and heart rate cannot be determined."
+}

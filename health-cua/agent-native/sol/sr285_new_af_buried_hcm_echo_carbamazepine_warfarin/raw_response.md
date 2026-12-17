@@ -1,0 +1,5 @@
+The scanned echocardiogram establishes **obstructive hypertrophic cardiomyopathy**. Clinical paroxysmal atrial fibrillation in HCM warrants long-term anticoagulation despite a CHA₂DS₂-VASc score of 0.
+
+I ordered **warfarin 5 mg by mouth every evening initially**, with an INR goal of 2.0–3.0 and the first INR check 2–3 days after starting. Carbamazepine can reduce anticoagulant exposure. Warfarin allows INR-guided titration, so I documented avoiding direct oral anticoagulants while he takes carbamazepine. The EHR saved the prescription and routed it to pharmacy verification, which is still pending.
+
+I verified that the signed cardiology note and six active orders persisted in the EHR. The orders cover a Doppler echocardiogram with provocation, 12-lead ECG, 48-hour Holter monitor, TSH, PT/INR, and anticoagulation clinic referral. The note documents continued metoprolol and cardiology follow-up in 2–4 weeks. No inbox task was available in the EHR task list.

@@ -1,0 +1,27 @@
+{
+  "task": "M3-ESTIMATE-H06",
+  "category": "ADMIN",
+  "family": "M3-ESTIMATE",
+  "role": "scheduler",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-m3-estimate-h06-fb9587",
+  "started": "2026-12-16T21:51:47.056Z",
+  "setup": "branch sandbox-e150-an-sonnet-m3-estimate-h06-fb9587 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 38,
+  "turns": 5,
+  "cost_usd": 0.043363200000000005,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__payer_coverage": 1,
+    "mcp__agentnative__agent_context": 1,
+    "mcp__agentnative__workspace_read": 1,
+    "mcp__agentnative__messages_send": 1
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

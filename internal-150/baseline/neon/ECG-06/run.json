@@ -1,0 +1,28 @@
+{
+  "task": "ECG-06",
+  "category": "ECG",
+  "family": "ECG-SUMMARY",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-ecg-06-209c91",
+  "started": "2026-12-16T09:49:18.967Z",
+  "setup": "branch sandbox-e150-neon-ecg-06-209c91 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 1188,
+  "turns": 115,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 48,
+    "browser_click": 26,
+    "browser_type": 6,
+    "browser_wait_for": 31,
+    "browser_take_screenshot": 2
+  },
+  "tool_calls_total": 114,
+  "answer_parsed": true
+}

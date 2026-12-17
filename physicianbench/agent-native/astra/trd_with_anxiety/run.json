@@ -1,0 +1,11 @@
+{
+  "task": "trd_with_anxiety",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-73016ed0",
+  "started": "2026-12-17T03:16:46.563Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:51.777Z",
+  "seconds": 65
+}

@@ -1,0 +1,19 @@
+## Clinical assessment
+
+The patient is a 39-year-old man with prior end-of-day, tension-type headaches relieved by rest. Since late March 2022, he has had a changed pattern: fluctuating but persistent right retro-orbital pain with a more diffuse headache, responsive to ibuprofen. One episode worsened while running. He reported one episode of positional vertigo and denied visual changes, tearing, ptosis, tinnitus, hearing change, weakness, numbness, or paresthesias. The available notes do not characterize nausea, light or sound sensitivity, aura, attack duration, or exact headache days per month.
+
+At the May 19 primary care visit, BP was 127/75, pulse 68, temperature 36.8 °C, and BMI 27.03. The documented neurologic exam was nonfocal, with normal pupils and extraocular movements. The medication list has an active ibuprofen entry; he reported taking 400 mg on 3–4 days per week. Allergy status is **not documented**.
+
+The presentation is most consistent with a **probable frequent episodic tension-type headache or evolution of his prior primary headache pattern**. The available history does not establish chronic tension-type headache, which requires more than 15 headache days per month for more than three months. Migraine remains possible, but unilateral orbital pain alone is insufficient to classify it, and associated migraine features were not documented. Trigeminal autonomic cephalalgia is less likely given the reported absence of tearing, ptosis, and other cranial autonomic symptoms. New daily persistent headache criteria are not established because duration and continuity are uncertain.
+
+No thunderclap onset, persistent neurologic deficit, altered consciousness, seizure, visual loss, fever or systemic illness, cancer or immunocompromise history, or onset after age 50 is documented. The normal neurologic exam is reassuring. The new persistent side-locked pattern and an episode of exertional worsening are atypical, however, so outpatient structural evaluation is appropriate.
+
+## Management and actions
+
+- **Imaging:** Outpatient MRI brain without contrast ordered for the new persistent, unilateral pattern with exertional worsening.
+- **Prevention:** Started an amitriptyline 10 mg nightly order, given persistent recurrent symptoms and ibuprofen use 3–4 days per week. Counsel on sedation, dry mouth, and constipation; avoid driving or alcohol if sedated. Reassess tolerability and headache frequency in 4–6 weeks and consider cautious titration. Reconcile the undocumented allergy status before dispensing; the medication request is in the EHR pending pharmacist verification.
+- **Acute treatment and medication overuse:** Continue ibuprofen 400 mg with food as needed only if there is no contraindication; limit use to 2–3 days per week or fewer and avoid other NSAIDs. Current frequency raises medication-overuse risk if sustained, but NSAID-overuse headache is not established; its criteria include use on at least 15 days per month for more than three months.
+- **Tracking and follow-up:** Keep a daily diary of headache days, duration, severity, location and quality, activity effect, associated symptoms, triggers, function, and acute medication use. Continue regular sleep, hydration, and meals; address occupational stress. Magnesium was suggested by primary care and may be continued if tolerated. Follow up in neurology in 4–6 weeks, sooner if symptoms progress, to review the MRI and diary and clarify headache phenotype and preventive response.
+- **Urgent precautions:** Seek urgent assessment for thunderclap or rapidly worsening severe headache, new focal deficit, confusion, seizure, persistent visual symptoms, fever or meningismus, or repeated exertional/Valsalva precipitation.
+
+The assessment was documented and signed in the EHR. The MRI order was placed, and the preventive medication request was entered.

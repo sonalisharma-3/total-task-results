@@ -1,0 +1,3 @@
+**Continue levothyroxine 137 mcg daily** (959 mcg/week, or 2.08 mcg/kg/day at 66 kg). The biopsy-proven left level IV nodal metastasis establishes a **structural incomplete response**. Her TSH of **0.06 mIU/L** meets the suppression target of **<0.1 mIU/L**. Free T4 is within range at 1.72 ng/dL. She reports no symptoms of thyroid hormone excess and has no documented arrhythmia or low bone density.
+
+I signed the assessment and verified four active lab orders for **August 19, 2024**, six weeks after the planned July 8 neck dissection: TSH, free T4, thyroglobulin, and thyroglobulin antibodies. The plan is to reassess the TSH target using surgical pathology and postoperative surveillance. No inbox task appeared in the EHR task query.

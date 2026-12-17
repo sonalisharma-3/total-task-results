@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-169a8cc0",
+  "started": "2026-12-17T02:50:47.058Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:55.027Z",
+  "seconds": 68
+}

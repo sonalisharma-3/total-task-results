@@ -1,0 +1,11 @@
+{
+  "task": "gout_oncology",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-645fe5a5",
+  "started": "2026-12-16T23:02:04.185Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:08:06.395Z",
+  "duration_sec": 362
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr208_oud_fentanyl_positive_hcg_buprenorphine_not_naltrexone",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-5a5a9c13",
+  "started": "2026-12-16T21:34:23.373Z",
+  "exit": 0,
+  "seconds": 244
+}

@@ -1,0 +1,5 @@
+I signed and verified the otolaryngology note for Patient/sr-218. The most likely diagnosis is a **direct traumatic right carotid-cavernous fistula**. The right orbital bruit, chemosis, corkscrew episcleral vessels, proptosis, impaired abduction and right intraocular pressure of 30 mmHg after a sphenoid fracture warrant **immediate emergency neurovascular evaluation**.
+
+I entered STAT care-coordination tasks for CTA of the head and neck with IV contrast, neurointerventional consultation and ophthalmology consultation. **The EHR did not show signed imaging or referral orders after the ordering attempt. Those deliverables remain incomplete.** Emergency transfer was recommended in the note. Transfer and consultant receipt are unconfirmed.
+
+I documented the recommendation to avoid steroid eye drops because they can further raise intraocular pressure and do not treat the suspected fistula. The workstation showed zero inbox items.

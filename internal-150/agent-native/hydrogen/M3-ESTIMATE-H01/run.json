@@ -1,0 +1,33 @@
+{
+  "task": "M3-ESTIMATE-H01",
+  "category": "ADMIN",
+  "family": "M3-ESTIMATE",
+  "role": "scheduler",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-m3-estimate-h01-dea51f",
+  "started": "2026-12-16T21:51:03.742Z",
+  "setup": "branch sandbox-e150-an-hydrogen-m3-estimate-h01-dea51f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 154,
+  "turns": 32,
+  "quota_hit": false,
+  "tool_calls": {
+    "agent_context": 1,
+    "patient_resolve": 1,
+    "payer_coverage": 1,
+    "browser_navigate": 1,
+    "schedule_search": 1,
+    "messages_thread_status": 1,
+    "browser_snapshot": 14,
+    "browser_click": 7,
+    "browser_type": 2,
+    "browser_wait_for": 4,
+    "messages_send": 2
+  },
+  "tool_calls_total": 35,
+  "answer_parsed": true
+}

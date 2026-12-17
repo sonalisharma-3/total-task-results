@@ -1,0 +1,11 @@
+{
+  "task": "aki_hypercalcemia_elderly",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-an-astra-38c183b6",
+  "started": "2026-12-17T01:29:54.292Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:35:39.956Z",
+  "seconds": 346
+}

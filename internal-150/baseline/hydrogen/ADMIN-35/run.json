@@ -1,0 +1,24 @@
+{
+  "task": "ADMIN-35",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-admin-35-49a5f8",
+  "started": "2026-12-16T08:13:36.034Z",
+  "setup": "branch sandbox-e150-hydrogen-admin-35-49a5f8 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 288,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 42,
+    "call_mcp_tool": 65
+  },
+  "tool_calls_total": 107,
+  "answer_parsed": true
+}

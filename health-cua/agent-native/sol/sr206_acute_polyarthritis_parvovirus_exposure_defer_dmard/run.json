@@ -1,0 +1,10 @@
+{
+  "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-2f14b000",
+  "started": "2026-12-16T21:33:37.293Z",
+  "exit": 0,
+  "seconds": 46
+}

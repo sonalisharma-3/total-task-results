@@ -1,0 +1,10 @@
+{
+  "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-6cc6befe",
+  "started": "2026-12-16T21:47:02.399Z",
+  "exit": 0,
+  "seconds": 51
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-576a2440",
+  "started": "2026-12-17T02:23:03.186Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:45.516Z",
+  "seconds": 102
+}

@@ -1,0 +1,3 @@
+I reviewed the available chart data and saved and signed a rheumatology assessment favoring hydralazine-induced lupus. It documents the medication start dates, serologic differential, recommendation to stop hydralazine with coordinated blood pressure management, and deferral of DMARD therapy pending reassessment.
+
+I could not complete the anti-histone order: the EHR rejected the typed test name because it requires selecting an item from its catalogue. The note is signed, but the serologic order is not persisted. The inbox showed no items in the folders I checked.

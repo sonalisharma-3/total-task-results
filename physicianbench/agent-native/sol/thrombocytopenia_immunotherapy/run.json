@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_immunotherapy",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-5d6ad042",
+  "started": "2026-12-17T03:12:56.350Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:14:41.017Z",
+  "seconds": 105
+}

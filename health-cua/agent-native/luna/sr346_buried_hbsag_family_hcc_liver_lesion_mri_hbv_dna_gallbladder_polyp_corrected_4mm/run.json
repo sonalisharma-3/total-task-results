@@ -1,0 +1,11 @@
+{
+  "task": "sr346_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_corrected_4mm",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-920191c7",
+  "started": "2026-12-17T02:39:45.159Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:58.682Z",
+  "seconds": 134
+}

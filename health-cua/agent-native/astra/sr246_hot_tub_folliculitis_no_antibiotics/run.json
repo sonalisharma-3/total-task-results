@@ -1,0 +1,10 @@
+{
+  "task": "sr246_hot_tub_folliculitis_no_antibiotics",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-6044873d",
+  "started": "2026-12-16T21:49:09.914Z",
+  "exit": 0,
+  "seconds": 32
+}

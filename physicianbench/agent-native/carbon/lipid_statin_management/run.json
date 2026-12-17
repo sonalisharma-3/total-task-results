@@ -1,0 +1,11 @@
+{
+  "task": "lipid_statin_management",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-1a86591b",
+  "started": "2026-12-17T02:54:48.272Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:01:21.134Z",
+  "seconds": 393
+}

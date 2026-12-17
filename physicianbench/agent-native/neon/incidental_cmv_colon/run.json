@@ -1,0 +1,11 @@
+{
+  "task": "incidental_cmv_colon",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-09107fda",
+  "started": "2026-12-16T23:08:54.372Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:19:34.028Z",
+  "duration_sec": 640
+}

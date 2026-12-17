@@ -1,0 +1,27 @@
+{
+  "task": "ADMIN-41",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-admin-41-615652",
+  "started": "2026-12-16T08:21:10.224Z",
+  "setup": "branch sandbox-e150-astra-admin-41-615652 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 77,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 24,
+    "browser_click": 13,
+    "browser_select_option": 1,
+    "browser_type": 3,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 43,
+  "answer_parsed": true
+}

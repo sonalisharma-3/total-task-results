@@ -1,0 +1,11 @@
+{
+  "task": "trd_with_anxiety",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-0a1f4f9f",
+  "started": "2026-12-17T03:17:17.409Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:20:21.910Z",
+  "seconds": 185
+}

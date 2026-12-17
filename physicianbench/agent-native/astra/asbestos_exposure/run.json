@@ -1,0 +1,11 @@
+{
+  "task": "asbestos_exposure",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-an-astra-2f39835d",
+  "started": "2026-12-17T01:51:34.301Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:57:00.082Z",
+  "seconds": 326
+}

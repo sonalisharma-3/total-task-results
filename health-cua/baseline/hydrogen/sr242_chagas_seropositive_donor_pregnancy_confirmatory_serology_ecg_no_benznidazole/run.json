@@ -1,0 +1,11 @@
+{
+  "task": "sr242_chagas_seropositive_donor_pregnancy_confirmatory_serology_ecg_no_benznidazole",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-39b902e2",
+  "started": "2026-12-17T02:26:13.700Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:11.823Z",
+  "seconds": 118
+}

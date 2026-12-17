@@ -1,0 +1,10 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-2e5a6e45",
+  "started": "2026-12-16T21:36:43.510Z",
+  "exit": 0,
+  "seconds": 60
+}

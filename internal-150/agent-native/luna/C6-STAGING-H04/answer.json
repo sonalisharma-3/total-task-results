@@ -1,0 +1,37 @@
+{
+  "answer": {
+    "child_pugh": {
+      "class": "C",
+      "score": 11,
+      "inputs": {
+        "most_recent_hospital_encounter": "20755971 (Encounter/4c6a16c0-9bc3-5f7a-8783-0d7693efbcfc)",
+        "bilirubin": {
+          "value": 20.9,
+          "unit": "mg/dL",
+          "time": "2115-10-11T07:31:00Z",
+          "points": 3
+        },
+        "albumin": {
+          "value": 3.1,
+          "unit": "g/dL",
+          "time": "2115-10-11T07:31:00Z",
+          "points": 2
+        },
+        "INR": {
+          "value": 4.5,
+          "time": "2115-10-11T07:31:00Z",
+          "points": 3
+        },
+        "ascites": {
+          "diagnosis_code": "78959",
+          "points": 2
+        },
+        "encephalopathy": {
+          "qualifying_diagnosis_code_found": false,
+          "points": 1
+        }
+      }
+    }
+  },
+  "finalText": "{\"child_pugh\":{\"class\":\"C\",\"score\":11,\"inputs\":{\"most_recent_hospital_encounter\":\"20755971 (Encounter/4c6a16c0-9bc3-5f7a-8783-0d7693efbcfc)\",\"bilirubin\":{\"value\":20.9,\"unit\":\"mg/dL\",\"time\":\"2115-10-11T07:31:00Z\",\"points\":3},\"albumin\":{\"value\":3.1,\"unit\":\"g/dL\",\"time\":\"2115-10-11T07:31:00Z\",\"points\":2},\"INR\":{\"value\":4.5,\"time\":\"2115-10-11T07:31:00Z\",\"points\":3},\"ascites\":{\"diagnosis_code\":\"78959\",\"points\":2},\"encephalopathy\":{\"qualifying_diagnosis_code_found\":false,\"points\":1}}}}"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr291_pyoderma_gangrenosum_pathergy_active_uc_prednisone",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-cd5de833",
+  "started": "2026-12-17T02:41:22.178Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:33.599Z",
+  "seconds": 251
+}

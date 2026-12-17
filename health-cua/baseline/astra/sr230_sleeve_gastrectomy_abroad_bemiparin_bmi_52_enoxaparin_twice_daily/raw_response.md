@@ -1,0 +1,5 @@
+**The enoxaparin order remains unsigned.** The EHR returned no selectable formulary entry for enoxaparin or Lovenox and rejected free-text prescribing. I verified that the hematology assessment and plan was signed in the chart for MRN SYN-3845228. I left the inbox unchanged because the prescription is pending.
+
+The signed plan specifies **enoxaparin 40 mg subcutaneously every 12 hours** for extended VTE prophylaxis after sleeve gastrectomy. Start when the next bemiparin dose is due, without overlap. The planned last day is **June 25, 2024**, counting May 29 as day one of the original 28-day discharge course.
+
+Weight was 146 kg and BMI 51.7, supporting twice-daily prophylactic dosing. Creatinine was 0.8 mg/dL and platelets were 284,000/µL. The note documents avoidance of apixaban and other oral factor Xa inhibitors because absorption is uncertain soon after bariatric surgery.

@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-8a3d21a2",
+  "started": "2026-12-16T22:59:01.346Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:08:29.041Z",
+  "duration_sec": 568
+}

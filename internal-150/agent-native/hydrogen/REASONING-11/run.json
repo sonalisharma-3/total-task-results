@@ -1,0 +1,25 @@
+{
+  "task": "REASONING-11",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-reasoning-11-990ac3",
+  "started": "2026-12-16T21:59:04.308Z",
+  "setup": "branch sandbox-e150-an-hydrogen-reasoning-11-990ac3 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 87,
+  "turns": 2,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "labs_query": 1,
+    "labs_organ_function": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr228_masld_hyperferritinemia_hand_blisters_porphyria_cutanea_tarda_porphyrins",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-89c9135a",
+  "started": "2026-12-17T01:15:11.811Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:18:07.045Z",
+  "seconds": 175
+}

@@ -1,0 +1,5 @@
+Signed and verified the asbestos risk assessment and an active order for initial low-dose, noncontrast lung cancer screening CT. The EHR catalog lists the order as **CT Chest without contrast**. The order instructions specify the low-dose screening protocol and Lung-RADS reporting.
+
+The assessment documents 16 years of daily unprotected shipyard exposure, bilateral calcified pleural plaques reported in 2019, and approximately 21 pack-years of smoking with cessation in January 2011. The smoking history meets screening criteria as of June 2024. The plan calls for confirming that history before imaging because a later visit lists him as a never-smoker. It also documents follow-up for abnormal findings and symptoms that warrant prompt evaluation.
+
+No inbox item was visible through the available EHR tools, so none was marked done.

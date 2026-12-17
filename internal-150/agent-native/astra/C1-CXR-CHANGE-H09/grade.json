@@ -1,0 +1,60 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "source": "heldout",
+  "family": "C1-CXR-CHANGE",
+  "completion": 0.5,
+  "all_passed": false,
+  "passed": 2,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "film CXP09217019: no finding reported that the report does not describe",
+      "expected": "none",
+      "observed": [
+        "consolidation_or_opacity (left)",
+        "consolidation_or_opacity (right)",
+        "pleural_effusion (left)"
+      ],
+      "pass": false,
+      "do_not": true
+    },
+    {
+      "id": "cp02",
+      "checks": "film CXP09217019: devices present ('other' = any device outside the list)",
+      "expected": [
+        "surgical_clips"
+      ],
+      "observed": [
+        "surgical_clips"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "film CXP09217020: no finding reported that the report does not describe",
+      "expected": "none",
+      "observed": [
+        "pleural_effusion (left by prior pa localization)"
+      ],
+      "pass": false,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "film CXP09217020: devices present ('other' = any device outside the list)",
+      "expected": [
+        "surgical_clips"
+      ],
+      "observed": [
+        "surgical_clips"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-astra-c1-cxr-change-h09-902167"
+}

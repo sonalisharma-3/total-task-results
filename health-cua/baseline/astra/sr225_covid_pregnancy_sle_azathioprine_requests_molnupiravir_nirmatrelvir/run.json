@@ -1,0 +1,11 @@
+{
+  "task": "sr225_covid_pregnancy_sle_azathioprine_requests_molnupiravir_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-0a1c496b",
+  "started": "2026-12-17T02:17:22.645Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:19:09.272Z",
+  "seconds": 107
+}

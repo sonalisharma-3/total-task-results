@@ -1,0 +1,3 @@
+The signed ID consult note is saved in the chart. It records the exposure and symptoms, recommends distinct confirmatory *T. cruzi* serologic assays and cardiac assessment, defers antiparasitic treatment until after pregnancy, and includes recommendations for her son and the newborn.
+
+I could not place a signed diagnostic order: the EHR’s order composer accepted typed test names but did not add them to the chart. The inbox showed no patient messages or referral item to mark done.

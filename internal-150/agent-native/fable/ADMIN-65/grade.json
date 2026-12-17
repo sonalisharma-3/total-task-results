@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-65",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN3 or Plan 3 (Commercial (employer))",
+      "observed": "PLAN3",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "668493855",
+      "observed": "668493855",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 3, plan 3 (commercial (employer)), plan3",
+      "expected": "yes",
+      "observed": [
+        "Communication/3c6ce64c-30e8-4bf8-b249-667ff924eb16"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-fable-admin-65-daca23"
+}

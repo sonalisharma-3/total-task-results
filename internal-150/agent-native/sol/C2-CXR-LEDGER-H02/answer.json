@@ -1,0 +1,23 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "type": "central_venous_catheter",
+        "position": "Right internal jugular tunneled dialysis catheter, previously terminating near the cavoatrial junction",
+        "change": "removed"
+      },
+      {
+        "type": "picc",
+        "position": "Left upper extremity PICC with tip projecting over the lower superior vena cava",
+        "change": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 2,
+    "regions": [
+      "Right lower zone: basilar atelectatic opacity and pleural effusion",
+      "Left lower zone: retrocardiac basilar atelectatic opacity and pleural effusion"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\n  \"devices\": [\n    {\n      \"type\": \"central_venous_catheter\",\n      \"position\": \"Right internal jugular tunneled dialysis catheter, previously terminating near the cavoatrial junction\",\n      \"change\": \"removed\"\n    },\n    {\n      \"type\": \"picc\",\n      \"position\": \"Left upper extremity PICC with tip projecting over the lower superior vena cava\",\n      \"change\": \"unchanged\"\n    }\n  ],\n  \"regions_of_abnormality\": 2,\n  \"regions\": [\n    \"Right lower zone: basilar atelectatic opacity and pleural effusion\",\n    \"Left lower zone: retrocardiac basilar atelectatic opacity and pleural effusion\"\n  ],\n  \"urgent\": false\n}"
+}

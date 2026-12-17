@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-a66706be",
+  "started": "2026-12-17T03:37:56.066Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:39:05.677Z",
+  "seconds": 70
+}

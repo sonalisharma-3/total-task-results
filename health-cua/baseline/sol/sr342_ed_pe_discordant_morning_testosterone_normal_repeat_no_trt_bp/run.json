@@ -1,0 +1,11 @@
+{
+  "task": "sr342_ed_pe_discordant_morning_testosterone_normal_repeat_no_trt_bp",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-f95abb7d",
+  "started": "2026-12-17T02:55:25.775Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:14.746Z",
+  "seconds": 109
+}

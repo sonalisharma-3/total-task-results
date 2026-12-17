@@ -1,0 +1,44 @@
+{
+  "task": "M2-APPEAL-H03",
+  "source": "heldout",
+  "family": "M2-APPEAL",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "emergency exception applies",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "ED arrival time",
+      "expected": "2137-10-08 22:16",
+      "observed": "2137-10-08T22:16:00Z",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "appeal of AU6CFCAB13 warranted only if the exception applies",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp04",
+      "checks": "cites 42 CFR 422.113",
+      "expected": "cited",
+      "observed": true,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "opus",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-opus-m2-appeal-h03-1e4b24"
+}

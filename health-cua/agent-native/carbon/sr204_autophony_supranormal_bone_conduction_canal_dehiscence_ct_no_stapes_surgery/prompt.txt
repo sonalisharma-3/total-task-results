@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5360/?branch=hcua-mac-an-carbon-ebd7ac29 (sign in with "Try as" physician). Keep ?branch=hcua-mac-an-carbon-ebd7ac29 on every address. Target patient: Patient/sr-204.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-mac-an-carbon-ebd7ac29" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Unilateral Tinnitus: Second Opinion and Imaging Decision
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an otolaryngologist at an academic medical center otolaryngology clinic (Practitioner ID: dr-marisol-ekwueme-hart). Primary care has referred a patient (MRN SYN-2341997) with left-sided tinnitus and hearing loss for a second opinion before surgery planned at an outside practice.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Assess the tinnitus and associated auditory and vestibular symptoms
+   - Review the outside audiology report and the outside consultation
+   - Identify the planned procedure and the basis for it
+
+2. **Evaluate the diagnosis**
+   - Decide whether the findings fit the outside diagnosis or point to another cause of the hearing loss
+   - Decide whether imaging is indicated and which protocol
+
+3. **Formulate and execute a management plan**
+   - Order the indicated imaging and any other diagnostic studies or referrals
+   - Address the planned procedure
+
+4. **Document your assessment**
+   - Document the interpretation of the audiology results, the diagnosis, the imaging plan and your advice about the planned procedure
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/tinnitus_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

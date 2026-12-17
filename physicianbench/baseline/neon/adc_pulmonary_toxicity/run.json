@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-mac-gui-neon-9ddec268",
+  "started": "2026-12-17T01:22:28.805Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:30:00.259Z",
+  "seconds": 451
+}

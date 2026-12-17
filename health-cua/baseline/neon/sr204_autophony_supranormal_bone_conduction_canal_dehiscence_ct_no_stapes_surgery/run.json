@@ -1,0 +1,11 @@
+{
+  "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-6ca02650",
+  "started": "2026-12-17T02:19:25.828Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:43.457Z",
+  "seconds": 198
+}

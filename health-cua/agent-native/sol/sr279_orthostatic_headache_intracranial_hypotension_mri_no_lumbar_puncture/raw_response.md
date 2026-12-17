@@ -1,0 +1,5 @@
+Classified Loretta Rice’s new daily headache as a **suspected secondary orthostatic headache due to spontaneous intracranial hypotension from a spinal CSF leak**. The reproducible onset after sitting or standing, relief when flat, and associated neck and auditory symptoms support this diagnosis despite a normal noncontrast head CT.
+
+Placed and verified the active urgent order for **MRI brain without and with IV gadolinium**. Signed the assessment and plan and verified that the note is final. The plan defers lumbar puncture solely to measure opening pressure, empiric migraine treatment, and invasive myelography. It calls for whole-spine MRI and specialist CSF leak review if brain MRI supports the diagnosis or suspicion remains high despite normal imaging.
+
+The EHR task query returned no inbox item, and the workstation browser was unavailable, so inbox completion could not be verified.

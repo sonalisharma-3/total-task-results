@@ -1,0 +1,28 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "category": "CXR",
+  "family": "C1-CXR-CHANGE",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-c1-cxr-change-h09-809fe6",
+  "started": "2026-12-16T21:18:01.132Z",
+  "setup": "branch sandbox-e150-an-sonnet-c1-cxr-change-h09-809fe6 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 76,
+  "turns": 11,
+  "cost_usd": 0.1293319,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__imaging_studies": 1,
+    "imaging_render": 3,
+    "mcp__agentnative__imaging_render": 3,
+    "mcp__agentnative__write_commit": 2,
+    "mcp__agentnative__imaging_save_measurement": 1
+  },
+  "tool_calls_total": 10,
+  "answer_parsed": true
+}

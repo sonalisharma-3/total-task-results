@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-d2f1796f",
+  "started": "2026-12-17T02:45:16.748Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:03.013Z",
+  "seconds": 226
+}

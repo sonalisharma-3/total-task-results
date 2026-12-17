@@ -1,0 +1,11 @@
+{
+  "task": "sr338_post_polypectomy_bleed_en_bloc_emr_3_year_colonoscopy_clopidogrel_iron",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-581fdf61",
+  "started": "2026-12-17T02:34:23.888Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:12.302Z",
+  "seconds": 48
+}

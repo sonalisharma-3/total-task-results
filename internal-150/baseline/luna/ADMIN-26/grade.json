@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-26",
+  "source": "mimic",
+  "family": "D4-ADMIN-CODING",
+  "completion": 0.3333,
+  "all_passed": false,
+  "passed": 1,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"code_present\"",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"earliest_encounter_date\"",
+      "expected": "2185-01-18",
+      "observed": "",
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_encounter_date\"",
+      "expected": "2185-01-18",
+      "observed": "",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-admin-26-d10422"
+}

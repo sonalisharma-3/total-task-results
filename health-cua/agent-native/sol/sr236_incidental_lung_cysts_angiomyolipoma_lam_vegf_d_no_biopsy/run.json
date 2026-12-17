@@ -1,0 +1,10 @@
+{
+  "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-c26d482f",
+  "started": "2026-12-16T21:45:36.367Z",
+  "exit": 0,
+  "seconds": 50
+}

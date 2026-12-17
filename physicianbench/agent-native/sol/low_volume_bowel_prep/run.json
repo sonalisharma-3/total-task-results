@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-27da1125",
+  "started": "2026-12-17T02:56:27.847Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:46.124Z",
+  "seconds": 78
+}

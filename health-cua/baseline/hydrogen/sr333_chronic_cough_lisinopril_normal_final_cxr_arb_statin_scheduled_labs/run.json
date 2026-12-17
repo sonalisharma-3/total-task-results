@@ -1,0 +1,11 @@
+{
+  "task": "sr333_chronic_cough_lisinopril_normal_final_cxr_arb_statin_scheduled_labs",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-b9ffd563",
+  "started": "2026-12-17T02:52:50.798Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:54:26.454Z",
+  "seconds": 96
+}

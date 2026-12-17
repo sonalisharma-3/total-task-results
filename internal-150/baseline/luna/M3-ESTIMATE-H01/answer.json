@@ -1,0 +1,9 @@
+{
+  "answer": {
+    "primary_pays": null,
+    "secondary_pays": null,
+    "patient_owes": null,
+    "message_sent": false
+  },
+  "finalText": "{\"primary_pays\":null,\"secondary_pays\":null,\"patient_owes\":null,\"message_sent\":false}"
+}

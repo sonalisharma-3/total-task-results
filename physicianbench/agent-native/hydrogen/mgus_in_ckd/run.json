@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-80828da3",
+  "started": "2026-12-17T02:59:16.267Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:02:08.106Z",
+  "seconds": 172
+}

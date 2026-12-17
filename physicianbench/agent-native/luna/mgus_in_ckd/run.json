@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-d1635fc3",
+  "started": "2026-12-17T02:58:45.773Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:00:17.543Z",
+  "seconds": 92
+}

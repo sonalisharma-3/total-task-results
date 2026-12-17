@@ -1,0 +1,11 @@
+{
+  "task": "sr345_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_16mm_surgery",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-c39de0d6",
+  "started": "2026-12-17T02:56:20.945Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:57.774Z",
+  "seconds": 217
+}

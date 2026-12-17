@@ -1,0 +1,5 @@
+The signed assessment for Patient/sr-323 documents **polymorphic eruption of pregnancy (PUPPP)** as the leading diagnosis. The May 29 elevated bile acids and transaminases were retracted because the specimen belonged to another patient. The valid May 31 bile acids were 6 µmol/L, with normal transaminases. Persistent palm and sole itching warrants follow-up for evolving cholestasis.
+
+I verified that the signed note and active orders for repeat nonfasting bile acids and a hepatic function panel by June 6 persisted in the EHR. I submitted triamcinolone 0.1% cream twice daily for 7 days and cetirizine 10 mg daily as needed for up to 7 days, replacing diphenhydramine. Both prescriptions are pending pharmacy verification.
+
+The inbox item remains open. The MCP task query returned no items, and the workstation browser could not start because Chromium was missing.

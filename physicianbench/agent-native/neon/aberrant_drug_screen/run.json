@@ -1,0 +1,11 @@
+{
+  "task": "aberrant_drug_screen",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-mac-an-neon-e6f8945a",
+  "started": "2026-12-17T01:10:00.504Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:20:16.611Z",
+  "seconds": 616
+}

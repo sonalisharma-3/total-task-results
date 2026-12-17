@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-57",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN2 or Plan 2 (Medicaid managed care)",
+      "observed": "PLAN2",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "178191719",
+      "observed": "178191719",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 2, plan 2 (medicaid managed care), plan2",
+      "expected": "yes",
+      "observed": [
+        "Communication/65935fad-4d8a-483d-acfb-633886d62c8b"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sol-admin-57-cfd648"
+}

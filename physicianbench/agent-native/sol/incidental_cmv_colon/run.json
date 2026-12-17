@@ -1,0 +1,11 @@
+{
+  "task": "incidental_cmv_colon",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-1c1ebc61",
+  "started": "2026-12-17T02:53:06.648Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:57.866Z",
+  "seconds": 51
+}

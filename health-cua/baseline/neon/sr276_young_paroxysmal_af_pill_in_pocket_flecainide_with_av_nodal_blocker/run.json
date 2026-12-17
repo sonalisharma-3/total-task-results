@@ -1,0 +1,11 @@
+{
+  "task": "sr276_young_paroxysmal_af_pill_in_pocket_flecainide_with_av_nodal_blocker",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-f3503f9a",
+  "started": "2026-12-17T02:37:42.301Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:40:47.967Z",
+  "seconds": 186
+}

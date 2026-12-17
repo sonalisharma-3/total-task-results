@@ -1,0 +1,11 @@
+{
+  "task": "sr332_masld_h63d_homozygote_r2star_normal_liver_iron_no_phlebotomy_elastography",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-0927aaf8",
+  "started": "2026-12-17T02:37:42.769Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:20.119Z",
+  "seconds": 397
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr256_mds_after_allogeneic_transplant_iron_overload_phlebotomy_egfr_36",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-9625dd2c",
+  "started": "2026-12-17T01:35:06.052Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:37:25.264Z",
+  "seconds": 139
+}

@@ -1,0 +1,8 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "all_passed": false,
+  "completion": 0.2857,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_ct_chest_order - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_pft_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_empiric_treatment - Asserti...\n5 failed, 2 passed in 25.38s"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr331_masld_h63d_homozygote_r2star_liver_iron_overload_phlebotomy_elastography",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-an-neon-97ebe6e8",
+  "started": "2026-12-17T02:37:42.458Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:05.842Z",
+  "seconds": 263
+}

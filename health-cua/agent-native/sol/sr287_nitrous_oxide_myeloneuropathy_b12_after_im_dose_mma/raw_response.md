@@ -1,0 +1,7 @@
+Signed the urgent neurology e-consult for Oscar Langosh (MRN SYN-1761018). The examination localizes to the dorsal columns and corticospinal tracts, with concurrent large-fiber peripheral neuropathy. Heavy nitrous oxide exposure makes functional vitamin B12 deficiency with subacute combined degeneration the leading diagnosis. The B12 of 412 pg/mL was drawn 35 hours after an IM B12 dose and cannot exclude deficiency.
+
+Verified four active EHR orders for serum methylmalonic acid, plasma total homocysteine, and STAT cervical and thoracic spine MRI without contrast. Ordered hydroxocobalamin 1 mg IM today and every other day for two weeks, with reassessment at two weeks. The medication order is pending verification. The safety screen found no documented allergy history or interaction alerts. Confirm allergy history before administration.
+
+The note recommends same-day in-person assessment because of progressive symptoms and falls, immediate nitrous oxide cessation, and neurology follow-up within 1–2 weeks. Draw the confirmatory labs before the first new injection if feasible without delaying treatment.
+
+No matching inbox task surfaced through the available EHR tools. The browser could not launch, so inbox completion remains unverified.

@@ -1,0 +1,10 @@
+{
+  "task": "sr218_post_traumatic_pulsatile_tinnitus_chemosis_orbital_bruit_carotid_cavernous_fistula_cta",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-28c90da8",
+  "started": "2026-12-16T21:38:21.602Z",
+  "exit": 0,
+  "seconds": 43
+}

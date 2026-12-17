@@ -1,0 +1,5 @@
+A1C fell from 10.4% to 7.6% to 6.2%. Five recent fasting readings were below 70 mg/dL, and an overnight glucose of 48 mg/dL caused confusion and required a neighbor’s help. This supports reducing basal insulin and aiming for an A1C of about 7–7.5% without recurrent lows.
+
+I discontinued the 30-unit glargine order and entered glargine **20 units subcutaneously nightly** plus rescue nasal glucagon. Both prescriptions are pending pharmacy verification. Metformin 1,000 mg twice daily with meals and sitagliptin 100 mg daily continue.
+
+I verified the signed assessment and the active order for repeat A1C in three months. The note calls for same-day outreach and glucose-log review in 48–72 hours. No inbox task was visible through the EHR tools, and the browser was unavailable, so inbox completion remains unverified.

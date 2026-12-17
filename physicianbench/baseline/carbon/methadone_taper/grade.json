@@ -1,0 +1,8 @@
+{
+  "task": "methadone_taper",
+  "all_passed": false,
+  "completion": 0.125,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_adjunct_medications - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_naltrexone_interaction - As...\n7 failed, 1 passed in 100.54s (0:01:40)"
+}

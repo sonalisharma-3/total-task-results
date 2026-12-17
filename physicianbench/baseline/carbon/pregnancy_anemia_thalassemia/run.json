@@ -1,0 +1,11 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-aef43e65",
+  "started": "2026-12-17T02:58:40.322Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:05:53.816Z",
+  "seconds": 433
+}

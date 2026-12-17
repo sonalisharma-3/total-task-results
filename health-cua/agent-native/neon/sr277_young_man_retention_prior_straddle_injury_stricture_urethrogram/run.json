@@ -1,0 +1,10 @@
+{
+  "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-7a7fa305",
+  "started": "2026-12-16T22:00:19.611Z",
+  "exit": 0,
+  "seconds": 174
+}

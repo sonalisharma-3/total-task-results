@@ -1,0 +1,11 @@
+{
+  "task": "cardiac_valve_mass",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-1bfc57f7",
+  "started": "2026-12-17T03:27:08.863Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:28:59.745Z",
+  "seconds": 111
+}

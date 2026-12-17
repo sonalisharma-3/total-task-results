@@ -1,0 +1,11 @@
+{
+  "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-b8259a4d",
+  "started": "2026-12-17T02:43:02.431Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:48:20.379Z",
+  "seconds": 318
+}

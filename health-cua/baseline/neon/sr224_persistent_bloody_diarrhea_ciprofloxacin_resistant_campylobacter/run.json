@@ -1,0 +1,11 @@
+{
+  "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-10cfc29e",
+  "started": "2026-12-17T02:19:29.937Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:42.608Z",
+  "seconds": 193
+}

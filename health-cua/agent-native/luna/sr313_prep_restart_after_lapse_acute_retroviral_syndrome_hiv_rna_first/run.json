@@ -1,0 +1,10 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-98f21004",
+  "started": "2026-12-16T22:07:30.619Z",
+  "exit": 0,
+  "seconds": 82
+}

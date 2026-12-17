@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "device": "chest_tube",
+        "position": "left hemithorax (previously coursing to left upper lung zone, now absent)",
+        "status": "removed"
+      }
+    ],
+    "regions_of_abnormality": 3,
+    "regions": [
+      "left mid lung zone: patchy airspace and chronic cystic/reticular parenchymal opacity",
+      "left lower lung zone: patchy reticular/cystic and retrocardiac parenchymal opacity",
+      "right lower lung zone: medial basilar parenchymal opacity"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\"devices\":[{\"device\":\"chest_tube\",\"position\":\"left hemithorax (previously coursing to left upper lung zone, now absent)\",\"status\":\"removed\"}],\"regions_of_abnormality\":3,\"regions\":[\"left mid lung zone: patchy airspace and chronic cystic/reticular parenchymal opacity\",\"left lower lung zone: patchy reticular/cystic and retrocardiac parenchymal opacity\",\"right lower lung zone: medial basilar parenchymal opacity\"],\"urgent\":false}"
+}

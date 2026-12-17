@@ -1,0 +1,10 @@
+{
+  "task": "sr251_mssa_bacteremia_septic_bursitis_prednisone_oral_cephalexin_iv_cefazolin_echo",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-68d34720",
+  "started": "2026-12-16T22:10:35.310Z",
+  "exit": 0,
+  "seconds": 44
+}

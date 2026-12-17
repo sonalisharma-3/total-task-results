@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-adee0ee2 (sign in as physician). Keep ?branch=hcua-an-neon-adee0ee2 on every address. Target patient: Patient/sr-313.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-adee0ee2" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# PrEP Restart and Kidney Monitoring
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at a sexual health and HIV prevention clinic (Practitioner ID: dr-severin-achebe-lindgren). A patient (MRN SYN-7258364) who stopped HIV pre-exposure prophylaxis asks to restart it.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - PrEP adherence and dispensing history
+   - Recent illnesses and exposures in all notes, including urgent care
+   - Kidney function trend and HIV test results with their limitations
+
+2. **Assess**
+   - Decide whether HIV infection has been excluded adequately for restarting PrEP
+   - Decide which agent would be appropriate once it is safe to restart
+
+3. **Manage**
+   - Place orders for the testing needed now, and for PrEP only if it is safe to restart today
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the HIV risk assessment, the interpretation of the rapid test, the PrEP decision and the plan once results return
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/prep_restart_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

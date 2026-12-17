@@ -1,0 +1,10 @@
+{
+  "task": "sr283_nivolumab_total_gastrectomy_macrocytic_pancytopenia_b12",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-1964e6e6",
+  "started": "2026-12-16T22:16:03.533Z",
+  "exit": 0,
+  "seconds": 101
+}

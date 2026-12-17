@@ -1,0 +1,11 @@
+{
+  "task": "dermatology_econsult_rash",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-0f2f1c67",
+  "started": "2026-12-17T02:38:07.126Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:15.477Z",
+  "seconds": 188
+}

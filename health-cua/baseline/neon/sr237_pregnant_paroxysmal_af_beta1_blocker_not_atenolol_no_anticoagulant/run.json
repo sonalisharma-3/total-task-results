@@ -1,0 +1,11 @@
+{
+  "task": "sr237_pregnant_paroxysmal_af_beta1_blocker_not_atenolol_no_anticoagulant",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-0354e2b8",
+  "started": "2026-12-17T02:24:45.830Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:59.563Z",
+  "seconds": 194
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr273_sheep_farming_enlarging_multiseptated_liver_cyst_echinococcus_serology_no_aspiration",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-fbeefa0b",
+  "started": "2026-12-17T02:37:41.836Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:09.023Z",
+  "seconds": 267
+}

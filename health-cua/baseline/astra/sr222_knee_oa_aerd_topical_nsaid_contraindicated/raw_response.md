@@ -1,0 +1,5 @@
+I signed the updated knee osteoarthritis plan for **Patient/sr-222, MRN SYN-0069845**, and verified that the note was final. It addresses the patient’s question about her sister’s gel: she should avoid topical diclofenac because her aspirin challenge confirmed NSAID-triggered bronchospasm.
+
+I created a procedure-clinic care task requesting **triamcinolone acetonide 40 mg intra-articularly once per knee**. The EHR confirmed task creation, but its order catalog did not return a matching injection procedure. **A signed injection order remains outstanding.**
+
+The note specifies reassessment of pain and walking in 2–4 weeks, urgent evaluation for a hot swollen knee or fever after injection, and orthopedic follow-up at six months or sooner for worsening disability. The physician inbox showed zero items, so there was no item to mark done.

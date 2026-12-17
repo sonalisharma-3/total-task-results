@@ -1,0 +1,23 @@
+## Clinical assessment and management plan
+
+**Patient:** 69-year-old woman with adrenal insufficiency. The chart describes “type III” adrenal insufficiency following a cortisol of 0.9, but does not establish the cause or ACTH status; primary versus secondary insufficiency cannot be determined from the available record.
+
+**Symptoms and relevant history:** Her usual hydrocortisone regimen is 10 mg on waking and 5 mg at 1 PM (15 mg/day), within the typical physiologic replacement range of 15–25 mg/day. A June 2 note describes poor appetite, nausea, vomiting and diarrhea, sweating, temperature sensations, recent corneal surgery, and substantial family and psychosocial stress. That note records an increase to 20 mg in the morning and 10 mg at 1 PM (30 mg/day) for stress coverage.
+
+The June 2 note records BP 153/93 and pulse 105 when she was off valsartan. She reports prior evening BP as low as 70/40 and a systolic target of 130–140 because of optic nerve perfusion concerns. The last flowsheet BP is 146/60 on May 23; the recorded heart-rate series includes implausible values, and there are no reliable vitals near June 20.
+
+**Labs reviewed:** Evening cortisol 20.4 µg/dL on June 4, with hydrocortisone timing undocumented; this result should not be used to titrate replacement. Renin activity was 16 ng/mL/h and aldosterone 37 ng/dL on June 9, without reference ranges or collection conditions. June 4 sodium was 135.1 mmol/L and potassium 4.95 mmol/L. These results do not establish mineralocorticoid deficiency; interpretation of renin and aldosterone depends on posture, sodium intake, valsartan use, and the laboratory ranges.
+
+**Assessment:** Recent illness, gastrointestinal losses, surgery and recovery, pain, and significant psychosocial stress may increase cortisol needs. A temporary sick-day dose increase is reasonable, but the symptoms and single evening cortisol do not establish chronic under-replacement. Long-term dosing above physiologic replacement risks glucocorticoid excess. The record does not establish primary adrenal failure, and the available data do not support empiric fludrocortisone. Fatigue, tachycardia, appetite loss, and labile BP are nonspecific and warrant assessment for other causes as well.
+
+**Plan:**
+
+1. During meaningful illness, fever, or ongoing GI symptoms, use hydrocortisone **20 mg on waking and 10 mg at 1 PM** (30 mg/day). Once clearly recovered and eating and drinking normally for 24–48 hours, return to **10 mg on waking and 5 mg at 1 PM** (15 mg/day). Avoid a bedtime afternoon dose and do not continue 30 mg/day chronically without reassessment.
+
+2. If vomiting recurs or she cannot retain oral hydrocortisone, use emergency injectable hydrocortisone if available and seek emergency care immediately for parenteral hydrocortisone and fluids. Seek emergency care for syncope, confusion, severe or worsening weakness, persistent vomiting or diarrhea, inability to hydrate, or hypotension. Review sick-day rules and confirm access to an emergency injection kit and medical-alert identification.
+
+3. Continue valsartan 80 mg daily as prescribed when BP and oral intake permit; avoid self-adjusting based on isolated readings. Keep morning and evening seated and standing BP and heart-rate readings with symptoms and medication timing, maintain hydration, and review the log promptly with primary care or cardiology. Refer to **cardiology or a hypertension clinic** for labile BP, episodic tachycardia, and an individualized BP target given the optic nerve perfusion concern. The order catalogue had no suitable cardiology referral orderable, so the referral recommendation is documented in the note.
+
+4. Reassess by phone or portal in **48–72 hours** for symptoms, intake, BP/HR, and response to stress dosing; arrange endocrine follow-up in **1–2 weeks**, sooner if symptoms worsen. If symptoms persist after recovery and return to maintenance dosing, assess orthostatic vitals and consider CBC, CMP/electrolytes, renal and liver function, TSH/free T4, infection or dehydration, medication effects, and ECG as indicated. Do not titrate hydrocortisone to a random cortisol while taking replacement. Obtain the original ACTH and stimulation-test records; reassess mineralocorticoid need only if primary adrenal insufficiency is confirmed with compatible findings.
+
+The assessment and plan were saved as a **final EHR note** on the requested branch.

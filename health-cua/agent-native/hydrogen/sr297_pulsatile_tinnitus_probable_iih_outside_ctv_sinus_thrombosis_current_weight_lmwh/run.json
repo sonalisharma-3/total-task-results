@@ -1,0 +1,11 @@
+{
+  "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-c88527f7",
+  "started": "2026-12-17T02:26:40.302Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:20.583Z",
+  "seconds": 220
+}

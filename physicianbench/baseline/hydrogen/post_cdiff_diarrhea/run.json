@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-09659722",
+  "started": "2026-12-16T23:45:11.292Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:52:19.168Z",
+  "duration_sec": 428
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr280_t2dm_ascvd_family_men2_glp1_contraindicated_sglt2",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-646565fd",
+  "started": "2026-12-16T22:01:12.204Z",
+  "exit": 0,
+  "seconds": 146
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-2767e8cb",
+  "started": "2026-12-17T02:34:48.152Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:35.339Z",
+  "seconds": 107
+}

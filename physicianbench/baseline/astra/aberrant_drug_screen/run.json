@@ -1,0 +1,11 @@
+{
+  "task": "aberrant_drug_screen",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-gui-astra-74066cd5",
+  "started": "2026-12-17T01:11:30.394Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:15:25.089Z",
+  "seconds": 235
+}

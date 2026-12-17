@@ -1,0 +1,11 @@
+{
+  "task": "aromatase_inhibitor_bone_loss",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-84e5bfc7",
+  "started": "2026-12-17T03:22:30.929Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:27:42.190Z",
+  "seconds": 311
+}

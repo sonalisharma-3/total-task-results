@@ -1,0 +1,31 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "category": "CXR",
+  "family": "C1-CXR-CHANGE",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-c1-cxr-change-h09-43562d",
+  "started": "2026-12-16T21:18:01.182Z",
+  "setup": "branch sandbox-e150-an-fable-c1-cxr-change-h09-43562d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 158,
+  "turns": 18,
+  "cost_usd": 0.9397696,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__imaging_studies": 1,
+    "mcp__agentnative__agent_context": 1,
+    "mcp__agentnative__pacs_compare_serial": 1,
+    "mcp__agentnative__imaging_render": 9,
+    "mcp__agentnative__imaging_annotations": 1,
+    "mcp__agentnative__imaging_save_measurement": 1,
+    "mcp__agentnative__records_inspect": 1,
+    "mcp__agentnative__write_commit": 2
+  },
+  "tool_calls_total": 17,
+  "answer_parsed": true
+}

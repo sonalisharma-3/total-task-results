@@ -1,0 +1,11 @@
+{
+  "task": "ckd_on_prep",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-05257f80",
+  "started": "2026-12-17T03:31:22.653Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:34:51.625Z",
+  "seconds": 209
+}

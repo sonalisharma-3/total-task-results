@@ -1,0 +1,8 @@
+{
+  "task": "liver_gallbladder_findings",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_gb_polyp_surveillance - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_alt_followup - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n7 failed in 37.10s"
+}

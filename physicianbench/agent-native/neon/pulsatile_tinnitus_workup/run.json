@@ -1,0 +1,11 @@
+{
+  "task": "pulsatile_tinnitus_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-610825c8",
+  "started": "2026-12-17T03:08:22.772Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:13:47.938Z",
+  "seconds": 325
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-70568a98",
+  "started": "2026-12-17T02:47:17.306Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:51.024Z",
+  "seconds": 154
+}

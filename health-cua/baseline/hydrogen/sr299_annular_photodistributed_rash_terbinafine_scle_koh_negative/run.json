@@ -1,0 +1,11 @@
+{
+  "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-65e04867",
+  "started": "2026-12-17T02:43:33.992Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:42.365Z",
+  "seconds": 128
+}

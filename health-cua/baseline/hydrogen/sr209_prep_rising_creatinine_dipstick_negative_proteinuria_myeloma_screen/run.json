@@ -1,0 +1,10 @@
+{
+  "task": "sr209_prep_rising_creatinine_dipstick_negative_proteinuria_myeloma_screen",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-gui-hydrogen-0bb4f241",
+  "started": "2026-12-16T22:27:15.508Z",
+  "exit": 0,
+  "seconds": 333
+}

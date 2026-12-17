@@ -1,0 +1,11 @@
+{
+  "task": "snri_to_ssri_titration",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-f4a7ac49",
+  "started": "2026-12-17T04:07:51.880Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:11:06.825Z",
+  "seconds": 195
+}

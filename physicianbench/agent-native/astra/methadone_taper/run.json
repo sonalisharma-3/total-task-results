@@ -1,0 +1,11 @@
+{
+  "task": "methadone_taper",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-8565641c",
+  "started": "2026-12-17T02:57:34.251Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:46.972Z",
+  "seconds": 73
+}

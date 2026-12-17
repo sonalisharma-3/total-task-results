@@ -1,0 +1,3 @@
+The signed consultation note is saved in the chart, and a routine CMP is active for follow-up in 6–8 weeks. The chart showed no inbox items to mark done.
+
+I could not complete the medication or celiac testing orders. The prescription form did not offer a weekly frequency, so I did not place the 50,000 IU vitamin D prescription with an incorrect schedule. The signed note records the intended vitamin D and calcium replacement, celiac evaluation, GI referral, and treatment sequence, including holding antiresorptive therapy until the mineral abnormalities are corrected.

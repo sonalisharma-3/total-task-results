@@ -1,0 +1,5 @@
+**Polymorphic eruption of pregnancy (PUPPP) is the most likely diagnosis.** The rash began in abdominal striae, spared the umbilicus and spread to the thighs. The May 29 bile acid and transaminase elevations belonged to another patient and were retracted. The valid May 31 specimen showed bile acids of 6 µmol/L with normal ALT, AST and bilirubin.
+
+I signed orders for triamcinolone 0.1% cream twice daily for up to seven days and cetirizine 10 mg daily as needed for itching, replacing ineffective diphenhydramine. Because nocturnal palm and sole itching can precede laboratory evidence of cholestasis, I ordered repeat nonfasting bile acids and a hepatic panel for **June 7**. The signed note calls for symptom reassessment within 48–72 hours and immediate obstetric evaluation for decreased fetal movement or other warning symptoms.
+
+I verified the medication orders, both lab orders and the finalized note. The EHR task list showed no inbox item to close.

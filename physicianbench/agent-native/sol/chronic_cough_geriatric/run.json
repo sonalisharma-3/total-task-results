@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_geriatric",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-44885d59",
+  "started": "2026-12-17T02:19:46.976Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:51.820Z",
+  "seconds": 425
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr245_disseminated_gonococcal_arthritis_tenosynovitis_ceftriaxone_1g",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-70e10f87",
+  "started": "2026-12-16T21:48:57.191Z",
+  "exit": 0,
+  "seconds": 66
+}

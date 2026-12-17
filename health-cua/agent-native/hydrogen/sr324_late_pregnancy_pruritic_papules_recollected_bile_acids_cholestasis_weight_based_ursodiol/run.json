@@ -1,0 +1,10 @@
+{
+  "task": "sr324_late_pregnancy_pruritic_papules_recollected_bile_acids_cholestasis_weight_based_ursodiol",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-59095c80",
+  "started": "2026-12-16T22:19:55.555Z",
+  "exit": 0,
+  "seconds": 152
+}

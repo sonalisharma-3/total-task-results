@@ -1,0 +1,11 @@
+{
+  "task": "sr209_prep_rising_creatinine_dipstick_negative_proteinuria_myeloma_screen",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-48f820a7",
+  "started": "2026-12-17T02:19:26.800Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:25:25.566Z",
+  "seconds": 359
+}

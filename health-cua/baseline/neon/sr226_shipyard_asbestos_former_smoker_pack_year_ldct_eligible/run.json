@@ -1,0 +1,11 @@
+{
+  "task": "sr226_shipyard_asbestos_former_smoker_pack_year_ldct_eligible",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-05db004b",
+  "started": "2026-12-17T02:19:31.404Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:03.307Z",
+  "seconds": 212
+}

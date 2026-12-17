@@ -1,0 +1,11 @@
+{
+  "task": "sr347_bullous_pemphigoid_sitagliptin_wife_applies_creams_superpotent_topical_biopsy",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-f96eafca",
+  "started": "2026-12-17T02:57:03.758Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:48.453Z",
+  "seconds": 105
+}

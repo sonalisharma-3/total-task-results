@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_allergist",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-626c5b49",
+  "started": "2026-12-17T03:29:57.155Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:31:36.926Z",
+  "seconds": 100
+}

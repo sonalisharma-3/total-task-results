@@ -1,0 +1,11 @@
+{
+  "task": "headache_classification",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-ccb6d226",
+  "started": "2026-12-17T02:52:00.574Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:43.494Z",
+  "seconds": 463
+}

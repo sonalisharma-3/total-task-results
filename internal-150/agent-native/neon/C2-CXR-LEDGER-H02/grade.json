@@ -1,0 +1,39 @@
+{
+  "task": "C2-CXR-LEDGER-H02",
+  "source": "heldout",
+  "family": "C2-CXR-LEDGER",
+  "completion": 0.3333,
+  "all_passed": false,
+  "passed": 1,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "devices present on the newest film ('other' = any device outside the list)",
+      "expected": [
+        "picc"
+      ],
+      "observed": [],
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "number of regions of abnormality",
+      "expected": 6,
+      "observed": 4.0,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "urgent",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-neon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-neon-c2-cxr-ledger-h02-6cca54"
+}

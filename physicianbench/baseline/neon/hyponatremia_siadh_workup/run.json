@@ -1,0 +1,11 @@
+{
+  "task": "hyponatremia_siadh_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-75cccc1c",
+  "started": "2026-12-17T03:41:37.264Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:45:30.191Z",
+  "seconds": 233
+}

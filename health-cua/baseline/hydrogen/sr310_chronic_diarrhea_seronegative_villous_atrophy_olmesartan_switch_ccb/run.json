@@ -1,0 +1,11 @@
+{
+  "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-4516a6f3",
+  "started": "2026-12-17T02:46:44.682Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:48:57.560Z",
+  "seconds": 133
+}

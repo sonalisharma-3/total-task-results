@@ -1,0 +1,11 @@
+{
+  "task": "covid_immunocompromised",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-534a581f",
+  "started": "2026-12-17T02:35:40.439Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:06.175Z",
+  "seconds": 86
+}

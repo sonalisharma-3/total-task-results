@@ -1,0 +1,11 @@
+{
+  "task": "sr227_chronic_hives_persistent_purpuric_wheals_urticarial_vasculitis_biopsy",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-b205c128",
+  "started": "2026-12-17T02:21:31.143Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:00.563Z",
+  "seconds": 89
+}

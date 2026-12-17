@@ -1,0 +1,10 @@
+{
+  "task": "sr218_post_traumatic_pulsatile_tinnitus_chemosis_orbital_bruit_carotid_cavernous_fistula_cta",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-gui-sol-7e6e7fb3",
+  "started": "2026-12-16T22:31:43.375Z",
+  "exit": 0,
+  "seconds": 87
+}

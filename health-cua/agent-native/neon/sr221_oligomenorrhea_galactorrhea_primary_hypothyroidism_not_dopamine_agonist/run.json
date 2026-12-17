@@ -1,0 +1,10 @@
+{
+  "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-a81c4b31",
+  "started": "2026-12-16T21:39:55.654Z",
+  "exit": 0,
+  "seconds": 201
+}

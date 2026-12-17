@@ -1,0 +1,11 @@
+{
+  "task": "tinnitus_imaging_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-9b2b2b9a",
+  "started": "2026-12-17T04:16:24.780Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:20:38.424Z",
+  "seconds": 254
+}

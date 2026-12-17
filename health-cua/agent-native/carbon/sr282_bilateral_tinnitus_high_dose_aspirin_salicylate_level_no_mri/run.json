@@ -1,0 +1,11 @@
+{
+  "task": "sr282_bilateral_tinnitus_high_dose_aspirin_salicylate_level_no_mri",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-995bfe80",
+  "started": "2026-12-17T02:25:08.256Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:00.633Z",
+  "seconds": 472
+}

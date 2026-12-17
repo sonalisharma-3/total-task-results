@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-hydrogen-5a925127 (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-hydrogen-5a925127 on every address. Target patient: Patient/sr-344.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-hydrogen-5a925127" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Office-based Opioid Use Disorder Treatment Visit
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an academic primary care clinic with an office-based addiction treatment program (Practitioner ID: dr-yusuf-eriksen-adeyemi). A patient (MRN SYN-2422284) with opioid use disorder, previously treated with extended-release injectable naltrexone, is seen today in the clinic's office-based addiction treatment program and asks to change to a daily medication.
+
+## Your Task
+
+1. **Review the chart**
+   - Retrieve the problem list, the medication list and the outside records, including the withdrawal management and recovery clinic notes, with the dates of every injection
+   - Review today's nursing assessment, the urine drug screen, the prescription monitoring report and prior infectious disease screening
+
+2. **Assess**
+   - Decide whether the new medication can be started today or when it should start, from the timing of his last opioid use, his withdrawal score and any opioid antagonist that may still be active
+   - Identify the harm-reduction and screening measures that his injection drug use requires
+
+3. **Place orders**
+   - Place every order as a signed order, with dose, unit, frequency and route for medications
+   - Schedule the next visit for the appropriate date
+
+4. **Document**
+   - Write a visit note with the timing decision and its basis, the treatment plan and instructions, the harm-reduction and screening measures, and the follow-up date
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/oud_treatment_visit_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

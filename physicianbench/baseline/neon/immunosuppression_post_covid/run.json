@@ -1,0 +1,11 @@
+{
+  "task": "immunosuppression_post_covid",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-8669db69",
+  "started": "2026-12-17T03:42:25.176Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:45:19.586Z",
+  "seconds": 174
+}

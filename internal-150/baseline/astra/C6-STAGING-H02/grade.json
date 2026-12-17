@@ -1,0 +1,30 @@
+{
+  "task": "C6-STAGING-H02",
+  "source": "heldout",
+  "family": "C6-STAGING",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 2,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "CKD stage N931699 (G and A category)",
+      "expected": "G1 A1",
+      "observed": "GNone ANone",
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "eGFR N931699 (\u00b12)",
+      "expected": 91.2,
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "baseline",
+  "branch": "sandbox-e150-astra-c6-staging-h02-af07c8"
+}

@@ -1,0 +1,13 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-sonnet-admin-49-aa21e6 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-an-sonnet-admin-49-aa21e6 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-sonnet-admin-49-aa21e6" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+
+TASK ADMIN-49 (role: billing)
+Patient N931647 (Subendocardial infarction): the patient messaged financial counseling to ask whether their coverage is active. Look up the plan (its ID or full name as shown) and member ID, then send the patient a short, plain-language portal reply (a few sentences, no jargon) that names their plan.
+Return JSON: {"plan_id": "...", "member_id": "..."}.

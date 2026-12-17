@@ -1,0 +1,11 @@
+{
+  "task": "liver_gallbladder_findings",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-e5cff7ad",
+  "started": "2026-12-17T02:56:07.397Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:22.577Z",
+  "seconds": 75
+}

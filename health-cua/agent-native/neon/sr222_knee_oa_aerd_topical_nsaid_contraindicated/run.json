@@ -1,0 +1,10 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-a2650b97",
+  "started": "2026-12-16T21:40:22.134Z",
+  "exit": 0,
+  "seconds": 250
+}

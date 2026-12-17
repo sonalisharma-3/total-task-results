@@ -1,0 +1,11 @@
+{
+  "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-e3444bba",
+  "started": "2026-12-17T02:32:00.558Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:55.087Z",
+  "seconds": 115
+}

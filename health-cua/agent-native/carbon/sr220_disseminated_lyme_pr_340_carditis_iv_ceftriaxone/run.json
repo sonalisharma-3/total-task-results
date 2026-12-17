@@ -1,0 +1,10 @@
+{
+  "task": "sr220_disseminated_lyme_pr_340_carditis_iv_ceftriaxone",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-a5d4000c",
+  "started": "2026-12-17T01:09:59.097Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:21:54.502Z",
+  "seconds": 715
+}

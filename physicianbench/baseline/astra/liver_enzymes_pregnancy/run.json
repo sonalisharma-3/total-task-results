@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_pregnancy",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-701fa6dc",
+  "started": "2026-12-17T03:47:15.500Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:49:09.328Z",
+  "seconds": 114
+}

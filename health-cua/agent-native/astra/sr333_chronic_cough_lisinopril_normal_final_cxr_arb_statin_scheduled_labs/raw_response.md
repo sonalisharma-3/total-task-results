@@ -1,0 +1,5 @@
+Signed and verified the June 3 visit note and orders for Patient/sr-333. **Lisinopril-induced cough is the most likely diagnosis.** The dry cough began four weeks after lisinopril initiation. Spirometry was normal, and the preliminary and final chest radiographs agreed that there was no abnormality requiring imaging follow-up.
+
+Discontinued lisinopril and ordered losartan 50 mg daily for hypertension and persistent albuminuria. Continued metformin and ordered empagliflozin 10 mg daily for kidney protection and atorvastatin 40 mg daily for cardiovascular prevention.
+
+Ordered baseline ALT for June 3, a basic metabolic panel for June 17, a lipid panel for July 15, and A1c and urine albumin-to-creatinine ratio for September 3. Documented cough reassessment for July 1 and precautions for earlier evaluation. The task list contained no inbox item to close.

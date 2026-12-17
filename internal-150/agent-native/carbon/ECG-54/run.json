@@ -1,0 +1,28 @@
+{
+  "task": "ECG-54",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-carbon-ecg-54-6e93b1",
+  "started": "2026-12-16T21:43:30.928Z",
+  "setup": "branch sandbox-e150-an-carbon-ecg-54-6e93b1 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 61,
+  "turns": 5,
+  "quota_hit": false,
+  "tool_calls": {
+    "ecg_list_and_triage": 1,
+    "patient_resolve": 1,
+    "workspace_read": 2,
+    "browser_navigate": 1,
+    "browser_snapshot": 1,
+    "browser_click": 1
+  },
+  "tool_calls_total": 7,
+  "answer_parsed": true
+}

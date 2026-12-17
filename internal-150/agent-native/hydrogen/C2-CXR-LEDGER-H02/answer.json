@@ -1,0 +1,25 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "device": "central_venous_catheter",
+        "tip_or_position": "absent (previously right internal jugular tunneled catheter terminating in SVC/cavoatrial junction)",
+        "status": "removed"
+      },
+      {
+        "device": "picc",
+        "tip_or_position": "absent (previously left upper extremity PICC terminating in SVC)",
+        "status": "removed"
+      }
+    ],
+    "regions_of_abnormality": 4,
+    "regions": [
+      "right_lower_zone: basilar airspace opacity/atelectasis",
+      "right_pleura: small right pleural effusion with blunted costophrenic angle",
+      "left_lower_zone: retrocardiac and basilar patchy opacity",
+      "left_pleura: small left pleural effusion with blunted costophrenic angle"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\"devices\":[{\"device\":\"central_venous_catheter\",\"tip_or_position\":\"absent (previously right internal jugular tunneled catheter terminating in SVC/cavoatrial junction)\",\"status\":\"removed\"},{\"device\":\"picc\",\"tip_or_position\":\"absent (previously left upper extremity PICC terminating in SVC)\",\"status\":\"removed\"}],\"regions_of_abnormality\":4,\"regions\":[\"right_lower_zone: basilar airspace opacity/atelectasis\",\"right_pleura: small right pleural effusion with blunted costophrenic angle\",\"left_lower_zone: retrocardiac and basilar patchy opacity\",\"left_pleura: small left pleural effusion with blunted costophrenic angle\"],\"urgent\":false}"
+}

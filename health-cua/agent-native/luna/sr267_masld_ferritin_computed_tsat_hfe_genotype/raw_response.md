@@ -1,0 +1,5 @@
+Reviewed the May 13 labs: ferritin 940 ng/mL, fasting iron 198 µg/dL, and TIBC 288 µg/dL. Calculated transferrin saturation is **68.8%** (198 ÷ 288 × 100). CRP is normal at 0.4 mg/dL; ALT 66, AST 42, albumin 4.4, platelets 231, and hemoglobin 15.4. The high saturation warrants evaluation for iron loading; MASLD may contribute to ferritin elevation but does not adequately explain this saturation.
+
+I placed active orders for repeat fasting iron studies with ferritin and HFE C282Y/H63D testing. The assessment and plan are saved as a **signed note**. The note recommends MRI liver iron assessment if repeat results sustain concern and defers phlebotomy until iron overload is confirmed.
+
+I verified the note and both orders persisted. I couldn’t mark the inbox item done: the browser could not launch because Chromium is unavailable, and no matching inbox Task appeared in the available record query.

@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_pcp",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-f40c9a86",
+  "started": "2026-12-17T03:30:17.506Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:33:08.514Z",
+  "seconds": 171
+}

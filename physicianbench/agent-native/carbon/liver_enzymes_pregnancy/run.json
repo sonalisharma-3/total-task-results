@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_pregnancy",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-55dd8eba",
+  "started": "2026-12-17T02:55:39.356Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:04:17.638Z",
+  "seconds": 518
+}

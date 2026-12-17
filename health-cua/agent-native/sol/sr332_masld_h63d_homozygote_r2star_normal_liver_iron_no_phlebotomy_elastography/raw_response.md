@@ -1,0 +1,5 @@
+Signed the hepatology consultation and verified that six orders are active in the EHR. FibroScan is for fibrosis staging. Ferritin, fasting iron and TIBC with transferrin saturation, CRP, CBC, and CMP are for follow-up in 8–12 weeks. The physician inbox showed zero items.
+
+Fasting transferrin saturation was **53.0%**, FIB-4 was **1.63** (intermediate), and MRI-derived liver iron concentration was **1.37 mg Fe/g dry weight**, below the reference limit of 1.8. Hepatic iron overload was not established. The February ferritin spike occurred during influenza pneumonia, and the persistent elevation is most consistent with metabolic dysfunction-associated steatotic liver disease. H63D homozygosity alone does not establish hereditary hemochromatosis.
+
+The note documents weight loss, exercise, alcohol avoidance, and family counseling. Phlebotomy and iron chelation were not indicated.

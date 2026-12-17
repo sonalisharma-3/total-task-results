@@ -1,0 +1,26 @@
+{
+  "task": "ECG-23",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-ecg-23-f7fbe0",
+  "started": "2026-12-17T04:44:08.285Z",
+  "setup": "branch sandbox-e150-sol-ecg-23-f7fbe0 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 47,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 11,
+    "browser_click": 5,
+    "browser_type": 2,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 20,
+  "answer_parsed": true
+}

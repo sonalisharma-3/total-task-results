@@ -1,0 +1,11 @@
+{
+  "task": "travel_parasitic_infection",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-f96bb407",
+  "started": "2026-12-17T04:16:43.897Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:20:56.603Z",
+  "seconds": 253
+}

@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_pregnancy",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-779cf12f",
+  "started": "2026-12-17T02:55:32.506Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:51.279Z",
+  "seconds": 139
+}

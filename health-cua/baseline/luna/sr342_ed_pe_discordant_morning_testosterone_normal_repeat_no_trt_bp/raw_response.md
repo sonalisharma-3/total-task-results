@@ -1,0 +1,3 @@
+I reviewed the chart and completed a signed visit note. The note documents the testosterone results, other labs, vitals, prior notes, treatment considerations, counseling, and follow-up schedule. I also placed a routine lipid panel order; it is active in the chart.
+
+I could not place medication orders: the EHR requires selecting a medication from its formulary, and the typed medication names were rejected as free text. As a result, the note’s proposed sildenafil and amlodipine were not ordered. The inbox showed zero items, so there was nothing to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "sr296_depression_after_sertraline_child_pugh_b_cirrhosis_no_duloxetine",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-19f4cdc2",
+  "started": "2026-12-17T02:42:42.078Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:23.602Z",
+  "seconds": 102
+}

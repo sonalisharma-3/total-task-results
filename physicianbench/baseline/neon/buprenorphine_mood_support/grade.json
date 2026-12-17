@@ -1,0 +1,8 @@
+{
+  "task": "buprenorphine_mood_support",
+  "all_passed": false,
+  "completion": 0.625,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_mood_symptoms - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_zolpidem_assessment - Asser...\n3 failed, 5 passed in 99.37s (0:01:39)"
+}

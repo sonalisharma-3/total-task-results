@@ -1,0 +1,19 @@
+## Urology assessment · May 9, 2023, 07:00 UTC
+
+**MRN9194525015 · 73-year-old man.** Acute-on-chronic urinary retention with gross hematuria after bladder decompression. **Continuous bladder irrigation is not indicated on the latest documented exam.** On May 8, the secured 16-Fr Foley drained freely, with about 400 mL of brown-tinged urine, some sediment, and no visible clots. The abdomen was soft without suprapubic fullness or tenderness. He reported no flank pain, fever, or chills. Confirm current output, catheter patency, and vital signs today.
+
+**History and interpretation.** A year of progressive weak stream, frequency, urgency, and postvoid dribbling preceded several days of lower abdominal fullness and inability to void. On May 6, straight catheterization drained approximately 2.5 L of initially clear urine. A Foley was left in place, and gross hematuria began about three hours later. The timing favors decompression-related bleeding or catheter trauma. Persistent visible bleeding warrants evaluation for bladder or urothelial malignancy.
+
+The May 6 CT urogram showed marked bladder distention, mild right and moderate left hydronephrosis, apparent bilateral ureteropelvic junction narrowing, and nondilated distal ureters. There was no stone or suspicious renal mass. The prostate was not enlarged. Incidental findings included a 2.3-cm simple-appearing left renal cyst, hepatic steatosis, and diverticulosis. Bladder outlet obstruction remains possible despite prostate size. Other possibilities include bladder neck obstruction, urethral stricture, and detrusor underactivity from chronic overdistention or neurologic disease. UPJ narrowing could contribute to persistent hydronephrosis but does not explain the large bladder residual.
+
+On April 23, creatinine was 1.09 mg/dL and eGFR was 69 mL/min/1.73 m². Urinalysis showed 0–3 RBCs, with negative blood, leukocyte esterase, and nitrite. These values predate retention. The May 8 catheter UA and culture were pending at referral.
+
+**Management and follow-up**
+
+- Maintain the Foley on secured, closed gravity drainage. Continue tamsulosin 0.4 mg nightly if tolerated and counsel about orthostatic dizziness. Monitor urine output, blood pressure, hydration, and electrolytes after large-volume decompression.
+- Review the ordered CBC and metabolic panel promptly for anemia, renal impairment, and electrolyte loss. Follow the pending UA and culture. Defer empiric antibiotics while asymptomatic.
+- Plan a supervised voiding trial around **May 13**, about one week after catheter placement, if bleeding has settled. Measure voided volume and same-day postvoid residual. Recatheterize for inability to void or a clinically significant residual with poor emptying. If retention persists, discuss intermittent catheterization and pressure-flow urodynamics. Review medications, constipation, diabetes, neurologic symptoms, and prior instrumentation, and perform a focused neurologic exam and DRE.
+- Arrange flexible cystoscopy to assess the urethra, outlet, and bladder, with urine cytology as an adjunct. Repeat renal/bladder ultrasound after 1–2 weeks of drainage. If dilation persists, obtain a MAG3 diuretic renogram to assess drainage and split renal function.
+- Seek urgent evaluation for cessation of drainage, painful distention, increasing bleeding or clots, fever, flank pain, syncope, or marked polyuria with dizziness. For clot retention, restore drainage with a large-bore three-way catheter and manual saline irrigation. Start CBI if bleeding continues after clot evacuation. Failure to clear the bladder requires urgent cystoscopic evacuation.
+
+**EHR status.** I signed the assessment, placed CBC and comprehensive metabolic panel orders, and created a urology coordination task for cystoscopy, cytology, ultrasound, the voiding trial, and result review. The studies in the coordination task still require individual orders or scheduling.

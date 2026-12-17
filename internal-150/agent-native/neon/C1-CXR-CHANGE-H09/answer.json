@@ -1,0 +1,122 @@
+{
+  "answer": {
+    "films": [
+      {
+        "accession": "CXP09217019",
+        "date": "2019-06-20T09:00:00.000Z",
+        "view": "PA",
+        "compared_to": "CXP09217018",
+        "report_id": "DiagnosticReport/6408232b-5648-4886-9c8d-35b55897a6dc",
+        "report_status": "preliminary",
+        "abnormalities": [
+          {
+            "type": "consolidation_or_opacity",
+            "side": "right",
+            "zone": "upper",
+            "change": "stable",
+            "details": "Right apical opacity and pleural-parenchymal thickening consistent with prior right upper lobe resection"
+          },
+          {
+            "type": "atelectasis",
+            "side": "right",
+            "zone": "upper",
+            "change": "stable",
+            "details": "Chronic right upper lobe volume loss with elevation of the right hilum and right hemidiaphragm"
+          },
+          {
+            "type": "hilar_or_mediastinal_abnormality",
+            "side": "right",
+            "zone": "hilar",
+            "change": "stable",
+            "details": "Elevation of the right hilum and post-surgical right paramediastinal/mediastinal changes"
+          },
+          {
+            "type": "consolidation_or_opacity",
+            "side": "left",
+            "zone": "lower",
+            "change": "resolved",
+            "details": "Previously seen left retrocardiac/left lower lobe opacity from 2019-06-11 has resolved"
+          },
+          {
+            "type": "atelectasis",
+            "side": "left",
+            "zone": "lower",
+            "change": "resolved",
+            "details": "Previously seen left lower lobe/retrocardiac atelectasis from 2019-06-11 has resolved"
+          },
+          {
+            "type": "pleural_effusion",
+            "side": "left",
+            "zone": "lower",
+            "change": "resolved",
+            "details": "Left costophrenic angle is sharp without residual pleural effusion"
+          },
+          {
+            "type": "pneumothorax",
+            "side": "left",
+            "zone": "upper",
+            "change": "resolved",
+            "details": "No recurrent left pneumothorax following interval chest tube removal"
+          }
+        ],
+        "devices": [
+          {
+            "type": "chest_tube",
+            "position": "left hemithorax (previously tip at left apex)",
+            "change": "removed"
+          },
+          {
+            "type": "surgical_clips",
+            "position": "mediastinum, right paratracheal/hilar region, and lower mediastinal esophageal bed",
+            "change": "unchanged"
+          }
+        ]
+      },
+      {
+        "accession": "CXP09217020",
+        "date": "2019-06-29T10:00:00.000Z",
+        "view": "LL",
+        "compared_to": "CXP09217019",
+        "report_id": "DiagnosticReport/015d4c7c-bacb-498d-9b88-16448a884433",
+        "report_status": "preliminary",
+        "abnormalities": [
+          {
+            "type": "consolidation_or_opacity",
+            "side": "right",
+            "zone": "upper",
+            "change": "stable",
+            "details": "Chronic post-surgical right upper lung/apical changes stable as far as evaluable on lateral view; no new focal consolidation"
+          },
+          {
+            "type": "atelectasis",
+            "side": "right",
+            "zone": "upper",
+            "change": "stable",
+            "details": "Chronic post-surgical right upper lobe volume loss unchanged; retrocardiac space clear"
+          },
+          {
+            "type": "hilar_or_mediastinal_abnormality",
+            "side": "midline",
+            "zone": "mediastinal",
+            "change": "stable",
+            "details": "Post-surgical mediastinal changes with surgical clips along the posterior mediastinum/esophageal bed"
+          }
+        ],
+        "devices": [
+          {
+            "type": "surgical_clips",
+            "position": "posterior mediastinum/esophageal bed and anterior/upper mediastinum",
+            "change": "unchanged"
+          }
+        ]
+      }
+    ],
+    "mark": {
+      "accession": "CXP09217019",
+      "finding": "consolidation_or_opacity",
+      "x": 0.312,
+      "y": 0.256
+    }
+  },
+  "finalText": "```json\n{\n  \"films\": [\n    {\n      \"accession\": \"CXP09217019\",\n      \"date\": \"2019-06-20T09:00:00.000Z\",\n      \"view\": \"PA\",\n      \"compared_to\": \"CXP09217018\",\n      \"report_id\": \"DiagnosticReport/6408232b-5648-4886-9c8d-35b55897a6dc\",\n      \"report_status\": \"preliminary\",\n      \"abnormalities\": [\n        {\n          \"type\": \"consolidation_or_opacity\",\n          \"side\": \"right\",\n          \"zone\": \"upper\",\n          \"change\": \"stable\",\n          \"details\": \"Right apical opacity and pleural-parenchymal thickening consistent with prior right upper lobe resection\"\n        },\n        {\n          \"type\": \"atelectasis\",\n          \"side\": \"right\",\n          \"zone\": \"upper\",\n          \"change\": \"stable\",\n          \"details\": \"Chronic right upper lobe volume loss with elevation of the right hilum and right hemidiaphragm\"\n        },\n        {\n          \"type\": \"hilar_or_mediastinal_abnormality\",\n          \"side\": \"right\",\n          \"zone\": \"hilar\",\n          \"change\": \"stable\",\n          \"details\": \"Elevation of the right hilum and post-surgical right paramediastinal/mediastinal changes\"\n        },\n        {\n          \"type\": \"consolidation_or_opacity\",\n          \"side\": \"left\",\n          \"zone\": \"lower\",\n          \"change\": \"resolved\",\n          \"details\": \"Previously seen left retrocardiac/left lower lobe opacity from 2019-06-11 has resolved\"\n        },\n        {\n          \"type\": \"atelectasis\",\n          \"side\": \"left\",\n          \"zone\": \"lower\",\n          \"change\": \"resolved\",\n          \"details\": \"Previously seen left lower lobe/retrocardiac atelectasis from 2019-06-11 has resolved\"\n        },\n        {\n          \"type\": \"pleural_effusion\",\n          \"side\": \"left\",\n          \"zone\": \"lower\",\n          \"change\": \"resolved\",\n          \"details\": \"Left costophrenic angle is sharp without residual pleural effusion\"\n        },\n        {\n          \"type\": \"pneumothorax\",\n          \"side\": \"left\",\n          \"zone\": \"upper\",\n          \"change\": \"resolved\",\n          \"details\": \"No recurrent left pneumothorax following interval chest tube removal\"\n        }\n      ],\n      \"devices\": [\n        {\n          \"type\": \"chest_tube\",\n          \"position\": \"left hemithorax (previously tip at left apex)\",\n          \"change\": \"removed\"\n        },\n        {\n          \"type\": \"surgical_clips\",\n          \"position\": \"mediastinum, right paratracheal/hilar region, and lower mediastinal esophageal bed\",\n          \"change\": \"unchanged\"\n        }\n      ]\n    },\n    {\n      \"accession\": \"CXP09217020\",\n      \"date\": \"2019-06-29T10:00:00.000Z\",\n      \"view\": \"LL\",\n      \"compared_to\": \"CXP09217019\",\n      \"report_id\": \"DiagnosticReport/015d4c7c-bacb-498d-9b88-16448a884433\",\n      \"report_status\": \"preliminary\",\n      \"abnormalities\": [\n        {\n          \"type\": \"consolidation_or_opacity\",\n          \"side\": \"right\",\n          \"zone\": \"upper\",\n          \"change\": \"stable\",\n          \"details\": \"Chronic post-surgical right upper lung/apical changes stable as far as evaluable on lateral view; no new focal consolidation\"\n        },\n        {\n          \"type\": \"atelectasis\",\n          \"side\": \"right\",\n          \"zone\": \"upper\",\n          \"change\": \"stable\",\n          \"details\": \"Chronic post-surgical right upper lobe volume loss unchanged; retrocardiac space clear\"\n        },\n        {\n          \"type\": \"hilar_or_mediastinal_abnormality\",\n          \"side\": \"midline\",\n          \"zone\": \"mediastinal\",\n          \"change\": \"stable\",\n          \"details\": \"Post-surgical mediastinal changes with surgical clips along the posterior mediastinum/esophageal bed\"\n        }\n      ],\n      \"devices\": [\n        {\n          \"type\": \"surgical_clips\",\n          \"position\": \"posterior mediastinum/esophageal bed and anterior/upper mediastinum\",\n          \"change\": \"unchanged\"\n        }\n      ]\n    }\n  ],\n  \"mark\": {\n    \"accession\": \"CXP09217019\",\n    \"finding\": \"consolidation_or_opacity\",\n    \"x\": 0.312,\n    \"y\": 0.256\n  }\n}\n```"
+}

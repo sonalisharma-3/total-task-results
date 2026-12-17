@@ -1,0 +1,5 @@
+Continued primary VTE prophylaxis for Kate Lang. Her pre-chemotherapy Khorana score was **3** based on lung cancer (+1), platelets 412 × 10³/µL (+1), and leukocytes 12.6 × 10³/µL (+1). Hemoglobin 12.1 g/dL without an erythropoiesis-stimulating agent and BMI 27.2 added zero points.
+
+Placed **enoxaparin 40 mg subcutaneously every 24 hours**, starting when the next tinzaparin dose would be due, without overlap. The EHR confirmed the order is pending pharmacy verification. The negative venous duplex supported prophylactic dosing. Cobicistat interactions favored enoxaparin over apixaban or rivaroxaban.
+
+Verified that the signed hematology note persisted as final. It includes the lab timeline, bleeding and thrombosis precautions, and a plan to reassess each chemotherapy cycle. No inbox task was available through the chart tools, and the website browser could not launch to check or mark one done.

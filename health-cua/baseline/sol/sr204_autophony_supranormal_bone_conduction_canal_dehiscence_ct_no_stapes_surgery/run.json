@@ -1,0 +1,10 @@
+{
+  "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-gui-sol-b3de67ea",
+  "started": "2026-12-16T22:24:33.408Z",
+  "exit": 0,
+  "seconds": 138
+}

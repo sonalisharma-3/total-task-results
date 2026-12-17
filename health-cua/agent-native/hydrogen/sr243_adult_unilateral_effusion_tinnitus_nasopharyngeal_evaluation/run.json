@@ -1,0 +1,10 @@
+{
+  "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-51debd63",
+  "started": "2026-12-16T21:48:17.660Z",
+  "exit": 0,
+  "seconds": 118
+}

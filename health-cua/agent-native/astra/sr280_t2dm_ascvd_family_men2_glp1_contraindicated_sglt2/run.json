@@ -1,0 +1,10 @@
+{
+  "task": "sr280_t2dm_ascvd_family_men2_glp1_contraindicated_sglt2",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-85e74e63",
+  "started": "2026-12-16T22:15:48.111Z",
+  "exit": 0,
+  "seconds": 49
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-be121ff8",
+  "started": "2026-12-16T21:58:19.444Z",
+  "exit": 0,
+  "seconds": 169
+}

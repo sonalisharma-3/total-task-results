@@ -1,0 +1,5 @@
+Ordered **enoxaparin 40 mg subcutaneously every 12 hours** for extended VTE prophylaxis after sleeve gastrectomy. The prescription directs the patient to stop bemiparin and start enoxaparin 24 hours after the last bemiparin injection. Counting discharge on May 29 as day one, the original 28-day course ends **June 25, 2024, inclusive**.
+
+The signed hematology note documents the obesity-adjusted dose at 146 kg and BMI 51.7, preserved renal function, and platelet count of 284,000/µL. Apixaban and other oral direct anticoagulants were avoided because absorption is uncertain this soon after bariatric surgery.
+
+I verified the note as **final** and the physician-submitted prescription as **pending pharmacy verification**. The EHR has no separate signed medication status. No matching inbox item was available to close.

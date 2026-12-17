@@ -1,0 +1,11 @@
+{
+  "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-f40fa32f",
+  "started": "2026-12-17T02:25:51.680Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:00.093Z",
+  "seconds": 368
+}

@@ -1,0 +1,11 @@
+{
+  "task": "premenopausal_osteoporosis_hpt",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-2371f49e",
+  "started": "2026-12-17T00:11:48.133Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:20:04.201Z",
+  "duration_sec": 496
+}

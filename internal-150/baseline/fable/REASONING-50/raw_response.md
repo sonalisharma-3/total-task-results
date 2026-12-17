@@ -1,0 +1,1 @@
+The chart is still struggling to load (the server is returning fetch errors); checking the page and retrying.

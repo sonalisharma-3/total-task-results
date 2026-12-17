@@ -1,0 +1,11 @@
+{
+  "task": "sr341_ed_pe_two_low_morning_testosterone_trt_baseline_psa_scheduled_hct_bp",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-0ef506ec",
+  "started": "2026-12-17T02:35:32.565Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:14.593Z",
+  "seconds": 42
+}

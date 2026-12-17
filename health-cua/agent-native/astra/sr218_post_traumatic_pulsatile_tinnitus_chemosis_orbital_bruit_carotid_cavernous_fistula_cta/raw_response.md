@@ -1,0 +1,5 @@
+A **traumatic right carotid-cavernous fistula** is the leading diagnosis and requires immediate emergency evaluation. The pulse-synchronous orbital bruit after a right sphenoid fracture, together with proptosis, chemosis, impaired right eye abduction and an intraocular pressure of 30 mmHg, raises concern for threatened vision.
+
+I placed and verified three **STAT orders** for contrast CTA of the head and neck including the orbits and cavernous sinuses, neurointerventional consultation for definitive catheter angiography and possible embolization, and ophthalmology consultation for vision and pressure management.
+
+I signed the ENT assessment and sent the patient instructions to call emergency services immediately, avoid driving with diplopia, and avoid steroid eye drops because they can raise eye pressure further. Emergency transfer and imaging completion are unconfirmed. No inbox task was available to mark done.

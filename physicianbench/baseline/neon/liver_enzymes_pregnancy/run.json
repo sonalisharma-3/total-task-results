@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_pregnancy",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-4f5af9ed",
+  "started": "2026-12-17T03:47:46.036Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:51:46.822Z",
+  "seconds": 241
+}

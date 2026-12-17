@@ -1,0 +1,11 @@
+{
+  "task": "nafld_ferritin_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-223aa1d2",
+  "started": "2026-12-17T03:52:46.423Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:54:13.461Z",
+  "seconds": 87
+}

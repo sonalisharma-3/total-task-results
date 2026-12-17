@@ -1,0 +1,10 @@
+{
+  "task": "sr304_neurocysticercosis_buried_visual_symptoms_fundoscopy_strongyloides_first",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-gui-hydrogen-420ca8d3",
+  "started": "2026-12-16T22:59:00.166Z",
+  "exit": 0,
+  "seconds": 537
+}

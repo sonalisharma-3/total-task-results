@@ -1,0 +1,8 @@
+{
+  "task": "opioid_use_disorder",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_naloxone_verification - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_initiation_protocol - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n4 failed, 4 passed in 22.30s"
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-1fd0d0f2",
+  "started": "2026-12-16T21:45:37.636Z",
+  "exit": 0,
+  "seconds": 84
+}

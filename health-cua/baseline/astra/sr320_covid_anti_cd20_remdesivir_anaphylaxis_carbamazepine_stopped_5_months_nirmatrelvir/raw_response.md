@@ -1,0 +1,5 @@
+**The infectious diseases note was signed. The antiviral prescription remains outstanding.** The EHR required a formulary selection, returned no selectable entry for Paxlovid or nirmatrelvir, and rejected the free-text prescription. The inbox showed zero items.
+
+The recommended regimen for June 3 was **nirmatrelvir 300 mg plus ritonavir 100 mg by mouth every 12 hours for 5 days**, starting that day. He was on symptom day 3, tolerating oral medication, with SpO₂ 95% on room air. Obinutuzumab maintenance, absent circulating CD19 B cells, and IgG 342 mg/dL placed him at high risk of progression. His eGFR of 81 supported standard dosing. Carbamazepine had been stopped in January, and the reconciled medications had no significant interaction.
+
+**Avoid remdesivir.** The outside discharge summary documented anaphylaxis with wheezing, urticaria, and hypotension requiring epinephrine. The signed note also documented urgent evaluation for worsening symptoms or sustained SpO₂ below 94%, and emergency care for severe dyspnea, chest pain, or confusion.

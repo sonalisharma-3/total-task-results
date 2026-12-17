@@ -1,0 +1,10 @@
+{
+  "task": "sr238_urinary_retention_prior_psa_31_firm_nodule_prostate_mri_no_5ari",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-400afedf",
+  "started": "2026-12-16T21:46:26.657Z",
+  "exit": 0,
+  "seconds": 92
+}

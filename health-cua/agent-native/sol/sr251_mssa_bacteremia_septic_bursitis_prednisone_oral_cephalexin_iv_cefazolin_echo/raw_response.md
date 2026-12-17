@@ -1,0 +1,5 @@
+The chart confirms MSSA bacteremia from right septic olecranon bursitis. Both pretreatment blood culture sets and the bursal aspirate grew MSSA. The elbow improved on oral cephalexin, but that regimen is inadequate for bloodstream infection.
+
+I entered and verified the cefazolin order for **2 g IV every 8 hours**. It is pending pharmacy verification. I also verified active orders for same-day direct admission, two repeat peripheral blood culture sets, urgent transthoracic echocardiography, and orthopedic evaluation for source control. Admission and antibiotic administration are unconfirmed.
+
+The signed ID note documents the plan to replace cephalexin with IV cefazolin, follow blood cultures to clearance, and treat for at least 14 days from sustained clearance if uncomplicated bacteremia criteria are met. The chart query returned no inbox task to mark done.

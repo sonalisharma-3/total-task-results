@@ -1,0 +1,11 @@
+{
+  "task": "osteoporosis_metabolic_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-2b005fde",
+  "started": "2026-12-17T03:58:00.212Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:59:50.990Z",
+  "seconds": 111
+}

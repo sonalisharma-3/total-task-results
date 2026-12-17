@@ -1,0 +1,5 @@
+Reviewed the chart for Patient/sr-220 and signed the assessment and plan. The ECG showed symptomatic second-degree AV block (Mobitz I) with a PR interval of 340 ms. In the setting of early disseminated Lyme disease and exertional near-syncope, this is severe Lyme carditis with risk of progression to complete heart block. Negative Babesia and Anaplasma PCRs, normal blood counts, and normal ALT supported withholding additional coinfection therapy.
+
+Verified that the EHR saved orders for immediate EMS transfer to the emergency department, monitored inpatient admission, continuous telemetry, serial ECGs, urgent cardiology consultation, and admission labs. The ceftriaxone order for 2 g IV every 24 hours was saved and is pending pharmacy verification. The signed note specifies when to switch back to oral doxycycline and complete 14–21 total days of effective therapy.
+
+EMS dispatch and admission remain unconfirmed. The inbox item remains open because no matching task appeared in the chart tools and the workstation browser could not start.

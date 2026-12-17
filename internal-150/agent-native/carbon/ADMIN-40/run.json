@@ -1,0 +1,32 @@
+{
+  "task": "ADMIN-40",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-carbon-admin-40-3c8d4e",
+  "started": "2026-12-16T21:07:35.741Z",
+  "setup": "branch sandbox-e150-an-carbon-admin-40-3c8d4e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 201,
+  "turns": 18,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "payer_coverage": 1,
+    "agent_context": 1,
+    "schedule_search": 1,
+    "record_query": 1,
+    "browser_navigate": 1,
+    "browser_snapshot": 9,
+    "browser_click": 4,
+    "browser_select_option": 1,
+    "write_log": 1
+  },
+  "tool_calls_total": 21,
+  "answer_parsed": true
+}

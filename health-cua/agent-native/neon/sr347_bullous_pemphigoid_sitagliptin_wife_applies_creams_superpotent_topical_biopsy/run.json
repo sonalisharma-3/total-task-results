@@ -1,0 +1,11 @@
+{
+  "task": "sr347_bullous_pemphigoid_sitagliptin_wife_applies_creams_superpotent_topical_biopsy",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-an-neon-9e1f4dfa",
+  "started": "2026-12-17T02:40:40.158Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:58.697Z",
+  "seconds": 319
+}

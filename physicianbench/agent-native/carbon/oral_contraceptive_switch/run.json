@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-a64a063c",
+  "started": "2026-12-17T03:02:20.871Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:10:07.102Z",
+  "seconds": 466
+}

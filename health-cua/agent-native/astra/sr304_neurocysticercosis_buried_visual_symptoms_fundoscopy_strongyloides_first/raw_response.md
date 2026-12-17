@@ -1,0 +1,5 @@
+**Antiparasitic treatment was deferred.** MRI shows mixed-stage parenchymal neurocysticercosis with three viable cysts and one degenerating colloidal cyst. The telephone note documents right-eye blurring and a mobile dark shadow. I ordered a **same-day bilateral dilated retinal examination** to assess for an intraocular cyst or retinal detachment. Treating an intraocular cyst can trigger sight-threatening inflammation.
+
+I reviewed the order previews and placed seven active orders, including the eye examination, serum cysticercosis EITB, Strongyloides IgG, TB IGRA, CBC with differential, comprehensive metabolic panel, and PT/INR.
+
+I verified the consultation note was saved as final. It documents continued levetiracetam and a plan for corticosteroid pretreatment followed by albendazole plus praziquantel for 10–14 days after ocular clearance and review of steroid safety, with close INR monitoring on warfarin. The eye examination remains pending. I could not verify an inbox item to mark complete.

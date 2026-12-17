@@ -1,0 +1,33 @@
+# Buprenorphine Therapy Management and Mood Support
+
+**Patient:** MRN9697354961, 79-year-old man  
+**Clinical date:** March 20, 2024  
+**EHR documentation:** Management plan saved and signed in the chart as a Clinical Management Plan.
+
+## Clinical assessment
+
+The patient has chronic cervical and lumbar degenerative pain with radiculopathy and a history of long-term hydrocodone/acetaminophen use. As Norco 5/325 mg, previously taken up to one tablet twice daily, provided diminishing relief, a February 26 pain consultation recommended Butrans 5 mcg/hour weekly, with Norco overlap for only 48–72 hours after starting the patch. He reported on March 18 that he was no longer taking Norco.
+
+By the third week of Butrans, he felt his overall functioning had worsened. He described late-morning wooziness and drowsiness around 11 a.m., wanting to lie down, difficulty coping, depressed mood and gloom, subjective memory decline, and perceived changes in speech or articulation. He reported only mild shoulder discomfort and emphasized that his distress was emotional rather than pain-driven. The chart does not establish that Butrans has improved pain or function. Mood symptoms and opioid-related concerns preceded the patch, so the timing raises concern for a medication contribution—particularly to somnolence—but does not establish that buprenorphine caused the mood change.
+
+He has recurrent mild depression and grief, with symptoms beginning after his spouse’s illness and death around 2021. PHQ-9 was 6 on both February 17 and March 18, in the mild range; the self-harm/death-thought item was endorsed several days on both assessments. On March 18, he denied suicidal intent and identified family as protective. The positive item still warrants direct reassessment and a documented safety plan.
+
+Fluoxetine was started at 5 mg nightly and increased to 20 mg daily on March 18. Both 10 mg and 20 mg prescriptions appear active, so the intended dose needs confirmation. He did not tolerate escitalopram; prior notes report duloxetine worsened pain and trazodone was ineffective or not tolerated. Zolpidem 10 mg has been repeatedly prescribed; the latest medication list says one-half to one tablet at bedtime as needed. He reports chronic use, adequate sleep, and a strong preference to continue, and declined taper discussion.
+
+The medication list also contains gabapentin 200 mg three times daily and a separate 300 mg three-times-daily order. Actual use should be reconciled. At age 79, concurrent opioid, gabapentin, and zolpidem exposure increases concern for sedation, impaired cognition, respiratory depression, and falls. A February 17 falls screen recorded one fall in the prior year without injury; the new daytime drowsiness increases current risk. March 18 vitals included BP 127/54, pulse 68, and SpO₂ 98%. Allergy documentation is incomplete, and the March visit note reports no recent lab results.
+
+## Management plan
+
+1. **Assess the new drowsiness promptly.** Arrange same-day or next-day clinical evaluation before routine Butrans continuation or refill. Verify patch strength and schedule, timing of symptoms, alertness, respiratory status, gait, cognition, speech, and whether extra patches or opioids were used. Do not increase buprenorphine or add an opioid. Do not restart Norco or overlap opioids without a specific prescriber-directed transition plan.
+
+2. **Make Butrans decisions based on safety and measurable benefit.** If he is difficult to arouse, confused, slurring speech, breathing slowly, acutely unsteady, or has a focal neurologic change, arrange emergency evaluation; use naloxone and emergency services for suspected overdose. If stable, discuss a supervised hold, discontinuation, or dose/formulation change with the prescribing clinician or e-consult rather than unsupervised cycling. If Butrans is continued after assessment, keep to the current lowest dose, set measurable pain, activity, and alertness goals, and reassess within days and again within 1–2 weeks. Change or stop it under supervision if sedation persists or meaningful functional benefit is absent. Consider pain or addiction specialist input if treatment remains difficult; confirm the indication before using an opioid use disorder formulation or dose.
+
+3. **Support mood and reassess suicide risk.** Reconcile fluoxetine and use only the intended 20 mg once-daily regimen, not both 10 mg and 20 mg. Monitor mood and adverse effects closely over the next 1–2 weeks; antidepressant benefit may take several weeks. Repeat PHQ-9 and ask directly about suicidal thoughts, intent, plan, access to means, and ability to remain safe. Document a safety plan and crisis instructions, and involve trusted family with his consent. Arrange urgent behavioral-health or psychiatric evaluation for active intent or plan, inability to maintain safety, psychosis, or rapid deterioration. Offer grief-focused therapy and behavioral support.
+
+4. **Review zolpidem and gabapentin safety.** Do not automatically refill zolpidem 10 mg before reviewing sedation and the medication combination. Pending clinician direction, avoid co-administration with opioid or gabapentin when feasible; avoid alcohol and other sedatives and do not drive when drowsy. Because use is chronic, assess dependence and withdrawal risk rather than abruptly stopping if dependence is suspected. Offer CBT-I, sleep hygiene, and an individualized gradual taper when he is ready. Clarify gabapentin use, remove any unintended duplicate order, and consider gradual dose reduction if sedation persists.
+
+5. **Reduce fall risk and check for other causes.** Recommend rising slowly, night lighting, fall precautions, and avoiding unassisted walking while drowsy. Recheck orthostatic vitals, gait, respiratory status, and oxygenation. If cognitive or speech symptoms persist or are focal, evaluate for other neurologic or metabolic causes. Review renal and hepatic function before gabapentin changes; recent results were not available in the March note.
+
+6. **Escalate pain care if needed after addressing sedation.** If pain remains inadequately controlled, consider graded activity, pacing, home exercise or physical therapy if acceptable, heat, behavioral pain support, and renewed pain-clinic or orthopedic referral. Review contraindications before selecting non-opioid medication options, taking age and documented duloxetine intolerance into account. Avoid unplanned opioid escalation.
+
+**Follow-up:** Review drowsiness the same day or next day and reassess mood and medications within one week, no later than 1–2 weeks. Track pain and function goals, sedation, falls, PHQ-9, and suicide risk.

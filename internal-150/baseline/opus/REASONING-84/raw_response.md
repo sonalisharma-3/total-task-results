@@ -1,0 +1,1 @@
+Even the patient list is loading slowly. Waiting for the server.

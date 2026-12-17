@@ -1,0 +1,3 @@
+I signed the June 3 chronic cough follow-up note for **Patient/sr-333** and discontinued lisinopril in the EHR. The note documents suspected ACE inhibitor–induced cough, the normal spirometry and chest radiograph reports available in Notes, and the discrepancy in the recorded smoking history.
+
+**The orders are incomplete.** The EHR rejected the losartan and A1c entries because neither search returned a selectable catalog item. The CMP shortcut placed an order using the workstation’s current timestamp, and I did not schedule it for the intended June 17 draw. The atorvastatin and empagliflozin prescriptions and the remaining follow-up labs are still pending. The inbox showed zero items, so there was nothing to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "prostate_cancer_pretransplant",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-514035fa",
+  "started": "2026-12-17T03:06:44.398Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:08:56.928Z",
+  "seconds": 133
+}

@@ -1,0 +1,5 @@
+**High VTE risk.** The scanned 2019 discharge summary confirmed a postoperative right popliteal and posterior tibial DVT. His IMPEDE-VTE score is **12 before prophylaxis**: lenalidomide +4, BMI 34 +1, dexamethasone 160 mg per cycle +2, and prior VTE +5. Even with aspirin, his score is 9, above the high-risk threshold of 8.
+
+I discontinued aspirin and submitted **enoxaparin 40 mg subcutaneously once daily**, starting June 5 with cycle 1 and continuing through the off-week. The medication screen returned no interaction alert. Allergy history is undocumented, so the plan calls for confirming heparin allergy and prior HIT before the first dose.
+
+I verified that aspirin was stopped, the enoxaparin order persisted pending pharmacy verification, and the hematology note was signed. The note calls for a CBC, platelet count, and renal function in two weeks and each cycle. There was no patient inbox task to mark done.

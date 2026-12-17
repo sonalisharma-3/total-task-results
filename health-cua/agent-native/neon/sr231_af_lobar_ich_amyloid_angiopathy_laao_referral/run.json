@@ -1,0 +1,10 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-7fadaa08",
+  "started": "2026-12-16T21:43:34.640Z",
+  "exit": 0,
+  "seconds": 213
+}

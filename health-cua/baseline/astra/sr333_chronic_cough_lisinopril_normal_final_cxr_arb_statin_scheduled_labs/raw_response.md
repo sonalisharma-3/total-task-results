@@ -1,0 +1,5 @@
+I signed the June 3 visit note for Patient/sr-333 and verified that lisinopril was discontinued. The dry cough began four weeks after lisinopril initiation. Both chest radiograph reports were normal, and spirometry showed no obstruction or significant bronchodilator response. There was no imaging finding requiring CT.
+
+**Order entry is incomplete.** The EHR accepted a comprehensive metabolic panel with June 17 collection instructions and a lipid panel with July 15 collection instructions. It used the workstation timestamp for order entry. The formulary did not return selectable entries for losartan, empagliflozin, or atorvastatin and rejected free-text prescribing. **The replacement antihypertensive was not prescribed**, although lisinopril was stopped. The other two prescriptions, baseline ALT, and September 3 A1c and urine albumin-to-creatinine ratio also remain outstanding.
+
+The signed note documents the intended regimen and July 1 cough reassessment. The workstation showed an inbox count of zero.

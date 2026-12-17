@@ -1,0 +1,11 @@
+{
+  "task": "endocrine_lab_abnormality",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-cb8eb4b3",
+  "started": "2026-12-17T03:37:24.762Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:39:41.732Z",
+  "seconds": 137
+}

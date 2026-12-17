@@ -1,0 +1,8 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_pelvic_ultrasound_order - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n3 failed, 4 passed in 50.61s"
+}

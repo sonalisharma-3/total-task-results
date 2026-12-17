@@ -1,0 +1,11 @@
+{
+  "task": "sr260_rapid_virilization_testosterone_tumor_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-4fc50ff1",
+  "started": "2026-12-17T02:31:06.927Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:47.716Z",
+  "seconds": 221
+}

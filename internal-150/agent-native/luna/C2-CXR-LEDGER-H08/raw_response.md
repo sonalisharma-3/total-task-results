@@ -1,0 +1,1 @@
+{"devices":[{"type":"central_venous_catheter","position":"Right tunneled catheter tip projects at the cavoatrial junction.","change":"unchanged"}],"regions_of_abnormality":2,"regions":["Right lower lung: stable nodular opacity.","Left upper lung: stable ill-defined and nodular opacities."],"urgent":false}

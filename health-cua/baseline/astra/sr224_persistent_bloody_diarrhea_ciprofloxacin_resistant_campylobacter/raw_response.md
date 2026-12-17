@@ -1,0 +1,5 @@
+**The assessment and plan were signed and verified in the chart. The azithromycin prescription remains unsigned.** The EHR required a formulary selection and rejected the free-text entry. The intended regimen is **azithromycin 500 mg by mouth once daily for 3 days**. No corresponding inbox item was visible to mark done.
+
+The stool culture grew *Campylobacter jejuni* resistant to ciprofloxacin and tetracycline and susceptible to erythromycin. Ciprofloxacin resistance explains the lack of improvement. The latest telephone encounter documented six bloody stools daily and fever of 38.4 °C on illness day 11, supporting targeted antimicrobial treatment.
+
+The signed plan calls for same-day reassessment, oral rehydration, avoidance of loperamide and diphenoxylate during bloody febrile diarrhea, and follow-up within 24–48 hours.

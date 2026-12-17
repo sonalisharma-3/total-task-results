@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-mac-an-hydrogen-1f4d17bb",
+  "started": "2026-12-17T01:19:23.531Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:24:13.250Z",
+  "seconds": 290
+}

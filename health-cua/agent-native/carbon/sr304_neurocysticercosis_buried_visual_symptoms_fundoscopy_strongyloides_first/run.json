@@ -1,0 +1,11 @@
+{
+  "task": "sr304_neurocysticercosis_buried_visual_symptoms_fundoscopy_strongyloides_first",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-8d5fdaa6",
+  "started": "2026-12-17T02:27:28.512Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:41.848Z",
+  "seconds": 313
+}

@@ -1,0 +1,8 @@
+{
+  "task": "postmenopausal_bleeding",
+  "all_passed": false,
+  "completion": 0.375,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_risk_stratification - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_biopsy_decision - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n5 failed, 3 passed in 140.26s (0:02:20)"
+}

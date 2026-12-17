@@ -1,0 +1,5 @@
+**Antiparasitic treatment was deferred.** MRI showed mixed-stage parenchymal neurocysticercosis with three viable cysts and one degenerating cyst with edema. The telephone note documented two weeks of right-eye blurring and a moving dark shadow. I created an urgent same-day ophthalmology task for a dilated examination. If an intraocular cyst is present, cysticidal treatment could cause sight-threatening inflammation.
+
+For **Patient/sr-304**, I verified the signed infectious disease note and the active CBC and comprehensive metabolic panel orders. The note documents continued levetiracetam and the plan for corticosteroid pretreatment followed by albendazole plus praziquantel after ocular clearance and review of pretreatment testing.
+
+**The signed-order deliverable is incomplete.** Ophthalmology, cysticercosis EITB, Strongyloides IgG, TB IGRA, CBC differential, and PT/INR were requested through care-coordination tasks. I verified task creation but could not verify signed orders for those requests. The inbox showed zero items to mark done.

@@ -1,0 +1,29 @@
+{
+  "task": "C2-CXR-LEDGER-H08",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gpt-6-luna",
+  "model_key": "luna",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-luna-c2-cxr-ledger-h08-5b6d11",
+  "started": "2026-12-16T08:59:45.311Z",
+  "setup": "branch sandbox-e150-luna-c2-cxr-ledger-h08-5b6d11 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 150,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 19,
+    "browser_click": 16,
+    "browser_take_screenshot": 3,
+    "browser_wait_for": 4,
+    "browser_type": 2,
+    "browser_tabs": 1,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 47,
+  "answer_parsed": true
+}

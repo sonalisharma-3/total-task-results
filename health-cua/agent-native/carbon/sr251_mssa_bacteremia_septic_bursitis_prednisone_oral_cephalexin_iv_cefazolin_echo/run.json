@@ -1,0 +1,11 @@
+{
+  "task": "sr251_mssa_bacteremia_septic_bursitis_prednisone_oral_cephalexin_iv_cefazolin_echo",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-6dccac9f",
+  "started": "2026-12-17T02:19:28.117Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:18.437Z",
+  "seconds": 410
+}

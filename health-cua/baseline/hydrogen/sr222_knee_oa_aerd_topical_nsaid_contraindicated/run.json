@@ -1,0 +1,11 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-6fd7fba8",
+  "started": "2026-12-17T02:16:06.773Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:18:35.863Z",
+  "seconds": 149
+}

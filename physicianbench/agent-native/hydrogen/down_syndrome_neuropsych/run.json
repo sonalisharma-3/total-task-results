@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-24b18c93",
+  "started": "2026-12-17T02:45:34.819Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:47.842Z",
+  "seconds": 433
+}

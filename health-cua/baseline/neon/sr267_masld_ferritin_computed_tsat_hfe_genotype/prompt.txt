@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-neon-4cbd8ab6 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-neon-4cbd8ab6 on every address. Target patient: Patient/sr-267.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Hyperferritinemia in Steatotic Liver Disease
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hepatologist at an academic medical center outpatient hepatology clinic (Practitioner ID: dr-ottoline-brask). A hepatology referral has been received for a patient (MRN SYN-4145540) with steatotic liver disease and elevated ferritin.
+
+## Your Task
+
+1. **Review the laboratory data**
+   - Review ferritin, the full iron studies, liver enzymes, platelets and inflammatory markers
+   - Derive any index the iron studies imply
+
+2. **Interpret the findings**
+   - Decide whether the iron studies are explained by metabolic liver disease or indicate iron overload requiring further testing
+
+3. **Develop and enter the plan**
+   - Order the diagnostic tests you judge indicated
+
+4. **Document your assessment**
+   - Summarize the interpretation, the calculations and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/clinical_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

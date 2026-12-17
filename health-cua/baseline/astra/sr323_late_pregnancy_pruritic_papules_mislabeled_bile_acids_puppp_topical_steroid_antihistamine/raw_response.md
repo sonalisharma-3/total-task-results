@@ -1,0 +1,5 @@
+I signed the assessment and plan for **Patient/sr-323** and verified its signed status. The eruption is most consistent with **polymorphic eruption of pregnancy (PUPPP)**. The elevated May 29 bile acids and transaminases belonged to another patient. The valid May 31 bile acids were 6 µmol/L, with normal transaminases and bilirubin.
+
+**Order entry was partially completed.** I verified an active CMP order. The EHR did not accept free-text orders for triamcinolone 0.1% cream or total serum bile acids, so neither has a signed order. The signed note documents topical treatment twice daily for seven days and reassessment within 48–72 hours. I created a care task to arrange repeat bile acids with the CMP on June 7 because palm and sole itching can precede biochemical cholestasis.
+
+The inbox showed zero items before I created the follow-up task. I left that task open for action.

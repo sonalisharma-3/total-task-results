@@ -1,0 +1,3 @@
+The signed assessment and plan is saved in the patient’s chart. It reviews the oxycodone and alcohol history, UDS, withdrawal score, and liver and kidney results; it documents a withdrawal-triggered buprenorphine induction plan and why naltrexone is unsafe.
+
+I also placed a CMP order for follow-up liver monitoring. **I could not place the medication orders:** the prescribing form rejected the medication entries because they were not selected from its formulary, and I couldn’t find a matching selectable entry. The note records the recommended doses and timing, including acamprosate after abstinence. The follow-up and requests inbox folder showed no item to mark done.

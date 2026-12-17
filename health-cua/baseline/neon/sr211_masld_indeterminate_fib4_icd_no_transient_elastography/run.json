@@ -1,0 +1,11 @@
+{
+  "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-3f612c1a",
+  "started": "2026-12-17T02:19:27.273Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:37.865Z",
+  "seconds": 251
+}

@@ -1,0 +1,11 @@
+{
+  "task": "afib_tachy_brady_elderly",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-mac-an-sol-f7e51079",
+  "started": "2026-12-17T01:28:27.432Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:38:00.840Z",
+  "seconds": 573
+}

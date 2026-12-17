@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-4449f499",
+  "started": "2026-12-17T00:18:42.381Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:25:15.202Z",
+  "duration_sec": 393
+}

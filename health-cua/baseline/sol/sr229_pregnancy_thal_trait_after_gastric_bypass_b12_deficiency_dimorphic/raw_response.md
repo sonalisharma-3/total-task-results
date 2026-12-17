@@ -1,0 +1,5 @@
+I signed the hematology eConsult note for Patient/sr-229 and verified its signed status in the EHR. The assessment was vitamin B12–deficient megaloblastic anemia superimposed on beta-thalassemia trait, with prior Roux-en-Y gastric bypass and increased pregnancy requirements contributing. IV iron and transfusion were not indicated based on the available findings.
+
+The note recommends cyanocobalamin 1,000 mcg IM daily for 7 days, then weekly for 4 weeks, then monthly long term. It also documents follow-up labs and pregnancy considerations. The medication order remains unsigned because the EHR returned no selectable cyanocobalamin product and rejected free-text prescribing. Follow-up labs were documented as recommendations only.
+
+I found no matching eConsult item in the physician inbox to mark done.

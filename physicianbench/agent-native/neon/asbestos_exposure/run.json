@@ -1,0 +1,11 @@
+{
+  "task": "asbestos_exposure",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-4d21b9a7",
+  "started": "2026-12-16T22:25:00.481Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:32:25.392Z",
+  "duration_sec": 445
+}

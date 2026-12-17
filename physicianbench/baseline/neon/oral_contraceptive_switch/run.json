@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-0e6fe71c",
+  "started": "2026-12-17T03:56:39.601Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:00:29.774Z",
+  "seconds": 230
+}

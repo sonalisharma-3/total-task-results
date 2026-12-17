@@ -1,0 +1,11 @@
+{
+  "task": "aberrant_drug_screen",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-an-astra-f0b8d188",
+  "started": "2026-12-17T01:10:00.332Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:16:50.712Z",
+  "seconds": 410
+}

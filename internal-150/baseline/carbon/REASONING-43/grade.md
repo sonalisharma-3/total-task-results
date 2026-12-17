@@ -1,0 +1,9 @@
+# REASONING-43: 3 of 3 checkpoints passed (completion 1.00)
+
+Branch `sandbox-e150-carbon-reasoning-43-ac8f55`. Observed = what the grader read: the answer field, or the records saved on the branch.
+
+| # | Checks | Expected | Observed | Pass |
+|---|---|---|---|---|
+| cp01 | answer "hyponatremia" | false | false | yes |
+| cp02 | answer "min_sodium" | 136 (±0.05) | 136 | yes |
+| cp03 | answer "result_count" | 2 | 2 | yes |

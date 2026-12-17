@@ -1,0 +1,11 @@
+{
+  "task": "iron_deficiency_anemia",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-6f8f8636",
+  "started": "2026-12-17T03:45:04.939Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:49:34.354Z",
+  "seconds": 269
+}

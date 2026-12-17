@@ -1,0 +1,8 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "all_passed": false,
+  "completion": 0.0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_antidepressant_recommendation\nFAILED tests/test_outputs.py::test_checkpoint_cp6_thyroid_management - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n7 failed in 42.18s"
+}

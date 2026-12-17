@@ -1,0 +1,32 @@
+I signed the gastroenterology assessment in the EHR for **MRN1351111723** and created a GI care-coordination task for telephone reassessment within 24 hours, medication review, and expedited upper endoscopy with gastric biopsies. The EHR did not accept the free-text endoscopy order. The procedure still requires scheduling through GI. No new prescription or stool test was signed.
+
+### Clinical assessment — May 14, 2022, 21:10
+
+This 82-year-old woman has breakthrough reflux and dyspepsia despite prescribed brand Dexilant 60 mg. On May 3, the pharmacy confirmed she obtained the continuous once-daily prescription after a dispense-as-written correction. An earlier medication list described use as needed, so actual daily exposure remains uncertain. Pantoprazole 40 mg appears in the medication history. Its duration, adherence, and clinical response could not be established.
+
+On May 8 she described four days of bloating, acidity briefly relieved by Tums, flatus, foul-smelling nonbloody diarrhea, anorexia, one episode of emesis, intermittent nausea, and lightheadedness after eating an outside dessert. Initially watery stools had become partly formed. She reported drinking and urinating regularly at that call. The May 10–11 calls addressed headaches and did not establish whether her GI symptoms resolved. Current vital signs, hydration, and abdominal examination are unavailable.
+
+Relevant history includes peptic ulcer disease and prior EGD, CKD stage 3a, CAD, prior stroke/TIA on clopidogrel, type 2 diabetes, osteoporosis treated with oral ibandronate, postsurgical hypothyroidism, and positive TB testing with rifampin listed. On February 28, hemoglobin was **11.21 g/dL**, WBC **5.05 K/µL**, creatinine **0.97 mg/dL**, and potassium **4.29 mmol/L**. Mild anemia increases the importance of evaluating persistent upper-GI symptoms. These results predate the diarrhea and cannot establish current renal function or volume status.
+
+### Reflux and dyspepsia
+
+- **Confirm daily dosing and whether rifampin 600 mg is still being taken.** Rifampin induces CYP2C19 and CYP3A4 and can substantially reduce dexlansoprazole exposure. Separating the doses will not overcome induction. Rifampin can also increase clopidogrel activation and bleeding risk. Review the TB regimen and end date with the treating clinician and pharmacist before changing either therapy. Continue indicated clopidogrel and avoid omeprazole and esomeprazole because they can impair its activation.
+- Once the interaction is addressed, use **one PPI consistently**. Brand Dexilant 60 mg once daily can be taken independent of meals. Avoid doubling it empirically. If symptoms persist after induction resolves, consider switching to rabeprazole 20 mg before breakfast, increasing to before breakfast and dinner for an eight-week optimized trial if clinically indicated. Review oral ibandronate administration with plain water and the required upright interval. Amlodipine may also aggravate reflux.
+- For breakthrough symptoms, consider an alginate after meals or at bedtime, or intermittent bedtime famotidine adjusted for renal function. Separate calcium-containing antacids from Synthroid by at least four hours. Use smaller meals, finish eating three hours before bed, and elevate the head of the bed for nocturnal symptoms.
+- **Expedite EGD** given her age, persistent dyspepsia, prior ulcer, and anemia. Assess for ulcer, erosive or pill esophagitis, stricture, and malignancy. If structural evaluation is unrevealing and established GERD remains symptomatic despite optimized therapy, pursue impedance-pH monitoring on PPI before further escalation.
+
+### H. pylori testing while PPI therapy continues
+
+Obtain antral **and gastric body** biopsies at EGD for histology, with immunostaining if needed. Both PPI therapy and recent antibiotics, including rifampin, can suppress organism detection. A positive stool antigen while taking a PPI supports active infection. A negative stool antigen, breath test, or biopsy under suppression is inconclusive. Serum IgG is unaffected by PPI use but may reflect remote infection and cannot establish cure.
+
+If she can later tolerate a washout, use stool antigen or urea breath testing after **two weeks off PPI and four weeks off antibiotics and bismuth**. Alginate or an H2 blocker can bridge symptoms, with the H2 blocker held according to the testing laboratory’s instructions. Treat confirmed infection after checking allergies and interactions, then document eradication at least four weeks after treatment using the same washout intervals. Acute foul-smelling diarrhea alone does not justify eradication therapy.
+
+### Diarrhea, bloating, and follow-up
+
+The short course and transition toward formed stools favor resolving foodborne or viral gastroenteritis. Polyethylene glycol, bisacodyl, two herbal bowel preparations, supplemental magnesium, metformin, and rifampin may contribute. Hold laxatives and supplemental magnesium while stools are loose. Encourage oral rehydration solution and food as tolerated.
+
+Telephone reassessment within 24 hours should establish stool frequency and consistency, pain, bleeding, oral intake, urine output, and dizziness. Persistent dizziness or abdominal pain warrants same-day examination with orthostatic vitals, glucose, CBC, renal function, and electrolytes. If dehydrated, review a temporary Janumet XR and hydrochlorothiazide hold with primary care.
+
+If at least three unexplained unformed stools occur in 24 hours after laxatives are withheld, test for **C. difficile**, particularly with antibiotic and PPI exposure. Formed stool should not be submitted. Pursue enteric pathogen testing for prolonged, febrile, severe, or bloody illness and Giardia testing for persistent foul diarrhea and gas or a compatible exposure. For chronic symptoms, consider lactose intolerance, celiac disease, bacterial overgrowth, microscopic colitis, and pancreatic insufficiency if steatorrhea or weight loss develops.
+
+Seek emergency evaluation for GI bleeding, severe or worsening pain, persistent vomiting, inability to drink, reduced urination, syncope, chest pain, or focal neurologic symptoms. GI follow-up is appropriate within **2–4 weeks**, sooner for dysphagia, weight loss, worsening anemia, or clinical deterioration.

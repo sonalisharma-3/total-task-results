@@ -1,0 +1,10 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-cafbf45c",
+  "started": "2026-12-16T21:33:34.525Z",
+  "exit": 0,
+  "seconds": 46
+}

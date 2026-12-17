@@ -1,0 +1,11 @@
+{
+  "task": "ear_canal_dermatitis",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-b8aad030",
+  "started": "2026-12-17T03:35:13.979Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:36:55.301Z",
+  "seconds": 101
+}

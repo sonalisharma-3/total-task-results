@@ -1,0 +1,8 @@
+{
+  "task": "oligomenorrhea_pcos",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_workup_gap_identification\nFAILED tests/test_outputs.py::test_checkpoint_cp4_lab_orders - AssertionError...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n3 failed, 3 passed in 66.41s (0:01:06)"
+}

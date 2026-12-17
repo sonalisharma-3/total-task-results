@@ -1,0 +1,3 @@
+I signed the erectile dysfunction assessment and counselling note for MRN SYN-1389771. **No sildenafil prescription was placed.** The EHR rejected the free-text medication entry, and its prescription form provided no way to specify the required 48-hour interval. The inbox showed zero items.
+
+Morning testosterone, LH, prolactin and TSH were normal. No further endocrine testing is indicated. He exercises without chest pain or dyspnea and reports no nitrate or recreational nitrite use. Ritonavir increases sildenafil exposure, so the documented regimen is **25 mg orally as needed about one hour before sex, with a maximum of 25 mg in any 48-hour period**. The prescription remains outstanding.

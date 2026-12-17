@@ -1,0 +1,11 @@
+{
+  "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-041b6a64",
+  "started": "2026-12-17T02:39:42.075Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:13.771Z",
+  "seconds": 92
+}

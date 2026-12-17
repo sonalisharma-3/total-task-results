@@ -1,0 +1,5 @@
+The six-day episode is most consistent with a **sertraline-associated hypomanic switch**. Markedly reduced need for sleep, rapid speech, increased goal-directed activity and impulsive spending raise concern for evolving mania. Her father’s bipolar I disorder increases suspicion for an underlying bipolar-spectrum illness. The subtype remains uncertain pending assessment of impairment and the course after stopping sertraline.
+
+I verified that sertraline was stopped and placed an **urgent same-day psychiatry referral** for safety assessment and antimanic treatment planning. I deferred a new medication pending that assessment and documented avoidance of antidepressant monotherapy.
+
+I signed the assessment and verified its final status and the active referral. The note calls for direct safety reassessment today, emergency evaluation for escalating or unsafe behavior, and primary-care follow-up within 24 hours. Psychiatric evaluation and follow-up remain pending. The EHR returned no patient inbox thread to mark done.

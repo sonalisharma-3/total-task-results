@@ -1,0 +1,5 @@
+Reviewed the chart: four episodes in ten months; normal echo (LVEF 62%, normal valves and LA size), negative stress test, and baseline PR 158 ms, QRS 90 ms, QTc 412 ms. In the ED, metoprolol 25 mg followed 30 minutes later by flecainide 300 mg converted AF without instability; QRS increased to 104 ms. Pill-in-the-pocket treatment is reasonable given the evaluation and monitored tolerance.
+
+Entered metoprolol tartrate 25 mg once at episode onset, then flecainide 300 mg once 30 minutes later. The instructions prohibit repeat dosing and give urgent-care precautions. CHA₂DS₂-VASc is 0; no anticoagulant or antiplatelet therapy was ordered.
+
+The assessment is signed in the chart. Both prescriptions were entered and routed to **pending pharmacist verification**; they are not yet active on the MAR. The physician workflow does not permit pharmacist verification. The inbox showed zero items, and the follow-up/request and co-signature folders were empty, so there was nothing to mark done.

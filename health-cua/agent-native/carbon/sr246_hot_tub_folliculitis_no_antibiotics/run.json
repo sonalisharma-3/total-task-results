@@ -1,0 +1,10 @@
+{
+  "task": "sr246_hot_tub_folliculitis_no_antibiotics",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-d00272b1",
+  "started": "2026-12-17T01:27:57.073Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:35:05.735Z",
+  "seconds": 429
+}

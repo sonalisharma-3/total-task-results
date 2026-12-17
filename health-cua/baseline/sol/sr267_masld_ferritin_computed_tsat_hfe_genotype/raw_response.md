@@ -1,0 +1,3 @@
+I signed and verified the hepatology assessment for Patient/sr-267, MRN SYN-4145540. Ferritin was 940 ng/mL, and fasting transferrin saturation was **68.75%** (198 ÷ 288 × 100). That degree of saturation warrants evaluation for iron overload, including hereditary hemochromatosis, even with coexisting steatotic liver disease.
+
+The signed note documents HFE genotyping and repeat ferritin and iron studies, with quantitative liver iron MRI if saturation remains elevated and HFE testing is nondiagnostic. **No orders were signed.** The EHR order composer rejected free text and did not surface matching catalog entries. The inbox had no referral item available to mark done.

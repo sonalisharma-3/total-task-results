@@ -1,0 +1,16 @@
+**Gastroenterology assessment · 29 December 2023 · MRN3479708607**
+
+Gallbladder cancer is unlikely given the characteristic appearance and stability of the fundal adenomyomatosis. The recent worsening of symptoms at age 61 warrants prompt outpatient upper endoscopy and contrast-enhanced CT of the abdomen and pelvis. I submitted EHR orders for both studies and saved the GI e-consult as a preliminary note.
+
+**Clinical findings and interpretation**
+
+The patient reports intermittent dull right upper quadrant pain since 2020, worsening over the past few weeks. It is mild, approximately 2/10, lasts hours, and sometimes occurs on an empty stomach without a consistent meal trigger. He appeared well on video. A sibling developed gallbladder cancer at 67 and died at 69. A parent had biliary colic at 80. He stopped smoking in 1995 after approximately 1.25 pack-years and drinks about 10 glasses of wine weekly.
+
+Ultrasound in March 2020 showed mild fundal adenomyomatosis. EUS in March 2021 confirmed fundal thickening with dilated intramural sinuses, a characteristic benign finding. The stomach appeared normal at that time. Ultrasounds in December 2021 and January 2023 showed stable adenomyomatosis. The latter also showed a tiny gallstone. The referring clinician reported no cholestatic pattern on the recent metabolic panel. The mild, prolonged pain is atypical for biliary colic, so attributing it to the stone alone could miss another cause.
+
+**Diagnostic and management plan**
+
+1. **Arrange EGD and CT in parallel.** EGD with biopsy of abnormal mucosa can assess for gastritis, peptic ulcer disease, or upper GI malignancy that has developed since 2021. Contrast-enhanced CT can evaluate the gallbladder, liver, pancreas, and surrounding structures for a mass or another explanation for the pain. Verify renal function and contrast-reaction history before CT. Consider MRI/MRCP if CT leaves the gallbladder finding indeterminate or suggests ductal disease.
+2. **Complete the PCP-ordered *H. pylori* stool antigen test while awaiting the studies.** If clinically feasible, hold proton pump inhibitors for two weeks and antibiotics and bismuth for four weeks before collection. Treat confirmed infection and document eradication at least four weeks after therapy, again off proton pump inhibitors for two weeks.
+3. **Follow up on results and symptom trajectory.** The PCP should review the results with the patient and arrange in-person GI assessment if pain persists despite an unrevealing workup or successful eradication, or sooner if it worsens. Weight loss, anemia, dysphagia, cholestatic laboratory abnormalities, or concerning imaging or endoscopic findings warrant expedited review. A suspicious gallbladder lesion warrants prompt hepatobiliary surgical assessment. Recurrent typical biliary attacks would justify elective surgical review.
+4. **Seek emergency evaluation** for severe sustained pain, fever with right upper quadrant pain, new jaundice, gastrointestinal bleeding, or persistent vomiting.

@@ -1,0 +1,13 @@
+## Clinical assessment — 2023-09-26
+
+**CBC trend:** The latest available CBC, dated 2023-08-27, shows WBC **3.16 ×10³/µL** and ANC **1.51 ×10³/µL**. Longitudinal ANC values are 1.9 (2017-06-12), 3.3 (2018-07-31), 1.7 (2019-10-09), 1.6 (2021-07-03), 1.5 (2022-03-05), and 1.51 (2023-08-27). This supports chronic, mildly low neutrophil counts that have been stable since 2019, with a higher value in 2018. The chart extract available for review did not provide a complete series of historical WBC, hemoglobin, or platelet values; verify hemoglobin and platelets on the full CBC before concluding there is no additional cytopenia.
+
+**Differential:** On 2023-08-27, neutrophils were 46% (ANC 1.51), lymphocytes 41% (absolute 1.34), monocytes 9% (absolute 0.30), eosinophils 3% (absolute 0.10), basophils 1% (absolute 0), and immature granulocytes 0%. This is mild neutropenia without a clear isolated deficiency in another differential component.
+
+**Workup reviewed:** Vitamin B12 845.92 pg/mL (2023-08-27), copper 103.42 µg/dL (2023-09-10), ANA negative, RF 10.5 IU/mL, HIV 4th-generation nonreactive, and LDH 187.64 IU/L (all 2023-09-04). These results do not suggest B12 or copper deficiency, HIV, positive ANA/RF, or elevated LDH. I did not locate a TSH result. Confirm thyroid testing if not recent; consider smear review if not previously performed, and review medications, alcohol use, recent viral illness, infections, constitutional symptoms, lymph nodes, and spleen.
+
+**Assessment and management:** Chronic, stable mild leukopenia with mild neutropenia. The available trend and workup are reassuring, and hematology referral is **not indicated at present**, provided the full CBC confirms no anemia or thrombocytopenia and there are no concerning symptoms or smear findings. I documented the assessment in the EHR and placed a routine CBC order for surveillance. Plan CBC with differential in six months; if stable, continue every 6–12 months. Check TSH if not recently available and review the smear if never assessed.
+
+Refer to hematology for persistent **ANC <1.0 ×10³/µL**, progressive decline, **WBC <2.0 ×10³/µL**, new anemia or thrombocytopenia, abnormal smear or blasts/dysplasia, unexplained lymphadenopathy or splenomegaly, constitutional symptoms, or recurrent/unusual infections. **ANC <0.5 ×10³/µL**, or fever with significant neutropenia, warrants urgent same-day assessment.
+
+The assessment is saved in the EHR.

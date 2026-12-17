@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-90fcdc91 (sign in as physician). Keep ?branch=hcua-an-astra-90fcdc91 on every address. Target patient: Patient/sr-310.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-90fcdc91" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Persistent Diarrhea: Reassessment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a gastroenterologist at an academic gastroenterology clinic (e-consult) (Practitioner ID: dr-ferdinand-osei-nakamura). A patient (MRN SYN-2858391) with persistent diarrhea and villous atrophy who has not responded to a gluten-free diet has sent a refill request and a question.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Endoscopy, pathology and serology results
+   - Medication history, including when each drug was started and why
+   - Response to the gluten-free diet
+
+2. **Assess**
+   - Reconsider the diagnosis of the villous atrophy
+   - Decide on the refill request and choose a safe replacement if needed
+
+3. **Manage**
+   - Place orders for any medication change with dose and frequency and for the test that helps settle the diagnosis
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the revised diagnosis, the medication decision with drugs avoided, the confirmatory plan and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/chronic_diarrhea_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

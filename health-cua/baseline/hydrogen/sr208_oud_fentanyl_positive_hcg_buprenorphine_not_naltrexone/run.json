@@ -1,0 +1,11 @@
+{
+  "task": "sr208_oud_fentanyl_positive_hcg_buprenorphine_not_naltrexone",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-1c8741e6",
+  "started": "2026-12-17T02:19:26.674Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:51.353Z",
+  "seconds": 145
+}

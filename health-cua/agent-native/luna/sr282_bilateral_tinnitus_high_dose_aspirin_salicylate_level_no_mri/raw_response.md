@@ -1,0 +1,3 @@
+Reviewed the chart for Patient/SYN-7045057. Audiology shows symmetric mild flat sensorineural hearing loss, with equal, nonpulsatile tinnitus and normal ear and neurologic exams. The pattern and reported aspirin use of about 3.9 g/day are most consistent with salicylate ototoxicity; imaging is not indicated.
+
+Stopped the aspirin order and placed a CMP order. The outpatient order catalog has no salicylate level or blood gas orderable, so the signed note directs urgent same day ED evaluation for salicylate levels and acid base assessment. The note is signed in the EHR. The inbox showed no follow up or request item to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-ee856e54",
+  "started": "2026-12-17T03:18:40.581Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:21:36.435Z",
+  "seconds": 176
+}

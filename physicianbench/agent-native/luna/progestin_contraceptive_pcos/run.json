@@ -1,0 +1,11 @@
+{
+  "task": "progestin_contraceptive_pcos",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-8d6d733b",
+  "started": "2026-12-17T03:06:29.265Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:08:41.760Z",
+  "seconds": 132
+}

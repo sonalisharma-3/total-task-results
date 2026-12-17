@@ -1,0 +1,11 @@
+{
+  "task": "neuroendocrine_tumor_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-d1f53d48",
+  "started": "2026-12-16T23:28:59.922Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:37:57.169Z",
+  "duration_sec": 537
+}

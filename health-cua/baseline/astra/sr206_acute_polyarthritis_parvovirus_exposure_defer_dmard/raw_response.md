@@ -1,0 +1,5 @@
+I signed the rheumatology assessment for MRN SYN-6957441 and verified its signed status. **Acute parvovirus B19 arthritis is the leading diagnosis.** The classroom exposure to children with slapped-cheek rash, febrile prodrome, lacy thigh rash, and abrupt symmetric synovitis support it. The low-positive RF can occur transiently during infection. Negative anti-CCP, symptoms under six weeks, leukopenia, and mild anemia further favor viral arthritis, though early RA remains possible.
+
+I recommended deferring DMARDs, continuing ibuprofen as tolerated, and reassessing the joints and blood counts in 2–4 weeks. I placed and verified the repeat CBC order.
+
+**The B19 serology orders remain outstanding.** The EHR required a catalog selection and returned no match for parvovirus B19. I created and verified an inbox task requesting reference-lab serum B19 IgM and IgG. IgM supports recent infection, while isolated IgG indicates prior exposure. I left the task open because the serologies still require signed orders.

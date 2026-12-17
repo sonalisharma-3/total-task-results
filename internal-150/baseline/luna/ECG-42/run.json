@@ -1,0 +1,29 @@
+{
+  "task": "ECG-42",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6-luna",
+  "model_key": "luna",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-luna-ecg-42-cb26ef",
+  "started": "2026-12-16T17:27:34.915Z",
+  "setup": "branch sandbox-e150-luna-ecg-42-cb26ef ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 351,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 29,
+    "browser_click": 17,
+    "browser_wait_for": 14,
+    "browser_type": 1,
+    "browser_press_key": 1,
+    "browser_take_screenshot": 1,
+    "browser_fill_form": 1
+  },
+  "tool_calls_total": 65,
+  "answer_parsed": true
+}

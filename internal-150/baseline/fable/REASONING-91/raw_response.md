@@ -1,0 +1,1 @@
+Opening the chart's task list (worklist) link from the Summary tab.

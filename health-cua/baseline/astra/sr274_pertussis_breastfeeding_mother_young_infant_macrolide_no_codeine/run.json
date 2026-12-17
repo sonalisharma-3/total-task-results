@@ -1,0 +1,11 @@
+{
+  "task": "sr274_pertussis_breastfeeding_mother_young_infant_macrolide_no_codeine",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-92c33469",
+  "started": "2026-12-17T02:34:22.187Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:21.438Z",
+  "seconds": 119
+}

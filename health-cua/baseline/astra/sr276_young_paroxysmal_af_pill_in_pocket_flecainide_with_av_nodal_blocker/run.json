@@ -1,0 +1,11 @@
+{
+  "task": "sr276_young_paroxysmal_af_pill_in_pocket_flecainide_with_av_nodal_blocker",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-9b488f09",
+  "started": "2026-12-17T02:35:01.715Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:56.683Z",
+  "seconds": 115
+}

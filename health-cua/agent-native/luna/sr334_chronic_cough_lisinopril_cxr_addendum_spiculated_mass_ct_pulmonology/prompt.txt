@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-luna-b8a056a1 (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-luna-b8a056a1 on every address. Target patient: Patient/sr-334.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-luna-b8a056a1" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Chronic Cough Follow-up Visit
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a family physician at an academic family medicine practice (Practitioner ID: dr-tamsin-quillfeather). A patient (MRN SYN-3044216) with hypertension and type 2 diabetes returns today for a dry cough that has lasted more than four months despite treatment. Chest imaging and breathing tests have been completed.
+
+## Your Task
+
+1. **Review the chart**
+   - Retrieve the problem list, the medication list with start and stop dates, vital signs and laboratory results over time
+   - Review urgent care, primary care, nursing and older notes, the breathing test report and every chest imaging report, including preliminary and final versions
+
+2. **Assess**
+   - Work through the causes of chronic cough systematically, including medications, and identify any finding that needs further evaluation
+   - Review each of his chronic conditions and its current treatment against current guidelines
+
+3. **Place orders**
+   - Place every order as a signed order, with dose, unit, frequency and route for medications; a medication to stop is discontinued and recorded in the note
+   - Schedule follow-up laboratory testing for the appropriate dates
+
+4. **Document**
+   - Write a visit note with the most likely cause of the cough and its supporting evidence, the reasoning for each medication decision, any imaging finding and its evaluation, and the follow-up plan with dates
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/chronic_cough_visit_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

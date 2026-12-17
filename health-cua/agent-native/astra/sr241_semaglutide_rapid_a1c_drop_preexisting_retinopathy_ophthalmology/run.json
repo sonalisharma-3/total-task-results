@@ -1,0 +1,10 @@
+{
+  "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-cfda5ac7",
+  "started": "2026-12-16T21:47:16.326Z",
+  "exit": 0,
+  "seconds": 40
+}

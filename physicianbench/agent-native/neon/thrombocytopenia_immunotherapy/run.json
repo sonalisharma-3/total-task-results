@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_immunotherapy",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-0d7c4bf9",
+  "started": "2026-12-17T03:13:04.653Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:19:43.932Z",
+  "seconds": 399
+}

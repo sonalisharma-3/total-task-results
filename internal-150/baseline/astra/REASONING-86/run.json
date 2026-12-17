@@ -1,0 +1,25 @@
+{
+  "task": "REASONING-86",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-reasoning-86-8bd231",
+  "started": "2026-12-16T20:02:47.626Z",
+  "setup": "branch sandbox-e150-astra-reasoning-86-8bd231 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 87,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 21,
+    "browser_click": 15,
+    "browser_type": 1
+  },
+  "tool_calls_total": 38,
+  "answer_parsed": true
+}

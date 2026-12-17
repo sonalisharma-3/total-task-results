@@ -1,0 +1,10 @@
+{
+  "task": "sr256_mds_after_allogeneic_transplant_iron_overload_phlebotomy_egfr_36",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-4f3d50da",
+  "started": "2026-12-16T22:12:21.393Z",
+  "exit": 0,
+  "seconds": 38
+}

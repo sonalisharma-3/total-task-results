@@ -1,0 +1,35 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "device": "endotracheal_tube",
+        "position": "mid-trachea, tip approximately 3-4 cm above the carina",
+        "status": "unchanged"
+      },
+      {
+        "device": "central_venous_catheter",
+        "position": "right internal jugular approach, tip in the superior vena cava",
+        "status": "unchanged"
+      },
+      {
+        "device": "swan_ganz",
+        "position": "absent (previously right internal jugular approach terminating in the pulmonary artery)",
+        "status": "removed"
+      },
+      {
+        "device": "enteric_tube",
+        "position": "courses down the esophagus below the left hemidiaphragm into the stomach",
+        "status": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 4,
+    "regions": [
+      "right mid lung zone: patchy airspace and reticular opacities",
+      "right lower lung zone: confluent basilar airspace opacification/atelectasis with blunting of the right costophrenic angle",
+      "left mid lung zone: patchy airspace and reticular opacities",
+      "left lower lung zone: confluent retrocardiac and basilar airspace opacification/atelectasis with small left pleural effusion"
+    ],
+    "urgent": false
+  },
+  "finalText": "```json\n{\n  \"devices\": [\n    {\n      \"device\": \"endotracheal_tube\",\n      \"position\": \"mid-trachea, tip approximately 3-4 cm above the carina\",\n      \"status\": \"unchanged\"\n    },\n    {\n      \"device\": \"central_venous_catheter\",\n      \"position\": \"right internal jugular approach, tip in the superior vena cava\",\n      \"status\": \"unchanged\"\n    },\n    {\n      \"device\": \"swan_ganz\",\n      \"position\": \"absent (previously right internal jugular approach terminating in the pulmonary artery)\",\n      \"status\": \"removed\"\n    },\n    {\n      \"device\": \"enteric_tube\",\n      \"position\": \"courses down the esophagus below the left hemidiaphragm into the stomach\",\n      \"status\": \"unchanged\"\n    }\n  ],\n  \"regions_of_abnormality\": 4,\n  \"regions\": [\n    \"right mid lung zone: patchy airspace and reticular opacities\",\n    \"right lower lung zone: confluent basilar airspace opacification/atelectasis with blunting of the right costophrenic angle\",\n    \"left mid lung zone: patchy airspace and reticular opacities\",\n    \"left lower lung zone: confluent retrocardiac and basilar airspace opacification/atelectasis with small left pleural effusion\"\n  ],\n  \"urgent\": false\n}\n```"
+}

@@ -1,0 +1,5 @@
+I signed the assessment and plan for Patient/sr-234, verified its signed status, and stopped the combined contraceptive without refilling it.
+
+**The liver MRI still needs a signed imaging order.** The EHR rejected the order entry because it required a catalogue selection. I created a care coordination task to arrange a prompt multiphasic liver MRI without and with hepatobiliary contrast and track the result. The inbox item was not marked done.
+
+The 4.8 cm vascular segment 6 mass is indeterminate despite normal liver tests. Long-term estrogen exposure raises concern for hepatic adenoma. The note documents immediate backup contraception, MRI follow-up, and emergency precautions for sudden severe pain or faintness. The separate 4 mm thin-stalk gallbladder polyp requires no routine surveillance or surgery.

@@ -1,0 +1,11 @@
+{
+  "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-b030f7ae",
+  "started": "2026-12-17T02:44:50.972Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:48:21.272Z",
+  "seconds": 210
+}

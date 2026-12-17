@@ -1,0 +1,10 @@
+{
+  "task": "sr208_oud_fentanyl_positive_hcg_buprenorphine_not_naltrexone",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-27df7c0d",
+  "started": "2026-12-16T21:34:20.466Z",
+  "exit": 0,
+  "seconds": 57
+}

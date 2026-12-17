@@ -1,0 +1,11 @@
+{
+  "task": "mds_iron_overload",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-f3645ce1",
+  "started": "2026-12-17T02:57:10.381Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:47.901Z",
+  "seconds": 158
+}

@@ -1,0 +1,3 @@
+```json
+{"devices":[{"device":"endotracheal_tube","tip":"midline in the trachea above the carina, exact distance not measurable (uncalibrated film)","status":"unchanged"},{"device":"enteric_tube","tip":"courses below the diaphragm to the stomach, in the left upper abdomen","status":"unchanged"},{"device":"swan_ganz","tip":"right IJ approach, tip projects over the right hilum / right lower lobe pulmonary artery region (low confidence)","status":"unchanged"}],"regions_of_abnormality":4,"regions":["right_lower","left_upper","left_mid","left_lower"],"urgent":false}
+```

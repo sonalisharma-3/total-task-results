@@ -1,0 +1,5 @@
+Signed and verified the diabetes reassessment note for MRN SYN-9785914. A1c fell from 11.3% to 8.4% to 6.4% over six months. The plan continues metformin 1000 mg twice daily and semaglutide 1 mg weekly. The planned increase to 2 mg is unnecessary at the current A1c.
+
+Persistent patchy right-eye vision with known bilateral moderate diabetic retinopathy warrants **same-day dilated retinal assessment**. Rapid glycemic improvement can transiently worsen retinopathy. I created an urgent care-coordination task to contact the patient and eye clinic and confirm evaluation. The EHR confirmed task creation. Attendance remains unverified.
+
+**Two signed orders remain outstanding:** the ophthalmology referral and repeat A1c in three months. The order composer required a catalog selection and displayed no matching entry for either search. Both are documented in the signed plan. The physician inbox showed zero items to mark done.

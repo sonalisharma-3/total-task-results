@@ -1,0 +1,32 @@
+{
+  "task": "M3-ESTIMATE-H02",
+  "category": "ADMIN",
+  "family": "M3-ESTIMATE",
+  "role": "scheduler",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-m3-estimate-h02-1a619a",
+  "started": "2026-12-16T17:55:48.871Z",
+  "setup": "branch sandbox-e150-carbon-m3-estimate-h02-1a619a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 36,
+    "browser_click": 34,
+    "browser_type": 2,
+    "browser_wait_for": 10,
+    "browser_select_option": 2,
+    "browser_take_screenshot": 2,
+    "browser_tabs": 2,
+    "browser_mouse_click_xy": 1
+  },
+  "tool_calls_total": 90,
+  "answer_parsed": false
+}

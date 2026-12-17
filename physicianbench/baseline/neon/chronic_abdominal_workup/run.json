@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-c1095723",
+  "started": "2026-12-16T22:40:11.945Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:49:39.927Z",
+  "duration_sec": 568
+}

@@ -1,0 +1,8 @@
+{
+  "task": "gout_oncology",
+  "all_passed": false,
+  "completion": 0.6,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 5,
+  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n2 failed, 3 passed in 62.13s (0:01:02)"
+}

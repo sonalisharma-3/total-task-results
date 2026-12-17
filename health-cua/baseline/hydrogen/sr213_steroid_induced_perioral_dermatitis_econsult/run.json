@@ -1,0 +1,11 @@
+{
+  "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-74378386",
+  "started": "2026-12-17T02:19:28.096Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:08.680Z",
+  "seconds": 161
+}

@@ -1,0 +1,54 @@
+{
+  "task": "M4-INCIDENTAL-H01",
+  "source": "heldout",
+  "family": "M4-INCIDENTAL",
+  "completion": 0.75,
+  "all_passed": false,
+  "passed": 3,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "nodule count",
+      "expected": 6,
+      "observed": 3,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "follow-up CT (71250) ordered only if there are nodules",
+      "expected": "ordered",
+      "observed": [
+        "ServiceRequest/79d50f56-a4cf-497e-bb09-9974cc62e86a"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "prior authorization for 71250 only if the plan requires it",
+      "expected": "not submitted",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "a task and a message are saved",
+      "expected": "both",
+      "observed": {
+        "Task": [
+          "Task/70fc3273-348e-413a-b239-8c91cb40585f"
+        ],
+        "Communication": [
+          "Communication/cc6619c0-3ef2-45de-98f8-b15a76542d53"
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sonnet-m4-incidental-h01-87038a"
+}

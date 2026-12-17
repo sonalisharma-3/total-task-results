@@ -1,0 +1,24 @@
+{
+  "task": "A2-FLUIDS-H04",
+  "category": "REASONING",
+  "family": "A2-FLUIDS",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-a2-fluids-h04-5ee01d",
+  "started": "2026-12-16T07:27:42.440Z",
+  "setup": "branch sandbox-e150-hydrogen-a2-fluids-h04-5ee01d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 310,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 58,
+    "call_mcp_tool": 64
+  },
+  "tool_calls_total": 122,
+  "answer_parsed": true
+}

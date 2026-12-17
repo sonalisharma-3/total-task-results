@@ -1,0 +1,3 @@
+I signed and verified the allergy consultation note for Patient SYN-5025547. The assessment favors bradykinin-mediated angioedema, with a high suspicion for hereditary angioedema. The note recommends against omalizumab and further steroid bursts or high-dose cetirizine for these attacks. It also documents advice to stop estrogen-containing contraception and seek emergency care for tongue or throat swelling, voice changes, or trouble swallowing or breathing.
+
+**Orders remain outstanding.** The EHR catalog search did not return serum C4, C1 esterase inhibitor antigen, or C1 esterase inhibitor functional activity, so I could not place signed orders for those tests. I found no matching inbox item to mark done.

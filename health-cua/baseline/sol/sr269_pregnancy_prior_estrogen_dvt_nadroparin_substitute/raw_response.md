@@ -1,0 +1,3 @@
+Signed and verified the hematology note for Patient/sr-269. It documents that the prior estrogen-associated proximal DVT warrants prophylaxis throughout pregnancy and for six weeks postpartum. The recommended substitute is **enoxaparin 40 mg subcutaneously once daily**, starting when the next nadroparin dose is due. The note advises against resuming rivaroxaban during pregnancy.
+
+**The prescription remains unsigned.** The EHR formulary returned no selectable enoxaparin entry and rejected free-text prescribing. I found no matching inbox item to mark done.

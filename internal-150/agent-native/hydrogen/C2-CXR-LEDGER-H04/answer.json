@@ -1,0 +1,17 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "type": "surgical_clips",
+        "position": "mediastinum and right hilum",
+        "status": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 1,
+    "regions": [
+      "right upper zone / apex (post-surgical apical pleural thickening and upper lobe volume loss)"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\"devices\":[{\"type\":\"surgical_clips\",\"position\":\"mediastinum and right hilum\",\"status\":\"unchanged\"}],\"regions_of_abnormality\":1,\"regions\":[\"right upper zone / apex (post-surgical apical pleural thickening and upper lobe volume loss)\"],\"urgent\":false}"
+}

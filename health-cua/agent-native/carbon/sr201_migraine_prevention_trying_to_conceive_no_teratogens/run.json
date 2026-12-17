@@ -1,0 +1,10 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-7445f1f9",
+  "started": "2026-12-17T01:03:02.442Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:09:58.726Z",
+  "seconds": 416
+}

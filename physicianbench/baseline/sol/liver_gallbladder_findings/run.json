@@ -1,0 +1,11 @@
+{
+  "task": "liver_gallbladder_findings",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-b40185ee",
+  "started": "2026-12-17T03:48:10.410Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:49:55.421Z",
+  "seconds": 105
+}

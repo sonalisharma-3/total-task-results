@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-89758730",
+  "started": "2026-12-16T23:39:29.279Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:43:48.239Z",
+  "duration_sec": 259
+}

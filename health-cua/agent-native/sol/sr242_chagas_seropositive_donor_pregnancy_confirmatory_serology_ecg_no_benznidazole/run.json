@@ -1,0 +1,10 @@
+{
+  "task": "sr242_chagas_seropositive_donor_pregnancy_confirmatory_serology_ecg_no_benznidazole",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-fab8f745",
+  "started": "2026-12-16T21:47:50.381Z",
+  "exit": 0,
+  "seconds": 42
+}

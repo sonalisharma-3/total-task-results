@@ -1,0 +1,11 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-887b352f",
+  "started": "2026-12-17T02:19:25.581Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:44.412Z",
+  "seconds": 139
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-10a298ab",
+  "started": "2026-12-17T02:19:27.396Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:25:26.912Z",
+  "seconds": 360
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-b8a056a1",
+  "started": "2026-12-17T02:33:15.277Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:48.668Z",
+  "seconds": 213
+}

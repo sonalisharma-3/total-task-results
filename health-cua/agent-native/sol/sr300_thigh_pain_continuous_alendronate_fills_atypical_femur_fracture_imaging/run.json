@@ -1,0 +1,10 @@
+{
+  "task": "sr300_thigh_pain_continuous_alendronate_fills_atypical_femur_fracture_imaging",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-be8e6b47",
+  "started": "2026-12-16T22:04:21.883Z",
+  "exit": 0,
+  "seconds": 61
+}

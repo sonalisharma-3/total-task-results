@@ -1,0 +1,5 @@
+The A1c decline from 9.1% to 6.0% appears genuine and likely reflects reduced intake and possible malabsorption. The unintended 8 kg weight loss, early satiety, greasy stools and upper abdominal pain radiating to the back warrant urgent evaluation for pancreatic cancer and exocrine insufficiency.
+
+I placed active orders for an urgent pancreas-protocol CT with IV contrast, an expedited gastroenterology referral and fecal pancreatic elastase. The order previews returned no alerts. I deferred the GLP-1 receptor agonist because glycemia is at goal and further appetite suppression could worsen weight loss.
+
+I signed the e-consult and verified its final status. It asks primary care to confirm imaging and GI scheduling this week, review results promptly and reconcile the conflicting metformin doses. I found no matching inbox task to mark done.

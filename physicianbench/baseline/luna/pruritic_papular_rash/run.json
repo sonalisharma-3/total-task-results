@@ -1,0 +1,11 @@
+{
+  "task": "pruritic_papular_rash",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-957abd6c",
+  "started": "2026-12-17T04:04:19.493Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:06:14.653Z",
+  "seconds": 115
+}

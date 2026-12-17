@@ -1,0 +1,11 @@
+{
+  "task": "pruritic_papular_rash",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-c2415013",
+  "started": "2026-12-17T03:07:37.721Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:10:42.702Z",
+  "seconds": 185
+}

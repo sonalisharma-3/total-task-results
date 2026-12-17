@@ -1,0 +1,11 @@
+{
+  "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-mac-gui-astra-b4bd4aaa",
+  "started": "2026-12-17T01:36:28.987Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:38:49.749Z",
+  "seconds": 141
+}

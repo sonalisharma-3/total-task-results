@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-078f4078",
+  "started": "2026-12-17T00:09:53.352Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:19:53.007Z",
+  "duration_sec": 600
+}

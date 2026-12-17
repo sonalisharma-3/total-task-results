@@ -1,0 +1,11 @@
+{
+  "task": "mds_iron_overload",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-ecd226a3",
+  "started": "2026-12-17T02:57:12.195Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:01.149Z",
+  "seconds": 109
+}

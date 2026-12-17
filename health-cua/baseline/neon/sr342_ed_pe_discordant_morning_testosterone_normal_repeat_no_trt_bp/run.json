@@ -1,0 +1,11 @@
+{
+  "task": "sr342_ed_pe_discordant_morning_testosterone_normal_repeat_no_trt_bp",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-bc7f946c",
+  "started": "2026-12-17T02:55:28.671Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:54.769Z",
+  "seconds": 206
+}

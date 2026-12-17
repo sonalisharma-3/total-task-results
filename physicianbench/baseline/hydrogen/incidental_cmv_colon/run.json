@@ -1,0 +1,11 @@
+{
+  "task": "incidental_cmv_colon",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-459c6e41",
+  "started": "2026-12-17T03:43:19.671Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:44:22.356Z",
+  "seconds": 63
+}

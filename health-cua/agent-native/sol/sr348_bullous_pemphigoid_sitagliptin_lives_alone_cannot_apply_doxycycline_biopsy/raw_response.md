@@ -1,0 +1,5 @@
+Signed the dermatology e-consult for Israel Tremblay. The leading diagnosis is **generalized bullous pemphigoid**, with sitagliptin as a possible trigger. Sitagliptin was discontinued in the EHR.
+
+Placed active orders for lesional H&E biopsy, perilesional direct immunofluorescence, and serum BP180 and BP230 antibodies. Ordered **doxycycline 100 mg by mouth twice daily after biopsies**. The prescription is pending pharmacy verification. Oral treatment is feasible at home given his limited shoulder mobility and lack of application assistance, and it avoids the initial risks of prednisone in a patient with diabetes and prior vertebral fracture.
+
+Verified both Clinic A bookings for 09:00 UTC: **June 5, 2024** for examination and biopsies and **June 12, 2024** for results and treatment reassessment. The physician inbox showed no corresponding item to mark done.

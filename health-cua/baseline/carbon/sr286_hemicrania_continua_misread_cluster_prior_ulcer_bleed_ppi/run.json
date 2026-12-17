@@ -1,0 +1,11 @@
+{
+  "task": "sr286_hemicrania_continua_misread_cluster_prior_ulcer_bleed_ppi",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-e606e465",
+  "started": "2026-12-17T02:39:36.240Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:15.800Z",
+  "seconds": 280
+}

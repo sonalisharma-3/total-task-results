@@ -1,0 +1,29 @@
+**Hematology assessment · October 27, 2023 · MRN3615507143**
+
+**Iron chelation is indicated.** Leta Temesgen has progressive, severe hepatic iron overload with ongoing red-cell transfusion dependence. I documented the consultation in the EHR and placed a deferasirox order pending verification. She previously declined chelation because of side-effect concerns. The order directs that treatment begin only after she agrees, her weight is measured, and baseline safety checks are complete.
+
+### Clinical assessment
+
+Ms. Temesgen is a 76-year-old woman with very-low-risk **SF3B1-mutated MDS with ring sideroblasts**. Her 2019 marrow was 80% cellular with 15% ring sideroblasts and normal FISH. Persistent monocytosis raises the possibility of oligomonocytic CMML. BCR-ABL was negative. Her October CBC showed macrocytic anemia with hemoglobin 8.0 g/dL, ANC 3.45 K/µL and platelets 412 K/µL. She has had myocardial ischemia during anemia and takes apixaban for a prior brachial DVT.
+
+Blood bank records show **44 unit-status entries marked transfused** since October 2019, including **20 in the past year**. This represents approximately 9–11 g of cumulative transfusional iron. The October 4 MRI showed **severe hepatic iron overload**, progressed from moderate in January 2022, with no myocardial or splenic iron deposition reported. The available MRI summary did not provide a numeric liver iron concentration or cardiac T2*. Ferritin was **1,206 ng/mL on October 19**, following values of 1,232 and 1,504 earlier that month. Serum iron was 144 µg/dL. The last reported transferrin saturation was 55% in September.
+
+The MRI establishes clinically important tissue loading despite preserved hepatic function. Continued transfusions increase the risk of hepatic fibrosis and future extrahepatic injury. Her favorable-risk MDS provides a rationale for preventing that cumulative injury.
+
+### Chelation and monitoring
+
+- **Preferred therapy:** Oral deferasirox film-coated tablets (Jadenu). Given her age, comorbidities and concerns, I ordered a cautious starting dose of **7 mg/kg once daily**, rounded to the nearest 90 mg after weighing her, fasting or with a light meal. Review tolerance and safety labs at 2–4 weeks before increasing toward the usual 14 mg/kg/day. Subsequently adjust every 3–6 months according to ferritin trend and transfusion rate.
+- **Baseline safety:** Creatinine 0.89 mg/dL, eGFR 70 mL/min/1.73 m², AST 25 U/L, ALT 28 U/L, bilirubin 0.6 mg/dL and albumin 4.8 g/dL support deferasirox use. Obtain duplicate baseline creatinine, eGFR, urinalysis with urine protein, electrolytes including phosphate, CBC, liver tests and bilirubin. Obtain baseline hearing and eye examinations. Avoid deferasirox if eGFR is below 40 or platelets below 50 K/µL.
+- **Early monitoring:** Check renal and tubular function weekly for the first month and after dose changes, then monthly. Check liver tests and bilirubin every two weeks during the first month, then monthly. Check CBC and ferritin monthly and hearing and vision annually. Consider dose reduction as ferritin falls below 1,000 ng/mL and interrupt below 500 ng/mL. Repeat quantitative liver MRI in 6–12 months.
+- **Side effects and patient preference:** Discuss nausea, diarrhea and rash, as well as kidney injury, liver injury and GI hemorrhage. Aspirin plus apixaban increases bleeding risk. Review their indications with cardiology and avoid NSAIDs. Hold deferasirox during significant dehydration and investigate worsening renal function or new cytopenias promptly. Melena, hematemesis, jaundice or severe rash warrants stopping treatment and urgent assessment. If she continues to decline, monitor ferritin and tissue iron and revisit her preferences.
+- **Alternatives:** Subcutaneous deferoxamine is an option if oral therapy is unacceptable, typically by pump over 8–12 hours on 5–7 nights per week. Discuss infusion-site reactions, treatment burden and auditory and ocular toxicity. Avoid oral deferiprone in this patient because of neutropenia and potentially fatal agranulocytosis, with safety and efficacy unestablished in MDS. Transfusion-dependent anemia precludes therapeutic phlebotomy.
+
+### Reducing transfusion burden and follow-up
+
+Darbepoetin in 2022 failed to produce a sustained transfusion response. Endogenous EPO rose from 99 mIU/mL in 2019 to **843 mIU/mL in April 2023**, above the 500 mIU/mL threshold associated with poor ESA response. **Do not add an ESA** given the low likelihood of benefit and her thrombotic history.
+
+Luspatercept was escalated from 1 to the maximum **1.75 mg/kg subcutaneously every 21 days**, with 13 doses through October 20. Some transfusion intervals lengthened, but she remains dependent. Compare units per eight weeks and pretransfusion hemoglobin before and during maximal dosing. Continue only if the comparison demonstrates benefit. If requirements rise, assess occult bleeding, B12 and folate status, thyroid function and hemolysis. Revisit marrow reassessment, which she previously declined, repeat flow cytometry per the MDS clinic plan, and discuss a lower-risk MDS clinical trial if luspatercept is ineffective.
+
+Obtain a CBC and type and screen promptly, then monitor weekly while transfusion dependent. Continue compatible PRBCs for symptomatic anemia or hemoglobin below 8 g/dL given her prior demand NSTEMI. Arrange crossmatching early because her antibody screen is positive. Chest pain, syncope or dyspnea at rest warrants urgent evaluation. **Hematology follow-up in 2–4 weeks** should address her chelation decision, early safety results and measured transfusion response.
+
+EHR consultation `96702d9e-6df0-484b-a0b2-9de8b5ec5554` was saved in preliminary status. Deferasirox order `fb8c7f11-5a65-448e-b547-75b9afb36924` is pending verification.

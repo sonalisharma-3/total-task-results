@@ -1,0 +1,11 @@
+{
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-9d090cc0",
+  "started": "2026-12-17T02:28:11.584Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:53.082Z",
+  "seconds": 221
+}

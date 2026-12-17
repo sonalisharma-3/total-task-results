@@ -1,0 +1,11 @@
+{
+  "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-a9833a2b",
+  "started": "2026-12-17T02:27:50.818Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:03.613Z",
+  "seconds": 133
+}

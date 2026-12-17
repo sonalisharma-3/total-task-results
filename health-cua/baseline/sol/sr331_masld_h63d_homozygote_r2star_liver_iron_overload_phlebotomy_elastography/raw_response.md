@@ -1,0 +1,5 @@
+Signed the hepatology consultation and verified that the CBC and CMP orders were active in the EHR.
+
+The MRI confirms moderate hepatic iron overload. Calculated liver iron concentration was **5.54 mg Fe/g dry weight** (99.1 µmol/g), transferrin saturation was **53.0%**, and FIB-4 was **1.63**, an intermediate result. The February pneumonia drove the acute ferritin spike. Persistent hyperferritinemia after recovery reflects hepatic iron overload and coexisting MASLD. H63D homozygosity may contribute.
+
+**Still pending:** The EHR order entry did not accept the remaining studies and treatment as signed orders. Baseline ferritin and iron/TIBC, transient elastography, and supervised therapeutic phlebotomy with hemoglobin and ferritin monitoring were documented in the signed plan. No matching inbox item was available to mark done.

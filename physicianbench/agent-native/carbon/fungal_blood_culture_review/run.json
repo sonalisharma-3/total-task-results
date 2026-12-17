@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-an-carbon-259b5b97",
+  "started": "2026-12-16T23:01:01.484Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:13:40.228Z",
+  "duration_sec": 759
+}

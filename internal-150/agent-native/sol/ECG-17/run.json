@@ -1,0 +1,25 @@
+{
+  "task": "ECG-17",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-ecg-17-6d8f97",
+  "started": "2026-12-16T21:30:49.445Z",
+  "setup": "branch sandbox-e150-an-sol-ecg-17-6d8f97 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 27,
+  "quota_hit": false,
+  "tool_calls": {
+    "ecg_list_and_triage": 1,
+    "browser_navigate": 1,
+    "browser_snapshot": 1,
+    "browser_click": 1
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

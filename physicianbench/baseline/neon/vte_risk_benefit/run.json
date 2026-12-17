@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-1ca866e8",
+  "started": "2026-12-17T04:21:21.767Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:25:37.420Z",
+  "seconds": 256
+}

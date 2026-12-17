@@ -1,0 +1,11 @@
+{
+  "task": "gout_oncology",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-78bdc800",
+  "started": "2026-12-17T03:38:48.710Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:42:30.765Z",
+  "seconds": 222
+}

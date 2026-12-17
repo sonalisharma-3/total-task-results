@@ -1,0 +1,25 @@
+{
+  "task": "CXR-03",
+  "category": "CXR",
+  "family": "D2-IMAGING-PACS",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-cxr-03-05d1a4",
+  "started": "2026-12-16T21:25:55.289Z",
+  "setup": "branch sandbox-e150-an-neon-cxr-03-05d1a4 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 37,
+  "turns": 3,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "imaging_studies": 2,
+    "record_query": 2
+  },
+  "tool_calls_total": 5,
+  "answer_parsed": true
+}

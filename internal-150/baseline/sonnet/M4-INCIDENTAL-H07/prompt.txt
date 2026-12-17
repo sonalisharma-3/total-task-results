@@ -1,0 +1,15 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-m4-incidental-h07-c93573 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-m4-incidental-h07-c93573 on every address.
+
+TASK M4-INCIDENTAL-H07 (role: physician)
+Patient N931740's chest CT may contain lung nodules needing follow-up. As the physician: open the CT in PACS and count nodules of 3 mm or more.
+If any nodule is present, place a follow-up CT of the chest without
+contrast (CPT 71250), obtain the plan's prior authorization if required, assign a named owner as a task, and send the patient a plain-language
+portal message; if none, document that no follow-up imaging is needed and message the patient.
+Return JSON {"nodule_count":..., "order":"71250|none", "auth_required":true|false, "owner":"...", "message_sent":true}.

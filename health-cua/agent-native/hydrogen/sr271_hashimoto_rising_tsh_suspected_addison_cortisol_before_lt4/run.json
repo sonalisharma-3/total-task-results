@@ -1,0 +1,10 @@
+{
+  "task": "sr271_hashimoto_rising_tsh_suspected_addison_cortisol_before_lt4",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-7a5899e0",
+  "started": "2026-12-16T21:58:33.750Z",
+  "exit": 0,
+  "seconds": 99
+}

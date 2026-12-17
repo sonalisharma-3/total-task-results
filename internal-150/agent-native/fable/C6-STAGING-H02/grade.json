@@ -1,0 +1,30 @@
+{
+  "task": "C6-STAGING-H02",
+  "source": "heldout",
+  "family": "C6-STAGING",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 2,
+  "total": 2,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "CKD stage N931699 (G and A category)",
+      "expected": "G1 A1",
+      "observed": "GG1 AA1",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "eGFR N931699 (\u00b12)",
+      "expected": 91.2,
+      "observed": 91,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-fable-c6-staging-h02-d75e41"
+}

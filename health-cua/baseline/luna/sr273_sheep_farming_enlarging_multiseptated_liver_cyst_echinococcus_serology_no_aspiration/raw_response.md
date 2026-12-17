@@ -1,0 +1,1 @@
+I couldn’t safely complete the patient specific work: the EHR returned no patient for either `SYN-0575722` or `sr-273`, and the Follow-ups and requests inbox is empty. Without the chart, I couldn’t review the imaging, labs, history, or exposures, or enter and sign appropriate orders and an assessment. No inbox item was available to mark done.

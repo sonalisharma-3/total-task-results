@@ -1,0 +1,10 @@
+{
+  "task": "sr205_ici_thrombocytopenia_chronic_cancer_vte_half_dose_enoxaparin",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-f2253c51",
+  "started": "2026-12-16T21:33:36.883Z",
+  "exit": 0,
+  "seconds": 112
+}

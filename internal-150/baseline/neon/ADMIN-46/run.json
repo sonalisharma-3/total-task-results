@@ -1,0 +1,27 @@
+{
+  "task": "ADMIN-46",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-admin-46-c5b7c6",
+  "started": "2026-12-16T09:16:44.289Z",
+  "setup": "branch sandbox-e150-neon-admin-46-c5b7c6 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 257,
+  "turns": 37,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 17,
+    "browser_click": 6,
+    "browser_type": 2,
+    "browser_wait_for": 10
+  },
+  "tool_calls_total": 36,
+  "answer_parsed": true
+}

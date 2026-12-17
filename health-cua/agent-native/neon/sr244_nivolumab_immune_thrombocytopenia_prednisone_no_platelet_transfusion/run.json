@@ -1,0 +1,10 @@
+{
+  "task": "sr244_nivolumab_immune_thrombocytopenia_prednisone_no_platelet_transfusion",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-afee0f1f",
+  "started": "2026-12-16T22:10:23.168Z",
+  "exit": 0,
+  "seconds": 191
+}

@@ -1,0 +1,27 @@
+{
+  "task": "ECG-83",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-ecg-83-00955f",
+  "started": "2026-12-16T17:50:47.537Z",
+  "setup": "branch sandbox-e150-carbon-ecg-83-00955f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 167,
+  "turns": 23,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 11,
+    "browser_click": 5,
+    "browser_type": 1,
+    "browser_wait_for": 4
+  },
+  "tool_calls_total": 22,
+  "answer_parsed": true
+}

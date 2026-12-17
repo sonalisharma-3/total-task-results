@@ -1,0 +1,11 @@
+{
+  "task": "sr341_ed_pe_two_low_morning_testosterone_trt_baseline_psa_scheduled_hct_bp",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-8c411a62",
+  "started": "2026-12-17T02:55:23.411Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:29.030Z",
+  "seconds": 126
+}

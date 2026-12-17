@@ -1,0 +1,11 @@
+{
+  "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-0b78c8c3",
+  "started": "2026-12-17T02:43:32.146Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:13.558Z",
+  "seconds": 161
+}

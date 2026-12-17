@@ -1,0 +1,8 @@
+{
+  "task": "urinary_retention_workup",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_cystoscopy_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_urodynamics_order - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n3 failed, 4 passed in 67.83s (0:01:07)"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_oncology_consult",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-a7bdd156",
+  "started": "2026-12-17T04:11:49.815Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:13:15.932Z",
+  "seconds": 86
+}

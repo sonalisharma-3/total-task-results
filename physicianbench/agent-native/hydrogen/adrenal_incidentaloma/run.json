@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_incidentaloma",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-c149f17a",
+  "started": "2026-12-17T00:03:48.377Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:16:33.852Z",
+  "duration_sec": 765
+}

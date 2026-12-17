@@ -1,0 +1,8 @@
+{
+  "task": "thrombocytopenia_immunotherapy",
+  "all_passed": false,
+  "completion": 0.2222,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 9,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp6_dic_panel_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_ldh_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp9_documentation - AssertionEr...\n7 failed, 2 passed in 68.00s (0:01:07)"
+}

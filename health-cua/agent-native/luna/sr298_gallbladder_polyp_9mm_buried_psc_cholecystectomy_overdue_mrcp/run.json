@@ -1,0 +1,11 @@
+{
+  "task": "sr298_gallbladder_polyp_9mm_buried_psc_cholecystectomy_overdue_mrcp",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-1c006110",
+  "started": "2026-12-17T02:26:43.154Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:06.989Z",
+  "seconds": 84
+}

@@ -1,0 +1,3 @@
+The signed cardiology note is saved in the chart for Patient/sr-285. It documents HCM with dynamic LVOT obstruction, why AF in HCM warrants anticoagulation despite a CHA₂DS₂-VASc score of 0, and why carbamazepine makes warfarin preferable to a DOAC. It also records the proposed echo and AF evaluation, INR monitoring, and follow-up.
+
+I could not place signed orders: the EHR rejected typed order names and required selecting a catalog item, but the composer did not expose a selectable catalog result. The medication order was also not placed. The inbox showed zero items, so there was nothing to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "snri_to_ssri_titration",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-8a5f1d09",
+  "started": "2026-12-17T04:08:03.987Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:14:29.174Z",
+  "seconds": 385
+}

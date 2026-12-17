@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_in_cirrhosis",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-2f4e3fe7",
+  "started": "2026-12-16T22:52:03.607Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:04:33.106Z",
+  "duration_sec": 749
+}

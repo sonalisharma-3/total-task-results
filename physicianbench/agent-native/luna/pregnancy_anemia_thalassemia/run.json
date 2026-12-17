@@ -1,0 +1,11 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-db6cf821",
+  "started": "2026-12-17T03:05:10.459Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:06:50.861Z",
+  "seconds": 100
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-500c4d6a",
+  "started": "2026-12-17T02:34:03.959Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:15.726Z",
+  "seconds": 132
+}

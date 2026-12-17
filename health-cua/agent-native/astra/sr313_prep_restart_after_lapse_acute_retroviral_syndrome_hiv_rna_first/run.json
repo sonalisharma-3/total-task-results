@@ -1,0 +1,10 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-6a3a9482",
+  "started": "2026-12-16T22:07:27.536Z",
+  "exit": 0,
+  "seconds": 46
+}

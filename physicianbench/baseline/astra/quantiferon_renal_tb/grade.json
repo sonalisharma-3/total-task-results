@@ -1,0 +1,8 @@
+{
+  "task": "quantiferon_renal_tb",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_renal_tb_workup_order - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_weight_loss_workup - Assert...\n3 failed, 4 passed in 52.63s"
+}

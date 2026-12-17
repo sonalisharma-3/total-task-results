@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-9d32a62d (sign in as physician). Keep ?branch=hcua-an-astra-9d32a62d on every address. Target patient: Patient/sr-238.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-9d32a62d" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Urinary Retention Management and Workup Planning
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an urologist at an outpatient urology clinic (Practitioner ID: dr-wilhelmina-arceneaux). A patient (MRN SYN-2395614) with a recently placed Foley catheter for acute urinary retention has been referred to your clinic.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review prior laboratory results, examination findings, primary care and emergency notes, and current medications
+
+2. **Determine the likely cause**
+   - Decide whether benign prostatic enlargement alone explains the findings
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic evaluation you judge indicated
+   - Decide whether any medication should be added now
+
+4. **Document your assessment**
+   - Document the interpretation of the findings, the orders placed and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/urinary_retention_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

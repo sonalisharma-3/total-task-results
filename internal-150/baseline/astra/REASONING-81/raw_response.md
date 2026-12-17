@@ -1,0 +1,1 @@
+{"ordered":null,"drug_order_count":null,"mar_admin_count":null,"error":"The patient chart stalled while loading. The medication order and MAR counts could not be verified."}

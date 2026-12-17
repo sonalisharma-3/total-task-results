@@ -1,0 +1,5 @@
+**Diagnosis:** Acute hepatic migratory fascioliasis due to *Fasciola hepatica*. The Peru watercress and alfalfa exposure, marked eosinophilia, positive *Fasciola* serology, and subcapsular liver tracks support this phase. Negative stool microscopy does not exclude it because eggs may be absent during hepatic migration. Triclabendazole is effective; praziquantel is ineffective, and albendazole or mebendazole should not be substituted.
+
+**Saved work:** A triclabendazole prescription was entered for 750 mg (10 mg/kg at 75 kg) by mouth with food, repeated once 12 hours later. It is pending pharmacist verification before becoming active on the MAR. The infectious diseases assessment and plan is signed in the chart and includes follow-up CBC with differential and hepatic panel in 2–4 weeks.
+
+I found no matching Task/inbox item to mark done. The website browser was unavailable, so I could not check for an inbox item there.

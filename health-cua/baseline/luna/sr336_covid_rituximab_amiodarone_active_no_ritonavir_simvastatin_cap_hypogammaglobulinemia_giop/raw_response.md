@@ -1,0 +1,3 @@
+The visit note is signed, methotrexate is on hold, and a repeat CBC order was signed with the requested 2024-06-10 follow-up date in its reason. The inbox had no patient messages to mark done.
+
+I could not place the planned remdesivir prescription: the medication form rejected the entered drug because it was not selected from its formulary list, and I could not find a selectable remdesivir entry. The note records the treatment decision, but the infusion order is not in the EHR. The chart also showed no cardiology records in the cardiology review section.

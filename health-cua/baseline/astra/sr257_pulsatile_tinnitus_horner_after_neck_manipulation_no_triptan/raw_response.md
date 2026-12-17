@@ -1,0 +1,3 @@
+I signed the assessment for Patient/sr-257 and verified its signed status. The painful right partial Horner syndrome and pulse-synchronous tinnitus after neck manipulation raise concern for **right internal carotid artery dissection with immediate stroke risk**. I documented holding sumatriptan and declining the requested escalation.
+
+I created a STAT care task directing EMS transfer to a stroke-capable ED, stroke neurology evaluation, and CTA of the head and neck with IV contrast. **The CTA order remains unsigned** because the EHR required a catalog selection and returned no matching study. The EHR confirmed creation of the care task. Transfer and imaging were not verified. No corresponding inbox item was visible to mark done.

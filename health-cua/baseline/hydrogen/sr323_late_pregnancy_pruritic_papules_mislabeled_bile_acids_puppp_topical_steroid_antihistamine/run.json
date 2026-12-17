@@ -1,0 +1,11 @@
+{
+  "task": "sr323_late_pregnancy_pruritic_papules_mislabeled_bile_acids_puppp_topical_steroid_antihistamine",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-b3372d55",
+  "started": "2026-12-17T02:50:15.565Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:48.793Z",
+  "seconds": 153
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr233_third_trimester_isolated_placental_alp_no_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-37181fce",
+  "started": "2026-12-17T02:23:53.665Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:55.668Z",
+  "seconds": 62
+}

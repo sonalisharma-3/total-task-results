@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-mac-an-sol-442a02ca",
+  "started": "2026-12-17T01:10:00.724Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:16:02.499Z",
+  "seconds": 362
+}

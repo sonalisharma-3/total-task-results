@@ -1,0 +1,8 @@
+{
+  "task": "neurological_weakness_workup",
+  "all_passed": false,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 8,
+  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n2 failed, 6 passed in 70.41s (0:01:10)"
+}

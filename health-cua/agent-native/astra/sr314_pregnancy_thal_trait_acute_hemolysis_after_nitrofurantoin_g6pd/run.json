@@ -1,0 +1,10 @@
+{
+  "task": "sr314_pregnancy_thal_trait_acute_hemolysis_after_nitrofurantoin_g6pd",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-1f54b425",
+  "started": "2026-12-16T22:07:45.925Z",
+  "exit": 0,
+  "seconds": 58
+}

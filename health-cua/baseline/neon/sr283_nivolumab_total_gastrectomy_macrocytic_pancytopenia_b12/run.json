@@ -1,0 +1,11 @@
+{
+  "task": "sr283_nivolumab_total_gastrectomy_macrocytic_pancytopenia_b12",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-0660d261",
+  "started": "2026-12-17T02:37:47.970Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:52.916Z",
+  "seconds": 245
+}

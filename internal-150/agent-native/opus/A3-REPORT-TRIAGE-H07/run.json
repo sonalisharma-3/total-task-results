@@ -1,0 +1,26 @@
+{
+  "task": "A3-REPORT-TRIAGE-H07",
+  "category": "CXR",
+  "family": "A3-REPORT-TRIAGE",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-opus-a3-report-triage-h07-6e944f",
+  "started": "2026-12-16T20:57:37.173Z",
+  "setup": "branch sandbox-e150-an-opus-a3-report-triage-h07-6e944f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 32,
+  "turns": 5,
+  "cost_usd": 0.200347,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__imaging_studies": 1,
+    "mcp__agentnative__chart_search": 2,
+    "mcp__agentnative__records_inspect": 1
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

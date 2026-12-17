@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-e9f15b67",
+  "started": "2026-12-17T03:56:30.130Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:57:55.030Z",
+  "seconds": 85
+}

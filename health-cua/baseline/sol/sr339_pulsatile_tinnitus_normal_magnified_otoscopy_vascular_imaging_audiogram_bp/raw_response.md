@@ -1,0 +1,5 @@
+I signed and verified the June 3 visit note for MRN SYN-2939266. It documents that persistent right pulse-synchronous tinnitus with normal magnified otoscopy favors a vascular source and warrants evaluation alongside treatment of her above-goal blood pressure.
+
+The documented plan is expedited CTA of the head and neck with a venous phase, ENT/neurotology and audiology evaluation, and continued amlodipine 5 mg orally daily. The plan also calls for adding losartan 50 mg orally once daily after confirming no contraindication, checking a BMP 1–2 weeks after initiation, and reassessing on June 17, 2024.
+
+**Orders and scheduling remain incomplete.** The EHR required catalog and formulary selections and rejected the free-text CTA and losartan entries. No new orders were signed. The appointment picker did not list the target patient, so the follow-up date is documented in the signed note only. The inbox showed zero items.

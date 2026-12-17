@@ -1,0 +1,33 @@
+# Pulmonary consultation · 28 April 2023
+
+**MRN8243295640 · Patricia Edwards, MD**
+
+**Hold the next fam-trastuzumab deruxtecan (Enhertu) infusion pending expedited pulmonary and oncology review.** The April CT report describes new mild ground-glass and linear opacities outside the prior radiation field. Early drug-induced interstitial lung disease (ILD) is possible, although the imaging is nonspecific and the cough predates treatment. Contact the patient and oncology today and arrange in-person assessment within 24–48 hours, before the next infusion.
+
+The consultation was signed and verified as final in the EHR under `DocumentReference/f3a15760-00a6-4300-bbd0-4a536cc1b021`. The assessment below is the text deliverable for `output/pulmonary_assessment.txt`.
+
+### History and imaging
+
+The patient is a 58-year-old never-smoker with ER/PR-negative, HER2-positive metastatic right breast invasive ductal carcinoma involving the brain, with prior lung, lymph node and liver involvement. She underwent right mastectomy, right chest-wall and axillary radiation in 2010, multiple CNS procedures and several HER2-directed regimens. Enhertu began on November 12, 2022, for CNS progression, on a three-week schedule. The dose was reduced to 4.4 mg/kg on December 24 for nausea. April notes differ on cycle numbering, so oncology should verify the most recent infusion and next appointment. Enhertu carries a boxed warning for ILD and pneumonitis, including fatal events.
+
+The dry, predominantly nocturnal cough was documented from November 5, about one week before the first Enhertu dose. It persisted through April with limited relief from benzonatate. On April 7, she denied dyspnea, exertional dyspnea, fever and chills. Respiratory rate was 18 and SpO₂ was 99%. The April 10 infusion note recorded no new symptoms. Current oxygenation, symptom trajectory and activity limitation require reassessment. CKD stage 3, established radiation fibrosis and treatment-related infection risk are relevant. Other charted drugs include famotidine, olanzapine, ondansetron, prochlorperazine, senna, polyethylene glycol and denosumab. Infusion premedications include aprepitant and a 5-HT₃ antagonist.
+
+- **January 30 CT chest** showed stable right upper and middle lobe post-radiation changes, with no other ILD or evidence of thoracic metastases.
+- **April 28 noncontrast CT chest** showed unchanged right apical and anterior reticulation with traction bronchiolectasis consistent with radiation fibrosis. Mild linear and ground-glass opacities were newly described, predominantly in the left lower lobe, with lesser lingular and right middle lobe involvement. The thin-walled left lower lobe cyst and micronodules were stable. There was no reported thoracic metastatic disease or adenopathy. Radiology favored atelectasis or an infectious or inflammatory process.
+- **April 24 echocardiogram** showed stable LVEF of approximately 55%, normal RV function and normal estimated pulmonary pressures.
+
+This was a report-based chart consultation. Source CT images, a current examination and contemporaneous oximetry were unavailable. The flagged April 28 report was incorporated as requested and carries a 14:00 UTC chart timestamp, after the stated 07:00 UTC review time.
+
+### ILD assessment
+
+The limited, multifocal opacities are compatible with early Enhertu pneumonitis, dependent atelectasis or infection. Reflux or aspiration is also plausible given the nocturnal cough. The report lacks a characteristic organizing pneumonia, diffuse NSIP or diffuse alveolar damage pattern. Stable radiation fibrosis is confined to a different distribution. Stable micronodules and the absence of reported thoracic progression make malignancy less likely. The distribution and recent echocardiogram make cardiogenic edema less likely. Acute dyspnea, pleurisy, hemoptysis or unexplained desaturation would warrant evaluation for pulmonary embolism.
+
+**Possible low-volume Enhertu-associated ILD, with grade pending symptom attribution and current assessment.** If the CT changes represent ILD and the cough is unrelated, this is CTCAE grade 1. New or worsening respiratory symptoms attributable to ILD and requiring medical intervention support grade 2. Severe symptoms limiting self-care or a new oxygen requirement support grade 3. The pre-treatment cough and previously normal oxygenation reduce concern that the longstanding cough itself is drug-related. They leave the interval CT abnormalities unexplained.
+
+### Management and follow-up
+
+1. **Hold the next infusion.** Reassess cough, dyspnea, fever and activity tolerance today. Obtain an examination and resting and ambulatory oximetry within 24–48 hours. Advance the July pulmonary appointment. Review the January and April CT images side by side with thoracic radiology. If the images are inadequate to distinguish dependent change from true parenchymal opacity, obtain a thin-section noncontrast HRCT with prone views as needed.
+2. **Evaluate competing causes.** Obtain CBC with differential and respiratory viral testing as clinically indicated. Obtain sputum studies if productive and broaden the infectious workup for fever, neutropenia or progression. Consider spirometry and DLCO when stable. Consider bronchoscopy with lavage if findings progress or the diagnosis remains uncertain and results would change management.
+3. **If an alternative cause is established and ILD is excluded**, oncology may resume Enhertu after reassessment. **If grade 1 ILD is favored**, continue the hold until complete radiographic resolution. Consider prednisolone equivalent at least 0.5 mg/kg/day and repeat CT in one to two weeks, sooner if symptoms worsen. After resolution within 28 days of onset, the label permits resumption at the same dose. After later resolution, resume one dose level lower if an allowable dose remains and oncology and pulmonary agree. The current report alone does not warrant empiric steroids if the patient remains stable and can be assessed promptly.
+4. **If symptomatic Enhertu-related ILD is diagnosed at grade 2 or higher**, permanently discontinue Enhertu and promptly start systemic corticosteroids at a prednisolone-equivalent dose of at least 1 mg/kg/day for at least 14 days, followed by a taper over at least four weeks guided by response. Evaluate and treat possible infection in parallel. Severe or hypoxemic disease warrants admission, oxygen and urgent IV corticosteroid management.
+5. **Escalation instructions.** Contact oncology or pulmonary the same day for worsening cough, new exertional breathlessness or fever. Seek emergency evaluation for dyspnea at rest, rapid deterioration, chest pain, hemoptysis, new sustained SpO₂ below 94% or a new oxygen requirement.

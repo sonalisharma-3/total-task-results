@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-c2157a9a",
+  "started": "2026-12-17T04:20:59.495Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:22:25.164Z",
+  "seconds": 86
+}

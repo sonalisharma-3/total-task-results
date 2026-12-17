@@ -1,0 +1,20 @@
+## Gastroenterology assessment | 2023-12-29, 14:33
+
+**MRN3479708607 · Lillian Jensen, MD**
+
+The patient is a 61-year-old man with intermittent dull right upper quadrant pain since 2020. Episodes last hours, are typically 2/10, and have worsened over the past few weeks. There is no clear relationship to meals, and episodes sometimes occur while fasting. He appeared well on the PCP video visit. Abdominal palpation, weight trajectory, and a systematic review for alarm symptoms were unavailable.
+
+Ultrasound on 03/17/2020 showed mild fundal gallbladder adenomyomatosis. EGD/EUS on 03/30/2021 showed a normal stomach and fundal thickening with dilated intramural sinuses characteristic of adenomyomatosis. Ultrasounds on 12/16/2021 and 01/20/2023 showed stable benign-appearing fundal adenomyomatosis. The latest study also showed a tiny gallstone. A sibling developed gallbladder cancer at 67 and died at 69. A parent had biliary colic at 80. The patient quit smoking in 1995 after about 1.25 pack-years and reports roughly 10 glasses of wine per week.
+
+The referring clinician reports a recent CMP without a cholestatic pattern. Historical December 2022 results include creatinine 0.91 mg/dL, eGFR 96 mL/min/1.73 m², and hemoglobin 15.16 g/dL. The PCP requested stool *H. pylori* testing, and no result was available. The chart narrative records a penicillin-associated rash.
+
+**Clinical interpretation.** Serial stability and characteristic intramural sinuses favor benign fundal adenomyomatosis. The mild, dull symptom pattern is atypical for biliary colic, so the tiny stone may be incidental. The available history and chemistry lower concern for acute biliary inflammation or obstruction. Recent symptom progression and a first-degree family history of gallbladder cancer justify updated diagnostic imaging. Gastritis, peptic ulcer disease, *H. pylori*, functional dyspepsia, and abdominal wall pain remain in the differential.
+
+### Diagnostic and management plan
+
+1. **Prioritize prompt outpatient MRI abdomen with and without IV contrast and MRCP.** Compare with prior studies to assess interval change in the gallbladder wall and evaluate the bile ducts, liver, and pancreas. Check current creatinine/eGFR, CBC, and liver chemistries including bilirubin and alkaline phosphatase. Add lipase if pain worsens or becomes epigastric or radiates to the back. If MRI is unavailable or contraindicated, use contrast-enhanced CT abdomen/pelvis with targeted RUQ ultrasound as needed. Expedite hepatobiliary surgical review for a suspicious mass or progressive irregular wall thickening. A ductal abnormality may warrant EUS, with ERCP reserved for a therapeutic indication. Consider elective surgical evaluation if typical recurrent biliary colic develops.
+2. **Arrange outpatient EGD in parallel.** At age 61, persistent and changing upper abdominal symptoms warrant mucosal evaluation despite a normal stomach in 2021. Evaluate for gastritis, ulcer disease, and neoplasia, with biopsies as indicated. Proceed independently of the stool result.
+3. **Complete the PCP-requested stool antigen test.** Collect before starting a PPI if feasible. Hold PPIs for two weeks and antibiotics and bismuth for four weeks before testing. If positive, treat with a regimen appropriate to the reported penicillin allergy and confirm eradication at least four weeks after therapy, observing the same medication washouts.
+4. **Reassess and escalate as indicated.** Arrange in-person PCP assessment within one to two weeks for an abdominal exam, weight trend, and alarm symptom review. Review results as they become available and reassess symptoms within four to six weeks. Escalate to in-person GI for persistent or progressive symptoms despite the initial workup, abnormal studies, unintentional weight loss, early satiety, dysphagia, or iron-deficiency anemia. Seek emergency evaluation for severe sustained pain, fever or rigors, jaundice, gastrointestinal bleeding, syncope, or vomiting that prevents hydration.
+
+The GI e-consult was saved and signed in the EHR. MRI/MRCP, EGD, and repeat labs are documented as recommendations and remain to be ordered.

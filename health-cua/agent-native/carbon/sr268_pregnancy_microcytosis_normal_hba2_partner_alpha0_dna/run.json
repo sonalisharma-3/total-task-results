@@ -1,0 +1,11 @@
+{
+  "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-4c0d31cc",
+  "started": "2026-12-17T02:19:30.732Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:38.300Z",
+  "seconds": 308
+}

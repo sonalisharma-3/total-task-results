@@ -1,0 +1,11 @@
+{
+  "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-6277ed12",
+  "started": "2026-12-17T02:29:08.181Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:42.476Z",
+  "seconds": 94
+}

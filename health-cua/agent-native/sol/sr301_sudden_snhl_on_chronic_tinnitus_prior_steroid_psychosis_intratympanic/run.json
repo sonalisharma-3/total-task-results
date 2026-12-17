@@ -1,0 +1,10 @@
+{
+  "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-0488e0c3",
+  "started": "2026-12-16T22:04:41.320Z",
+  "exit": 0,
+  "seconds": 52
+}

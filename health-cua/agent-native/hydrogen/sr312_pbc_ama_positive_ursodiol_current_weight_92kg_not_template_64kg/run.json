@@ -1,0 +1,10 @@
+{
+  "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-91a458e5",
+  "started": "2026-12-16T22:07:24.108Z",
+  "exit": 0,
+  "seconds": 135
+}

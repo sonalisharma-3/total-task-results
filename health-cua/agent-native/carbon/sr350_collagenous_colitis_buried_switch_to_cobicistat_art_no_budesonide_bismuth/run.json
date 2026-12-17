@@ -1,0 +1,11 @@
+{
+  "task": "sr350_collagenous_colitis_buried_switch_to_cobicistat_art_no_budesonide_bismuth",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-8a661210",
+  "started": "2026-12-17T02:42:41.443Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:34.529Z",
+  "seconds": 293
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr348_bullous_pemphigoid_sitagliptin_lives_alone_cannot_apply_doxycycline_biopsy",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-012191be",
+  "started": "2026-12-17T02:57:19.363Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:26.875Z",
+  "seconds": 128
+}

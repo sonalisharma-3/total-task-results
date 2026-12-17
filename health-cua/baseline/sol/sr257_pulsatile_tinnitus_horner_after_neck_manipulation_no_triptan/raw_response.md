@@ -1,0 +1,3 @@
+Signed and verified the final assessment and plan in the chart for Patient/sr-257. The note documents that new right pulse-synchronous tinnitus, unilateral head and neck pain, and a painful partial Horner syndrome after neck manipulation raise urgent concern for right internal carotid artery dissection. It calls for immediate EMS transfer to a stroke-capable ED and recommends holding sumatriptan without refill or escalation.
+
+**STAT CTA head and neck with IV contrast remains unsigned.** The EHR required a catalog selection and returned no matching entry in the order searches. No transfer was confirmed, and the physician inbox showed zero items, so there was no item available to mark done.

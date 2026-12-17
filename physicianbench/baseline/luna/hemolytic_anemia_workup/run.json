@@ -1,0 +1,11 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-d958ae08",
+  "started": "2026-12-17T03:40:12.853Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:41:29.051Z",
+  "seconds": 76
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr321_thyroid_cancer_resolved_indeterminate_node_excellent_response_levothyroxine_reduction",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-32cbc386",
+  "started": "2026-12-17T02:49:41.820Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:06.868Z",
+  "seconds": 205
+}

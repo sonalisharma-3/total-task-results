@@ -1,0 +1,11 @@
+{
+  "task": "sr328_young_af_transient_deficit_dwi_infarct_esus_chadsvasc_2_full_dose_doac",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-ed636bbd",
+  "started": "2026-12-17T02:37:42.290Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:40:12.388Z",
+  "seconds": 150
+}

@@ -1,0 +1,11 @@
+{
+  "task": "opioid_use_disorder",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-f8d5feaa",
+  "started": "2026-12-17T03:02:05.971Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:10:44.057Z",
+  "seconds": 518
+}

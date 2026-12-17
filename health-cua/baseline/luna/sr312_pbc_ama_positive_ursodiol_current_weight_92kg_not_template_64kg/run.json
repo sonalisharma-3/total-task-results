@@ -1,0 +1,11 @@
+{
+  "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-7772854c",
+  "started": "2026-12-17T02:47:05.894Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:50:24.356Z",
+  "seconds": 198
+}

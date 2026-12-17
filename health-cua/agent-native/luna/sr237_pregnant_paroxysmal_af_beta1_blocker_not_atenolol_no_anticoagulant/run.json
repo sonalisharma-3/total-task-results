@@ -1,0 +1,10 @@
+{
+  "task": "sr237_pregnant_paroxysmal_af_beta1_blocker_not_atenolol_no_anticoagulant",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-781daf8f",
+  "started": "2026-12-16T22:27:00.629Z",
+  "exit": 0,
+  "seconds": 178
+}

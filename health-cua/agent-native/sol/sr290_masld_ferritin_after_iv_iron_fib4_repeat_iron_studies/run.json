@@ -1,0 +1,10 @@
+{
+  "task": "sr290_masld_ferritin_after_iv_iron_fib4_repeat_iron_studies",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-ec6f9290",
+  "started": "2026-12-16T22:16:30.096Z",
+  "exit": 0,
+  "seconds": 52
+}

@@ -1,0 +1,11 @@
+{
+  "task": "premenopausal_osteoporosis_hpt",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-e3ecdaee",
+  "started": "2026-12-17T04:02:49.254Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:04:13.028Z",
+  "seconds": 84
+}

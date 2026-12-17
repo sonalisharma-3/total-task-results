@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-e9e08098",
+  "started": "2026-12-17T03:06:02.023Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:09:14.139Z",
+  "seconds": 192
+}

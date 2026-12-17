@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "aki_met": true,
+    "peak_creatinine": 3.8,
+    "result_count": 23
+  },
+  "finalText": "I'm finishing up: all 857 lab records are loaded and checked.\n\n```json\n{\"aki_met\": true, \"peak_creatinine\": 3.8, \"result_count\": 23}\n```"
+}

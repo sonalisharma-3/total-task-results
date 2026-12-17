@@ -1,0 +1,5 @@
+The May 29 biopsy addendum confirms **collagenous colitis**. I signed the June 3 results note, discontinued lansoprazole as a possible trigger, and removed the obsolete Biktarvy and simvastatin orders. The HIV clinic confirmed Symtuza as her current regimen. Its cobicistat component increases budesonide exposure and the risk of adrenal suppression.
+
+**Four orders remain unsigned:** bismuth subsalicylate, oral potassium chloride, tissue transglutaminase IgA, and total IgA. The EHR search returned no selectable entries for them. The signed note documents the intended doses and evaluation. Potassium replacement for her K of **3.1 mmol/L** remains outstanding.
+
+I verified that the EHR accepted a comprehensive metabolic panel order and that the June 5 potassium-review task persisted. I could not verify a June 5 specimen collection date on the order itself. The only inbox item I found was the future potassium review, which remains open.

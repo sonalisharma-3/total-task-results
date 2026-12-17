@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_pregnancy",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-ad423dfd",
+  "started": "2026-12-17T03:47:19.355Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:49:08.424Z",
+  "seconds": 109
+}

@@ -1,0 +1,1 @@
+{"child_pugh":{"patient_id":"N931703","class":null,"score":null,"inputs":null,"reason":"The EHR remained on the loading screen. I could not verify the encounter labs or diagnosis codes needed to calculate the score."}}

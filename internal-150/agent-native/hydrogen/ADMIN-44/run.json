@@ -1,0 +1,28 @@
+{
+  "task": "ADMIN-44",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-admin-44-91e1aa",
+  "started": "2026-12-16T21:09:18.826Z",
+  "setup": "branch sandbox-e150-an-hydrogen-admin-44-91e1aa ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 39,
+  "turns": 6,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "payer_coverage": 1,
+    "agent_context": 1,
+    "browser_navigate": 1,
+    "browser_snapshot": 2,
+    "browser_click": 1
+  },
+  "tool_calls_total": 7,
+  "answer_parsed": true
+}

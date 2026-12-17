@@ -1,0 +1,11 @@
+{
+  "task": "covid_immunocompromised",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-d3d9a707",
+  "started": "2026-12-17T02:38:06.950Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:10.981Z",
+  "seconds": 664
+}

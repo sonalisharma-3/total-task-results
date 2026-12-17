@@ -1,0 +1,5 @@
+I signed and verified the MFM assessment for Patient/sr-272 and confirmed that the CBC and CMP orders persisted. The inbox showed no item to mark done.
+
+The urgent plan remains incomplete. The presentation at 32 weeks 4 days is most concerning for **disseminated HSV hepatitis**, which warrants empiric treatment before PCR results. The EHR formulary search did not return acyclovir, so **acyclovir 780 mg IV every 8 hours was documented but not ordered**. Blood and lesion HSV PCR, the remaining diagnostic tests, and monitoring orders were also unsigned. The CBC and CMP were entered through the default templates, and I did not verify STAT priority or a repeat schedule.
+
+I reviewed the triage nursing assessment and the laboratory report covering hepatitis serologies, toxicology, and smear findings. I did not complete verification of the serial lab values, imaging report, or earlier urgent-care assessment.

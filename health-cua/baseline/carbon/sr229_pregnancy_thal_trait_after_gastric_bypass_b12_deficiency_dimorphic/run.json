@@ -1,0 +1,11 @@
+{
+  "task": "sr229_pregnancy_thal_trait_after_gastric_bypass_b12_deficiency_dimorphic",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-80777287",
+  "started": "2026-12-17T02:22:42.920Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:26.388Z",
+  "seconds": 343
+}

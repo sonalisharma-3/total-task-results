@@ -1,0 +1,11 @@
+{
+  "task": "sr322_thyroid_cancer_fna_proven_nodal_persistence_keep_tsh_suppressed_no_change",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-044fd953",
+  "started": "2026-12-17T02:49:50.965Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:10.025Z",
+  "seconds": 79
+}

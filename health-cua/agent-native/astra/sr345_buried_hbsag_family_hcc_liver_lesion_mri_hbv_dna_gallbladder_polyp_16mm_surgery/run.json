@@ -1,0 +1,10 @@
+{
+  "task": "sr345_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_16mm_surgery",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-9f67375c",
+  "started": "2026-12-16T22:33:36.153Z",
+  "exit": 0,
+  "seconds": 46
+}

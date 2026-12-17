@@ -1,0 +1,11 @@
+{
+  "task": "pulsatile_tinnitus_workup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-ea87a3a6",
+  "started": "2026-12-17T03:08:12.186Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:10:22.132Z",
+  "seconds": 130
+}

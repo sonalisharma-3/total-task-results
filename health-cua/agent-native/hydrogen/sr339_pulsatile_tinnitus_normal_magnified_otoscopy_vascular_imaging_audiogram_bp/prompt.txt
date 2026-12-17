@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-hydrogen-38eb8a03 (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-hydrogen-38eb8a03 on every address. Target patient: Patient/sr-339.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-hydrogen-38eb8a03" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Pulsatile Tinnitus and Blood Pressure Follow-up
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internist at an academic primary care internal medicine practice (Practitioner ID: dr-henrike-lau-okonjo). A patient (MRN SYN-2939266) with hypertension returns for follow-up of right-sided pulsatile tinnitus. Her blood pressure is above goal today.
+
+## Your Task
+
+1. **Review the chart**
+   - Retrieve the problem list, medications, vital signs and laboratory results
+   - Review every ear examination, including urgent care notes, the eye examination and the blood pressure history
+
+2. **Assess**
+   - Determine the most likely category of cause of the pulsatile tinnitus from the examination findings, and decide on the indicated diagnostic studies and any specialty involvement
+   - Decide how to manage her blood pressure, taking the possible causes of her tinnitus into account
+
+3. **Place orders**
+   - Place every order as a signed order, with dose, unit, frequency and route for medications
+   - Schedule any follow-up for the appropriate date
+
+4. **Document**
+   - Write a visit note with the examination findings that determine the workup, the diagnostic plan, the blood pressure plan and the follow-up date
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/pulsatile_tinnitus_visit_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

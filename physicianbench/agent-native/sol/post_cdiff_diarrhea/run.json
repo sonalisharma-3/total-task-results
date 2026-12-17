@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-420be046",
+  "started": "2026-12-17T03:04:16.845Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:05:03.348Z",
+  "seconds": 47
+}

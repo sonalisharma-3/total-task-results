@@ -1,0 +1,10 @@
+{
+  "task": "sr219_post_bypass_myeloneuropathy_zinc_induced_copper_deficiency",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-d3c0b9c4",
+  "started": "2026-12-16T21:39:01.634Z",
+  "exit": 0,
+  "seconds": 58
+}

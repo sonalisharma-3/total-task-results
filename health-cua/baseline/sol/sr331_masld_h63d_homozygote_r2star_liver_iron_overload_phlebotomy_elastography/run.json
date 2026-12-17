@@ -1,0 +1,11 @@
+{
+  "task": "sr331_masld_h63d_homozygote_r2star_liver_iron_overload_phlebotomy_elastography",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-92277ac7",
+  "started": "2026-12-17T02:52:12.249Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:51.400Z",
+  "seconds": 99
+}

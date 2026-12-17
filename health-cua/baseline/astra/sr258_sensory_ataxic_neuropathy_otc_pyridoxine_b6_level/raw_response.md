@@ -1,0 +1,5 @@
+I signed the neuromuscular assessment for **Patient/sr-258** and verified its signed status. The examination localizes to a predominantly large-fiber sensory neuropathy with sensory ataxia. The most likely cause is chronic pyridoxine toxicity from approximately **600 mg of vitamin B6 daily for over two years**.
+
+The note directs immediate cessation of both pyridoxine and B-complex, fall precautions, and reassessment in 6–8 weeks. I also created a care task to coordinate those instructions and testing.
+
+**Two diagnostic orders remain outstanding.** The EHR required a catalog selection, and I could not place signed orders for plasma pyridoxal-5-phosphate or EMG/nerve conduction studies. Both tests are documented in the signed plan and care task. The patient-message inbox showed no item to mark done.

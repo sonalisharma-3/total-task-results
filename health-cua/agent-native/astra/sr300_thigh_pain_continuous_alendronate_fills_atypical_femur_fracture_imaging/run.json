@@ -1,0 +1,10 @@
+{
+  "task": "sr300_thigh_pain_continuous_alendronate_fills_atypical_femur_fracture_imaging",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-adbd7fce",
+  "started": "2026-12-16T22:04:21.206Z",
+  "exit": 0,
+  "seconds": 52
+}

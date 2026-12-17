@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "ckd": {
+      "stage": "G1 A1",
+      "gfr_category": "G1",
+      "albuminuria_category": "A1",
+      "egfr": 91,
+      "egfr_unrounded": 91.4,
+      "equation": "CKD-EPI 2021 (race-free)",
+      "creatinine_mg_dL": 0.8,
+      "creatinine_time": "2111-07-25T08:00:00-04:00",
+      "age_at_creatinine": 47,
+      "sex": "female",
+      "acr_mg_g": 9.1,
+      "acr_time": "2111-07-25T08:00:00-04:00"
+    }
+  },
+  "finalText": "{\"ckd\":{\"stage\":\"G1 A1\",\"gfr_category\":\"G1\",\"albuminuria_category\":\"A1\",\"egfr\":91,\"egfr_unrounded\":91.4,\"equation\":\"CKD-EPI 2021 (race-free)\",\"creatinine_mg_dL\":0.8,\"creatinine_time\":\"2111-07-25T08:00:00-04:00\",\"age_at_creatinine\":47,\"sex\":\"female\",\"acr_mg_g\":9.1,\"acr_time\":\"2111-07-25T08:00:00-04:00\"}}"
+}

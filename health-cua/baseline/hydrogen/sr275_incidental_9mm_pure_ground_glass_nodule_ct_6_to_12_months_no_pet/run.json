@@ -1,0 +1,11 @@
+{
+  "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-c377d291",
+  "started": "2026-12-17T02:35:01.241Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:57.154Z",
+  "seconds": 116
+}

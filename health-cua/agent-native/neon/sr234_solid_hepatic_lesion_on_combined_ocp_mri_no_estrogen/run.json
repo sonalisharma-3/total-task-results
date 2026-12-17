@@ -1,0 +1,10 @@
+{
+  "task": "sr234_solid_hepatic_lesion_on_combined_ocp_mri_no_estrogen",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-0c09d59d",
+  "started": "2026-12-16T21:44:46.019Z",
+  "exit": 0,
+  "seconds": 216
+}

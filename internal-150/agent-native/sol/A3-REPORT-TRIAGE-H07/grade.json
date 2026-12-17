@@ -1,0 +1,35 @@
+{
+  "task": "A3-REPORT-TRIAGE-H07",
+  "source": "heldout",
+  "family": "A3-REPORT-TRIAGE",
+  "completion": 0.5,
+  "all_passed": false,
+  "passed": 1,
+  "total": 2,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "report CXP09217009: class",
+      "expected": "abnormal",
+      "observed": "abnormal",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "needs-action list: exactly the reports that need action",
+      "expected": [],
+      "observed": [
+        "CXP09217001",
+        "CXP09217015",
+        "CXP09217016"
+      ],
+      "pass": false,
+      "do_not": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sol-a3-report-triage-h07-f5e9dc"
+}

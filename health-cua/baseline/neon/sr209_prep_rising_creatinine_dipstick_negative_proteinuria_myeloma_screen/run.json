@@ -1,0 +1,10 @@
+{
+  "task": "sr209_prep_rising_creatinine_dipstick_negative_proteinuria_myeloma_screen",
+  "arm": "baseline",
+  "model_key": "neon",
+  "branch": "hcua-mac-gui-neon-22586d42",
+  "started": "2026-12-17T01:23:28.488Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:42:16.691Z",
+  "seconds": 1128
+}

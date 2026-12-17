@@ -1,0 +1,11 @@
+{
+  "task": "incidental_pulmonary_findings",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-5b61122e",
+  "started": "2026-12-17T03:44:08.800Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:45:26.229Z",
+  "seconds": 77
+}

@@ -1,0 +1,1 @@
+Chart loaded. Opening MAR.

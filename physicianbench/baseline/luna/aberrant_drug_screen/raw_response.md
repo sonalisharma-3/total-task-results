@@ -1,0 +1,23 @@
+## UDS evaluation and management plan — 2023-03-26
+
+**Patient and context:** MRN6025656705, female, born 1960-02-06. The 2023 encounter note describes her as 63; the current chart display calculates her age differently. Her chart lists chronic midline low back pain, chronic right heel pain, continuous opioid dependence, and benzodiazepine dependence. Allergies are not recorded.
+
+**Medication and encounter review:** The chart lists long-term hydrocodone-acetaminophen (Norco) 10/325 mg, one tablet every six hours as needed, with recent orders dated 2023-03-09 and 2023-03-25. The March 25 plan describes a limited bridge of 50 tablets with no refills. Diazepam 5 mg daily as needed is also listed. At the March 25 telehealth visit, the patient said she had been out of medication for a few days but reported regular use and continued need. She acknowledged THC use and denied PCP or amphetamine use. The note says she and a family member understood and agreed with the plan.
+
+**March 24 urine screen:** Amphetamine **positive**, THC **positive**, PCP **positive**; benzodiazepines **negative**, barbiturates **negative**, cocaine metabolites **negative**, methadone **negative**, fentanyl **negative**, and opiates **negative**.
+
+**Interpretation:** These are presumptive screening results, not definitive proof of exposure. THC is consistent with the patient’s reported use. Amphetamine and PCP positives are unexpected and should be confirmed with GC-MS or LC-MS/MS before attributing use or making irreversible decisions; cross-reactivity, medications, assay cutoffs, and specimen factors can affect results. A negative opiate screen does not establish diversion: some assays may miss hydrocodone, and the reported medication gap of several days could explain a negative result. The negative benzodiazepine result also needs reconciliation with timing, dose, assay sensitivity, and the reported medication gap. Review the assay and cutoff with the laboratory, specimen validity, last reported doses, PDMP, and pharmacy fill history.
+
+**Assessment and management:**
+
+1. **Unexpected presumptive positives:** Discuss the results without judgment and clarify the medication, OTC product, and substance timeline. Request confirmation on the retained March 24 specimen if available, including amphetamine-type analytes and PCP. If it is unavailable, obtain a new observed specimen for definitive testing with validity assessment. Do not treat the screen alone as a confirmed diagnosis.
+
+2. **Prescribed medications not detected:** Clarify last hydrocodone and diazepam doses and reconcile dispensing history, assay characteristics, and prior screens. The results raise adherence and safety questions but do not, by themselves, establish diversion or nonadherence.
+
+3. **Pain and opioid plan:** The March 25 treating clinician documented no routine ongoing opioid prescribing from this clinic pending specialist evaluation, with a limited bridge prescription already documented: hydrocodone/APAP 10/325 mg every six hours as needed, 50 tablets, no refills. Reassess promptly; avoid dose escalation, and avoid abrupt discontinuation if physiologic dependence is likely. Review multimodal nonopioid pain treatment, safe storage, naloxone access, overdose response, and the risk of combining opioids with diazepam, alcohol, or other sedatives.
+
+4. **OUD and specialty care:** Assess DSM-5 criteria for opioid use disorder; do not diagnose OUD from the screen alone. The March 25 note documents referral to pain management for back and heel pain and an addiction/chemical-dependency e-consult to assess buprenorphine/naloxone suitability. Follow up those consultations. If OUD is identified, offer or arrange medication treatment, including buprenorphine/naloxone when appropriate, and behavioral support; continue coordinated care.
+
+5. **Decision pathway:** If definitive testing does not confirm unexpected substances and explains the prescribed-medication findings, revisit treatment collaboratively with closer monitoring. If nonprescribed substances or continued absence of prescribed medication are confirmed, discuss safety, increase monitoring, reassess the risks and benefits of full-agonist opioids, and offer addiction treatment. Coordinate with addiction medicine for OUD or complex polysubstance use; arrange urgent evaluation for acute intoxication, respiratory depression, or significant withdrawal risk.
+
+I added the assessment and decision pathway to the patient’s EHR note. The EHR order composer did not present a selectable confirmatory LC-MS/MS test, so I did not submit a free-text order as if it were a valid lab order; the note specifies the requested confirmation and follow-up.

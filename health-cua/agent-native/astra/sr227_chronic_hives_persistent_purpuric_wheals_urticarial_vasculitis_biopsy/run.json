@@ -1,0 +1,10 @@
+{
+  "task": "sr227_chronic_hives_persistent_purpuric_wheals_urticarial_vasculitis_biopsy",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-ec1463d6",
+  "started": "2026-12-16T21:42:02.790Z",
+  "exit": 0,
+  "seconds": 51
+}

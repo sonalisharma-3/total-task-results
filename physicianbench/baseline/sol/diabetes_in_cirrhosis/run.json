@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_in_cirrhosis",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-009132fb",
+  "started": "2026-12-17T03:33:20.892Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:35:03.267Z",
+  "seconds": 102
+}

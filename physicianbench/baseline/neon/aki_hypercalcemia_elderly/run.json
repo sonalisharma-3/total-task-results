@@ -1,0 +1,11 @@
+{
+  "task": "aki_hypercalcemia_elderly",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-fc0b5ade",
+  "started": "2026-12-17T03:22:28.685Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:25:41.871Z",
+  "seconds": 193
+}

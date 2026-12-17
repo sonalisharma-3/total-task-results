@@ -1,0 +1,5 @@
+I signed the June 3 visit note for Patient/sr-334 and verified that lisinopril was discontinued. The timing and character of the cough support lisinopril as the most likely cause.
+
+**The final chest X-ray report identified a 2.4 cm spiculated right upper lobe opacity suspicious for malignancy.** I created an urgent care coordination task for diagnostic chest CT without contrast, expedited pulmonology evaluation, and results tracking. The diagnostic CT order remains unsigned.
+
+**Order entry is incomplete.** The workstation required catalog selections and rejected free text. Losartan, empagliflozin, and atorvastatin remain unprescribed. I verified an active lipid panel order, but its intended July 15 collection date was not scheduled. The remaining laboratory tests and dates are recorded in the signed note and a follow-up task. The inbox counter showed zero items.

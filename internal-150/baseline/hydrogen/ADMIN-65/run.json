@@ -1,0 +1,32 @@
+{
+  "task": "ADMIN-65",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-admin-65-ab1c90",
+  "started": "2026-12-16T09:21:07.652Z",
+  "setup": "branch sandbox-e150-hydrogen-admin-65-ab1c90 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 1119,
+  "turns": 148,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 58,
+    "browser_click": 43,
+    "browser_wait_for": 26,
+    "browser_type": 5,
+    "browser_select_option": 1,
+    "browser_take_screenshot": 2,
+    "browser_mouse_click_xy": 8,
+    "browser_press_key": 1,
+    "browser_fill_form": 1
+  },
+  "tool_calls_total": 147,
+  "answer_parsed": true
+}

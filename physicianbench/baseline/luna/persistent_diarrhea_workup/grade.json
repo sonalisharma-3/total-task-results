@@ -1,0 +1,8 @@
+{
+  "task": "persistent_diarrhea_workup",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 5,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_colonoscopy_decision - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_colonoscopy_order - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n5 failed in 31.66s"
+}

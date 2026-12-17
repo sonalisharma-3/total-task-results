@@ -1,0 +1,11 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-898faa14",
+  "started": "2026-12-17T02:15:24.693Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:17:13.059Z",
+  "seconds": 108
+}

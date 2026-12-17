@@ -1,0 +1,28 @@
+{
+  "task": "REASONING-62",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "gpt-6-luna",
+  "model_key": "luna",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-luna-reasoning-62-9231b7",
+  "started": "2026-12-16T19:26:24.571Z",
+  "setup": "branch sandbox-e150-luna-reasoning-62-9231b7 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 185,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 23,
+    "browser_click": 17,
+    "browser_wait_for": 3,
+    "browser_type": 2,
+    "browser_press_key": 1,
+    "browser_take_screenshot": 1
+  },
+  "tool_calls_total": 49,
+  "answer_parsed": true
+}

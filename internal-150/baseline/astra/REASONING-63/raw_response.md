@@ -1,0 +1,1 @@
+{"ordered":null,"drug_order_count":null,"mar_admin_count":null,"error":"The patient record did not load, so I could not verify the medication orders or MAR."}

@@ -1,0 +1,11 @@
+{
+  "task": "trd_augmentation",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-fc997aa1",
+  "started": "2026-12-17T04:17:19.935Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:19:00.204Z",
+  "seconds": 100
+}

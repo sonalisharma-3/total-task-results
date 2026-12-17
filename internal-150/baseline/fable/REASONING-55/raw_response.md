@@ -1,0 +1,1 @@
+The backend keeps failing to answer ("Failed to fetch", retry hanging). Closing Pharmacy and going back to the EHR chart to try again.

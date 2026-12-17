@@ -1,0 +1,11 @@
+{
+  "task": "trd_refill_review",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-c3b20a3a",
+  "started": "2026-12-17T04:18:04.698Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:19:35.302Z",
+  "seconds": 91
+}

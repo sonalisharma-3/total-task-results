@@ -1,0 +1,11 @@
+{
+  "task": "neurological_weakness_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-99795516",
+  "started": "2026-12-17T03:54:24.397Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:55:30.237Z",
+  "seconds": 66
+}

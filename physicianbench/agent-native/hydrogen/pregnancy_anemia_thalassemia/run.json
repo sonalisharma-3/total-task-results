@@ -1,0 +1,11 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-b2d84054",
+  "started": "2026-12-17T03:05:18.883Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:08:05.739Z",
+  "seconds": 167
+}

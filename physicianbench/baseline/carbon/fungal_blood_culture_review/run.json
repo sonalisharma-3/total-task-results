@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-gui-carbon-7715d684",
+  "started": "2026-12-16T22:58:54.619Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:08:22.011Z",
+  "duration_sec": 567
+}

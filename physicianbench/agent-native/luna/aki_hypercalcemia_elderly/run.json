@@ -1,0 +1,11 @@
+{
+  "task": "aki_hypercalcemia_elderly",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-an-luna-36fb135b",
+  "started": "2026-12-17T01:31:27.942Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:40:25.888Z",
+  "seconds": 538
+}

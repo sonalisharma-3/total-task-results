@@ -1,0 +1,3 @@
+I signed and verified the pulmonary e-consult note for Patient/sr-288. The posterior right upper lobe nodule measured 5 mm on the scanned November 2022 report and 11 mm on the May 2024 CTA. Assuming both reports describe the same lesion, the estimated volume doubling time is **162 days**. The Mayo model estimates malignancy risk at **about 21%**, and the reported growth adds concern.
+
+The note recommends prompt FDG PET/CT, expedited thoracic surgery evaluation, and direct comparison with the outside CT images. **No orders were signed.** The EHR required a catalog selection and returned no selectable PET/CT entry, and I did not find a way to place the thoracic surgery referral. There was no matching inbox item available to mark done.

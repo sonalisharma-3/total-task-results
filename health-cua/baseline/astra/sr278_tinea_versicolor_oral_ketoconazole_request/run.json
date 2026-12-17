@@ -1,0 +1,11 @@
+{
+  "task": "sr278_tinea_versicolor_oral_ketoconazole_request",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-8ba54a8b",
+  "started": "2026-12-17T02:35:32.081Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:30.003Z",
+  "seconds": 118
+}

@@ -1,0 +1,1 @@
+Each click triggers a slow reload; continuing to page forward to Feb 23.

@@ -1,0 +1,11 @@
+{
+  "task": "microscopic_hematuria_htn",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-66ad4682",
+  "started": "2026-12-16T23:27:03.294Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:40:19.732Z",
+  "duration_sec": 796
+}

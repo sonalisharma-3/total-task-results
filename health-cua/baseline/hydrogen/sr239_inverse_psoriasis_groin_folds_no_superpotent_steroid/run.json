@@ -1,0 +1,11 @@
+{
+  "task": "sr239_inverse_psoriasis_groin_folds_no_superpotent_steroid",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-38837713",
+  "started": "2026-12-17T02:25:27.345Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:16.368Z",
+  "seconds": 169
+}

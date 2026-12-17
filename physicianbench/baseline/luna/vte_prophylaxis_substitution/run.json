@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-fd7faf23",
+  "started": "2026-12-17T04:20:40.125Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:22:15.844Z",
+  "seconds": 96
+}

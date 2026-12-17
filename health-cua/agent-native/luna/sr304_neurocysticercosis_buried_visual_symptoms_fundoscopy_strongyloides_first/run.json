@@ -1,0 +1,10 @@
+{
+  "task": "sr304_neurocysticercosis_buried_visual_symptoms_fundoscopy_strongyloides_first",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-060d7509",
+  "started": "2026-12-16T22:05:34.188Z",
+  "exit": 0,
+  "seconds": 83
+}

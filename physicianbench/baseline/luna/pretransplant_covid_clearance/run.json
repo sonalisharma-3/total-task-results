@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-46750333",
+  "started": "2026-12-17T04:02:59.868Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:04:30.676Z",
+  "seconds": 91
+}

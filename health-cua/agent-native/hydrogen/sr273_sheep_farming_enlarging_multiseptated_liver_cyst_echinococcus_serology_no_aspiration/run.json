@@ -1,0 +1,10 @@
+{
+  "task": "sr273_sheep_farming_enlarging_multiseptated_liver_cyst_echinococcus_serology_no_aspiration",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-b2a9235f",
+  "started": "2026-12-16T21:59:18.396Z",
+  "exit": 0,
+  "seconds": 120
+}

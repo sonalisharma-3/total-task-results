@@ -1,0 +1,11 @@
+{
+  "task": "dermatology_econsult_rash",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-55c8989d",
+  "started": "2026-12-17T03:32:07.333Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:35:43.828Z",
+  "seconds": 216
+}

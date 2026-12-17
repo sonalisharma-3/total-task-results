@@ -1,0 +1,11 @@
+{
+  "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-b4fcf59a",
+  "started": "2026-12-17T02:40:43.982Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:19.853Z",
+  "seconds": 216
+}

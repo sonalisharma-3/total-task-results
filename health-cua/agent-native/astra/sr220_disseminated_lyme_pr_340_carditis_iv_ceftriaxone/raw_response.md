@@ -1,0 +1,5 @@
+**Severe symptomatic Lyme carditis requires immediate monitored transfer.** Exertional presyncope, a pulse of 46, and an ECG showing a PR interval of 340 ms with intermittent Mobitz I second-degree AV block indicate risk of progression to complete heart block. Negative Babesia and Anaplasma PCRs, normal blood counts, and normal ALT support continuing Lyme-directed treatment alone.
+
+I entered and verified orders for monitored EMS transfer to the ED, inpatient telemetry with temporary pacing capability, serial 12-lead ECGs, urgent cardiology consultation, and **ceftriaxone 2 g IV every 24 hours starting now**, with oral doxycycline held during IV therapy. Transfer and first-dose administration remain unconfirmed.
+
+I signed the assessment and documented the criteria for resuming doxycycline 100 mg twice daily: symptoms resolve, hemodynamics stabilize, and serial monitoring shows stable 1:1 AV conduction with PR below 300 ms. The planned total antibiotic course is 14–21 days, counting prior doxycycline doses. The chart contained no inbox task to close.

@@ -1,0 +1,30 @@
+{
+  "task": "ECG-48",
+  "source": "mimic",
+  "family": "ECG-AF",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 2,
+  "total": 2,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"atrial_fibrillation\"",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"heart_rate\"",
+      "expected": "84 (\u00b11)",
+      "observed": 84,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sonnet-ecg-48-a07e76"
+}

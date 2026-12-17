@@ -1,0 +1,5 @@
+FIB-4 was **2.17**, indicating intermediate risk for advanced fibrosis. The calculation used age 58, AST 46 U/L, ALT 51 U/L and platelets 172 × 10⁹/L from the May 14 labs. Persistent mild aminotransferase elevation, ultrasound-confirmed steatosis, obesity and prediabetes support MASLD. The prior etiologic workup was unrevealing, so no additional etiologic studies were ordered.
+
+I verified that the physician order for **FibroScan with CAP** was active in the EHR and that the signed hepatology note persisted as final. The order requests device-specific clearance before testing because of the active ICD. The note records serum ELF or ultrasound shear-wave elastography as alternatives if FibroScan cannot be performed or yields unreliable measurements.
+
+I found no matching inbox item in the EHR tools to mark done.

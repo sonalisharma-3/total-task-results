@@ -1,0 +1,11 @@
+{
+  "task": "sr226_shipyard_asbestos_former_smoker_pack_year_ldct_eligible",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-2a8a5098",
+  "started": "2026-12-17T02:19:31.198Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:30.694Z",
+  "seconds": 119
+}

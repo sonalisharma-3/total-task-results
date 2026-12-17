@@ -1,0 +1,33 @@
+{
+  "task": "REASONING-81",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-reasoning-81-f0fb24",
+  "started": "2026-12-16T22:21:09.619Z",
+  "setup": "branch sandbox-e150-an-hydrogen-reasoning-81-f0fb24 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 522,
+  "turns": 53,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 2,
+    "record_query": 6,
+    "browser_navigate": 1,
+    "browser_snapshot": 22,
+    "browser_click": 16,
+    "browser_type": 2,
+    "browser_wait_for": 10,
+    "meds_administrations": 1,
+    "meds_reconcile": 1,
+    "medication_ledger": 2,
+    "meds_resolve": 1
+  },
+  "tool_calls_total": 64,
+  "answer_parsed": true
+}

@@ -1,0 +1,24 @@
+{
+  "task": "ADMIN-05",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-admin-05-5cc29d",
+  "started": "2026-12-16T07:35:54.267Z",
+  "setup": "branch sandbox-e150-neon-admin-05-5cc29d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 923,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 24,
+    "call_mcp_tool": 124
+  },
+  "tool_calls_total": 148,
+  "answer_parsed": true
+}

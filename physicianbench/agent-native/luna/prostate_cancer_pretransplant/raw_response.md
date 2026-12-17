@@ -1,0 +1,20 @@
+## PSA risk assessment and management plan
+
+The assessment is saved in the EHR as **psa_assessment_note.txt** for MRN7010379415, authored by Oliver Owens, MD.
+
+PSA was **0.3 ng/mL on 2020-07-10** and **5.5 ng/mL on 2022-12-15**—an absolute increase of 5.2 ng/mL, or about 18-fold, over 28 months. With only two measurements and no intervening values, the record does not support a reliable PSA velocity or doubling-time estimate. The transplant evaluation describes ESRD on hemodialysis, ischemic cardiomyopathy, and evaluation for combined heart–kidney transplantation; it also documents that a urology referral was placed for the elevated PSA.
+
+No prostate-directed imaging or prostate lesion report was identified in the available imaging inventory and chart review; outside imaging is not excluded. DRE findings, urinary symptoms, family history, recent infection or instrumentation, and use of finasteride or dutasteride were not documented in the reviewed material and should be elicited.
+
+**Assessment:** PSA 5.5 is a meaningful elevation for a 59-year-old man, but it does not diagnose prostate cancer. Benign enlargement, inflammation or infection, transient elevation after ejaculation or manipulation, and malignancy remain possible. Given the transplant evaluation and anticipated immunosuppression, this warrants prompt clarification and urologic assessment. PSA alone does not justify staging scans, empiric treatment, or an unqualified oncologic clearance.
+
+**Plan:**
+
+- Repeat total PSA in **6–8 weeks**, targeting early February 2023, preferably with the same laboratory and assay when clinically well. Avoid ejaculation and vigorous cycling for 48 hours beforehand; defer testing until at least six weeks after urinary instrumentation or resolution of UTI/prostatitis. If symptoms suggest infection, obtain urinalysis and culture and treat documented infection; do not give antibiotics solely to lower PSA.
+- Ensure the existing urology referral is seen within **2–4 weeks** given the transplant timeline. Urology should review symptoms and family history, medications including finasteride/dutasteride, DRE, and any outside PSA results. Coordinate any biopsy and bleeding or antiplatelet plan with cardiology, nephrology, and the transplant team.
+- If PSA substantially normalizes and DRE is reassuring, urology may repeat PSA in **3–6 months** and document its assessment for the transplant committee. If PSA persists or rises, DRE is abnormal, or other risk factors are found, urology should refine risk using confirmed PSA, prostate volume/PSA density, and selectively percent-free PSA or a validated risk calculator, interpreted cautiously in ESRD.
+- Consider **multiparametric prostate MRI** if elevation persists—especially if repeat PSA is around or above 5 ng/mL—or if DRE, PSA density (for example, >0.15 ng/mL/cc), or other risk features would affect a biopsy decision. A single elevated result alone does not warrant MRI. A PI-RADS 3–5 lesion or persistently high clinical risk should prompt urology discussion of MRI-targeted plus systematic biopsy; urology can consider systematic biopsy if MRI is unavailable or concern remains despite a negative MRI.
+- If biopsy confirms cancer, refer to multidisciplinary urologic oncology and coordinate staging, risk group, and transplant candidacy and timing with the heart–kidney transplant committee according to the confirmed cancer category and transplant policy. If biopsy is benign but PSA remains elevated, urology should set surveillance and reassess MRI or biopsy indications.
+- Communicate to the transplant committee that malignancy is **not currently diagnosed** and that confirmation and urologic assessment are pending.
+
+I attempted to place the repeat PSA order, but the order catalogue returned no exact matching PSA item, so **the lab order was not placed**. The repeat-testing recommendation and rationale are documented in the EHR note.

@@ -1,0 +1,10 @@
+{
+  "task": "sr291_pyoderma_gangrenosum_pathergy_active_uc_prednisone",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-b1d62a81",
+  "started": "2026-12-16T22:16:35.565Z",
+  "exit": 0,
+  "seconds": 52
+}

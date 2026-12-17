@@ -1,0 +1,11 @@
+{
+  "task": "sr339_pulsatile_tinnitus_normal_magnified_otoscopy_vascular_imaging_audiogram_bp",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-c71c2379",
+  "started": "2026-12-17T02:34:49.889Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:52.962Z",
+  "seconds": 63
+}

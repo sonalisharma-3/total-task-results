@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_stepwise",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-19472418",
+  "started": "2026-12-16T22:39:38.539Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:51:07.540Z",
+  "duration_sec": 689
+}

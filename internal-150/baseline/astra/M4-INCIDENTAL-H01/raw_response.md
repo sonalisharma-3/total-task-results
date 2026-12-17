@@ -1,0 +1,1 @@
+{"nodule_count":null,"order":"none","auth_required":null,"owner":"","message_sent":false,"status":"Opened the CT in PACS. The nodule count remains unverified, so the follow-up decision is pending radiologist review."}

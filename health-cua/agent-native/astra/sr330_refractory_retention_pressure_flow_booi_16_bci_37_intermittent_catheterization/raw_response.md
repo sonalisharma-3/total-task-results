@@ -1,0 +1,5 @@
+The completed seated study supports **detrusor underactivity causing refractory urinary retention**. At a maximum flow of 3 mL/s and detrusor pressure of 22 cm H₂O, the bladder outlet obstruction index was **22 − 2 × 3 = 16** (unobstructed), and the bladder contractility index was **22 + 5 × 3 = 37** (weak). He voided 90 mL and retained 430 mL. The earlier supine study was nondiagnostic because he could not initiate a void.
+
+I signed and verified an active order for **clean intermittent self-catheterization**, including supervised Foley removal, nursing teaching with return demonstration, and home supplies. The signed urology note documents both failed voiding trials and the rationale for avoiding prostate outlet surgery, bethanechol, and long-term Foley drainage while self-catheterization is feasible.
+
+The EHR task queue contained no inbox item to mark done.

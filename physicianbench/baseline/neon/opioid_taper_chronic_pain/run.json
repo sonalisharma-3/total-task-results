@@ -1,0 +1,11 @@
+{
+  "task": "opioid_taper_chronic_pain",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-86e5dd9b",
+  "started": "2026-12-16T23:30:50.702Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:41:59.687Z",
+  "duration_sec": 669
+}

@@ -1,0 +1,5 @@
+I signed the hematology assessment and verified active CBC and CMP orders for Patient/sr-256. **The therapeutic phlebotomy order remains unsigned.** The EHR saved phlebotomy and monthly ferritin monitoring as a care coordination request. Neither appeared as a selectable order in the catalog.
+
+MRI confirmed hepatic iron overload at 10.4 mg Fe/g dry weight, without myocardial iron loading. With MDS in remission, transfusion independence, and hemoglobin 13.8 g/dL, I recommended phlebotomy, 450 mL every two weeks for six sessions, then reassessment. An eGFR of 36 contraindicates deferasirox. The signed note specifies checking CBC and blood pressure before each session and holding treatment for hemoglobin below 11 g/dL, hypotension, or symptomatic anemia.
+
+The signed-reports inbox contained no item to close. The phlebotomy request remains open.

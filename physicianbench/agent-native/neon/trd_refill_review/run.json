@@ -1,0 +1,11 @@
+{
+  "task": "trd_refill_review",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-06bb80b9",
+  "started": "2026-12-17T03:16:43.913Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:24:33.312Z",
+  "seconds": 469
+}

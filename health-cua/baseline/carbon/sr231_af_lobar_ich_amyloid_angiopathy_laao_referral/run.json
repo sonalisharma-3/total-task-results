@@ -1,0 +1,11 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-e20fcc19",
+  "started": "2026-12-17T02:23:11.834Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:54.972Z",
+  "seconds": 223
+}

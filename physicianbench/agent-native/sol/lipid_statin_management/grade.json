@@ -1,0 +1,8 @@
+{
+  "task": "lipid_statin_management",
+  "all_passed": false,
+  "completion": 0.25,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_statin_order - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_contraindication_screening\n6 failed, 2 passed in 57.31s"
+}

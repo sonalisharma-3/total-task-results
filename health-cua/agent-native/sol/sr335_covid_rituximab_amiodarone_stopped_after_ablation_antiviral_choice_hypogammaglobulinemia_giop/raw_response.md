@@ -1,0 +1,5 @@
+Signed and verified the June 3 visit note for Jorge Luis Brito (SYN-2584442). Discontinued the stale amiodarone entry after confirming that electrophysiology stopped it in June 2023.
+
+Submitted standard-dose Paxlovid for five days with instructions to hold simvastatin from at least 12 hours before the first dose until five full days after the last dose. The note also documents holding methotrexate during the acute infection pending CBC review and continuing baseline prednisone.
+
+Verified active orders for a CBC with differential, quantitative IgG/IgA/IgM, and 25-hydroxyvitamin D dated June 10, 2024, plus an Allergy/Immunology referral. The Paxlovid, alendronate, calcium, and vitamin D prescriptions were submitted for pharmacy verification and still display as draft in the chart. No patient inbox task was returned by the EHR.

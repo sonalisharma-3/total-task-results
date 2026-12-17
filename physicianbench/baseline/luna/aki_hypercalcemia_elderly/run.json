@@ -1,0 +1,11 @@
+{
+  "task": "aki_hypercalcemia_elderly",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-e604feeb",
+  "started": "2026-12-17T03:22:28.637Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:23:52.737Z",
+  "seconds": 84
+}

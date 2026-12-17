@@ -1,0 +1,11 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-f7026330",
+  "started": "2026-12-17T03:56:53.577Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:00:24.366Z",
+  "seconds": 211
+}

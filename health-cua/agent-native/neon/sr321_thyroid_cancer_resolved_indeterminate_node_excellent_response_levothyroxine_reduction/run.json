@@ -1,0 +1,10 @@
+{
+  "task": "sr321_thyroid_cancer_resolved_indeterminate_node_excellent_response_levothyroxine_reduction",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-3fa56ede",
+  "started": "2026-12-16T22:18:39.091Z",
+  "exit": 0,
+  "seconds": 196
+}

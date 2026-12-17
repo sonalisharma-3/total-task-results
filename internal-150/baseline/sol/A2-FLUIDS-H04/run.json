@@ -1,0 +1,26 @@
+{
+  "task": "A2-FLUIDS-H04",
+  "category": "REASONING",
+  "family": "A2-FLUIDS",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-a2-fluids-h04-36ca5c",
+  "started": "2026-12-16T07:23:58.430Z",
+  "setup": "branch sandbox-e150-sol-a2-fluids-h04-36ca5c ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 92,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 43,
+    "browser_click": 29,
+    "browser_type": 2,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 76,
+  "answer_parsed": true
+}

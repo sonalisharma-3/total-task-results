@@ -1,0 +1,11 @@
+{
+  "task": "sr242_chagas_seropositive_donor_pregnancy_confirmatory_serology_ecg_no_benznidazole",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-08f38c6d",
+  "started": "2026-12-17T02:26:03.675Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:46.116Z",
+  "seconds": 102
+}

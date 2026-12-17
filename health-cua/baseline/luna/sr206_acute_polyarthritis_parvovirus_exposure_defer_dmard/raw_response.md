@@ -1,0 +1,3 @@
+I reviewed the chart and saved a draft assessment for Patient SYN-6957441. It records the acute 16-day symmetric polyarthritis, lacy rash and classroom exposure, the mildly positive RF with negative anti-CCP, inflammatory markers and CBC findings, and a differential led by parvovirus B19 arthritis versus early seronegative RA or connective tissue disease. It recommends deferring DMARD therapy while evaluating for infection and following symptoms.
+
+The work is **not complete**: I did not successfully sign the note or place signed lab orders. The EHR accepted free text in the order search, but I could not confirm that it selected a catalog test, so I left the order unsigned. I also did not mark an inbox item done; the EHR showed no inbox items.

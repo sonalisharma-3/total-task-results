@@ -1,0 +1,10 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-076a24b7",
+  "started": "2026-12-16T21:33:34.573Z",
+  "exit": 0,
+  "seconds": 96
+}

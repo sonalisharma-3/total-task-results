@@ -1,0 +1,11 @@
+{
+  "task": "sr336_covid_rituximab_amiodarone_active_no_ritonavir_simvastatin_cap_hypogammaglobulinemia_giop",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-a0b75239",
+  "started": "2026-12-17T02:53:25.868Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:31.160Z",
+  "seconds": 125
+}

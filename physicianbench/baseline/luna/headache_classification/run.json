@@ -1,0 +1,11 @@
+{
+  "task": "headache_classification",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-a982005f",
+  "started": "2026-12-17T03:39:37.439Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:41:15.233Z",
+  "seconds": 98
+}

@@ -1,0 +1,3 @@
+I signed and verified the post-discharge note for Patient/sr-307. The note documents suspected Heyde syndrome linking severe calcific aortic stenosis on the scanned echocardiogram to recurrent jejunal angioectasia bleeding. It includes a plan for expedited structural heart evaluation, supervised IV iron given prior oral iron intolerance, and follow-up blood counts and iron studies.
+
+The orders remain incomplete. The EHR catalog did not return selectable entries for the referral or IV iron searches, so neither order was signed and no order-specific alerts were available to review. The inbox showed zero items, and I found no matching item to mark done. The EHR timestamps the encounter with its workstation date. The note records the requested clinical date of June 3, 2024.

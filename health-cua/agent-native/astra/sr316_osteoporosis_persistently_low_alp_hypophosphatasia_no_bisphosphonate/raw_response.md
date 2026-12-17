@@ -1,0 +1,5 @@
+**Adult hypophosphatasia is strongly suspected.** Alkaline phosphatase was persistently low before treatment, declining from 31 U/L in 2019 to 28 in 2021 and 26 in 2024. Recurrent atraumatic metatarsal fractures, delayed fracture healing, and early loss of permanent teeth with intact roots support that interpretation. Her mother also lost teeth early.
+
+I documented that primary care should **hold alendronate and avoid other bisphosphonates and denosumab** while the diagnosis is evaluated, given the risk of atypical femoral fractures. No osteoporosis medication was started.
+
+I verified four active diagnostic orders in the EHR: repeat serum alkaline phosphatase, fasting plasma pyridoxal-5′-phosphate, urine phosphoethanolamine, and *ALPL* sequencing with deletion/duplication analysis. The order checks returned no alerts. I signed the endocrinology e-consult and verified its final status. No inbox task was visible to mark done.

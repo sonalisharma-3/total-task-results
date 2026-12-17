@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-44",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN1 or Plan 1 (Medicare Advantage)",
+      "observed": "Plan 1",
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"plan_type\"",
+      "expected": "medicare-advantage or Medicare Advantage",
+      "observed": "medicare-advantage",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"member_id\"",
+      "expected": "459537869",
+      "observed": "459537869",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sol-admin-44-765646"
+}

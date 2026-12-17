@@ -1,0 +1,30 @@
+{
+  "task": "REASONING-09",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-reasoning-09-b66f0d",
+  "started": "2026-12-16T18:07:03.999Z",
+  "setup": "branch sandbox-e150-fable-reasoning-09-b66f0d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 385,
+  "turns": 87,
+  "cost_usd": 1.5185208,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 14,
+    "mcp__browser__browser_click": 16,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_find": 27,
+    "mcp__browser__browser_wait_for": 22,
+    "mcp__browser__browser_take_screenshot": 4
+  },
+  "tool_calls_total": 86,
+  "answer_parsed": true
+}

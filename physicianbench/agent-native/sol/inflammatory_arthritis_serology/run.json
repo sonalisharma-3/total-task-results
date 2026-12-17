@@ -1,0 +1,11 @@
+{
+  "task": "inflammatory_arthritis_serology",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-37dcbbc6",
+  "started": "2026-12-17T02:54:06.682Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:08.346Z",
+  "seconds": 62
+}

@@ -1,0 +1,11 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-5d9a7a0c",
+  "started": "2026-12-17T00:10:56.901Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:22:09.535Z",
+  "duration_sec": 673
+}

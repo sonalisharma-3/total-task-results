@@ -1,0 +1,11 @@
+{
+  "task": "cardiac_valve_mass",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-31358ee5",
+  "started": "2026-12-17T02:38:03.541Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:47.556Z",
+  "seconds": 704
+}

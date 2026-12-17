@@ -1,0 +1,11 @@
+{
+  "task": "sr337_post_polypectomy_bleed_piecemeal_emr_6_month_colonoscopy_clopidogrel_iron",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-43284850",
+  "started": "2026-12-17T02:53:51.833Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:22.840Z",
+  "seconds": 211
+}

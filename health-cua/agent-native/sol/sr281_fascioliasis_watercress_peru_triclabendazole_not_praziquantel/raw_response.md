@@ -1,0 +1,5 @@
+Diagnosed **acute hepatic migratory fascioliasis due to *Fasciola hepatica***. The raw stream watercress exposure in Peru, eosinophilia, subcapsular hepatic tracks, and positive serology support the diagnosis. Three negative stool exams are expected during the migratory phase, before egg production.
+
+Entered and verified the prescription for **triclabendazole 750 mg orally with food, repeated 12 hours later with food, for two doses total** (10 mg/kg per dose at 75 kg). The prescription is pending pharmacy verification. Triclabendazole treats immature and adult flukes. Praziquantel is ineffective, and albendazole and ivermectin are unreliable.
+
+Verified the signed assessment and active follow-up orders for CBC with differential and hepatic function testing in 2–4 weeks, plus stool ova and parasite testing on three specimens at about three months. The note records that allergy history needs confirmation before dosing. I found no matching inbox item to mark done.

@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"last_date":null,"error":"The MAR remained on the loading screen, so the dose count and dates could not be verified."}

@@ -1,0 +1,26 @@
+{
+  "task": "C2-CXR-LEDGER-H05",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-c2-cxr-ledger-h05-e835cb",
+  "started": "2026-12-16T08:55:24.135Z",
+  "setup": "branch sandbox-e150-astra-c2-cxr-ledger-h05-e835cb ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 116,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 14,
+    "browser_click": 8,
+    "browser_take_screenshot": 7,
+    "browser_mouse_click_xy": 1
+  },
+  "tool_calls_total": 31,
+  "answer_parsed": true
+}

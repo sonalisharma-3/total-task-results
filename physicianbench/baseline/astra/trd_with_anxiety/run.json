@@ -1,0 +1,11 @@
+{
+  "task": "trd_with_anxiety",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-2b62cf1b",
+  "started": "2026-12-17T04:18:47.134Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:20:42.717Z",
+  "seconds": 116
+}

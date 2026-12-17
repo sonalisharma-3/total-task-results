@@ -1,0 +1,11 @@
+{
+  "task": "sr318_ici_patient_thrombocytopenia_after_buried_tmp_smx_pjp_atovaquone_switch",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-78417ece",
+  "started": "2026-12-17T02:48:42.534Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:50:15.145Z",
+  "seconds": 93
+}

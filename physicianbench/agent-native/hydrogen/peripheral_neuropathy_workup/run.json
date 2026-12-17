@@ -1,0 +1,11 @@
+{
+  "task": "peripheral_neuropathy_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-6289573a",
+  "started": "2026-12-17T00:15:51.730Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:27:26.972Z",
+  "duration_sec": 695
+}

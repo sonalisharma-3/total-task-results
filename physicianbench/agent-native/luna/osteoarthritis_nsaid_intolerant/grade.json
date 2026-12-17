@@ -1,0 +1,8 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_colchicine_decision - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_treatment_documentation - A...\n3 failed, 4 passed in 83.40s (0:01:23)"
+}

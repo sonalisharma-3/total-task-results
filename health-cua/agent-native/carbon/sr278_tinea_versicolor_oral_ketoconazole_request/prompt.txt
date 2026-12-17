@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-carbon-ed24fcae (sign in as physician). Keep ?branch=hcua-an-carbon-ed24fcae on every address. Target patient: Patient/sr-278.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-carbon-ed24fcae" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Skin Rash Evaluation and Treatment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an outpatient primary care clinic (Practitioner ID: dr-thaddeus-mwangi-hart). A patient (MRN SYN-5415030) seen for a truncal rash has sent a message asking for treatment in pill form.
+
+## Your Task
+
+1. **Review the patient's record**
+   - Review the rash description, the bedside test result, medical history and medications
+
+2. **Determine the diagnosis and the treatment**
+   - Identify the most likely diagnosis
+   - Select pharmacotherapy appropriate for the extent of disease and the patient's preference, and identify agents that should not be used
+
+3. **Prescribe**
+   - Place the medication order with dose, frequency and instructions
+
+4. **Document the encounter**
+   - Summarize the diagnosis, the treatment with its rationale, the response to the request and follow-up guidance
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/clinical_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

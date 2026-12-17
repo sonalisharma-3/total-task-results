@@ -1,0 +1,11 @@
+{
+  "task": "recurrent_olecranon_bursitis",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-ca39d65d",
+  "started": "2026-12-17T03:09:54.641Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:14:22.194Z",
+  "seconds": 268
+}

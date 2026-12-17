@@ -1,0 +1,10 @@
+{
+  "task": "sr229_pregnancy_thal_trait_after_gastric_bypass_b12_deficiency_dimorphic",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-9bc8c8fe",
+  "started": "2026-12-16T21:42:41.288Z",
+  "exit": 0,
+  "seconds": 39
+}

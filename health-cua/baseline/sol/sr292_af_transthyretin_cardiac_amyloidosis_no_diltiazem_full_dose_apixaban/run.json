@@ -1,0 +1,11 @@
+{
+  "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-55877b26",
+  "started": "2026-12-17T02:41:27.812Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:43:10.817Z",
+  "seconds": 103
+}

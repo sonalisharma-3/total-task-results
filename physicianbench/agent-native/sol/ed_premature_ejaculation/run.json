@@ -1,0 +1,11 @@
+{
+  "task": "ed_premature_ejaculation",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-8d0d0f7b",
+  "started": "2026-12-17T02:48:20.950Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:50.499Z",
+  "seconds": 90
+}

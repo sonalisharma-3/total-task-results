@@ -1,0 +1,11 @@
+{
+  "task": "aki_hypercalcemia_elderly",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-3f0b057c",
+  "started": "2026-12-16T22:24:57.601Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:30:32.184Z",
+  "duration_sec": 335
+}

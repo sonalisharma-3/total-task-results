@@ -1,0 +1,11 @@
+{
+  "task": "asbestos_exposure",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-mac-an-sol-00f7adfe",
+  "started": "2026-12-17T01:51:34.553Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:59:49.760Z",
+  "seconds": 495
+}

@@ -1,0 +1,1 @@
+The site is back; reopening the EHR and the patient chart.

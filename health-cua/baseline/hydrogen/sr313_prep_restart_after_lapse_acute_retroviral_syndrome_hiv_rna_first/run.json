@@ -1,0 +1,11 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-732f6e12",
+  "started": "2026-12-17T02:47:21.759Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:19.910Z",
+  "seconds": 118
+}

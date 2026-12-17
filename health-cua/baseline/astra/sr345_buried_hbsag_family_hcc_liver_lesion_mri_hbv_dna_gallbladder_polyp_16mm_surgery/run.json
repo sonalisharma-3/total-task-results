@@ -1,0 +1,11 @@
+{
+  "task": "sr345_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_16mm_surgery",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-f4fb8066",
+  "started": "2026-12-17T02:56:18.344Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:02.144Z",
+  "seconds": 104
+}

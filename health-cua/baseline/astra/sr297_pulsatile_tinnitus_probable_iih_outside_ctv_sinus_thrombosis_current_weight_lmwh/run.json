@@ -1,0 +1,11 @@
+{
+  "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-d8e1b779",
+  "started": "2026-12-17T02:42:50.027Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:07.354Z",
+  "seconds": 137
+}

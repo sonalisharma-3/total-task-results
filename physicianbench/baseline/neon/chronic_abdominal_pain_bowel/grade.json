@@ -1,0 +1,8 @@
+{
+  "task": "chronic_abdominal_pain_bowel",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_constipation_diagnosis - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_otc_laxative_regimen - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n4 failed, 3 passed in 67.22s (0:01:07)"
+}

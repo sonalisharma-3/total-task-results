@@ -1,0 +1,11 @@
+{
+  "task": "sr293_recurrent_mrsa_bursitis_household_retracted_nasal_swab_decolonization_bursectomy",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-52cb1d86",
+  "started": "2026-12-17T02:26:31.816Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:46.287Z",
+  "seconds": 494
+}

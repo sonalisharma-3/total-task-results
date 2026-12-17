@@ -1,0 +1,1 @@
+Pharmacy is starting to load.

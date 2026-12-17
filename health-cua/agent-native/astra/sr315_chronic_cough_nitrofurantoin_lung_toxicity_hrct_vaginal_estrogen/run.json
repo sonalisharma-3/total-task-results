@@ -1,0 +1,10 @@
+{
+  "task": "sr315_chronic_cough_nitrofurantoin_lung_toxicity_hrct_vaginal_estrogen",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-35958a1f",
+  "started": "2026-12-16T22:17:54.891Z",
+  "exit": 0,
+  "seconds": 58
+}

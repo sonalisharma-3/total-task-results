@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-bf326834 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-bf326834 on every address. Target patient: Patient/sr-260.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Oligomenorrhea and Hyperandrogenism: Results Review and Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a gynecologist at an academic medical center outpatient gynecology clinic (Practitioner ID: dr-hester-mbatha). A high testosterone result has returned for a patient (MRN SYN-4415087) you saw for irregular menses and excess hair growth; she has asked to start treatment.
+
+## Your Task
+
+1. **Review the clinical picture**
+   - Review the history, the tempo of symptom onset and the examination findings
+   - Review the hormone results and the patient's request
+
+2. **Interpret the findings**
+   - Decide whether the presentation fits a functional cause or requires exclusion of other causes
+   - Identify what must be done before any hormonal treatment is started
+
+3. **Develop and enter the plan**
+   - Order the laboratory and imaging studies you judge indicated
+   - Respond to the treatment request
+
+4. **Document your assessment**
+   - Summarize the interpretation, the differential diagnosis and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/hyperandrogenism_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

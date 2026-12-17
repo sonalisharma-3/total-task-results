@@ -1,0 +1,8 @@
+{
+  "task": "asbestos_exposure",
+  "all_passed": false,
+  "completion": 0.375,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_occupational_history - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_imaging_followup - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_optional_testing - Assertio...\n5 failed, 3 passed in 137.71s (0:02:17)"
+}

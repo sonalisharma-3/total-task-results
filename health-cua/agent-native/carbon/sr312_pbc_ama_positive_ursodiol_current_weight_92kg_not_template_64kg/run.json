@@ -1,0 +1,11 @@
+{
+  "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-ecaaaa16",
+  "started": "2026-12-17T02:28:06.717Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:49.499Z",
+  "seconds": 403
+}

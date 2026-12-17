@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_immunotherapy",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-8526adf4",
+  "started": "2026-12-17T04:11:43.645Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:13:03.811Z",
+  "seconds": 80
+}

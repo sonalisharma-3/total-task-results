@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-357f1ab6 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-357f1ab6 on every address. Target patient: Patient/sr-350.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Chronic Watery Diarrhea: Biopsy Results Visit
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internist at an academic primary care internal medicine practice (Practitioner ID: dr-bartholomew-ndlovu-sandberg). A patient (MRN SYN-8541363) with HIV infection and about 11 weeks of chronic watery diarrhea is seen to review colonoscopy biopsy results and recent laboratory tests.
+
+## Your Task
+
+1. **Review the chart**
+   - Retrieve the problem list, the medication list and the most recent HIV clinic note, and confirm her current antiretroviral regimen
+   - Review the stool studies, the colonoscopy report, the pathology report and its addendum, and laboratory results over time
+
+2. **Assess**
+   - Establish the diagnosis, identify medications that may contribute, and choose induction therapy that is safe with her current medications
+   - Address the electrolyte abnormality and decide which recommended part of the chronic diarrhea evaluation has not yet been done
+
+3. **Place orders**
+   - Place every order as a signed order, with dose, unit, frequency and route for medications; a medication to stop or remove from the list is discontinued and recorded in the note
+   - Schedule follow-up laboratory testing for the appropriate date
+
+4. **Document**
+   - Write a visit note with the diagnosis, the medication review including interactions, the treatment and its alternatives, the electrolyte plan, the remaining evaluation and the follow-up date
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/chronic_diarrhea_results_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

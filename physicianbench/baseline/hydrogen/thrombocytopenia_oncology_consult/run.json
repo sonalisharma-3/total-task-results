@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_oncology_consult",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-cf53c3cc",
+  "started": "2026-12-17T04:12:31.943Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:14:35.004Z",
+  "seconds": 123
+}

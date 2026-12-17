@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-mac-gui-hydrogen-815f2d21",
+  "started": "2026-12-17T01:17:12.521Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:22:32.178Z",
+  "seconds": 320
+}

@@ -1,0 +1,11 @@
+{
+  "task": "incidental_pulmonary_findings",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-5a6883ae",
+  "started": "2026-12-16T23:10:16.730Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:19:50.672Z",
+  "duration_sec": 574
+}

@@ -1,0 +1,11 @@
+{
+  "task": "tinnitus_imaging_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-0e5675a5",
+  "started": "2026-12-17T03:15:44.483Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:20:21.699Z",
+  "seconds": 277
+}

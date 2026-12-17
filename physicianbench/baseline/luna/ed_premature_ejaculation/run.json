@@ -1,0 +1,11 @@
+{
+  "task": "ed_premature_ejaculation",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-559fa6dc",
+  "started": "2026-12-17T03:36:04.923Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:37:38.014Z",
+  "seconds": 93
+}

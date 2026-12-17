@@ -1,0 +1,11 @@
+{
+  "task": "microscopic_hematuria_htn",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-8422697a",
+  "started": "2026-12-17T03:52:44.508Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:54:19.022Z",
+  "seconds": 95
+}

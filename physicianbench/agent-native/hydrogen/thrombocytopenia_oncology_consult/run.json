@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_oncology_consult",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-2dadcd81",
+  "started": "2026-12-17T03:13:49.066Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:16:47.620Z",
+  "seconds": 179
+}

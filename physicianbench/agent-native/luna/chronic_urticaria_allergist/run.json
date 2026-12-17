@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_allergist",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-33eb8393",
+  "started": "2026-12-17T02:35:38.915Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:55.599Z",
+  "seconds": 77
+}

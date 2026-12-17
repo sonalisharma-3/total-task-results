@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-3c8008ae (sign in as physician). Keep ?branch=hcua-an-astra-3c8008ae on every address. Target patient: Patient/sr-274.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-3c8008ae" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Persistent Cough Evaluation and Management Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a family physician at an academic family medicine clinic (Practitioner ID: dr-ingrid-valcourt-mensah). A patient (MRN SYN-4519882) with a worsening cough after an urgent care diagnosis of viral bronchitis has been seen today and routed to you for a plan.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review the timeline and character of the cough and the prior evaluation
+   - Review the pregnancy and immunization history, the household and the current medications
+
+2. **Identify the most likely cause**
+   - Decide which diagnosis best fits the chart, and what it means for the patient and her family
+
+3. **Develop and enter the plan**
+   - Place the medication order or orders the plan requires
+   - Order any diagnostic testing you consider useful
+   - Respond to the request for a cough syrup
+
+4. **Document your assessment**
+   - Summarize the diagnosis, the treatment and its compatibility with breastfeeding, the advice for other members of the household, and when to escalate
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/cough_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,11 @@
+{
+  "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-651cce8a",
+  "started": "2026-12-17T02:19:31.829Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:56.915Z",
+  "seconds": 325
+}

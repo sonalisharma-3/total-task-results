@@ -1,0 +1,11 @@
+{
+  "task": "aortic_aneurysm_cad",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-8fdd3e5f",
+  "started": "2026-12-17T03:22:29.330Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:24:12.820Z",
+  "seconds": 103
+}

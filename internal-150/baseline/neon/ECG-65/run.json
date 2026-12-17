@@ -1,0 +1,28 @@
+{
+  "task": "ECG-65",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-ecg-65-e2afdd",
+  "started": "2026-12-16T17:43:35.113Z",
+  "setup": "branch sandbox-e150-neon-ecg-65-e2afdd ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 295,
+  "turns": 55,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 23,
+    "browser_click": 13,
+    "browser_wait_for": 15,
+    "browser_type": 1,
+    "browser_take_screenshot": 1
+  },
+  "tool_calls_total": 54,
+  "answer_parsed": true
+}

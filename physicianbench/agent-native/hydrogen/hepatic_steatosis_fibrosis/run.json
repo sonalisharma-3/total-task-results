@@ -1,0 +1,11 @@
+{
+  "task": "hepatic_steatosis_fibrosis",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-4109b092",
+  "started": "2026-12-17T02:53:02.008Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:49.554Z",
+  "seconds": 168
+}

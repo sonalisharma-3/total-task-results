@@ -1,0 +1,11 @@
+{
+  "task": "sr332_masld_h63d_homozygote_r2star_normal_liver_iron_no_phlebotomy_elastography",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-83eb0f0b",
+  "started": "2026-12-17T02:52:33.226Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:54:28.791Z",
+  "seconds": 116
+}

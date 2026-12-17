@@ -1,0 +1,10 @@
+{
+  "task": "sr255_young_man_osteoporosis_osteomalacia_celiac_vitamin_d_first",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-35f5efe9",
+  "started": "2026-12-16T22:12:12.668Z",
+  "exit": 0,
+  "seconds": 57
+}

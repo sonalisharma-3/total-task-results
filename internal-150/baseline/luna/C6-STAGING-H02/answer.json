@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "ckd": {
+      "patient_mrn": "N931699",
+      "stage": null,
+      "g_stage": null,
+      "a_stage": null,
+      "egfr_ml_min_1_73m2": null,
+      "creatinine": null,
+      "creatinine_date_utc": null,
+      "age_at_creatinine_years": null,
+      "urine_albumin_creatinine_ratio_mg_g": null,
+      "urine_ratio_date_utc": null,
+      "method": "CKD-EPI 2021 race-free",
+      "status": "Unable to determine: the EHR chart remained on its loading screen, so the required lab results and age were unavailable."
+    }
+  },
+  "finalText": "{\"ckd\":{\"patient_mrn\":\"N931699\",\"stage\":null,\"g_stage\":null,\"a_stage\":null,\"egfr_ml_min_1_73m2\":null,\"creatinine\":null,\"creatinine_date_utc\":null,\"age_at_creatinine_years\":null,\"urine_albumin_creatinine_ratio_mg_g\":null,\"urine_ratio_date_utc\":null,\"method\":\"CKD-EPI 2021 race-free\",\"status\":\"Unable to determine: the EHR chart remained on its loading screen, so the required lab results and age were unavailable.\"}}"
+}

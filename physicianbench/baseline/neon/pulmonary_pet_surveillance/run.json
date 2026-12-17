@@ -1,0 +1,11 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-05f86a12",
+  "started": "2026-12-17T04:04:56.503Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:09:14.105Z",
+  "seconds": 258
+}

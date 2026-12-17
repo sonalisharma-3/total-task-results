@@ -1,0 +1,1 @@
+The Administrations list loaded (155 entries, 50 shown); loading the rest so I can count the Furosemide (Lasix) doses.

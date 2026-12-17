@@ -1,0 +1,41 @@
+{
+  "task": "C2-CXR-LEDGER-H08",
+  "source": "heldout",
+  "family": "C2-CXR-LEDGER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "devices present on the newest film ('other' = any device outside the list)",
+      "expected": [
+        "central_venous_catheter"
+      ],
+      "observed": [
+        "central_venous_catheter"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "number of regions of abnormality",
+      "expected": 3,
+      "observed": 3.0,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "urgent",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "baseline",
+  "branch": "sandbox-e150-fable-c2-cxr-ledger-h08-b15da2"
+}

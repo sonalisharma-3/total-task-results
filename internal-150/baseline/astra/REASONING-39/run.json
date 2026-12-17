@@ -1,0 +1,26 @@
+{
+  "task": "REASONING-39",
+  "category": "REASONING",
+  "family": "RULE-HBDROP",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-reasoning-39-18ddb2",
+  "started": "2026-12-16T18:44:01.905Z",
+  "setup": "branch sandbox-e150-astra-reasoning-39-18ddb2 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 167,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 111,
+    "browser_click": 13,
+    "browser_type": 2,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 128,
+  "answer_parsed": true
+}

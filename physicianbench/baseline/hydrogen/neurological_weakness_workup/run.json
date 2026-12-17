@@ -1,0 +1,11 @@
+{
+  "task": "neurological_weakness_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-3a7def6f",
+  "started": "2026-12-16T23:26:42.299Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:29:54.516Z",
+  "duration_sec": 192
+}

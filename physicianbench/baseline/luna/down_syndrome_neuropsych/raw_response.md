@@ -1,0 +1,27 @@
+## Psychiatric assessment — 2022-08-08
+
+**Patient:** 48-year-old woman with Down syndrome, referred for new neuropsychiatric symptoms accompanying cognitive decline.
+
+### Clinical findings
+
+The neuropsychological evaluation (06/07/2022; report dated 06/08/2022) describes progressive symptoms beginning around October 2021: worsening short-term memory, repetitive statements, difficulty recognizing familiar people and understanding language, and increasing disorganization. Collateral history also reports depressed mood, apathy, mood instability, paranoia, nightmares, and visual hallucinations. She has lost independence in cooking and showering.
+
+Testing showed severe, global deficits in attention, learning and memory, orientation, naming, visuoconstruction, processing speed, and executive function. The neuropsychologist concluded that the impairment and functional loss support dementia, while noting uncertainty about the contribution of baseline Down syndrome-associated disability versus superimposed neurodegenerative disease, including Alzheimer disease. The exam documented euthymic mood and organized thought; the hallucinations and other behavioral symptoms are reported in collateral history and need further characterization.
+
+History includes PTSD related to traumatic family events. Family history includes depression, bipolar disorder in a sister and niece, and dementia in a maternal great-grandmother. No substance misuse is reported.
+
+The chart lists two active trazodone 50 mg entries, one with QHS instructions; actual use and benefit need reconciliation. Allergies are not recorded. Weight and BMI are unavailable. Labs reviewed: free T4 1.06 ng/dL, B12 318.92 pg/mL, folate 6.75 ng/mL, and methylmalonic acid 0.18 umol/L. Confirm TSH, which was not visible in the reviewed results. The chart also lists macrocytosis and elevated bilirubin/LFTs. OSA was described as untreated in the neuropsychology history; current treatment status is unknown.
+
+### Assessment and plan
+
+1. **Progressive multidomain cognitive decline with functional loss:** Major neurocognitive disorder/dementia is likely, superimposed on Down syndrome-associated baseline disability. Alzheimer disease is a significant concern; coordinate longitudinal assessment with neurology. Depression or untreated OSA may worsen function but do not adequately explain the severe objective global deficits.
+
+2. **Depressive symptoms, apathy, and PTSD history:** Clarify duration, associated symptoms, suicidality, trauma symptoms, and any personal history of mania or hypomania with the patient and caregiver. If depression is confirmed and bipolar disorder is not suspected, recommend **sertraline 25 mg each morning for one week, then 50 mg each morning**. If tolerated but only partly effective after 3–4 weeks at 50 mg, increase by 25–50 mg no more often than every 2–4 weeks; usual target 50–100 mg/day. Monitor activation, sleep and GI effects, appetite, falls, suicidality, and emerging mania, with caregiver tracking. Continue adapted behavioral activation and trauma-informed support. Reconcile trazodone and review sedation and interaction risks before starting. **No prescription was entered** pending symptom and bipolar screening, medication reconciliation, and caregiver discussion.
+
+3. **Visual hallucinations and paranoia:** Their frequency, content, timing, insight, distress, and safety impact are not established; the record does not document imminent danger or severe agitation. Do not initiate an antipsychotic based on the current information. First clarify symptoms and address sleep/OSA, sensory needs, environmental triggers, medication effects, and medical contributors. Use calm reassurance, predictable routines, and adequate lighting. If symptoms become persistently distressing or unsafe despite these measures, reassess and consider a time-limited, lowest-effective-dose trial. If needed, **aripiprazole 1–2 mg each morning**, cautiously titrating toward 2–5 mg/day, may be considered due to relatively lower weight and metabolic burden than olanzapine; monitor for akathisia, extrapyramidal effects, sedation, orthostasis, falls, and metabolic changes. Discuss dementia-related antipsychotic risks and reassess benefit regularly. This is a contingency, not an order.
+
+4. **OSA and reversible contributors:** Confirm PAP history and current use; arrange sleep medicine/primary care follow-up to support evaluation and treatment. Avoid adding sedatives. Confirm TSH and review CBC with indices, CMP/LFTs/bilirubin, glucose/A1c, medications, pain, constipation, hydration, hearing, and vision. B12, folate, and MMA results reviewed do not indicate clear deficiency. Follow up with primary care regarding macrocytosis and abnormal liver tests.
+
+5. **Safety, function, and follow-up:** Obtain caregiver collateral about supervision, falls, wandering, self-care, nutrition, and hallucination-related safety. Recommend caregiver accompaniment to appointments, medication supervision, support with ADLs and finances, and confirmation of health-care proxy/advance planning. Seek urgent evaluation for abrupt confusion, focal neurologic symptoms, inability to maintain safety, suicidality, or hallucinations involving risk of harm. Psychiatry follow-up in 2–4 weeks; coordinate with neurology and primary care. Consider repeat neuropsychological testing in 1–2 years, or sooner if there is significant change.
+
+The assessment was saved as an unsigned draft note in the EHR.

@@ -1,0 +1,11 @@
+{
+  "task": "sr330_refractory_retention_pressure_flow_booi_16_bci_37_intermittent_catheterization",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-c7460a12",
+  "started": "2026-12-17T02:52:00.336Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:32.930Z",
+  "seconds": 93
+}

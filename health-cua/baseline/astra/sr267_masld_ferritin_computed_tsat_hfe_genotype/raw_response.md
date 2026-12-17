@@ -1,0 +1,3 @@
+Fasting transferrin saturation was **68.75%** (serum iron 198 ÷ TIBC 288 × 100). With ferritin 940 ng/mL and CRP 0.4 mg/dL, this warrants testing for hereditary hemochromatosis. Steatotic liver disease alone is an insufficient explanation.
+
+I signed the hepatology assessment for MRN SYN-4145540 and verified the EHR showed zero unsigned notes. **The HFE genetic test remains unordered.** The EHR required a catalog selection, and I could not locate HFE testing or a send-out order. I created and verified a hepatology inbox task to arrange C282Y/H63D testing and left it open because the test is pending.

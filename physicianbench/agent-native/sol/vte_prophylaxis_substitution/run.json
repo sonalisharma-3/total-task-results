@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-4a521b3a",
+  "started": "2026-12-17T03:17:53.507Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:18:39.210Z",
+  "seconds": 46
+}

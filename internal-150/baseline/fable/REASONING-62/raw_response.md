@@ -1,0 +1,1 @@
+The load appears hung; re-opening the chart view to retry.

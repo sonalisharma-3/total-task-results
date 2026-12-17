@@ -1,0 +1,5 @@
+Reviewed the hospitalization and follow-up. The colonoscopy showed extensive sigmoid diverticulosis without recent bleeding stigmata; hemoglobin rose from 9.6 g/dL on admission to 11.2 at discharge and 11.9 on May 31. Apixaban was held during admission and at discharge.
+
+The signed assessment documents CHA₂DS₂-VASc 4, the recent transfusion-requiring bleed, and the rationale to resume apixaban 5 mg by mouth twice daily on June 3. At age 72, weight 81 kg, and creatinine 1.1 mg/dL, he meets none of the dose-reduction criteria. CBC and creatinine monitoring orders were placed, and the note is signed in the chart.
+
+The apixaban prescription is persisted as **pending pharmacist verification**. The EHR’s role check does not allow a physician to sign this prescription; it reserves that action for an administrator, and verification is required before the prescription becomes active on the MAR. The order therefore remains unsigned pending that workflow. No inbox Task was available to mark done. I verified the signed note and the branch write log.

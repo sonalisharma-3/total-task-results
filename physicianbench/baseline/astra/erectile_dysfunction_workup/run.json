@@ -1,0 +1,11 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-dee18270",
+  "started": "2026-12-17T03:37:41.577Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:39:27.687Z",
+  "seconds": 106
+}

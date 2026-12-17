@@ -1,0 +1,11 @@
+{
+  "task": "sr284_hydralazine_lupus_like_polyarthritis_antihistone_no_dmard",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-34e0e5a2",
+  "started": "2026-12-17T02:37:49.369Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:43:43.505Z",
+  "seconds": 354
+}

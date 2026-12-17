@@ -1,0 +1,11 @@
+{
+  "task": "sr227_chronic_hives_persistent_purpuric_wheals_urticarial_vasculitis_biopsy",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-0fb5dcc9",
+  "started": "2026-12-17T02:21:35.071Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:32.684Z",
+  "seconds": 118
+}

@@ -1,0 +1,3 @@
+I reviewed the chart and signed an endocrinology e-consult note. It documents the A1c drop from 9.1% to 6.0%, the unintentional 8 kg weight loss, early satiety, steatorrhea, and back pain; it recommends deferring the GLP‑1 receptor agonist and urgent evaluation for pancreatic disease.
+
+I did **not** persist any evaluation orders: the order form did not confirm an orderable test before signing. The chart showed no inbox items to mark done. The requested work is therefore incomplete; the note’s plan calls for urgent pancreas-protocol CT, lipase/CMP, fecal elastase, and prompt GI evaluation.

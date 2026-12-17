@@ -1,0 +1,25 @@
+{
+  "task": "C6-STAGING-H02",
+  "category": "REASONING",
+  "family": "C6-STAGING",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-c6-staging-h02-832a84",
+  "started": "2026-12-16T21:23:18.323Z",
+  "setup": "branch sandbox-e150-an-sonnet-c6-staging-h02-832a84 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 16,
+  "turns": 5,
+  "cost_usd": 0.0845215,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__labs_query": 2,
+    "mcp__agentnative__clinical_calculate": 2
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

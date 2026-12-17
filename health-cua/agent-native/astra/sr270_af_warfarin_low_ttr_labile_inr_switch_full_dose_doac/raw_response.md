@@ -1,0 +1,5 @@
+Warfarin is stopped. I entered **apixaban 5 mg by mouth twice daily starting June 3, 2024**. The last warfarin dose was June 2, and the June 3 INR was 1.5, below the threshold of 2 for starting apixaban. No overlap or bridging is needed.
+
+The CHA₂DS₂-VASc score is 4. Warfarin time in therapeutic range was 44% despite verified adherence and stable diet. Age and labile INR increase bleeding risk, but there is no bleeding history. Echocardiography showed native valves without mitral stenosis. At age 75, weight 78 kg and creatinine 1.0 mg/dL, the patient meets none of the apixaban dose-reduction criteria.
+
+I verified the signed cardiology note, the stopped warfarin order and the submitted apixaban order. **Pharmacy verification is pending** before the EHR marks apixaban active. The message interface showed no patient thread to close.

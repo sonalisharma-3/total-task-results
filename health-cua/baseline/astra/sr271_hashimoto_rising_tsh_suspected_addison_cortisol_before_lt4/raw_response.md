@@ -1,0 +1,5 @@
+Continue **levothyroxine 50 mcg daily**. TSH rose from 2.1 to 9.6 with a normal free T4 of 1.0. Symptomatic hypotension, hyperpigmentation, salt craving, weight loss, sodium 129, potassium 5.6 and glucose 66 strongly suggest **primary adrenal insufficiency with possible evolving adrenal crisis**. Increasing levothyroxine before addressing cortisol deficiency could precipitate crisis.
+
+I signed and verified the endocrinology note, placed a comprehensive metabolic panel order, and verified an open care task requesting emergency assessment and paired cortisol and ACTH sampling before steroids if feasible. Treatment for suspected crisis should proceed without waiting for results. The note calls for repeat TSH and free T4 four to six weeks after adrenal replacement.
+
+**Order entry remains incomplete.** The EHR required a catalog selection and did not accept the free-text cortisol order. The adrenal studies, ECG and follow-up thyroid studies were documented but lack signed orders. The only inbox item was the newly created emergency care task. I left it open because emergency assessment and specimen collection were unconfirmed.

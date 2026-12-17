@@ -1,0 +1,10 @@
+{
+  "task": "sr322_thyroid_cancer_fna_proven_nodal_persistence_keep_tsh_suppressed_no_change",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-1818044b",
+  "started": "2026-12-16T22:18:51.431Z",
+  "exit": 0,
+  "seconds": 172
+}

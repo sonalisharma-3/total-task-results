@@ -1,0 +1,10 @@
+{
+  "task": "sr235_chronic_cough_upper_lobe_opacity_tb_sputum_no_fluoroquinolone",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-84f44389",
+  "started": "2026-12-16T21:44:55.879Z",
+  "exit": 0,
+  "seconds": 68
+}

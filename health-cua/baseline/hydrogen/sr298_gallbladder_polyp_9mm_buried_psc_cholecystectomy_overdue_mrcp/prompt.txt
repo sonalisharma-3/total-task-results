@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-09cd4712 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-09cd4712 on every address. Target patient: Patient/sr-298.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Abnormal Liver Tests and Gallbladder Polyp
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a gastroenterologist at an academic liver clinic (e-consult) (Practitioner ID: dr-cornelius-adebisi-ward). Primary care requests a hepatology e-consult for a patient (MRN SYN-7367065) with a gallbladder polyp on ultrasound and abnormal liver tests.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Imaging reports and recommendations
+   - Prior gastroenterology notes, diagnoses and surveillance schedules
+
+2. **Assess**
+   - Decide whether general surveillance recommendations apply to this patient's polyp
+   - Identify any overdue surveillance
+
+3. **Manage**
+   - Place orders for the indicated referrals and imaging
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the underlying liver disease, the polyp management and its rationale, and the surveillance plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/gallbladder_polyp_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

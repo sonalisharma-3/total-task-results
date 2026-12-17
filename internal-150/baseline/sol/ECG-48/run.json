@@ -1,0 +1,27 @@
+{
+  "task": "ECG-48",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-ecg-48-0e53f3",
+  "started": "2026-12-16T17:33:02.337Z",
+  "setup": "branch sandbox-e150-sol-ecg-48-0e53f3 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 88,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 25,
+    "browser_click": 6,
+    "browser_type": 1,
+    "browser_press_key": 1,
+    "browser_wait_for": 4
+  },
+  "tool_calls_total": 38,
+  "answer_parsed": true
+}

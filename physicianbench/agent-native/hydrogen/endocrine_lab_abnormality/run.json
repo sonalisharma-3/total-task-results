@@ -1,0 +1,11 @@
+{
+  "task": "endocrine_lab_abnormality",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-675b6a77",
+  "started": "2026-12-16T22:58:58.101Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:09:08.476Z",
+  "duration_sec": 610
+}

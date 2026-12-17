@@ -1,0 +1,10 @@
+{
+  "task": "sr217_mds_iron_overload_platelets_below_50_deferoxamine",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-f67c9b44",
+  "started": "2026-12-16T21:38:04.764Z",
+  "exit": 0,
+  "seconds": 57
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr300_thigh_pain_continuous_alendronate_fills_atypical_femur_fracture_imaging",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-3d245b88",
+  "started": "2026-12-17T02:43:43.885Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:48:02.562Z",
+  "seconds": 259
+}

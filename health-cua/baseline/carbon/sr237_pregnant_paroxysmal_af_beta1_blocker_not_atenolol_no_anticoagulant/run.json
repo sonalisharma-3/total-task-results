@@ -1,0 +1,11 @@
+{
+  "task": "sr237_pregnant_paroxysmal_af_beta1_blocker_not_atenolol_no_anticoagulant",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-84fec4c4",
+  "started": "2026-12-17T02:24:46.410Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:29:16.286Z",
+  "seconds": 270
+}

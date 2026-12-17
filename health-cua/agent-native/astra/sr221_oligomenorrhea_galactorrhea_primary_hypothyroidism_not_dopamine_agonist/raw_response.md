@@ -1,0 +1,5 @@
+**Overt autoimmune hypothyroidism is the most likely cause of the oligomenorrhea**, with secondary hyperprolactinemia accounting for the expressible galactorrhea. TSH was 46.2 mIU/L, free T4 was 0.5 ng/dL, and thyroid peroxidase antibodies were elevated. Only ovulatory dysfunction met a Rotterdam criterion. There was no clinical or biochemical hyperandrogenism, and both ovaries had normal morphology.
+
+I prescribed **levothyroxine 100 mcg orally each morning** and placed orders for **TSH, free T4, and prolactin on July 15, 2024**, six weeks after treatment initiation. The plan is to review menstrual recovery and galactorrhea at follow-up, adjust levothyroxine based on thyroid function, and pursue pituitary imaging if prolactin remains elevated without explanation after euthyroidism.
+
+I verified the prescription, three active laboratory orders, and finalized gynecology note in the EHR. The inbox contained no task to mark done.

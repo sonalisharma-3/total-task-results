@@ -1,0 +1,11 @@
+{
+  "task": "immunosuppression_post_covid",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-5b588409",
+  "started": "2026-12-17T03:42:31.827Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:43:58.305Z",
+  "seconds": 86
+}

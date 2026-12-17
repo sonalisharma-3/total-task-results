@@ -1,0 +1,11 @@
+{
+  "task": "sr288_incidental_nodule_outside_ldct_growth_doubling_time_pet",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-37f67b69",
+  "started": "2026-12-17T02:26:00.352Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:36.423Z",
+  "seconds": 336
+}

@@ -1,0 +1,32 @@
+{
+  "task": "REASONING-50",
+  "category": "REASONING",
+  "family": "RULE-HYPONA",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-reasoning-50-8c7468",
+  "started": "2026-12-16T18:53:41.915Z",
+  "setup": "branch sandbox-e150-sonnet-reasoning-50-8c7468 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 1172,
+  "turns": 147,
+  "cost_usd": 1.057823,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 3,
+    "mcp__browser__browser_snapshot": 8,
+    "mcp__browser__browser_click": 19,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 35,
+    "mcp__browser__browser_take_screenshot": 18,
+    "mcp__browser__browser_wait_for": 48,
+    "mcp__browser__browser_mouse_click_xy": 12,
+    "mcp__browser__browser_mouse_wheel": 2
+  },
+  "tool_calls_total": 146,
+  "answer_parsed": false
+}

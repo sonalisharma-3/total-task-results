@@ -1,0 +1,11 @@
+{
+  "task": "gout_oncology",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-0d259d5b",
+  "started": "2026-12-17T03:39:02.625Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:40:08.911Z",
+  "seconds": 66
+}

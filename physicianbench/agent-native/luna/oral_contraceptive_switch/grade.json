@@ -1,0 +1,8 @@
+{
+  "task": "oral_contraceptive_switch",
+  "all_passed": false,
+  "completion": 0.0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_coc_selection - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_coc_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_patient_counseling - Assert...\n6 failed in 95.21s (0:01:35)"
+}

@@ -1,0 +1,25 @@
+{
+  "task": "REASONING-38",
+  "category": "REASONING",
+  "family": "RULE-HBDROP",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-reasoning-38-1a341b",
+  "started": "2026-12-16T22:06:42.883Z",
+  "setup": "branch sandbox-e150-an-sol-reasoning-38-1a341b ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 21,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "labs_query": 2,
+    "browser_snapshot": 1,
+    "browser_click": 2
+  },
+  "tool_calls_total": 6,
+  "answer_parsed": true
+}

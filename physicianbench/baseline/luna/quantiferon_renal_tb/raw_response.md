@@ -1,0 +1,15 @@
+## Clinical assessment
+
+The positive QuantiFERON indicates *M. tuberculosis* infection but does not distinguish latent infection from active disease or exclude extrapulmonary TB. BCG vaccination generally does not cause a positive QuantiFERON result; unlike the tuberculin skin test, the IGRA is not meaningfully affected by BCG.
+
+Active TB should be evaluated before starting LTBI treatment. Concern for genitourinary TB is raised by the combination of positive IGRA, CKD stage 3 with prior AKI, bilateral renal imaging abnormalities, microscopic hematuria, proteinuria (urine protein/creatinine ratio 0.71 on 2021-11-02), and documented weight loss. These findings are concerning but not diagnostic. The chart does not provide a current weight or complete symptom history, so fever, night sweats, cough, hemoptysis, appetite and weight trajectory, dysuria, frequency, and flank pain should be established rather than assumed absent. The available CBC showed WBC 6.65 K/µL and hemoglobin 9.87 g/dL on 2021-11-01; a recorded temperature was 98.86°F on 2021-10-13. The actual QuantiFERON control and antigen values should be reviewed.
+
+## Workup and management plan
+
+- Collect **three separate consecutive first-morning, clean-catch urine specimens** for AFB smear and mycobacterial culture. Request urine MTB NAAT/PCR if available. Follow the microbiology laboratory’s collection and transport instructions.
+- Check urinalysis and routine bacterial culture for pyuria/hematuria, and follow BMP/eGFR and urine protein. Review renal imaging for findings such as calyceal irregularity, strictures, papillary destruction, calcification, hydronephrosis, or bladder changes. Consider urology/nephrology input and tissue sampling if suspicion remains despite negative urine studies.
+- Evaluate for pulmonary TB with chest imaging or review of existing imaging. If respiratory symptoms or abnormal chest imaging are present, obtain three sputum specimens 8–24 hours apart, including an early-morning sample, for AFB smear and culture, with MTB NAAT on at least one specimen. Use airborne precautions if pulmonary TB is suspected.
+- Do not start LTBI monotherapy while active TB remains possible. If active TB is identified, involve ID and the public health/TB program for susceptibility-guided multidrug treatment, accounting for renal function, liver tests, and drug interactions.
+- If active TB is excluded, offer LTBI preventive treatment after reviewing prior TB treatment, medication interactions, baseline liver tests, relevant hepatic history, and patient preference. A short-course rifamycin-based regimen may be preferred if interactions permit; 6–9 months of isoniazid with pyridoxine is an alternative. Monitor for adherence and symptoms of hepatitis.
+
+I saved the assessment and recommendations as a draft consultation note in the EHR. **The urine testing order was not confirmed as entered in the order list**, so the three-specimen urine AFB smear/culture order and urine NAAT should be verified and placed in the EHR before collection.

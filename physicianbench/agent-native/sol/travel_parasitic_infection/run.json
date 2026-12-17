@@ -1,0 +1,11 @@
+{
+  "task": "travel_parasitic_infection",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-eaa44bf0",
+  "started": "2026-12-17T03:15:52.312Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:01.241Z",
+  "seconds": 69
+}

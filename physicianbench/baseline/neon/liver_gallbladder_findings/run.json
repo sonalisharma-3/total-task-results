@@ -1,0 +1,11 @@
+{
+  "task": "liver_gallbladder_findings",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-7ee9a52a",
+  "started": "2026-12-17T03:48:34.325Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:52:26.358Z",
+  "seconds": 232
+}

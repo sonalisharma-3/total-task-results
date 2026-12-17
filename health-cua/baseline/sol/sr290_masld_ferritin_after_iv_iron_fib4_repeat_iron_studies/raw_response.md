@@ -1,0 +1,5 @@
+Signed and verified the hepatology e-consult note in the EHR for MRN SYN-4244143. It documents transferrin saturation of **78.0%** two weeks after IV ferric carboxymaltose, an intermediate-risk **FIB-4 of 1.79**, and predominantly indirect hyperbilirubinemia consistent with Gilbert syndrome. Recent IV iron is the leading explanation for the elevated iron indices.
+
+**Orders remain outstanding.** The EHR composer did not offer selectable entries for FibroScan or iron studies. The note recommends FibroScan now and repeat ferritin, iron/TIBC, CBC, and a hepatic function panel with direct bilirubin on **2024-07-29**, 12 weeks after the last infusion. The CMP template placed an immediate order during entry, and I verified its cancellation.
+
+The follow-ups inbox was empty, so there was no item to mark done.

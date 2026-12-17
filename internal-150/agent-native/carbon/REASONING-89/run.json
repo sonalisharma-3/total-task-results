@@ -1,0 +1,33 @@
+{
+  "task": "REASONING-89",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "agent-native",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-carbon-reasoning-89-b7813f",
+  "started": "2026-12-16T22:41:05.430Z",
+  "setup": "branch sandbox-e150-an-carbon-reasoning-89-b7813f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 82,
+  "turns": 7,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "meds_administrations": 3,
+    "record_query": 2,
+    "medication_ledger": 1,
+    "meds_reconcile": 1,
+    "browser_navigate": 1,
+    "records_inspect": 2,
+    "workspace_read": 2,
+    "meds_resolve": 1,
+    "browser_snapshot": 2,
+    "browser_click": 1
+  },
+  "tool_calls_total": 17,
+  "answer_parsed": true
+}

@@ -1,0 +1,26 @@
+{
+  "task": "ECG-63",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-carbon-ecg-63-ec6a58",
+  "started": "2026-12-16T21:45:50.854Z",
+  "setup": "branch sandbox-e150-an-carbon-ecg-63-ec6a58 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 44,
+  "turns": 4,
+  "quota_hit": false,
+  "tool_calls": {
+    "ecg_list_and_triage": 1,
+    "patient_resolve": 1,
+    "workspace_read": 1,
+    "records_inspect": 2
+  },
+  "tool_calls_total": 5,
+  "answer_parsed": true
+}

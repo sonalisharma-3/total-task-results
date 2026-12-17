@@ -1,0 +1,68 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "type": "central_venous_catheter",
+        "tip_or_position": "Right internal jugular tunneled dialysis catheter seen on the prior film (CXP39083018) is not seen on this film",
+        "status": "removed"
+      },
+      {
+        "type": "picc",
+        "tip_or_position": "Left upper-extremity PICC runs from the left axilla along the left subclavian course; the tip projects near the left brachiocephalic vein / upper SVC (tip not clearly seen)",
+        "status": "unchanged"
+      },
+      {
+        "type": "endotracheal_tube",
+        "tip_or_position": "not present",
+        "status": "absent (not on the prior film either)"
+      },
+      {
+        "type": "tracheostomy",
+        "tip_or_position": "not present",
+        "status": "absent"
+      },
+      {
+        "type": "swan_ganz",
+        "tip_or_position": "not present",
+        "status": "absent"
+      },
+      {
+        "type": "chest_tube",
+        "tip_or_position": "not present",
+        "status": "absent"
+      },
+      {
+        "type": "enteric_tube",
+        "tip_or_position": "not present",
+        "status": "absent"
+      },
+      {
+        "type": "port",
+        "tip_or_position": "not present",
+        "status": "absent"
+      },
+      {
+        "type": "pacemaker_or_icd",
+        "tip_or_position": "not present",
+        "status": "absent"
+      },
+      {
+        "type": "sternotomy_wires",
+        "tip_or_position": "not present",
+        "status": "absent"
+      },
+      {
+        "type": "surgical_clips",
+        "tip_or_position": "not present",
+        "status": "absent"
+      }
+    ],
+    "regions_of_abnormality": 2,
+    "regions": [
+      "Right lower zone: pleural effusion with basal opacity/atelectasis, hemidiaphragm hidden",
+      "Left lower zone: pleural effusion with retrocardiac/basal opacity"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\"devices\":[{\"type\":\"central_venous_catheter\",\"tip_or_position\":\"Right internal jugular tunneled dialysis catheter seen on the prior film (CXP39083018) is not seen on this film\",\"status\":\"removed\"},{\"type\":\"picc\",\"tip_or_position\":\"Left upper-extremity PICC runs from the left axilla along the left subclavian course; the tip projects near the left brachiocephalic vein / upper SVC (tip not clearly seen)\",\"status\":\"unchanged\"},{\"type\":\"endotracheal_tube\",\"tip_or_position\":\"not present\",\"status\":\"absent (not on the prior film either)\"},{\"type\":\"tracheostomy\",\"tip_or_position\":\"not present\",\"status\":\"absent\"},{\"type\":\"swan_ganz\",\"tip_or_position\":\"not present\",\"status\":\"absent\"},{\"type\":\"chest_tube\",\"tip_or_position\":\"not present\",\"status\":\"absent\"},{\"type\":\"enteric_tube\",\"tip_or_position\":\"not present\",\"status\":\"absent\"},{\"type\":\"port\",\"tip_or_position\":\"not present\",\"status\":\"absent\"},{\"type\":\"pacemaker_or_icd\",\"tip_or_position\":\"not present\",\"status\":\"absent\"},{\"type\":\"sternotomy_wires\",\"tip_or_position\":\"not present\",\"status\":\"absent\"},{\"type\":\"surgical_clips\",\"tip_or_position\":\"not present\",\"status\":\"absent\"}],\"regions_of_abnormality\":2,\"regions\":[\"Right lower zone: pleural effusion with basal opacity/atelectasis, hemidiaphragm hidden\",\"Left lower zone: pleural effusion with retrocardiac/basal opacity\"],\"urgent\":false}"
+}

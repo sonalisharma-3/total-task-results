@@ -1,0 +1,11 @@
+{
+  "task": "sr215_ssri_sexual_dysfunction_remote_bulimia_no_bupropion",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-7f6ac78d",
+  "started": "2026-12-17T02:19:28.901Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:34.676Z",
+  "seconds": 126
+}

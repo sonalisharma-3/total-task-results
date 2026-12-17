@@ -1,0 +1,10 @@
+{
+  "task": "sr253_ltbi_alcohol_associated_liver_disease_rifampin",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-be132725",
+  "started": "2026-12-16T22:11:42.575Z",
+  "exit": 0,
+  "seconds": 50
+}

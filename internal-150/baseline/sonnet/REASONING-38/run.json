@@ -1,0 +1,33 @@
+{
+  "task": "REASONING-38",
+  "category": "REASONING",
+  "family": "RULE-HBDROP",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-reasoning-38-e139c0",
+  "started": "2026-12-16T18:41:58.733Z",
+  "setup": "branch sandbox-e150-sonnet-reasoning-38-e139c0 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 496,
+  "turns": 91,
+  "cost_usd": 0.49378029999999995,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 6,
+    "mcp__browser__browser_click": 12,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 30,
+    "bash": 1,
+    "mcp__browser__browser_take_screenshot": 12,
+    "mcp__browser__browser_wait_for": 20,
+    "mcp__browser__browser_screenshot": 1,
+    "mcp__browser__browser_mouse_click_xy": 5
+  },
+  "tool_calls_total": 90,
+  "answer_parsed": true
+}

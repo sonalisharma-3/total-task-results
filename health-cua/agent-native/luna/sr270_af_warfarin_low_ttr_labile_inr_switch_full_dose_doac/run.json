@@ -1,0 +1,10 @@
+{
+  "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-130294d3",
+  "started": "2026-12-16T22:14:54.884Z",
+  "exit": 0,
+  "seconds": 107
+}

@@ -1,0 +1,28 @@
+{
+  "task": "ECG-03",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-ecg-03-ba290b",
+  "started": "2026-12-16T17:14:33.396Z",
+  "setup": "branch sandbox-e150-opus-ecg-03-ba290b ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 43,
+  "turns": 21,
+  "cost_usd": 0.13222,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_click": 5,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_find": 5
+  },
+  "tool_calls_total": 20,
+  "answer_parsed": true
+}

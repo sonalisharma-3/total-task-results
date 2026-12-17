@@ -1,0 +1,29 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "category": "CXR",
+  "family": "C1-CXR-CHANGE",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-opus-c1-cxr-change-h09-e088fc",
+  "started": "2026-12-16T21:18:01.079Z",
+  "setup": "branch sandbox-e150-an-opus-c1-cxr-change-h09-e088fc ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 128,
+  "turns": 10,
+  "cost_usd": 0.37142299999999995,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__imaging_studies": 1,
+    "mcp__agentnative__imaging_report": 2,
+    "mcp__agentnative__imaging_compare_strip": 1,
+    "mcp__agentnative__imaging_render": 2,
+    "mcp__agentnative__imaging_save_measurement": 1,
+    "mcp__agentnative__write_commit": 2
+  },
+  "tool_calls_total": 9,
+  "answer_parsed": true
+}

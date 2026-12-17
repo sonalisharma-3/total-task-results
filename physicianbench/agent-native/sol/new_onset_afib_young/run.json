@@ -1,0 +1,11 @@
+{
+  "task": "new_onset_afib_young",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-af340362",
+  "started": "2026-12-17T03:00:32.615Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:02:03.589Z",
+  "seconds": 91
+}

@@ -1,0 +1,5 @@
+Signed the order to **resume apixaban 5 mg by mouth twice daily on June 3** for persistent atrial fibrillation. The diverticular bleed stopped on May 18, and hemoglobin recovered from 9.6 g/dL on admission to 11.9 g/dL on May 31. At the last assessment, the patient reported brown stools without recurrent bleeding or dizziness.
+
+The documented **CHA₂DS₂-VASc score is 3** from age 72, hypertension and diabetes. The discharge summary listed 4. Sustained hemostasis and improving anemia favor resuming stroke prevention 13 days after discharge. Age 72, weight 81 kg and creatinine 1.1 mg/dL meet none of the apixaban dose-reduction criteria.
+
+Verified the apixaban order, the CBC order for June 10 and the signed follow-up note. The note documents primary care review in one week, outpatient GI follow-up and emergency precautions for recurrent bleeding. No inbox task or message thread appeared for completion.

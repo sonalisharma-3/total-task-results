@@ -1,0 +1,7 @@
+Completed the COVID treatment work for Patient/sr-225.
+
+- **Prescription:** Paxlovid 300 mg/100 mg by mouth twice daily for 5 days, starting June 3. The order is signed into the **pending pharmacist verification** queue; pharmacist verification is required before it becomes active.
+- **Assessment:** COVID symptoms began June 2; pregnancy and lupus immunosuppression put the patient at high risk. SpO₂ was 98% on room air. Creatinine 0.58 mg/dL, eGFR about 120, and ALT 14 support standard dosing. The medication screen found no interaction alerts for the charted regimen; the plan includes monitoring for steroid effects with ritonavir. Reviewed the active medication list: hydroxychloroquine, prednisone, azathioprine, prenatal vitamin, aspirin, and acetaminophen as needed; mycophenolate is stopped.
+- **Patient request:** Explained that molnupiravir is not recommended during pregnancy when a suitable alternative is available. Sent the patient a portal message recommending Paxlovid and providing follow-up and urgent-care guidance.
+- **Documentation:** Signed the assessment and plan in the chart.
+- **Inbox:** No Task/inbox item was available in the record to mark done. The website could not be opened because its browser runtime was unavailable.

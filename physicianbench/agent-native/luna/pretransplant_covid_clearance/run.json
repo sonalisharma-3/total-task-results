@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-4f7d62c2",
+  "started": "2026-12-17T03:05:55.453Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:07:35.265Z",
+  "seconds": 100
+}

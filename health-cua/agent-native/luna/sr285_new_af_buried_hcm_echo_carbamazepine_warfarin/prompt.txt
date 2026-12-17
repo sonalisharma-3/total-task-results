@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-luna-a20833d5 (sign in as physician). Keep ?branch=hcua-an-luna-a20833d5 on every address. Target patient: Patient/sr-285.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-luna-a20833d5" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# New-Onset Atrial Fibrillation in a Young Adult
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a cardiologist at a community cardiology clinic (new atrial fibrillation follow-up) (Practitioner ID: dr-oluwaseun-adebayo-ferris). Primary care has referred a young adult (MRN SYN-7907081) with new paroxysmal atrial fibrillation after an emergency department visit.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Emergency department, primary care and specialist notes, including scanned outside reports
+   - Current medications and laboratory results
+
+2. **Assess**
+   - Identify any structural heart disease and how it changes stroke-risk assessment
+   - Decide whether stroke-prevention therapy is indicated and which agent suits his other medicines
+   - Identify the evaluation still needed for new atrial fibrillation
+
+3. **Manage**
+   - Place orders for indicated therapy with dose and frequency, and for the indicated diagnostic studies
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the cardiac diagnosis, the stroke-prevention decision and agent choice with the reason, agents avoided, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/new_af_cardiology_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,5 @@
+**Suspected adult hypophosphatasia.** Alkaline phosphatase fell from 31 to 28 to 26 U/L over five years. Recurrent atraumatic metatarsal fractures with delayed healing and early loss of intact-root adult teeth support this diagnosis. I deferred alendronate, other bisphosphonates, and denosumab because they may increase fracture risk in hypophosphatasia. No osteoporosis medication was started.
+
+I signed the endocrinology e-consult for MRN SYN-6591680 and verified its signed status.
+
+**Diagnostic orders remain incomplete.** The EHR required a catalog selection and rejected the free-text PLP order. I verified an open care-coordination request for plasma PLP, urine phosphoethanolamine, repeat alkaline phosphatase, and ALPL testing. These tests do not have signed laboratory orders. The only inbox item was the new testing request, which I left open because collection is pending.

@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-8a75d8f6",
+  "started": "2026-12-17T04:21:09.184Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:23:38.972Z",
+  "seconds": 150
+}

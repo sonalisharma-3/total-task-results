@@ -1,0 +1,3 @@
+Signed the rheumatology consultation for Patient/SYN-2620051. It documents the joint and imaging findings, negative RF/anti-CCP/ANA, elevated inflammatory markers, 7 kg weight loss, new digital clubbing, and 60 pack-year smoking history. The assessment favors possible secondary hypertrophic osteoarthropathy over established primary RA; methotrexate and glucocorticoids are deferred pending evaluation.
+
+The EHR shows signed active CBC and CMP orders. **The urgent chest CT and repeat ESR/CRP did not appear as active orders after submission**, so I can’t confirm they were placed. No inbox item was available in the patient messages or follow-ups folders.

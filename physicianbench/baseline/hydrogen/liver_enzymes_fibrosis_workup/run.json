@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_fibrosis_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-36fc84f9",
+  "started": "2026-12-17T03:47:02.601Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:48:56.796Z",
+  "seconds": 114
+}

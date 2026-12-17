@@ -1,0 +1,11 @@
+{
+  "task": "dual_incontinence_workup",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-d9ee6080",
+  "started": "2026-12-17T02:45:59.125Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:05.735Z",
+  "seconds": 607
+}

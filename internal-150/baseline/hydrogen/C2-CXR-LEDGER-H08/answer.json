@@ -1,0 +1,18 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "type": "central_venous_catheter",
+        "tip_or_position": "right tunneled central venous catheter with tip projecting over the cavoatrial junction",
+        "status": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 2,
+    "regions": [
+      "left upper zone (ill-defined and nodular opacities in the left upper lobe)",
+      "right mid zone (focal opacity projecting over the right seventh rib / apex of the right lower lobe)"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\n  \"devices\": [\n    {\n      \"type\": \"central_venous_catheter\",\n      \"tip_or_position\": \"right tunneled central venous catheter with tip projecting over the cavoatrial junction\",\n      \"status\": \"unchanged\"\n    }\n  ],\n  \"regions_of_abnormality\": 2,\n  \"regions\": [\n    \"left upper zone (ill-defined and nodular opacities in the left upper lobe)\",\n    \"right mid zone (focal opacity projecting over the right seventh rib / apex of the right lower lobe)\"\n  ],\n  \"urgent\": false\n}\n"
+}

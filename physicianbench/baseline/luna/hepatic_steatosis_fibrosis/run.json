@@ -1,0 +1,11 @@
+{
+  "task": "hepatic_steatosis_fibrosis",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-72578caf",
+  "started": "2026-12-17T03:41:02.024Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:41:54.051Z",
+  "seconds": 52
+}

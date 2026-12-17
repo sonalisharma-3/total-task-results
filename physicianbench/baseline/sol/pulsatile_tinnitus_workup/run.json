@@ -1,0 +1,11 @@
+{
+  "task": "pulsatile_tinnitus_workup",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-a7613de5",
+  "started": "2026-12-17T04:05:14.952Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:06:30.434Z",
+  "seconds": 75
+}

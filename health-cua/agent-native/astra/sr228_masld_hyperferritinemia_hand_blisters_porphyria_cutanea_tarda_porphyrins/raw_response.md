@@ -1,0 +1,5 @@
+The signed hepatology assessment documents **suspected porphyria cutanea tarda associated with iron overload**. The sun-triggered hand blisters, skin fragility, facial hypertrichosis and reddish-brown urine support this diagnosis. Ferritin rose from 820 to 1,060 ng/mL with transferrin saturation of 65%, warranting evaluation for hereditary hemochromatosis. Metabolic steatosis and alcohol exposure likely also contribute to the liver enzyme elevations.
+
+I verified six active diagnostic orders for Patient/sr-228: fractionated urine porphyrins, plasma porphyrins with fluorescence scanning, HFE genotyping, repeat fasting iron studies, liver MRI for iron quantification, and transient elastography for fibrosis staging.
+
+The note advises against empiric prednisone and defers phlebotomy and hydroxychloroquine pending confirmation. It calls for hepatology review in **2–4 weeks**. I verified the note was signed. No patient inbox task was present to close.

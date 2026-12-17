@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-ee5c7ce7",
+  "started": "2026-12-17T02:19:46.313Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:20:27.285Z",
+  "seconds": 41
+}

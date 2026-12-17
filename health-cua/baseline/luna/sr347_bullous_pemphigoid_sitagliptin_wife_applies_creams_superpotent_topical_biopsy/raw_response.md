@@ -1,0 +1,3 @@
+I reviewed the chart and saved a detailed dermatology e-consult draft. It assesses bullous pemphigoid, documents the differential and confirmatory tests, and recommends stopping sitagliptin and using caregiver-applied topical clobetasol given the patient’s diabetes and vertebral fracture history. I also discontinued sitagliptin in the EHR.
+
+The work is **not complete**: the note remains unsigned, and I did not place the biopsy, serology, or medication orders or schedule follow-up. I also did not find an inbox item to mark done.

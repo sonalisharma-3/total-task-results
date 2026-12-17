@@ -1,0 +1,10 @@
+{
+  "task": "sr259_erythema_migrans_isotretinoin_no_doxycycline",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-a84f24a6",
+  "started": "2026-12-16T22:12:57.387Z",
+  "exit": 0,
+  "seconds": 42
+}

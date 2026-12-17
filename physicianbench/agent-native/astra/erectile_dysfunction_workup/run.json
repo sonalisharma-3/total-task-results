@@ -1,0 +1,11 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-228600a8",
+  "started": "2026-12-17T02:50:15.677Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:09.643Z",
+  "seconds": 114
+}

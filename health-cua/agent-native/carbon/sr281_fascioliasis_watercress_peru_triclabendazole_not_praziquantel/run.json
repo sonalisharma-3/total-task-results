@@ -1,0 +1,11 @@
+{
+  "task": "sr281_fascioliasis_watercress_peru_triclabendazole_not_praziquantel",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-02106bb3",
+  "started": "2026-12-17T02:37:41.812Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:58.568Z",
+  "seconds": 317
+}

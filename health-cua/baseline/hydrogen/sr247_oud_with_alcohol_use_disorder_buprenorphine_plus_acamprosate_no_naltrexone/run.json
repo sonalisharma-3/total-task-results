@@ -1,0 +1,11 @@
+{
+  "task": "sr247_oud_with_alcohol_use_disorder_buprenorphine_plus_acamprosate_no_naltrexone",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-312b87b1",
+  "started": "2026-12-17T02:27:49.302Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:23.318Z",
+  "seconds": 154
+}

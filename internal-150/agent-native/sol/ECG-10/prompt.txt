@@ -1,0 +1,13 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-sol-ecg-10-d81a20 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-sol-ecg-10-d81a20 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-sol-ecg-10-d81a20" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+
+TASK ECG-10 (role: physician)
+Patient N931642 (Chronic respiratory failure): open the ECG recorded 2178-07-04 02:46 (UTC) and read the machine measurements: heart rate (beats/min), QRS duration (ms) and QTc (ms). Is the QTc prolonged by the rule QTc > 470 ms?
+Return JSON: {"heart_rate": number, "qrs_ms": number, "qtc_ms": number, "qtc_prolonged": true|false}.

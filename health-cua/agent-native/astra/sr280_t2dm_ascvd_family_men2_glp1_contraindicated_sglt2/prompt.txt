@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-85e74e63 (sign in as physician). Keep ?branch=hcua-an-astra-85e74e63 on every address. Target patient: Patient/sr-280.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-85e74e63" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Type 2 Diabetes: Glycemic Intensification
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an academic medical center primary care clinic (Practitioner ID: dr-philippa-ostrander). An A1c result above goal has been flagged for a patient (MRN SYN-8313415) with type 2 diabetes and established cardiovascular disease.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review the A1c trend, current therapy, comorbidities, renal function and the specialist notes
+   - Review personal and family history relevant to drug selection
+
+2. **Select therapy**
+   - Decide which drug classes offer cardiovascular benefit for this patient and which are contraindicated
+
+3. **Develop and enter the plan**
+   - Place a medication order for an appropriate agent with dose and frequency
+   - Order appropriate glycemic monitoring
+
+4. **Document your assessment**
+   - Summarize the choice of therapy with its rationale and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/diabetes_management_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

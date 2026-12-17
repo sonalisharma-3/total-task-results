@@ -1,0 +1,28 @@
+{
+  "task": "C2-CXR-LEDGER-H05",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-c2-cxr-ledger-h05-87cdf6",
+  "started": "2026-12-16T21:21:31.231Z",
+  "setup": "branch sandbox-e150-an-hydrogen-c2-cxr-ledger-h05-87cdf6 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 157,
+  "turns": 5,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "imaging_studies": 1,
+    "agent_context": 1,
+    "imaging_report": 2,
+    "imaging_compare_strip": 1,
+    "imaging_render": 10
+  },
+  "tool_calls_total": 16,
+  "answer_parsed": true
+}

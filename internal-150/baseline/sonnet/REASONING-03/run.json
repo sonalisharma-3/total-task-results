@@ -1,0 +1,28 @@
+{
+  "task": "REASONING-03",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-reasoning-03-ba1612",
+  "started": "2026-12-16T18:01:14.311Z",
+  "setup": "branch sandbox-e150-sonnet-reasoning-03-ba1612 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 27,
+  "turns": 16,
+  "cost_usd": 0.0859472,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_click": 4,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 2
+  },
+  "tool_calls_total": 15,
+  "answer_parsed": true
+}

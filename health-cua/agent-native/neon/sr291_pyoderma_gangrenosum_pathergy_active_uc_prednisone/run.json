@@ -1,0 +1,10 @@
+{
+  "task": "sr291_pyoderma_gangrenosum_pathergy_active_uc_prednisone",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-9875f747",
+  "started": "2026-12-16T22:02:10.800Z",
+  "exit": 0,
+  "seconds": 206
+}

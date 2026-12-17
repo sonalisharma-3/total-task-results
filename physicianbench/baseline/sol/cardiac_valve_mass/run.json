@@ -1,0 +1,11 @@
+{
+  "task": "cardiac_valve_mass",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-fbff4435",
+  "started": "2026-12-17T03:26:53.589Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:28:35.904Z",
+  "seconds": 102
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-81615e29",
+  "started": "2026-12-17T02:49:27.761Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:20.660Z",
+  "seconds": 113
+}

@@ -1,0 +1,5 @@
+I signed the dermatology e-consult for Patient/sr-291 and verified that the EHR confirmed signature. The assessment favors **ulcerative pyoderma gangrenosum** with pathergy after debridement and venipuncture. The final pathology and negative tissue cultures do not support infection. The GI nurse call suggests active ulcerative colitis, with current symptom severity still to be confirmed.
+
+The note recommends prednisone **60 mg orally every morning** (0.88 mg/kg at 68 kg), urgent GI evaluation, fecal calprotectin and *C. difficile* testing, and reassessment within 48–72 hours. It also advises avoiding sharp debridement and skin grafting during active disease.
+
+**Orders remain incomplete.** The EHR rejected free-text prednisone and returned no selectable prednisone or fecal calprotectin entry. No treatment or GI evaluation orders were signed. The inbox showed zero items, and the Follow-ups and requests folder was empty.

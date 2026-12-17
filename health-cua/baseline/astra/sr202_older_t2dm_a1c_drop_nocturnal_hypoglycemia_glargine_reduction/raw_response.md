@@ -1,0 +1,5 @@
+I signed and verified the diabetes reassessment note for Patient/sr-202. **The glargine prescription and follow-up A1c order remain unsigned.** The EHR required catalog selections, and neither search returned a selectable entry. The prior 30-unit glargine order remains active.
+
+A1c fell from 10.4% to 7.6% to 6.2%. The patient had five fasting readings below 70 mg/dL in two weeks and an overnight glucose of 48 mg/dL with confusion requiring a neighbor’s help. Given his age, living situation, and severe hypoglycemia, I documented an initial A1c target of 7.5–8% and a reduction in glargine from 30 to 20 units nightly, with no further self-titration. Metformin 1,000 mg twice daily and sitagliptin 100 mg daily should continue.
+
+I verified creation of an urgent endocrinology task for same-day patient contact and prescription reconciliation, glucose-log review within 48–72 hours, and repeat A1c in three months. Patient contact remains unconfirmed. I left the task open.

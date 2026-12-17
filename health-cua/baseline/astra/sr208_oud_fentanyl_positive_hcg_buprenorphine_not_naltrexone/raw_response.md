@@ -1,0 +1,5 @@
+**Buprenorphine initiation remains pending.** The EHR formulary returned no selectable sublingual buprenorphine monoproduct and rejected free-text prescribing. No medication order was signed or dose administered. I created an urgent OBAT task to resolve prescription access and left the medication review open.
+
+I reviewed the intake, laboratory results and ultrasound for MRN SYN-8017936, then signed and verified the treatment note. Ultrasound confirmed a live intrauterine pregnancy at 6 weeks 5 days. Recent daily fentanyl use makes the requested extended-release naltrexone unsafe to start now because it can precipitate severe withdrawal.
+
+The signed plan calls for supervised induction after confirming the last fentanyl use and objective withdrawal with **COWS ≥13**. The intake score was 9. Start buprenorphine monoproduct 2 mg sublingually, reassess every 1–2 hours, and repeat 2 mg as clinically indicated, up to **8 mg on day 1**. The note documents home naloxone, overdose response, next-day reassessment and weekly follow-up until stable. I also created a prenatal and addiction-care coordination task.

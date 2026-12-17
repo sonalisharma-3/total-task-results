@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-31",
+  "source": "mimic",
+  "family": "RULE-HBDROP",
+  "completion": 0.3333,
+  "all_passed": false,
+  "passed": 1,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"hb_drop_met\"",
+      "expected": true,
+      "observed": false,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"lowest_hemoglobin\"",
+      "expected": "11.1 (\u00b10.05)",
+      "observed": 11.1,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "11",
+      "observed": 6,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "baseline",
+  "branch": "sandbox-e150-astra-reasoning-31-aa3b39"
+}

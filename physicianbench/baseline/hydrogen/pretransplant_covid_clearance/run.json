@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-94e2ff9c",
+  "started": "2026-12-17T00:12:45.207Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:17:58.611Z",
+  "duration_sec": 313
+}

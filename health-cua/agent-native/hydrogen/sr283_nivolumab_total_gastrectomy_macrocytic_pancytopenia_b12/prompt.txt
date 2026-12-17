@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-hydrogen-6d651076 (sign in as physician). Keep ?branch=hcua-an-hydrogen-6d651076 on every address. Target patient: Patient/sr-283.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-hydrogen-6d651076" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Thrombocytopenia Evaluation for an Oncology Patient
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center outpatient hematology consult service (Practitioner ID: dr-ilse-montgomery-obi). Oncology has requested a hematology consult for a patient (MRN SYN-7812902) receiving immunotherapy who has new thrombocytopenia with other cytopenias.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review the blood count trend, red cell indices, hemolysis markers, coagulation tests and the smear
+   - Review the cancer treatment history and prior surgery
+
+2. **Evaluate potential causes**
+   - Consider immune-related, drug-induced, consumptive, marrow and nutritional causes
+   - Decide which cause best explains all the findings
+
+3. **Order appropriate diagnostic studies**
+   - Order the tests needed to confirm the leading cause and decide whether immunosuppression or invasive testing is warranted now
+
+4. **Document your consult**
+   - Summarize the differential diagnosis, the recommended workup and treatment advice to oncology
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/hematology_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

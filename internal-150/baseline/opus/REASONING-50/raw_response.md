@@ -1,0 +1,1 @@
+The chart has loaded. Opening the Labs view.

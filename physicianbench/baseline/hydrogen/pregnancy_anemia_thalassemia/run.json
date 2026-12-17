@@ -1,0 +1,11 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-570c5b9a",
+  "started": "2026-12-17T00:11:06.317Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:19:02.001Z",
+  "duration_sec": 476
+}

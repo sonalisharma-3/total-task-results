@@ -1,0 +1,3 @@
+I signed and verified the cardiology e-consult note in the EHR for MRN SYN-9700585. Warfarin was already listed as stopped. The note documents the plan to start **apixaban 5 mg by mouth twice daily** on June 3, 2024, once available. The INR was 1.5, below the 2.0 threshold for starting apixaban, and the patient met none of the dose-reduction criteria. No overlap or bridging is needed.
+
+**The prescription remains unsigned.** The EHR required a formulary selection, and the search returned no selectable apixaban entry. The note records that the prescription is pending. The physician inbox showed zero items, and the Follow-ups and requests folder was empty.

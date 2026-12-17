@@ -1,0 +1,11 @@
+{
+  "task": "sr256_mds_after_allogeneic_transplant_iron_overload_phlebotomy_egfr_36",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-8008688e",
+  "started": "2026-12-17T02:30:10.891Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:52.671Z",
+  "seconds": 102
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr226_shipyard_asbestos_former_smoker_pack_year_ldct_eligible",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-a3bca82b",
+  "started": "2026-12-16T21:41:46.688Z",
+  "exit": 0,
+  "seconds": 177
+}

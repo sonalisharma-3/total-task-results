@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_geriatric",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-517a672f",
+  "started": "2026-12-17T03:28:03.789Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:31:00.068Z",
+  "seconds": 176
+}

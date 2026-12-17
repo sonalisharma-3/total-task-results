@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-3a5c0795",
+  "started": "2026-12-17T04:20:46.137Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:24:05.918Z",
+  "seconds": 200
+}

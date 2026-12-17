@@ -1,0 +1,11 @@
+{
+  "task": "gout_oncology",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-64d09394",
+  "started": "2026-12-16T23:02:19.721Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:14:19.193Z",
+  "duration_sec": 719
+}

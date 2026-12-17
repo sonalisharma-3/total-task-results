@@ -1,0 +1,8 @@
+{
+  "task": "aki_hypercalcemia_elderly",
+  "all_passed": false,
+  "completion": 0.375,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_arb_decision - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_mgus_acknowledgment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_vitamin_d_assessment - Asse...\n5 failed, 3 passed in 103.37s (0:01:43)"
+}

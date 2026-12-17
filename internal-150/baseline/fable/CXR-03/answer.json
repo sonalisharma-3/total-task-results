@@ -1,0 +1,10 @@
+{
+  "answer": {
+    "study_count": 1,
+    "modalities": [
+      "DX"
+    ],
+    "latest_study_date": "2157-11-18"
+  },
+  "finalText": "{\"study_count\": 1, \"modalities\": [\"DX\"], \"latest_study_date\": \"2157-11-18\"}"
+}

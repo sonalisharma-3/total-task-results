@@ -1,0 +1,11 @@
+{
+  "task": "sr337_post_polypectomy_bleed_piecemeal_emr_6_month_colonoscopy_clopidogrel_iron",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-0c972a75",
+  "started": "2026-12-17T02:53:33.345Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:54.517Z",
+  "seconds": 141
+}

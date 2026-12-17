@@ -1,0 +1,5 @@
+I signed the results-visit note for **Patient/sr-345, MRN SYN-1853106**, verified that no unsigned notes remained, and verified active CBC and CMP orders. The EHR timestamped those entries December 17, 2026. The note identifies the clinical visit as June 3, 2024.
+
+**The remaining orders are incomplete.** The order search did not return selectable entries for the liver MRI or hepatitis testing. The MRI, elastography, additional laboratory tests, hepatology and surgical referrals, and follow-up imaging were not verified as signed or scheduled. I entered a care-coordination task requesting expedited evaluation. The workstation showed an inbox count of zero.
+
+The signed assessment documents likely metabolic steatotic liver disease with possible concurrent chronic hepatitis B. The confirmed positive donor HBsAg in 2019 and maternal liver cancer at age 58 warrant a high-risk approach while HBV status is confirmed. The **1.8 cm solid segment VI lesion needs prompt multiphasic contrast-enhanced liver MRI**. The ultrasound addendum confirms a **16 × 11 mm sessile gallbladder polyp**, meeting the threshold for surgical consultation for cholecystectomy.

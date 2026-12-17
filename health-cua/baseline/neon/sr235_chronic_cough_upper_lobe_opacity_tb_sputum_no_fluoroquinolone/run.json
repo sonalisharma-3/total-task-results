@@ -1,0 +1,11 @@
+{
+  "task": "sr235_chronic_cough_upper_lobe_opacity_tb_sputum_no_fluoroquinolone",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-3e2d1a28",
+  "started": "2026-12-17T02:24:17.503Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:46.586Z",
+  "seconds": 209
+}

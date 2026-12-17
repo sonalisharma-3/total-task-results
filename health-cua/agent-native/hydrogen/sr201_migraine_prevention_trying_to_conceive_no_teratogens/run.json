@@ -1,0 +1,10 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-7247fdeb",
+  "started": "2026-12-16T21:33:34.710Z",
+  "exit": 0,
+  "seconds": 116
+}

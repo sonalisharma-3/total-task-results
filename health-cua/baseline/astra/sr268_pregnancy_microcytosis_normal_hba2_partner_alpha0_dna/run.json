@@ -1,0 +1,11 @@
+{
+  "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-5950e621",
+  "started": "2026-12-17T02:32:45.175Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:28.611Z",
+  "seconds": 103
+}

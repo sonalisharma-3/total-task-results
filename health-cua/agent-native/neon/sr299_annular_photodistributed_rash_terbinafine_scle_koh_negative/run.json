@@ -1,0 +1,10 @@
+{
+  "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-d154f139",
+  "started": "2026-12-16T22:04:09.960Z",
+  "exit": 0,
+  "seconds": 202
+}

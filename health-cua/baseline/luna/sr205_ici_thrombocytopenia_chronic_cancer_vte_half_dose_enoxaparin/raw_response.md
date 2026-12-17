@@ -1,0 +1,3 @@
+The signed hematology consult is in the chart, and a CBC order is active. The inbox has no pending follow-up request to mark done.
+
+**The enoxaparin order was not placed.** The prescription composer rejected the generic and brand medication names as free text and did not offer a selectable formulary entry. The signed note recommends enoxaparin 40 mg SC every 12 hours while platelets are 25–49 ×10⁹/L, with thresholds for holding or returning to full dose, but that recommendation is not a persisted medication order.

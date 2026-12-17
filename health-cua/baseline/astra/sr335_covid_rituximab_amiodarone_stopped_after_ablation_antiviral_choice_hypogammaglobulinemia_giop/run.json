@@ -1,0 +1,11 @@
+{
+  "task": "sr335_covid_rituximab_amiodarone_stopped_after_ablation_antiviral_choice_hypogammaglobulinemia_giop",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-763c5f4e",
+  "started": "2026-12-17T02:53:14.039Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:58.430Z",
+  "seconds": 44
+}

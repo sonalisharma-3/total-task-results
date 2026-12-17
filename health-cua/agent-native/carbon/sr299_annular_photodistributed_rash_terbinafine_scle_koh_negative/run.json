@@ -1,0 +1,11 @@
+{
+  "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-2526d692",
+  "started": "2026-12-17T02:26:50.906Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:56.139Z",
+  "seconds": 365
+}

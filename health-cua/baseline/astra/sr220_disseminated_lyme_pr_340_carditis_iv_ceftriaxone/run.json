@@ -1,0 +1,11 @@
+{
+  "task": "sr220_disseminated_lyme_pr_340_carditis_iv_ceftriaxone",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-eff77a92",
+  "started": "2026-12-17T02:14:28.460Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:16:39.859Z",
+  "seconds": 131
+}

@@ -1,0 +1,5 @@
+The most likely diagnosis is **hot-tub folliculitis caused by *Pseudomonas aeruginosa***. Two friends developed similar lesions after using the same tub, and the patient’s follicular papules and pustules were densest beneath his swimsuit.
+
+**No medication was indicated or ordered.** The patient requested an antibiotic before a wedding. Given the absence of fever, cellulitis, or abscess, the eruption should improve within days and resolve within 1–2 weeks. The plan includes cool compresses for itching and avoiding the implicated tub until it is properly maintained.
+
+I signed the note and verified its final status. It documents same-day evaluation for fever, chills, spreading redness, increasing pain, swelling, or abscess, with follow-up if the rash fails to improve within a week or persists at two weeks. The EHR showed no inbox task to close.

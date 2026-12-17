@@ -1,0 +1,10 @@
+{
+  "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-685cc3e4",
+  "started": "2026-12-16T22:15:36.589Z",
+  "exit": 0,
+  "seconds": 83
+}

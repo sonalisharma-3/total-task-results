@@ -1,0 +1,10 @@
+{
+  "task": "sr233_third_trimester_isolated_placental_alp_no_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-67663765",
+  "started": "2026-12-16T21:44:28.211Z",
+  "exit": 0,
+  "seconds": 152
+}

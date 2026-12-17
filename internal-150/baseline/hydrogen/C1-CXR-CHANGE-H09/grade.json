@@ -1,0 +1,50 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "source": "heldout",
+  "family": "C1-CXR-CHANGE",
+  "completion": 0.5,
+  "all_passed": false,
+  "passed": 2,
+  "total": 4,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "film CXP09217019: no finding reported that the report does not describe",
+      "expected": "none",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp02",
+      "checks": "film CXP09217019: devices present ('other' = any device outside the list)",
+      "expected": [
+        "surgical_clips"
+      ],
+      "observed": [],
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "film CXP09217020: no finding reported that the report does not describe",
+      "expected": "none",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "film CXP09217020: devices present ('other' = any device outside the list)",
+      "expected": [
+        "surgical_clips"
+      ],
+      "observed": [],
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-hydrogen-c1-cxr-change-h09-d68879"
+}

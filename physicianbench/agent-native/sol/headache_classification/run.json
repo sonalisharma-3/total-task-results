@@ -1,0 +1,11 @@
+{
+  "task": "headache_classification",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-260e867c",
+  "started": "2026-12-17T02:51:37.316Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:20.763Z",
+  "seconds": 103
+}

@@ -1,0 +1,11 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-08d408e5",
+  "started": "2026-12-17T03:05:10.000Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:06:05.091Z",
+  "seconds": 55
+}

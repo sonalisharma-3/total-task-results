@@ -1,0 +1,11 @@
+{
+  "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-2724ac1b",
+  "started": "2026-12-17T02:43:33.215Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:53.538Z",
+  "seconds": 200
+}

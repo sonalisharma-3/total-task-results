@@ -1,0 +1,11 @@
+{
+  "task": "opioid_taper_chronic_pain",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-a9ceea30",
+  "started": "2026-12-17T03:01:05.242Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:02:13.703Z",
+  "seconds": 68
+}

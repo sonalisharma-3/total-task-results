@@ -1,0 +1,11 @@
+{
+  "task": "nafld_ferritin_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-585d3b34",
+  "started": "2026-12-17T03:53:27.864Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:55:09.106Z",
+  "seconds": 101
+}

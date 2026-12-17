@@ -1,0 +1,11 @@
+{
+  "task": "hepatic_steatosis_fibrosis",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-a3801a87",
+  "started": "2026-12-17T03:40:41.452Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:41:55.983Z",
+  "seconds": 75
+}

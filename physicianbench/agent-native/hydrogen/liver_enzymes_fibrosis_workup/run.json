@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_fibrosis_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-6d91b1ce",
+  "started": "2026-12-17T02:55:19.154Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:32.613Z",
+  "seconds": 253
+}

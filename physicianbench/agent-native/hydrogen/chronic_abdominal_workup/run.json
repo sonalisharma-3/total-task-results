@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-2fbac046",
+  "started": "2026-12-17T02:38:04.946Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:31.336Z",
+  "seconds": 506
+}

@@ -1,0 +1,12 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-reasoning-29-508c9c (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-reasoning-29-508c9c on every address.
+
+TASK REASONING-29 (role: physician)
+Patient N931646 (Thrombocytopenia): for the hospital stay from 2187-07-29 to 2187-07-30 (UTC dates, inclusive; use every result timed inside those days), apply this rule: significant hemoglobin drop: the lowest hemoglobin (lab name "Hemoglobin") in the window is at least 2.0 g/dL below the first hemoglobin in the window. Is the rule met? Also give the lowest hemoglobin in that window (g/dL) and how many of those results fall in the window.
+Return JSON: {"hb_drop_met": true|false, "lowest_hemoglobin": number, "result_count": integer}.

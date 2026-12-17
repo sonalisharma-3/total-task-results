@@ -1,0 +1,11 @@
+{
+  "task": "sr271_hashimoto_rising_tsh_suspected_addison_cortisol_before_lt4",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-04a1d69f",
+  "started": "2026-12-17T02:33:43.802Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:41.360Z",
+  "seconds": 118
+}

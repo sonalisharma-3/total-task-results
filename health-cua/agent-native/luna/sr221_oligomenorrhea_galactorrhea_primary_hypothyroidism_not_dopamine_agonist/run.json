@@ -1,0 +1,11 @@
+{
+  "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-1524960e",
+  "started": "2026-12-17T01:10:50.533Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:12:48.527Z",
+  "seconds": 118
+}

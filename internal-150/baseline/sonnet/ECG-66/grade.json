@@ -1,0 +1,37 @@
+{
+  "task": "ECG-66",
+  "source": "mimic",
+  "family": "ECG-SUMMARY",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"ecg_count\"",
+      "expected": "10",
+      "observed": 10,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_ecg_date\"",
+      "expected": "2132-12-12",
+      "observed": "2132-12-12",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_ecg_date\"",
+      "expected": "2135-01-19",
+      "observed": "2135-01-19",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sonnet-ecg-66-220dba"
+}

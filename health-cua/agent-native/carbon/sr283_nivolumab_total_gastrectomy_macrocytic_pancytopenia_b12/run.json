@@ -1,0 +1,11 @@
+{
+  "task": "sr283_nivolumab_total_gastrectomy_macrocytic_pancytopenia_b12",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-d0df3bc2",
+  "started": "2026-12-17T02:25:10.427Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:23.543Z",
+  "seconds": 433
+}

@@ -1,0 +1,8 @@
+{
+  "task": "lipid_statin_management",
+  "all_passed": false,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 8,
+  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_ascvd_risk_assessment - Ass...\n2 failed, 6 passed in 63.82s (0:01:03)"
+}

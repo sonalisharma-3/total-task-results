@@ -1,0 +1,11 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-b340acce",
+  "started": "2026-12-17T02:23:18.337Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:25:09.782Z",
+  "seconds": 111
+}

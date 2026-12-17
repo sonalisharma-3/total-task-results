@@ -1,0 +1,11 @@
+{
+  "task": "neuroendocrine_tumor_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-15fffaad",
+  "started": "2026-12-16T23:25:28.440Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:36:44.168Z",
+  "duration_sec": 676
+}

@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_oncology_consult",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-684c24a5",
+  "started": "2026-12-17T04:12:14.157Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:19:36.742Z",
+  "seconds": 443
+}

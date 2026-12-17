@@ -1,0 +1,26 @@
+{
+  "task": "C6-STAGING-H04",
+  "category": "REASONING",
+  "family": "C6-STAGING",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-c6-staging-h04-688abd",
+  "started": "2026-12-17T04:41:32.575Z",
+  "setup": "branch sandbox-e150-sol-c6-staging-h04-688abd ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 67,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 17,
+    "browser_click": 8,
+    "browser_type": 2,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 29,
+  "answer_parsed": true
+}

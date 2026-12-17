@@ -1,0 +1,10 @@
+{
+  "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-a955d9f0",
+  "started": "2026-12-16T22:15:08.824Z",
+  "exit": 0,
+  "seconds": 61
+}

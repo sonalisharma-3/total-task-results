@@ -1,0 +1,11 @@
+{
+  "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-be7802de",
+  "started": "2026-12-17T02:47:04.492Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:09.237Z",
+  "seconds": 125
+}

@@ -1,0 +1,11 @@
+{
+  "task": "aromatase_inhibitor_bone_loss",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-cc44cd6b",
+  "started": "2026-12-17T02:19:43.742Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:50.630Z",
+  "seconds": 247
+}

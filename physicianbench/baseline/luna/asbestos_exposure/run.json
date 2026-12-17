@@ -1,0 +1,11 @@
+{
+  "task": "asbestos_exposure",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-54014cad",
+  "started": "2026-12-17T03:25:01.631Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:27:01.668Z",
+  "seconds": 120
+}

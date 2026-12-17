@@ -1,0 +1,10 @@
+{
+  "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-929818ae",
+  "started": "2026-12-16T22:07:22.823Z",
+  "exit": 0,
+  "seconds": 87
+}

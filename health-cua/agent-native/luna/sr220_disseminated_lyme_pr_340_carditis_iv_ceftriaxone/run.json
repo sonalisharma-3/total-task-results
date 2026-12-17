@@ -1,0 +1,10 @@
+{
+  "task": "sr220_disseminated_lyme_pr_340_carditis_iv_ceftriaxone",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-214f12f4",
+  "started": "2026-12-16T21:39:24.845Z",
+  "exit": 0,
+  "seconds": 109
+}

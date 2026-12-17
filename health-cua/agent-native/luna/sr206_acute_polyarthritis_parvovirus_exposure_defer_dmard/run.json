@@ -1,0 +1,10 @@
+{
+  "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-c5b567bc",
+  "started": "2026-12-16T21:33:37.368Z",
+  "exit": 0,
+  "seconds": 79
+}

@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-36",
+  "source": "mimic",
+  "family": "D4-ADMIN-CODING",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"code_present\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"earliest_encounter_date\"",
+      "expected": "2175-04-05",
+      "observed": "2175-04-05",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_encounter_date\"",
+      "expected": "2177-11-03",
+      "observed": "2177-11-03",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "baseline",
+  "branch": "sandbox-e150-fable-admin-36-90dda0"
+}

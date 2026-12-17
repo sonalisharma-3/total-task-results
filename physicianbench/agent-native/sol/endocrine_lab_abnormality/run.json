@@ -1,0 +1,11 @@
+{
+  "task": "endocrine_lab_abnormality",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-0d1848a0",
+  "started": "2026-12-17T02:49:49.957Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:04.721Z",
+  "seconds": 135
+}

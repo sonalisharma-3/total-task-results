@@ -1,0 +1,8 @@
+{
+  "task": "pulsatile_tinnitus_workup",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_cta_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_audiogram_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_no_ent_referral - Assertion...\n4 failed, 4 passed in 66.23s (0:01:06)"
+}

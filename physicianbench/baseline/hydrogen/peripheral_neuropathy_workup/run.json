@@ -1,0 +1,11 @@
+{
+  "task": "peripheral_neuropathy_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-4e9c9f8c",
+  "started": "2026-12-17T04:00:21.310Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:02:19.932Z",
+  "seconds": 119
+}

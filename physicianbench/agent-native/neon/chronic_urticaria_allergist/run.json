@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_allergist",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-b95412f9",
+  "started": "2026-12-16T22:41:03.502Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:49:58.531Z",
+  "duration_sec": 535
+}

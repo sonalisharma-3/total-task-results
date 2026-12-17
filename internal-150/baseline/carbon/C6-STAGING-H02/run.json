@@ -1,0 +1,26 @@
+{
+  "task": "C6-STAGING-H02",
+  "category": "REASONING",
+  "family": "C6-STAGING",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-c6-staging-h02-b6d462",
+  "started": "2026-12-16T17:06:57.727Z",
+  "setup": "branch sandbox-e150-carbon-c6-staging-h02-b6d462 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 644,
+  "turns": 49,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 28,
+    "browser_click": 17,
+    "browser_type": 2
+  },
+  "tool_calls_total": 48,
+  "answer_parsed": true
+}

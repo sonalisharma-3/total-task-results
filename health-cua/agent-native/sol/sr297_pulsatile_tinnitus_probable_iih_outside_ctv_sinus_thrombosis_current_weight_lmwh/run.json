@@ -1,0 +1,10 @@
+{
+  "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-eb07ee30",
+  "started": "2026-12-16T22:17:03.738Z",
+  "exit": 0,
+  "seconds": 56
+}

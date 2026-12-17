@@ -1,0 +1,5 @@
+The signed dermatology consult documents **ulcerative pyoderma gangrenosum associated with likely active ulcerative colitis**. Enlargement after debridement and a second ulcer at a venipuncture site support pathergy. The final pathology superseded the preliminary impression of infection. Tissue stains and cultures were negative.
+
+I submitted **prednisone 50 mg by mouth each morning** and an **urgent gastroenterology referral**. At 68 kg, 0.75 mg/kg gives 51 mg, rounded to 50 mg. The medication screen flagged undocumented allergy history, which should be confirmed before the first dose. The EHR shows prednisone pending verification and the referral active.
+
+The note advises gentle wound care, avoidance of further sharp debridement or grafting, same-day reassessment of bloody stools, and dermatology review within 48–72 hours. I verified the note’s final status. The task view returned no inbox item to close.

@@ -1,0 +1,11 @@
+{
+  "task": "aortic_aneurysm_cad",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-2d2a8fac",
+  "started": "2026-12-17T03:22:29.136Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:23:36.739Z",
+  "seconds": 68
+}

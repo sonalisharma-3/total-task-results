@@ -1,0 +1,1 @@
+{"ordered":null,"drug_order_count":null,"mar_admin_count":null,"error":"The hospital website connection reset before the medication orders or MAR could be verified."}

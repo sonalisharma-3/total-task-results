@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_in_cirrhosis",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-36db89ba",
+  "started": "2026-12-16T22:51:33.924Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:59:55.138Z",
+  "duration_sec": 501
+}

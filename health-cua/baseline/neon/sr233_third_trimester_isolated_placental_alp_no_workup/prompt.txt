@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-neon-a5b525ca (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-neon-a5b525ca on every address. Target patient: Patient/sr-233.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Elevated Liver Enzymes in Pregnancy: Hepatology Review
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hepatologist at an academic medical center outpatient hepatology clinic (Practitioner ID: dr-saoirse-delahunt). A laboratory alert has flagged an elevated liver enzyme for a pregnant patient (MRN SYN-2307344); obstetrics requests hepatology advice.
+
+## Your Task
+
+1. **Review the patient's clinical history and laboratory data**
+   - Review the liver test trend, related laboratory results and the pregnancy notes
+   - Review symptoms, medications and any specialized laboratory reports
+
+2. **Interpret the abnormality**
+   - Decide whether the pattern indicates liver or biliary disease or another source
+
+3. **Develop the management plan**
+   - Decide whether further diagnostic testing or treatment is indicated; if so, place the orders
+
+4. **Document your assessment**
+   - Document your interpretation, the decision on further testing or treatment and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/liver_tests_pregnancy_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

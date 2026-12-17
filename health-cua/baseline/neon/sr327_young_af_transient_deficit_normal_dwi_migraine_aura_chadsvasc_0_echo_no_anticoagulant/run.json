@@ -1,0 +1,11 @@
+{
+  "task": "sr327_young_af_transient_deficit_normal_dwi_migraine_aura_chadsvasc_0_echo_no_anticoagulant",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-d6cd329b",
+  "started": "2026-12-17T02:51:10.952Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:01.563Z",
+  "seconds": 231
+}

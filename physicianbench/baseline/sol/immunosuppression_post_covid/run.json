@@ -1,0 +1,11 @@
+{
+  "task": "immunosuppression_post_covid",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-f10c99e8",
+  "started": "2026-12-17T03:42:17.181Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:43:22.310Z",
+  "seconds": 65
+}

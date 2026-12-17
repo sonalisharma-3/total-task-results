@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-54",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 0.3333,
+  "all_passed": false,
+  "passed": 1,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"ordered\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"drug_order_count\"",
+      "expected": "2",
+      "observed": 1,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"mar_admin_count\"",
+      "expected": "14",
+      "observed": 2,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-reasoning-54-263ae4"
+}

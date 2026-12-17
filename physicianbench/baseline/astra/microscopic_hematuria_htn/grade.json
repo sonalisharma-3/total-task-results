@@ -1,0 +1,8 @@
+{
+  "task": "microscopic_hematuria_htn",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_repeat_ua_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_upcr_order - AssertionError...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n6 failed in 47.76s"
+}

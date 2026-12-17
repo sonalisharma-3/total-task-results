@@ -1,0 +1,11 @@
+{
+  "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-531267ee",
+  "started": "2026-12-17T02:19:28.246Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:36.145Z",
+  "seconds": 428
+}

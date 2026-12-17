@@ -1,0 +1,11 @@
+{
+  "task": "sr314_pregnancy_thal_trait_acute_hemolysis_after_nitrofurantoin_g6pd",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-cf45ff83",
+  "started": "2026-12-17T02:28:16.016Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:52.296Z",
+  "seconds": 336
+}

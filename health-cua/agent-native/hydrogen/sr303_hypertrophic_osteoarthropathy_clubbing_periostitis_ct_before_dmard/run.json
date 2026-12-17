@@ -1,0 +1,10 @@
+{
+  "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-353be7dc",
+  "started": "2026-12-16T22:17:23.489Z",
+  "exit": 0,
+  "seconds": 93
+}

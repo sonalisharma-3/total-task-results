@@ -1,0 +1,11 @@
+{
+  "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-81660068",
+  "started": "2026-12-17T01:43:04.397Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:46:41.792Z",
+  "seconds": 217
+}

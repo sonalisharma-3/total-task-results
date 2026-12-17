@@ -1,0 +1,10 @@
+{
+  "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-ad08a2c4",
+  "started": "2026-12-16T21:41:08.112Z",
+  "exit": 0,
+  "seconds": 42
+}

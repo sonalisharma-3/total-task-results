@@ -1,0 +1,8 @@
+# C6-STAGING-H01: 2 of 2 checkpoints passed (completion 1.00)
+
+Branch `sandbox-e150-fable-c6-staging-h01-e5a207`. Observed = what the grader read: the answer field, or the records saved on the branch.
+
+| # | Checks | Expected | Observed | Pass |
+|---|---|---|---|---|
+| cp01 | Child-Pugh class N931647 | C | C | yes |
+| cp02 | Child-Pugh total N931647 | 12 | 12 | yes |

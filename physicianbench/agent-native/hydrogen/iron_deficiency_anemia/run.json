@@ -1,0 +1,11 @@
+{
+  "task": "iron_deficiency_anemia",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-93864eec",
+  "started": "2026-12-17T02:54:29.287Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:29.295Z",
+  "seconds": 240
+}

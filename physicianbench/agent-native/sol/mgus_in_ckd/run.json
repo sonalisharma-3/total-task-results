@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-1b70da05",
+  "started": "2026-12-17T02:58:40.562Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:41.972Z",
+  "seconds": 61
+}

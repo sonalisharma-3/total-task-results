@@ -1,0 +1,3 @@
+The signed results visit note is saved in the EHR. It documents MASLD as the leading cause of the enzyme elevation, with possible chronic hepatitis B still needing confirmation, and explains the elevated HCC concern from the prior HBV screen and maternal liver cancer history. It also records that the gallbladder polyp is 4 mm on addendum review and needs no follow-up imaging under SRU guidance.
+
+I placed active orders for multiphasic liver MRI, HBV evaluation, hepatic panel with INR, and hepatology consultation. The MRI order is targeted for June 17, 2024. The EHR permission check says only an administrator may explicitly sign ServiceRequests, so I could not complete that separate signing step. The workstation showed no inbox items to mark done.

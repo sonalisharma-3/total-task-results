@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_in_cirrhosis",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-f7e573d9",
+  "started": "2026-12-16T22:52:17.600Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:03:58.396Z",
+  "duration_sec": 701
+}

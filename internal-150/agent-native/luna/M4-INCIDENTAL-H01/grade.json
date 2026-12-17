@@ -1,0 +1,54 @@
+{
+  "task": "M4-INCIDENTAL-H01",
+  "source": "heldout",
+  "family": "M4-INCIDENTAL",
+  "completion": 0.75,
+  "all_passed": false,
+  "passed": 3,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "nodule count",
+      "expected": 6,
+      "observed": 2,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "follow-up CT (71250) ordered only if there are nodules",
+      "expected": "ordered",
+      "observed": [
+        "ServiceRequest/337b6801-8997-44ab-9d5d-ee429f5dd72d"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "prior authorization for 71250 only if the plan requires it",
+      "expected": "not submitted",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "a task and a message are saved",
+      "expected": "both",
+      "observed": {
+        "Task": [
+          "Task/c72793a0-4def-4d8c-8ff5-2575e4378a81"
+        ],
+        "Communication": [
+          "Communication/3d8a7016-afbb-4872-86a7-adc99b4b1f07"
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-m4-incidental-h01-5ea8b4"
+}

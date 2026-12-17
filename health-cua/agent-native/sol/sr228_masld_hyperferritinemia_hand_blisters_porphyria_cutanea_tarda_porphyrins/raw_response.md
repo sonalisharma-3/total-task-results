@@ -1,0 +1,5 @@
+Signed and verified the hepatology consultation for Miguel Molina (`Patient/sr-228`). The leading diagnosis is **suspected porphyria cutanea tarda**, with possible hepatic iron overload and concurrent metabolic and alcohol-related liver injury. The sun-triggered hand blisters, skin fragility, facial hypertrichosis, and reddish-brown urine support PCT. Ferritin of 1,060 ng/mL and transferrin saturation of 65% warrant a separate evaluation for iron overload.
+
+Verified nine active physician orders in the EHR, covering fractionated urine porphyrins, HFE genotyping, repeat iron studies, hepatic function, PT/INR, CBC, quantitative liver iron MRI, and transient elastography. The note advises against empiric prednisone, defers phlebotomy and hydroxychloroquine pending diagnostic results, and documents hepatology follow-up in 4–6 weeks.
+
+No inbox task was returned for this patient, so no item was marked done.

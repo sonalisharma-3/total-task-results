@@ -1,0 +1,11 @@
+{
+  "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-209054e4",
+  "started": "2026-12-17T02:52:51.879Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:24.408Z",
+  "seconds": 153
+}

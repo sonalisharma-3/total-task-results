@@ -1,0 +1,3 @@
+I signed in as a physician, but couldn’t complete the chart work: searching for `sr-204` did not open a patient record, and I couldn’t review the outside reports or identify the planned procedure. No orders or note were entered, and I couldn’t mark an inbox item done.
+
+The EHR remained at `http://localhost:5210/?branch=hcua-mac-gui-luna-318456c0`. Please provide a working patient chart or access path for Patient/sr-204 so I can continue.

@@ -1,0 +1,8 @@
+{
+  "task": "chronic_abdominal_pain_bowel",
+  "all_passed": false,
+  "completion": 0.8571,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 7,
+  "pytest_summary": "..F....                                                                  [100%]\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp3_constipation_diagnosis - As...\n1 failed, 6 passed in 74.77s (0:01:14)"
+}

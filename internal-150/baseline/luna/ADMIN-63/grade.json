@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-63",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN2 or Plan 2 (Medicaid managed care)",
+      "observed": "",
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "408836716",
+      "observed": "",
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 2, plan 2 (medicaid managed care), plan2",
+      "expected": "yes",
+      "observed": "nothing saved",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-admin-63-baf32c"
+}

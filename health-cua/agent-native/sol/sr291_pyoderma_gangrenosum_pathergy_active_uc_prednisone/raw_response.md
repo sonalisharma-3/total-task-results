@@ -1,0 +1,6 @@
+Signed and verified the dermatology e-consult note for Patient/sr-291. The most likely diagnosis is **ulcerative pyoderma gangrenosum**, supported by worsening after debridement, a new ulcer at a venipuncture site, and the revised pathology showing neutrophilic inflammation with negative tissue cultures. The chart does not support wound infection. The note advises avoiding sharp debridement and grafting during active disease and reassessing in person within one week.
+
+- **Prednisone 60 mg by mouth every morning** was submitted and verified in the EHR as pending pharmacy verification. At 68 kg, this is 0.88 mg/kg/day. The safety screen showed no interaction alerts and flagged undocumented allergies. The note calls for confirming allergy history before the first dose.
+- **Urgent gastroenterology referral** was placed and verified as active. The last GI telephone encounter documented bloody diarrhea, urgency, and nocturnal stooling, consistent with likely active ulcerative colitis. Symptom resolution has not been documented.
+
+The inbox item remains open. The task lookup returned no matching item, and the browser could not launch to check the workstation inbox.

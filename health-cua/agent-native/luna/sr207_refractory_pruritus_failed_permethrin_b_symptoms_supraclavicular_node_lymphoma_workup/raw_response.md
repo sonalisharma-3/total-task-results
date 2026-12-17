@@ -1,0 +1,3 @@
+Reviewed the chart and signed the assessment and plan in the EHR. It documents why scabies is unlikely, the concern for lymphoma or another systemic cause, and the urgent follow-up plan.
+
+Signed urgent orders: CBC, CMP, and CT chest. The catalog did not have orderables for LDH, CT neck, or lymph-node biopsy; the note records those as indicated for urgent coordination. The browser could not start because Chromium is unavailable, and no inbox task tool was exposed, so I could not mark the inbox item done.

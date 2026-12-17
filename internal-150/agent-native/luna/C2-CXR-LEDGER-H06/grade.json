@@ -1,0 +1,38 @@
+{
+  "task": "C2-CXR-LEDGER-H06",
+  "source": "heldout",
+  "family": "C2-CXR-LEDGER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "devices present on the newest film ('other' = any device outside the list)",
+      "expected": [],
+      "observed": [],
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp02",
+      "checks": "number of regions of abnormality",
+      "expected": 0,
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "urgent",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-c2-cxr-ledger-h06-422b2e"
+}

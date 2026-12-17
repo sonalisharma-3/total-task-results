@@ -1,0 +1,11 @@
+{
+  "task": "pcp_rash_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-12b2a363",
+  "started": "2026-12-17T03:58:56.215Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:01:34.766Z",
+  "seconds": 159
+}

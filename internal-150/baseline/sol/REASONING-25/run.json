@@ -1,0 +1,25 @@
+{
+  "task": "REASONING-25",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-reasoning-25-e0f70a",
+  "started": "2026-12-16T18:33:15.410Z",
+  "setup": "branch sandbox-e150-sol-reasoning-25-e0f70a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 51,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 20,
+    "browser_click": 8,
+    "browser_type": 3
+  },
+  "tool_calls_total": 32,
+  "answer_parsed": true
+}

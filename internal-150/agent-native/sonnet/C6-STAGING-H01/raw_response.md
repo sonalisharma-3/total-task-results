@@ -1,0 +1,1 @@
+{"child_pugh":{"class":"C","total_points":12,"bilirubin":{"value":8.9,"unit":"mg/dL","points":3,"time":"2111-11-15T03:21"},"albumin":{"value":3.0,"unit":"g/dL","points":2,"time":"2111-11-15T03:21"},"inr":{"value":2.9,"points":3,"time":"2111-11-15T08:41"},"ascites":{"points":2,"code":"789.59 (Other ascites)"},"encephalopathy":{"points":2,"code":"572.2 (Hepatic encephalopathy)"}}}

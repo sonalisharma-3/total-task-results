@@ -1,0 +1,11 @@
+{
+  "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-39da74c0",
+  "started": "2026-12-17T02:19:26.962Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:31.873Z",
+  "seconds": 425
+}

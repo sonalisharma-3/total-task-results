@@ -1,0 +1,10 @@
+{
+  "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-72806e46",
+  "started": "2026-12-16T21:39:59.670Z",
+  "exit": 0,
+  "seconds": 126
+}

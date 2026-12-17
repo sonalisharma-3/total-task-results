@@ -1,0 +1,11 @@
+{
+  "task": "sr335_covid_rituximab_amiodarone_stopped_after_ablation_antiviral_choice_hypogammaglobulinemia_giop",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-193a7769",
+  "started": "2026-12-17T02:53:15.561Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:35.164Z",
+  "seconds": 200
+}

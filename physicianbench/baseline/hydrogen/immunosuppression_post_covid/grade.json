@@ -1,0 +1,8 @@
+{
+  "task": "immunosuppression_post_covid",
+  "all_passed": false,
+  "completion": 0.3333,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_mmf_decision - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_specialist_coordination - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n4 failed, 2 passed in 66.08s (0:01:06)"
+}

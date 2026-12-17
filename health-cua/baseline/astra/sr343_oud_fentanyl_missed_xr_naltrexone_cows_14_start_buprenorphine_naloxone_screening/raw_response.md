@@ -1,0 +1,5 @@
+I signed the June 3 OBAT visit note for **Patient/sr-343** and verified that the EHR displayed **“Note signed.”**
+
+The documented plan is to start **observed buprenorphine/naloxone on June 3** after confirming persistent moderate withdrawal and alertness. At the visit, 20 hours had elapsed since the last IV fentanyl use, and nursing documented a COWS score of 14 with objective withdrawal signs. The only documented extended-release naltrexone injection was **380 mg IM on April 22**. The May 20 injection was missed, placing the visit 42 days after the last dose.
+
+**The orders and booking remain incomplete.** I did not verify signed orders for buprenorphine/naloxone, intranasal naloxone, HIV antigen/antibody testing, or HCV antibody with reflex RNA. The EHR confirmed creation of a care-coordination task for **June 4 follow-up**, syringe services, and overdose education. The patient’s MRN did not appear in the booking selector, so the appointment remains unconfirmed. The physician inbox counter showed zero items.

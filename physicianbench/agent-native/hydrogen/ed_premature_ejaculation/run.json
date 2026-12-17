@@ -1,0 +1,11 @@
+{
+  "task": "ed_premature_ejaculation",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-449a9d7a",
+  "started": "2026-12-17T02:49:38.318Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:16.110Z",
+  "seconds": 338
+}

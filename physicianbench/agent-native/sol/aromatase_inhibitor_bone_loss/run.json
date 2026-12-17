@@ -1,0 +1,11 @@
+{
+  "task": "aromatase_inhibitor_bone_loss",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-057c691e",
+  "started": "2026-12-17T02:19:43.825Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:33.969Z",
+  "seconds": 530
+}

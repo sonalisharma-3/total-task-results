@@ -1,0 +1,11 @@
+{
+  "task": "leukopenia_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-c145c1b1",
+  "started": "2026-12-17T02:54:35.794Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:47.586Z",
+  "seconds": 252
+}

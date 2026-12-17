@@ -1,0 +1,19 @@
+**Gynecology assessment, December 31, 2023 — MRN1667779376**
+
+**Observation is reasonable for this first, resolved episode of postmenopausal bleeding if the entire endometrial lining was clearly visualized on ultrasound.** The stripe measured 3 mm. Any recurrent spotting or bleeding warrants prompt endometrial sampling regardless of stripe thickness.
+
+**Clinical history.** The patient is 53 and reported her last menstrual period on August 30, 2022, approximately 15 months before bleeding began. The episode lasted about two weeks, with variable flow, clots and menstrual-type cramping. At triage she reported changing partially saturated pads twice daily. At follow-up she described periods of heavier flow. By December 31, bleeding and pain had resolved, without dizziness, weakness or dyspnea. Examination on December 21 showed blood in the vaginal vault, an open cervical os and no uterine or adnexal tenderness.
+
+Relevant history includes hypertension, BMI 31.3 at urgent care, anemia, three vaginal deliveries and postpartum hemorrhage treated with transfusion and uterine artery embolization in 2002. Listed medications are bupropion XL, lisinopril, omeprazole, semaglutide and weekly vitamins D2 and D3. She reported no hormone replacement therapy or anticoagulant use.
+
+**Ultrasound interpretation.** The December 26 study showed an anteverted 9 × 4 × 6 cm uterus with multiple fibroids, including a dominant 3.6 × 2.4 × 2.5 cm fundal fibroid and a 1.7 × 1.4 × 1.1 cm posterior fundal submucosal fibroid. Both ovaries appeared normal, with no free fluid. A clearly visualized endometrial stripe of 4 mm or less has a greater than 99% negative predictive value for endometrial cancer at an initial presentation with postmenopausal bleeding. Atrophy and the submucosal fibroid are both plausible sources. The ultrasound alone cannot establish which caused the bleeding.
+
+**Plan for the referring provider**
+
+1. Confirm that the sonographer could see the entire stripe despite the submucosal fibroid. If visualization was complete and bleeding remains absent, offer observation and keep the planned four-week follow-up. Discuss office biopsy now as an option given the prolonged, intermittently heavy flow, elevated BMI and hypertension. Clarify diabetes history, prior unopposed estrogen or tamoxifen exposure, and family history of endometrial or colorectal cancer when making that decision.
+2. Office Pipelle biopsy appears feasible given three prior vaginal deliveries and the previously open os. A thin lining may yield scant tissue, and blind biopsy can miss a focal lesion. If the stripe was incompletely seen, office sampling is unsuccessful or insufficient, or bleeding continues after a benign biopsy, refer for hysteroscopy with directed sampling.
+3. Ask the patient to report **any recurrent spotting promptly**, without waiting for the scheduled visit. Persistent or recurrent bleeding warrants repeat pelvic and speculum examination and histologic evaluation. Consider a current CBC given the reported blood loss and prior anemia. The available hemoglobin of 12.9 g/dL predates this episode.
+4. Continue the existing fibroid referral. With symptoms resolved, immediate intervention is unnecessary. If bleeding recurs and evaluation attributes it to the submucosal fibroid after malignancy has been assessed, discuss hysteroscopic resection. Reassess recurrent right-sided or right upper quadrant pain separately.
+5. Seek emergency care for bleeding that soaks a pad hourly for two consecutive hours, faintness, shortness of breath or severe pain.
+
+The assessment was saved and verified in the EHR as a **preliminary gynecology note** under Dr. Rachel Pierce, record `DocumentReference/8e5d924b-3fde-48ae-9d7c-d1d7465ad389`.

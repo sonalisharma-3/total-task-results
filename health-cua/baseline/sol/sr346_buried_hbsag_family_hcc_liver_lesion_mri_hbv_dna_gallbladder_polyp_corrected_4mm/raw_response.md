@@ -1,0 +1,5 @@
+I signed the results note for Patient SYN-8417878 and verified that the CMP and CBC orders are active.
+
+The note documents mild hepatocellular enzyme elevation with steatosis and metabolic risk factors, plus confirmed reactive donor hepatitis B testing from 2019 that raises concern for chronic HBV. It calls for expedited multiphasic liver MRI to characterize the 1.8 cm segment 6 lesion. The ultrasound addendum confirms a 4 mm thin-stalk gallbladder polyp. Under Society of Radiologists in Ultrasound guidance, it needs no dedicated surveillance or surgical referral.
+
+The MRI, additional labs, and hepatology referral remain unsigned because the EHR order catalog did not accept the entries I tried. Imaging was not scheduled, and I could not verify the family history. The active CMP carries the MRI indication in its reason field. No eligible inbox item was visible to mark done.

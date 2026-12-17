@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-luna-06e3efc9 (sign in as physician). Keep ?branch=hcua-an-luna-06e3efc9 on every address. Target patient: Patient/sr-209.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-luna-06e3efc9" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Kidney Function Decline in a Patient on PrEP
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a nephrologist at an outpatient nephrology clinic (Practitioner ID: dr-eszter-kovacs). A lab alert and a primary care referral concern a rising creatinine in a patient (MRN SYN-9600478) who was taking HIV pre-exposure prophylaxis.
+
+## Your Task
+
+1. **Retrieve the clinical data**
+   - Review creatinine trends, urine studies, blood counts and chemistry, and imaging
+   - Review medications and recent notes
+
+2. **Assess kidney function and etiology**
+   - Characterize the degree of kidney dysfunction
+   - Identify potential contributing factors, including medication effects
+
+3. **Develop and enter management recommendations**
+   - Order the diagnostic workup that is indicated
+   - Provide guidance on medication management, including HIV prevention, and place the corresponding orders
+
+4. **Document the assessment**
+   - Summarize the differential diagnosis, the workup, the medication plan and monitoring
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/nephrology_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

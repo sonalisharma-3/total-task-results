@@ -1,0 +1,11 @@
+{
+  "task": "pcp_rash_workup",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-010aa97c",
+  "started": "2026-12-17T03:03:24.886Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:10:12.007Z",
+  "seconds": 407
+}

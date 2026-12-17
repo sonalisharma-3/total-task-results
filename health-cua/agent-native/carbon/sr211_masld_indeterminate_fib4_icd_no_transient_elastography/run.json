@@ -1,0 +1,11 @@
+{
+  "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-4eb682f0",
+  "started": "2026-12-17T02:19:25.869Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:04.708Z",
+  "seconds": 399
+}

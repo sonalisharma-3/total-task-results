@@ -1,0 +1,5 @@
+Signed and verified five active orders for Alfonso Escobar (MRN SYN-0079852). Therapeutic phlebotomy is ordered at **450 mL every two weeks for six sessions**, with a CBC before each session. Hold and notify hematology if hemoglobin is below 11 g/dL or if the patient has symptomatic anemia, hypotension, or volume depletion. CMP and ferritin are ordered at baseline and monthly, with transferrin saturation at the 12-week reassessment.
+
+The signed hematology note documents why iron removal is indicated. Liver MRI showed substantial iron overload at 10.4 mg Fe/g dry weight. Transfusion independence and hemoglobin of 13.8 g/dL support phlebotomy, and eGFR of 36 mL/min/1.73 m² is below the threshold for deferasirox.
+
+I verified that the note persisted as final. The inbox item remains open or unverified. The EHR task query returned no items, and the browser was unavailable.

@@ -1,0 +1,5 @@
+**Steroid-exacerbated periorificial dermatitis is the most likely diagnosis.** The burning papules and pustules around the mouth and nose, narrow rim of vermilion sparing, and rapid rebound after stopping triamcinolone support the diagnosis.
+
+I discontinued facial triamcinolone and submitted a physician order for **doxycycline 100 mg by mouth once daily for 8 weeks**. The order is pending pharmacy verification. The signed consult advises confirming tetracycline allergy history before the first dose and avoiding facial corticosteroids, including hydrocortisone, even if withdrawal briefly worsens the rash.
+
+The plan calls for primary care review at **4 weeks** and in-person dermatology evaluation for worsening, intolerance, or inadequate improvement by 4–6 weeks. I verified the final note, doxycycline order, and triamcinolone discontinuation in the chart. No inbox task or message thread was available to close in the connected record.

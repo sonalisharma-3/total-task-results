@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-d347e4c7",
+  "started": "2026-12-17T00:12:31.376Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:25:41.815Z",
+  "duration_sec": 790
+}

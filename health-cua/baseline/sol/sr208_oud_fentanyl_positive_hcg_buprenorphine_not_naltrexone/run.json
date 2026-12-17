@@ -1,0 +1,10 @@
+{
+  "task": "sr208_oud_fentanyl_positive_hcg_buprenorphine_not_naltrexone",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-gui-sol-c8775e51",
+  "started": "2026-12-16T22:26:21.650Z",
+  "exit": 0,
+  "seconds": 3
+}

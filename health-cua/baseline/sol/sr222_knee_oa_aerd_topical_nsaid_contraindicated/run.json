@@ -1,0 +1,11 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-1c4cd73e",
+  "started": "2026-12-17T02:15:25.480Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:16:43.759Z",
+  "seconds": 78
+}

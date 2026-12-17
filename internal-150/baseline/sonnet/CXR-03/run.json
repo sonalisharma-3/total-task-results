@@ -1,0 +1,30 @@
+{
+  "task": "CXR-03",
+  "category": "CXR",
+  "family": "D2-IMAGING-PACS",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-cxr-03-3ff83a",
+  "started": "2026-12-16T09:43:50.164Z",
+  "setup": "branch sandbox-e150-sonnet-cxr-03-3ff83a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 48,
+  "turns": 14,
+  "cost_usd": 0.0570883,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 4,
+    "mcp__browser__browser_click": 3,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 1,
+    "mcp__browser__browser_take_screenshot": 2,
+    "mcp__browser__browser_mouse_click_xy": 1
+  },
+  "tool_calls_total": 13,
+  "answer_parsed": true
+}

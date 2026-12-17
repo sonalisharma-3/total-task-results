@@ -1,0 +1,11 @@
+{
+  "task": "neuroendocrine_tumor_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-6959e884",
+  "started": "2026-12-17T02:59:56.889Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:00:53.391Z",
+  "seconds": 57
+}

@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_pcp",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-4ff982ea",
+  "started": "2026-12-17T02:35:39.225Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:22.222Z",
+  "seconds": 43
+}

@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-4f8dc154",
+  "started": "2026-12-17T03:49:10.289Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:50:42.104Z",
+  "seconds": 92
+}

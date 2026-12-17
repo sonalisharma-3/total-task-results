@@ -1,0 +1,13 @@
+**Pre-transplant oncology assessment · December 17, 2022 · MRN7010379415**
+
+**Repeat total PSA in four weeks, around January 12, 2023, and confirm follow-up with urology.** This 59-year-old man with ischemic cardiomyopathy and end-stage kidney disease is undergoing simultaneous heart–kidney transplant evaluation. Continue the rest of his evaluation while the PSA is reassessed. Final prostate clearance remains pending.
+
+Total PSA rose from **0.3 ng/mL on July 10, 2020, to 5.5 ng/mL on December 15, 2022**. The increase of 5.2 ng/mL warrants follow-up before immunosuppression. Two measurements nearly 2½ years apart cannot establish a sustained rate of rise. The current value is compatible with prostate cancer, benign enlargement, inflammation, urinary retention, or recent instrumentation. An immediate biopsy decision based on this value alone would be premature.
+
+The transplant record references an **October 29, 2022 CT abdomen/pelvis**. I could not verify the prostate findings in the original report. Obtain that report for urology review. Even a benign appearance on routine CT would not exclude localized prostate cancer.
+
+1. **At reassessment**, review urinary symptoms, retention, recent catheterization or instrumentation, PSA-altering medications, and family history. Perform a digital rectal examination and test for urinary infection if symptomatic. Repeat total PSA at the same laboratory, before dialysis and after any infection or retention has resolved. Avoid ejaculation and cycling for 48 hours before collection.
+2. **If PSA normalizes and examination is benign**, document the result for the transplant committee and repeat PSA in 6–12 months. **If PSA remains above 4 ng/mL, rises further, or the examination reveals a nodule or induration**, expedite the existing urology referral for prostate MRI and PSA-density assessment. A suspicious examination warrants expedited review even before the repeat PSA returns. Coordinate MRI device compatibility and contrast selection with radiology given kidney failure.
+3. **If MRI shows a suspicious lesion**, urology should consider targeted biopsy with systematic sampling as appropriate. A negative MRI with persistently high clinical risk still warrants discussion of systematic biopsy. If cancer is confirmed, genitourinary oncology and the transplant committee should individualize listing by tumor grade, stage, and cardiac urgency.
+
+The assessment was **signed in the EHR**. The transplant note documents an existing urology referral. The repeat PSA is documented as a recommendation; a laboratory order was not placed.

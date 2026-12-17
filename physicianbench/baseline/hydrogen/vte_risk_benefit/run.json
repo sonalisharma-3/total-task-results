@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-af327fd8",
+  "started": "2026-12-17T04:21:24.352Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:23:03.867Z",
+  "seconds": 100
+}

@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-a8bb4166",
+  "started": "2026-12-17T03:22:28.346Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:26:13.780Z",
+  "seconds": 225
+}

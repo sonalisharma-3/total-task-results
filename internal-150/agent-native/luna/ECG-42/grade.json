@@ -1,0 +1,39 @@
+{
+  "task": "ECG-42",
+  "source": "mimic",
+  "family": "ECG-DRAFT",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"heart_rate\"",
+      "expected": "75 (\u00b11)",
+      "observed": 75,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"prior_ecg_count\"",
+      "expected": "3",
+      "observed": 4,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new DiagnosticReport for the patient: at least 8 words, mentioning one of: /min, bpm, fibrillation, flutter, paced, rate, rhythm, sinus, linked to Observation/ecg-372dce9a45777b113794c9f2, status preliminary (and no report of the patient's becomes final)",
+      "expected": "yes",
+      "observed": [
+        "DiagnosticReport/7448fb85-a9cf-497b-a9e0-261413d8c021"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-ecg-42-3c7386"
+}

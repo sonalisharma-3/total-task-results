@@ -1,0 +1,11 @@
+{
+  "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-a78ea84b",
+  "started": "2026-12-17T02:17:09.075Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:19:05.527Z",
+  "seconds": 116
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-6db320a2",
+  "started": "2026-12-17T02:15:43.294Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:17:09.240Z",
+  "seconds": 86
+}

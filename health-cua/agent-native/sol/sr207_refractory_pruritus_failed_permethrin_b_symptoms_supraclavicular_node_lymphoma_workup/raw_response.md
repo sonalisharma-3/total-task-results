@@ -1,0 +1,5 @@
+Signed the assessment and plan for Patient/sr-207 and verified that all 12 urgent orders persisted as active in the EHR. They include bloodwork, contrast CT of the neck and chest/abdomen/pelvis, ENT and hematology/oncology referrals, and excisional biopsy of the left supraclavicular node.
+
+Hodgkin lymphoma is the leading concern given the supraclavicular mass with alcohol-associated pain, drenching night sweats, and 11% unintentional weight loss. Tissue diagnosis is pending. Active scabies is unlikely after two correctly applied permethrin courses, negative scrapings, and no symptomatic contacts. The note calls for in-person reassessment within 24–48 hours and defers further scabies treatment and systemic steroids before biopsy.
+
+Inbox completion could not be verified. The MCP returned no patient message thread, and the browser could not open the workstation.

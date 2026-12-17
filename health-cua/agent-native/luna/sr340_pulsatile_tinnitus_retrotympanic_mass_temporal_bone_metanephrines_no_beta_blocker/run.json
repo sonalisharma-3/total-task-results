@@ -1,0 +1,11 @@
+{
+  "task": "sr340_pulsatile_tinnitus_retrotympanic_mass_temporal_bone_metanephrines_no_beta_blocker",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-b4e907d3",
+  "started": "2026-12-17T02:35:02.406Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:26.652Z",
+  "seconds": 144
+}

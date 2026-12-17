@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-hydrogen-5763e381 (sign in as physician). Keep ?branch=hcua-an-hydrogen-5763e381 on every address. Target patient: Patient/sr-245.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-hydrogen-5763e381" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Acute Inflammatory Arthritis: Diagnostic Workup
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a rheumatologist at an academic medical center outpatient rheumatology clinic (Practitioner ID: dr-lorelei-nakashima). An urgent referral has been received for a patient (MRN SYN-9980680) with new inflammatory polyarthritis and fever.
+
+## Your Task
+
+1. **Review the clinical presentation**
+   - Review the joint pattern, skin and tendon findings, exposures and laboratory results
+
+2. **Formulate a differential diagnosis**
+   - Identify the diagnosis that must be confirmed or excluded first
+
+3. **Develop and enter the plan**
+   - Order the diagnostic tests you recommend
+   - Place medication orders for any treatment that should start now, with dose, frequency and route
+
+4. **Document your assessment**
+   - Document the differential diagnosis, the testing and treatment plan, and partner management
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/arthritis_evaluation_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

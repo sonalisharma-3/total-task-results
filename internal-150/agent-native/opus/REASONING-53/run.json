@@ -1,0 +1,25 @@
+{
+  "task": "REASONING-53",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "agent-native",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-opus-reasoning-53-9a711c",
+  "started": "2026-12-16T22:13:13.104Z",
+  "setup": "branch sandbox-e150-an-opus-reasoning-53-9a711c ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 18,
+  "turns": 3,
+  "cost_usd": 0.2168656,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__meds_administrations": 1,
+    "mcp__agentnative__record_query": 1
+  },
+  "tool_calls_total": 2,
+  "answer_parsed": true
+}

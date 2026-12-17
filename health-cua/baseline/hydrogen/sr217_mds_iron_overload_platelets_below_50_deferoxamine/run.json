@@ -1,0 +1,11 @@
+{
+  "task": "sr217_mds_iron_overload_platelets_below_50_deferoxamine",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-43976cce",
+  "started": "2026-12-17T02:13:42.489Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:16:01.453Z",
+  "seconds": 139
+}

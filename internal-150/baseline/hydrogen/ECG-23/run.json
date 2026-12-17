@@ -1,0 +1,28 @@
+{
+  "task": "ECG-23",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-ecg-23-a2bb1d",
+  "started": "2026-12-16T10:15:05.124Z",
+  "setup": "branch sandbox-e150-hydrogen-ecg-23-a2bb1d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 368,
+  "turns": 74,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 30,
+    "browser_click": 20,
+    "browser_type": 3,
+    "browser_wait_for": 17,
+    "browser_take_screenshot": 1
+  },
+  "tool_calls_total": 73,
+  "answer_parsed": false
+}

@@ -1,0 +1,11 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-9b935c1d",
+  "started": "2026-12-17T04:10:04.906Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:12:15.889Z",
+  "seconds": 131
+}

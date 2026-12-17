@@ -1,0 +1,33 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-luna-324d5a83 (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-luna-324d5a83 on every address. Target patient: Patient/sr-291.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-luna-324d5a83" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Dermatology E-Consult: Nonhealing Leg Ulcer
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a dermatologist at an academic dermatology e-consult service (Practitioner ID: dr-tobiah-marchetti-oduya). Primary care has sent a dermatology e-consult for a patient (MRN SYN-7490769) with an enlarging, painful lower-leg ulcer.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Ulcer history, prior treatments and procedures, and how the ulcer responded to each
+   - Microbiology and pathology reports, including any later revisions
+   - Comorbid conditions and notes from other services, including nurse and telephone encounters
+
+2. **Assess**
+   - Establish the most likely diagnosis and whether infection is supported
+   - Identify any associated systemic disease and whether it is currently active
+   - Choose treatment with a dose suited to this patient
+
+3. **Manage**
+   - Place orders for treatment with dose and frequency and for evaluation of any associated condition
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the diagnosis and the evidence for it, the treatment and dose calculation, interventions to avoid, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/leg_ulcer_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,1 @@
+{"hyperkalemia":true,"max_potassium":6.2,"result_count":11}

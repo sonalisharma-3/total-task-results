@@ -1,0 +1,7 @@
+The acute hemoglobin fall from **10.6 to 7.8 g/dL** is most consistent with **nitrofurantoin-triggered oxidative hemolysis** superimposed on beta thalassemia trait. The trait explains her baseline microcytosis. Dark urine, scleral icterus, indirect hyperbilirubinemia and elevated LDH after three days of nitrofurantoin support hemolysis. G6PD deficiency is suspected and remains unconfirmed.
+
+I finalized the MFM note and verified that 11 laboratory orders persisted, including the hemolysis evaluation, quantitative G6PD activity, type and screen, and follow-up urine culture. The note calls for **same-day obstetric triage** for symptomatic anemia and fetal assessment, repeat hemoglobin within 24 hours, and avoidance of nitrofurantoin.
+
+For incompletely treated, culture-susceptible *E. coli* bacteriuria, I submitted **cephalexin 500 mg orally four times daily for 7 days**. The safety screen flagged undocumented allergy history and identified no drug interaction. The note calls for confirming beta-lactam tolerance before the first dose and a test-of-cure culture 1–2 weeks after treatment.
+
+The cephalexin order persisted in the **pending-verification** workflow. Final activation remains unverified. The EHR task query returned no inbox item to mark done.

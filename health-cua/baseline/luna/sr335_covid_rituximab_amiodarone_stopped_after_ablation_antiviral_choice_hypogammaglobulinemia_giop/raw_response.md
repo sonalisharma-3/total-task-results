@@ -1,0 +1,3 @@
+The signed visit note is saved in the chart. I also discontinued amiodarone, held simvastatin and methotrexate, and placed CBC orders.
+
+I couldn’t complete the antiviral prescription: the medication form rejected free-text “nirmatrelvir” because it must be selected from the formulary, and I couldn’t select a matching entry. The two CBC orders appear as active in the worklist; the interface recorded them with today’s system date, not the requested 2024-06-10 follow-up date. The inbox showed zero items, so there was nothing to mark done.

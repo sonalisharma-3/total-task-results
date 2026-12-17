@@ -1,0 +1,1 @@
+The trick works. Format: "Name · LOINC code". Now I'll look for the CT chest entry.

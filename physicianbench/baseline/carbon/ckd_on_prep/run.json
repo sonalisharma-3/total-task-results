@@ -1,0 +1,11 @@
+{
+  "task": "ckd_on_prep",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-cf2bf4c1",
+  "started": "2026-12-17T02:40:40.622Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:28.094Z",
+  "seconds": 347
+}

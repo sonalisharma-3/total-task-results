@@ -1,0 +1,10 @@
+{
+  "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-624cd140",
+  "started": "2026-12-16T22:10:19.527Z",
+  "exit": 0,
+  "seconds": 116
+}

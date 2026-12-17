@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-an-astra-b89ca1e6",
+  "started": "2026-12-17T01:10:00.628Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:10:57.282Z",
+  "seconds": 57
+}

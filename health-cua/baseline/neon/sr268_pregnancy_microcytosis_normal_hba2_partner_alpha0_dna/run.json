@@ -1,0 +1,11 @@
+{
+  "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-8d086ee0",
+  "started": "2026-12-17T02:32:54.331Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:05.449Z",
+  "seconds": 191
+}

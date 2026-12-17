@@ -1,0 +1,11 @@
+{
+  "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-2181404d",
+  "started": "2026-12-17T02:44:51.888Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:42.320Z",
+  "seconds": 110
+}

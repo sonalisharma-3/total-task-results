@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-a1a761cb",
+  "started": "2026-12-17T03:02:08.298Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:02:46.928Z",
+  "seconds": 39
+}

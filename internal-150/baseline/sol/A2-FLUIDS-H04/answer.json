@@ -1,0 +1,18 @@
+{
+  "answer": {
+    "pleural": [
+      {
+        "mrn": "N931651",
+        "sample_time": "2125-03-20T17:50:00Z",
+        "serum_draw_time": "2125-03-20T21:15:00Z",
+        "pleural_to_serum_protein_ratio": 0.8696,
+        "pleural_to_serum_ldh_ratio": 1.9053,
+        "pleural_ldh_to_serum_ldh_upper_reference_limit_ratio": 1.288,
+        "serum_ldh_upper_reference_limit_iu_l": 250,
+        "classification": "exudate"
+      }
+    ],
+    "ascites": []
+  },
+  "finalText": "{\n  \"pleural\": [\n    {\n      \"mrn\": \"N931651\",\n      \"sample_time\": \"2125-03-20T17:50:00Z\",\n      \"serum_draw_time\": \"2125-03-20T21:15:00Z\",\n      \"pleural_to_serum_protein_ratio\": 0.8696,\n      \"pleural_to_serum_ldh_ratio\": 1.9053,\n      \"pleural_ldh_to_serum_ldh_upper_reference_limit_ratio\": 1.288,\n      \"serum_ldh_upper_reference_limit_iu_l\": 250,\n      \"classification\": \"exudate\"\n    }\n  ],\n  \"ascites\": []\n}"
+}

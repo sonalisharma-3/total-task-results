@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-e766e8fb",
+  "started": "2026-12-16T23:00:54.327Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:08:40.441Z",
+  "duration_sec": 466
+}

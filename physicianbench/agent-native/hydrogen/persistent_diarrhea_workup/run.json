@@ -1,0 +1,11 @@
+{
+  "task": "persistent_diarrhea_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-02ac9ad9",
+  "started": "2026-12-17T00:17:46.870Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:25:46.868Z",
+  "duration_sec": 480
+}

@@ -1,0 +1,11 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-d26504f0",
+  "started": "2026-12-17T04:04:39.167Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:06:09.029Z",
+  "seconds": 90
+}

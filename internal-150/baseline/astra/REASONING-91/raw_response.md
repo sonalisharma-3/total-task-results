@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"error":"The patient record remained on the loading screen. I could not verify the MAR or create the follow-up task."}

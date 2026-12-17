@@ -1,0 +1,5 @@
+I signed the renal assessment and plan and verified that the CMP order was present in the EHR for Patient/sr-248.
+
+Cockcroft–Gault creatinine clearance was approximately **94 mL/min** using actual body weight, above the 60 mL/min threshold for FTC/TDF PrEP. Lean-mass gain, creatine supplementation, and heavy training likely contributed to the creatinine rise. A true decline in filtration remains possible. The signed plan supports continuing daily FTC/TDF with prompt reassessment, declines naproxen, and recommends OTC acetaminophen as needed.
+
+**Still pending:** Cystatin C and the FTC/TDF renewal could not be placed through the available catalogs. HIV Ag/Ab and HIV-1 RNA follow-up testing was documented but remains unordered. The inbox showed zero items, with no matching alert or refill request to mark done.

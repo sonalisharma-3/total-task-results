@@ -1,0 +1,11 @@
+{
+  "task": "sr333_chronic_cough_lisinopril_normal_final_cxr_arb_statin_scheduled_labs",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-00f829b3",
+  "started": "2026-12-17T02:33:05.058Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:08.862Z",
+  "seconds": 184
+}

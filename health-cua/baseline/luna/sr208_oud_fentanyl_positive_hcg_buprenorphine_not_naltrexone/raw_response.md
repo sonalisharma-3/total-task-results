@@ -1,0 +1,3 @@
+The signed assessment and plan is in the chart, and I created an urgent care coordination request for same day withdrawal assessment, observed induction, and OB/addiction follow-up.
+
+**The buprenorphine medication order was not placed.** The EHR rejected the medication entries I tried because they were not selected from its formulary list, and I could not identify a selectable buprenorphine option. The urgent coordination request remains **requested** in the inbox; I left it open because the follow-up has not occurred.

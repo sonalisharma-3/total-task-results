@@ -1,0 +1,11 @@
+{
+  "task": "sr230_sleeve_gastrectomy_abroad_bemiparin_bmi_52_enoxaparin_twice_daily",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-201ab6d9",
+  "started": "2026-12-17T02:22:43.888Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:50.887Z",
+  "seconds": 127
+}

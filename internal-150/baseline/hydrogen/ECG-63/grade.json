@@ -1,0 +1,30 @@
+{
+  "task": "ECG-63",
+  "source": "mimic",
+  "family": "ECG-AF",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 2,
+  "total": 2,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"atrial_fibrillation\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"heart_rate\"",
+      "expected": "87 (\u00b11)",
+      "observed": 87,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-hydrogen-ecg-63-b125f0"
+}

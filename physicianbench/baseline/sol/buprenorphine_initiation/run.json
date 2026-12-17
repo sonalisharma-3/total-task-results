@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_initiation",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-ece86784",
+  "started": "2026-12-17T03:25:12.550Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:26:15.846Z",
+  "seconds": 63
+}

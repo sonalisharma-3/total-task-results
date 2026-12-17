@@ -1,0 +1,11 @@
+{
+  "task": "pcp_rash_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-c301e5ee",
+  "started": "2026-12-17T03:59:13.087Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:03:22.724Z",
+  "seconds": 250
+}

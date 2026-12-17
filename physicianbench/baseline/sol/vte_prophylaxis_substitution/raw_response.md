@@ -1,0 +1,17 @@
+I signed the hematology assessment in the EHR for **MRN1470939445**. The prescription remains unplaced because the EHR formulary returned no selectable enoxaparin or Lovenox entry.
+
+### Clinical assessment
+
+The structured problem list and April 9, 2023 progress note document a **heterozygous prothrombin (Factor II) gene mutation, D68.52**. She had a lower-extremity DVT in 2006 after a knee injury and completed six months of once-daily certoparin. Both grandfathers had multiple DVTs, her grandmother is a suspected carrier, and a cousin has the same mutation. No recurrent VTE, PE, or current symptoms of acute VTE were documented.
+
+She reports using certoparin sodium **3,000 anti-Xa units subcutaneously** for long-haul flights and illnesses that confined her to bed. The reviewed history documents no breakthrough VTE or bleeding with this approach. Her prior VTE and inherited thrombophilia support intermittent prophylaxis during long-haul travel after individual bleeding-risk review, particularly given her upcoming work travel. The remote provoked DVT does not warrant continuous anticoagulation. Significant immobilization from illness, casting, surgery, or hospitalization warrants a separate assessment of prophylaxis need and duration.
+
+The April note lists levothyroxine, vitamins B12 and D3, magnesium, and ophthalmic ofloxacin. The structured list includes a historical one-time ibuprofen order. No ongoing anticoagulant or antiplatelet other than the reported intermittent certoparin was identified. The April note lists no known drug allergies. Current platelet count, renal function, and weight were unavailable for confirmation.
+
+### Medication and safety plan
+
+- **U.S. substitute:** Enoxaparin **40 mg/0.4 mL prefilled syringe**. Inject **40 mg subcutaneously once, 2–4 hours before travel lasting more than four hours**, with a maximum of one dose in 24 hours. Travel prophylaxis is off-label. This is a standard prophylactic dose selected independently of certoparin’s anti-Xa unit strength.
+- **Other high-risk immobilization:** If the treating clinician determines pharmacologic prophylaxis is appropriate, use 40 mg subcutaneously every 24 hours for the clinician-defined risk period, subject to renal function and bleeding risk. Brief bed rest alone does not trigger automatic dosing.
+- **Before first use:** Confirm CBC and platelet count, serum creatinine and calculated creatinine clearance, and weight. Review active or recent bleeding, heparin allergy or prior heparin-induced thrombocytopenia, and upcoming surgery or neuraxial procedures. The proposed dose assumes creatinine clearance of at least 30 mL/min. Below that threshold, reassess suitability and dosing. The labeled renal-adjusted dose for standard prophylaxis indications is 30 mg subcutaneously daily.
+- **Counseling:** Review self-injection with the prefilled syringe, abdominal site rotation, and sharps disposal. Avoid overlap with certoparin or other anticoagulants and avoid doubling doses. Avoid aspirin and NSAIDs such as ibuprofen unless specifically directed. During travel, walk periodically, perform calf exercises, and consider properly fitted below-knee graduated compression stockings of 15–30 mmHg.
+- **When to seek care:** Seek urgent evaluation for new one-sided leg swelling or pain. Seek emergency care for sudden shortness of breath, chest pain, fainting, significant bleeding, or head injury while anticoagulated. Promptly report black stools, blood in the urine, or unusual bruising.

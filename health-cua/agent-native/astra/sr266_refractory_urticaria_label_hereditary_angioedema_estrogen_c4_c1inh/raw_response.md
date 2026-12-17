@@ -1,0 +1,5 @@
+Mindi King’s recurrent swelling is most consistent with **suspected hereditary angioedema**. The attacks last 2–4 days without itch or wheals, became more frequent after estrogen exposure, and persisted despite high-dose cetirizine, prednisone, and epinephrine. The episode of jejunal edema and the maternal history of swelling further support this assessment.
+
+I placed and verified active orders for **serum C4, C1 inhibitor antigen, and C1 inhibitor functional activity**. I signed the allergy consultation and verified its final status. It advises against starting omalizumab or repeating prednisone, recommends stopping ineffective high-dose cetirizine and switching to estrogen-free contraception, and calls for expedited allergy follow-up. It also advises calling EMS immediately for tongue or throat swelling, voice changes, or difficulty swallowing or breathing.
+
+The chart contained no inbox task to close.

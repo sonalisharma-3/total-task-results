@@ -1,0 +1,11 @@
+{
+  "task": "hepatic_steatosis_fibrosis",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-d7d330f8",
+  "started": "2026-12-17T02:52:53.105Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:46.007Z",
+  "seconds": 53
+}

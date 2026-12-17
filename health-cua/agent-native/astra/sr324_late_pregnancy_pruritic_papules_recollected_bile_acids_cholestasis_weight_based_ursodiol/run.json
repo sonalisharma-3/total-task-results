@@ -1,0 +1,10 @@
+{
+  "task": "sr324_late_pregnancy_pruritic_papules_recollected_bile_acids_cholestasis_weight_based_ursodiol",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-97eba928",
+  "started": "2026-12-16T22:19:24.589Z",
+  "exit": 0,
+  "seconds": 47
+}

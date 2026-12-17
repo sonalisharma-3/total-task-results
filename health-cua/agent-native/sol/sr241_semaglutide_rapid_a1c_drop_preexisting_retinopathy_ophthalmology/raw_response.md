@@ -1,0 +1,5 @@
+A1c fell from 11.3% to 8.4% to 6.4% over six months. Continue semaglutide 1 mg weekly and metformin at the established dose. The planned increase to semaglutide 2 mg was conditional on A1c remaining above 7%.
+
+The rapid A1c decline can temporarily worsen existing diabetic retinopathy. Persistent patchy blurred vision in the right eye warrants same-day evaluation. I placed a same-day ophthalmology referral and sent the patient instructions to seek emergency evaluation if same-day eye care is unavailable. Attendance remains unconfirmed.
+
+I verified the signed reassessment note and three active orders in the EHR: ophthalmology referral, urine albumin-to-creatinine ratio, and repeat A1c in three months. The inbox item remains open because the browser was unavailable and the EHR tools returned no matching task.

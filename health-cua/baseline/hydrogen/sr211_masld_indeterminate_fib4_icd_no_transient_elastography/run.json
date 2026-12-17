@@ -1,0 +1,10 @@
+{
+  "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-gui-hydrogen-fd639f75",
+  "started": "2026-12-16T22:29:10.273Z",
+  "exit": 0,
+  "seconds": 415
+}

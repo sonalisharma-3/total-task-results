@@ -1,0 +1,11 @@
+{
+  "task": "sr286_hemicrania_continua_misread_cluster_prior_ulcer_bleed_ppi",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-1cf8516e",
+  "started": "2026-12-17T02:39:36.735Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:47.734Z",
+  "seconds": 131
+}

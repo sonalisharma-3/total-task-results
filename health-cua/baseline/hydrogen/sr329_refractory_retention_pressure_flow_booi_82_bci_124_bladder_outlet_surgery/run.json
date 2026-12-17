@@ -1,0 +1,10 @@
+{
+  "task": "sr329_refractory_retention_pressure_flow_booi_82_bci_124_bladder_outlet_surgery",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-gui-hydrogen-7be0d33f",
+  "started": "2026-12-16T23:09:16.848Z",
+  "exit": 0,
+  "seconds": 284
+}

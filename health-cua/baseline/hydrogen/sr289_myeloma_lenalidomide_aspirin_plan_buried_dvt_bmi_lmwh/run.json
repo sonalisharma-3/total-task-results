@@ -1,0 +1,11 @@
+{
+  "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-8cbb7ca6",
+  "started": "2026-12-17T02:40:48.737Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:50.082Z",
+  "seconds": 121
+}

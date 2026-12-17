@@ -1,0 +1,11 @@
+{
+  "task": "mds_iron_overload",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-53d4492d",
+  "started": "2026-12-17T03:51:21.653Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:53:08.345Z",
+  "seconds": 107
+}

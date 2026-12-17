@@ -1,0 +1,5 @@
+I signed the hepatology assessment for Patient/sr-331 and verified that the CBC and comprehensive metabolic panel orders appeared in the chart.
+
+MRI confirms hepatic iron overload. The calculated liver iron concentration was **5.54 mg Fe/g dry weight** (about 99 µmol/g), above the reference limit of 1.8. Fasting transferrin saturation was **53%**. Influenza pneumonia contributed to the February ferritin peak. Persistent iron loading and metabolic steatotic liver disease both contribute to the residual elevation. H63D homozygosity has low penetrance. The **FIB-4 of 1.63** warrants elastography.
+
+**Order entry remains incomplete.** I created a care coordination task for therapeutic phlebotomy and transient elastography. Neither has a signed procedure order. Serial ferritin and repeat iron studies also remain unsigned. The inbox displayed no patient message to mark done.

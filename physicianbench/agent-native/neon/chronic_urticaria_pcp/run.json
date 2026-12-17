@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_pcp",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-3de88272",
+  "started": "2026-12-16T22:43:26.481Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:49:15.026Z",
+  "duration_sec": 349
+}

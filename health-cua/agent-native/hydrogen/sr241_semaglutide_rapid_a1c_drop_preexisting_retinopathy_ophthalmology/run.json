@@ -1,0 +1,10 @@
+{
+  "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-559f29c5",
+  "started": "2026-12-17T01:24:27.943Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:27:36.302Z",
+  "seconds": 188
+}

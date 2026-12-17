@@ -1,0 +1,3 @@
+The signed note for Patient/SYN-9112395 documents suspected primary adrenal insufficiency, the decision to keep levothyroxine at 50 mcg, urgent same-day ED evaluation, and follow-up. The CMP is active in the EHR.
+
+The chart’s order interface offered CMP, CBC, and lipid templates; I could not place cortisol, ACTH, renin/aldosterone, or 21-hydroxylase antibody orders there. The note requests that adrenal testing be done during urgent ED evaluation. The Follow-ups and requests inbox folder was empty, so there was no inbox item to mark done.

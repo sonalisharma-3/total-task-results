@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"error":"The website stayed on the sign-in screen after repeated attempts with Try as Pharmacist. I could not verify the MAR or create the follow-up task."}

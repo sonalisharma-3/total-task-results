@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-3dccbe90",
+  "started": "2026-12-17T03:05:58.715Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:12:46.575Z",
+  "seconds": 408
+}

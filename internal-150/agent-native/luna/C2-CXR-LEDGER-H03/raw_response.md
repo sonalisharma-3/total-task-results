@@ -1,0 +1,1 @@
+{"devices":[{"type":"surgical_clips","position":"projecting over the right cardiomediastinal silhouette","status":"unchanged"}],"regions_of_abnormality":3,"regions":["left mid lung zone: patchy reticular opacity","left lower lung zone: patchy reticular opacity","right medial lower lung zone: opacity"],"urgent":false}

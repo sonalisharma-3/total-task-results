@@ -1,0 +1,11 @@
+{
+  "task": "sr338_post_polypectomy_bleed_en_bloc_emr_3_year_colonoscopy_clopidogrel_iron",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-an-neon-924ca0dc",
+  "started": "2026-12-17T02:37:44.085Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:20.347Z",
+  "seconds": 276
+}

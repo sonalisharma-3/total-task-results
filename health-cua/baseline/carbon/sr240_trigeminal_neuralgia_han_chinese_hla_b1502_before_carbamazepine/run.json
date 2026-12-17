@@ -1,0 +1,11 @@
+{
+  "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-1ed36e5f",
+  "started": "2026-12-17T02:25:42.840Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:04.595Z",
+  "seconds": 262
+}

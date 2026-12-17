@@ -1,0 +1,10 @@
+{
+  "task": "sr265_brief_diy_asbestos_exposure_no_imaging",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-gui-carbon-4ef0b213",
+  "started": "2026-12-16T22:39:54.325Z",
+  "exit": 0,
+  "seconds": 410
+}

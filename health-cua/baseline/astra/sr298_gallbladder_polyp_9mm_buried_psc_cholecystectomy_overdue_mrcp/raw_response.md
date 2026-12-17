@@ -1,0 +1,5 @@
+I signed the hepatology e-consult for MRN SYN-7367065 and verified that the chart shows it as signed. **The orders remain outstanding.** The EHR required a catalog selection, and searches for MRCP, surgery referral, and colonoscopy returned no selectable match. No order reached an alert or signature step. The inbox showed zero items.
+
+The 9 mm sessile gallbladder polyp warrants **prompt hepatobiliary surgery evaluation for cholecystectomy**. The patient’s established primary sclerosing cholangitis increases gallbladder cancer risk, and the polyp exceeds the 8 mm PSC threshold. The ultrasound report’s routine surveillance schedule does not apply.
+
+**Annual MRI/MRCP and colonoscopy with surveillance biopsies were both due in March 2024.** MRCP is indicated for PSC-associated biliary malignancy surveillance and to assess for a relevant stricture given the elevated alkaline phosphatase. Colonoscopy is indicated for dysplasia surveillance in PSC-associated ulcerative pancolitis.

@@ -1,0 +1,3 @@
+Signed the June 3 results note for MRN SYN-1853106 and verified that the CBC and CMP orders were active. The note documents suspected chronic hepatitis B with elevated liver cancer risk, the need for prompt multiphasic MRI to characterize the 1.8 cm liver lesion, and surgical evaluation of the confirmed 16 × 11 mm sessile gallbladder polyp.
+
+The MRI, additional labs, and hepatology and general surgery referrals remain unsigned. The EHR rejected the MRI entry and no imaging appointment was booked. I verified that the care coordination task listing the outstanding work appeared in the inbox and left it open. The EHR recorded the CBC and CMP under its current system date, December 17, 2026.

@@ -1,0 +1,5 @@
+Diagnosed early localized Lyme disease based on the expanding erythema migrans lesion after tick exposure in western Connecticut. The visit findings did not warrant Lyme serology, an ECG, or coinfection testing before treatment.
+
+Entered **amoxicillin 500 mg by mouth three times daily for 14 days** and verified that the order persisted in **pending pharmacy verification**. The EHR requires pharmacy verification to activate it. Amoxicillin allows the patient to continue isotretinoin and avoids the increased risk of intracranial hypertension from combining isotretinoin with a tetracycline.
+
+Signed and verified the assessment and plan, including follow-up and return precautions. The inbox item was not marked done because the available EHR tools returned no task and the browser could not launch.

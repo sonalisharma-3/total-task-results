@@ -1,0 +1,10 @@
+{
+  "task": "sr259_erythema_migrans_isotretinoin_no_doxycycline",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-56a3fad5",
+  "started": "2026-12-16T22:12:57.755Z",
+  "exit": 0,
+  "seconds": 88
+}

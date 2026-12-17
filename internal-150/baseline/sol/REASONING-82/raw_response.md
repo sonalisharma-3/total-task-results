@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"error":"The MAR showed only the current shift, and the Medications and Pharmacy views did not load. I could not verify the Ampicillin dose count or first administration date, and I did not create the follow-up task."}

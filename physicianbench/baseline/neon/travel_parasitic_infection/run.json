@@ -1,0 +1,11 @@
+{
+  "task": "travel_parasitic_infection",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-94ce4810",
+  "started": "2026-12-17T04:16:39.006Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:20:20.154Z",
+  "seconds": 221
+}

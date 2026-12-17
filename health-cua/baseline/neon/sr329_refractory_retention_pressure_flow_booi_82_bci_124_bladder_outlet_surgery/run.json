@@ -1,0 +1,10 @@
+{
+  "task": "sr329_refractory_retention_pressure_flow_booi_82_bci_124_bladder_outlet_surgery",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-gui-neon-87d3ceb9",
+  "started": "2026-12-16T23:09:16.168Z",
+  "exit": 0,
+  "seconds": 465
+}

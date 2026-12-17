@@ -1,0 +1,12 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-reasoning-21-cb35aa (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-reasoning-21-cb35aa on every address.
+
+TASK REASONING-21 (role: physician)
+Patient N931712 (Essential (primary) hypertension): for the hospital stay from 2167-05-03 to 2167-05-04 (UTC dates, inclusive; use every result timed inside those days), apply this rule: hyperkalemia: any serum potassium (lab name "Potassium", not whole blood or urine) above 5.5 mEq/L. Is the rule met? Also give the max potassium in that window (mEq/L) and how many of those results fall in the window.
+Return JSON: {"hyperkalemia": true|false, "max_potassium": number, "result_count": integer}.

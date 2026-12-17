@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-86",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 0.3333,
+  "all_passed": false,
+  "passed": 1,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "2",
+      "observed": 12,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2154-04-25",
+      "observed": "2154-04-25",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"last_date\"",
+      "expected": "2154-04-27",
+      "observed": "2154-05-01",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sonnet-reasoning-86-1b9ac6"
+}

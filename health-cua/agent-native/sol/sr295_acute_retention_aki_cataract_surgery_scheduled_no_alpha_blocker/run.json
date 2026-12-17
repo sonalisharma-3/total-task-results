@@ -1,0 +1,10 @@
+{
+  "task": "sr295_acute_retention_aki_cataract_surgery_scheduled_no_alpha_blocker",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-e7c44cef",
+  "started": "2026-12-16T22:16:57.415Z",
+  "exit": 0,
+  "seconds": 50
+}

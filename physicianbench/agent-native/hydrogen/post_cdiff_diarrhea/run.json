@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-8f2e9a90",
+  "started": "2026-12-17T00:18:55.916Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:24:53.894Z",
+  "duration_sec": 358
+}

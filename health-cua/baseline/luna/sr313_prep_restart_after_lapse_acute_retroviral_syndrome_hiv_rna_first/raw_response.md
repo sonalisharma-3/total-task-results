@@ -1,0 +1,5 @@
+The assessment note is signed, and a routine CMP is active to reassess kidney function. The chart’s dispensing history shows the last 30-day FTC/TDF supply was dispensed March 2, with no later fill; the patient reported running out in early April.
+
+I deferred PrEP because the nonreactive May 31 rapid antibody test does not exclude acute HIV given the recent exposure and compatible illness. The latest renal results were from February 26: creatinine 1.2 mg/dL, eGFR 80, and trace urine protein, up from creatinine 1.0 in 2022. The note documents the plan to obtain laboratory HIV Ag/Ab and RNA testing and to reconsider daily FTC/TDF if HIV is excluded and renal function permits.
+
+**Incomplete:** I could not get the HIV Ag/Ab or HIV RNA test added through the order composer; those tests are documented in the signed plan but are not active orders. I verified the CMP is active and the note is signed. The patient messages, refill requests, and follow-up inbox folders had no item to mark done.

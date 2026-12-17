@@ -1,0 +1,3 @@
+The assessment is saved and signed in the chart for Patient SYN-4519882 (`sr-274`). It identifies suspected pertussis and documents breastfeeding advice, household precautions, urgent pediatric evaluation and prophylaxis for the infant, and escalation guidance.
+
+I could not place the azithromycin order: the EHR rejected free-text medication entry and required a formulary selection. I also did not find an inbox item to mark done. No diagnostic test or medication order was persisted.

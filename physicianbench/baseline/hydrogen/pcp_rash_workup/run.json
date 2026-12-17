@@ -1,0 +1,11 @@
+{
+  "task": "pcp_rash_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-ddedcc00",
+  "started": "2026-12-16T23:40:31.563Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:49:07.908Z",
+  "duration_sec": 516
+}

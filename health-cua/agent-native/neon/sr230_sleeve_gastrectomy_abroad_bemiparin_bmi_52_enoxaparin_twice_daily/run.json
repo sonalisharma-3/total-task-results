@@ -1,0 +1,10 @@
+{
+  "task": "sr230_sleeve_gastrectomy_abroad_bemiparin_bmi_52_enoxaparin_twice_daily",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-4016366d",
+  "started": "2026-12-16T22:10:20.632Z",
+  "exit": 0,
+  "seconds": 151
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr342_ed_pe_discordant_morning_testosterone_normal_repeat_no_trt_bp",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-c7ebe62e",
+  "started": "2026-12-17T02:36:09.261Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:08.035Z",
+  "seconds": 59
+}

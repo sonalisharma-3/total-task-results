@@ -1,0 +1,10 @@
+{
+  "task": "sr276_young_paroxysmal_af_pill_in_pocket_flecainide_with_av_nodal_blocker",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-9c1b88f4",
+  "started": "2026-12-16T22:00:05.912Z",
+  "exit": 0,
+  "seconds": 137
+}

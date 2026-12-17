@@ -1,0 +1,10 @@
+{
+  "task": "sr285_new_af_buried_hcm_echo_carbamazepine_warfarin",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-286cbc68",
+  "started": "2026-12-16T22:01:51.381Z",
+  "exit": 0,
+  "seconds": 129
+}

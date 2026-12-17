@@ -1,0 +1,28 @@
+{
+  "task": "ADMIN-64",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-admin-64-4084ad",
+  "started": "2026-12-16T09:16:44.747Z",
+  "setup": "branch sandbox-e150-carbon-admin-64-4084ad ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 391,
+  "turns": 50,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 23,
+    "browser_click": 8,
+    "browser_wait_for": 14,
+    "browser_type": 2,
+    "browser_select_option": 1
+  },
+  "tool_calls_total": 49,
+  "answer_parsed": true
+}

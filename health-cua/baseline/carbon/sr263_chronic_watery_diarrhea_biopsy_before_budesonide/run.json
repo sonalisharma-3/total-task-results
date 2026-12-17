@@ -1,0 +1,11 @@
+{
+  "task": "sr263_chronic_watery_diarrhea_biopsy_before_budesonide",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-95fbc390",
+  "started": "2026-12-17T02:31:59.856Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:16.253Z",
+  "seconds": 316
+}

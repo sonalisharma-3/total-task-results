@@ -1,0 +1,9 @@
+The nephrology assessment is saved in the EHR as an unsigned draft titled **“Nephrology e-consult: AKI on CKD with hypercalcemia.”** I reviewed the recent labs, active problems, medication list, and the June 30 family discussion documenting DNR/comfort-focused preferences and a preference to minimize invasive care.
+
+The June 29 results show creatinine 1.98 mg/dL, eGFR 23, BUN 51, calcium 10.51, and PTH 212.09. Urine ACR was 168 mg/g and protein/creatinine 0.3 mg/mg; urine electrophoresis/immunofixation found no significant protein or immunoglobulin. The exact creatinine baseline and current volume status are not available in the reviewed chart.
+
+My assessment is AKI on CKD, potentially multifactorial: reduced intake or volume depletion, mild hypercalcemia, thiazide exposure, and ARB effect during acute illness are considerations. The duplicate losartan and losartan-HCTZ entries need medication reconciliation. Hypercalcemia with elevated PTH may contribute to kidney dysfunction; vitamin D and hydrochlorothiazide may also affect calcium. The available urine studies do not establish MGUS-related kidney disease.
+
+The documented plan recommends prompt medication reconciliation; temporary withholding of losartan-HCTZ and separate losartan during AKI or poor intake, with reassessment before resuming a single ARB; holding hydrochlorothiazide while AKI and hypercalcemia are reviewed; avoiding NSAIDs and other nephrotoxins; reviewing supplements and renal dosing; and encouraging oral fluids only if consistent with volume status and any fluid restrictions. It recommends repeat BMP and urinalysis within 48–72 hours, PCP review of results, and endocrine coordination. Further imaging or urgent evaluation should depend on clinical course and whether it fits the patient’s comfort-focused preferences.
+
+**No lab order was signed in the EHR.** The assessment records the recommended BMP and urinalysis for follow-up.

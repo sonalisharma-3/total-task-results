@@ -1,0 +1,11 @@
+{
+  "task": "sr307_small_bowel_angiodysplasia_rebleed_buried_severe_as_heyde_iv_iron",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-f7ea8230",
+  "started": "2026-12-17T02:45:30.620Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:01.162Z",
+  "seconds": 91
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr350_collagenous_colitis_buried_switch_to_cobicistat_art_no_budesonide_bismuth",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-a7c33b96",
+  "started": "2026-12-17T02:42:22.083Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:43:22.078Z",
+  "seconds": 60
+}

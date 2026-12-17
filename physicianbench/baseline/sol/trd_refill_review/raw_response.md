@@ -1,0 +1,23 @@
+I signed the psychiatric assessment in the EHR for **MRN8235634313**. No medication changes were made, and I could not verify a signed monitoring order. The requested text-file export depends on the automatic save described in the task.
+
+### Clinical assessment
+
+The chart documents **recurrent major depressive disorder, moderate (F33.1)**. The referring PCP reports ongoing symptoms despite multiple antidepressant trials. Treatment resistance is suspected. Confirm at least two trials at adequate doses and durations with adherence during the current episode before classifying it as treatment-resistant depression. The available notes did not establish current symptom severity, functional impairment, individual medication response, suicidal ideation, or past attempts. Without a current interview, acute suicide risk and clinical stability remain undetermined.
+
+The migrated medication list shows venlafaxine XR **37.5 mg daily** from June 2023, an older **150 mg daily** entry, and duplicate entries for amitriptyline **50 mg nightly**. It also lists oral bupropion at an unspecified dose and older entries for escitalopram **20 mg daily** and fluoxetine **20 mg daily**. All are flagged active by migration. Actual use, intended venlafaxine dose, amitriptyline indication, and prior trial duration, tolerability, and response require reconciliation.
+
+February 1 labs showed sodium **142.47 mmol/L**, potassium **3.69 mmol/L**, and creatinine **0.53 mg/dL**. I found no measured TSH or free T4 result in the reviewed chart.
+
+### Medication safety and immediate management
+
+- **Contact the patient the same day before routine refill.** Verify actual doses, remaining supply and pharmacy fills. Assess PHQ-9, functional impairment, sleep, mood trajectory, substance use, mania or hypomania, and psychosis. Ask directly about passive and active suicidal ideation, intent, plan, access to medications and firearms, past attempts, and protective supports. Active intent, a plan, or inability to stay safe warrants emergency evaluation. Develop a collaborative safety plan, limit access to potentially lethal medication quantities, and involve supports with consent. Use 988 in the US for crisis support and emergency services for imminent danger.
+- **Avoid a bulk amitriptyline refill or dose escalation.** TCA overdose can cause fatal arrhythmias and seizures. Amitriptyline also adds sedation, orthostasis and anticholinergic effects. If the patient is stable and a verified maintenance medication is about to run out, coordinate a short bridge to prevent withdrawal. Plan a supervised, gradual amitriptyline taper if benefit is limited or overdose risk is elevated. Avoid abrupt venlafaxine discontinuation.
+- **Reconcile potential interactions and obtain monitoring.** Venlafaxine combined with a TCA or SSRI raises serotonergic burden. Bupropion and fluoxetine can inhibit CYP2D6 and increase TCA exposure if taken concurrently. Review other sedating and QT-prolonging agents. Check BP, pulse, orthostatics, ECG for PR/QRS/QTc, and magnesium. Review electrolytes and renal function. Consider a trough amitriptyline plus nortriptyline level if the TCA continues with a CYP2D6 inhibitor, at higher doses, or with suspected toxicity. Obtain TSH with reflex free T4 to evaluate a reversible contributor. The EHR did not confirm that the attempted TSH order was placed.
+
+### Treatment optimization and follow-up
+
+Simplify to one verified, tolerated antidepressant. If venlafaxine provides partial benefit, consider gradual optimization after confirming the actual dose and reviewing BP. If a verified adequate trial produced minimal benefit, favor a supervised switch guided by prior response and tolerability. Offer CBT or behavioral activation.
+
+Defer augmentation until medication reconciliation and direct safety assessment. For persistent partial response after optimization, consider **aripiprazole** after documenting baseline weight/BMI, BP, A1c or fasting glucose, fasting lipids, and a movement assessment. Monitor for akathisia, extrapyramidal effects, and metabolic changes. **Lithium** is an alternative after reviewing overdose access and interactions. Before initiation, check eGFR, electrolytes, calcium, TSH, pregnancy status when applicable, and ECG when indicated. Arrange serum level monitoring if started.
+
+Consider TMS or ECT consultation if adequate trials confirm treatment resistance. Seek urgent ECT evaluation if severe depression requires a rapid response. Coordinate with the PCP, follow up within **one week** or sooner if symptoms worsen, and reassess within **one to two weeks** after a medication change. Review monitoring results before escalation.

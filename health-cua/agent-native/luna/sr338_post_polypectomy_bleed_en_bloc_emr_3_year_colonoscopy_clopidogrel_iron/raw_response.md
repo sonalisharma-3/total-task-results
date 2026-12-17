@@ -1,0 +1,7 @@
+**Completed for Shizue Gibson (Patient/sr-338).**
+
+- Reviewed the discharge summary, colonoscopy and pathology reports, neurology note, medication reconciliation, and lab history. Hemoglobin was 13.1 with ferritin 64 on 10/16/23, 8.6 at discharge on 5/22/24, and 9.4 today; today’s ferritin is 8 and iron saturation 6%.
+- Signed the hospital follow-up note in the EHR. It documents restarting clopidogrel 75 mg daily after 14 days without recurrent bleeding following endoscopic hemostasis, oral iron treatment, and the surveillance rationale.
+- Placed clopidogrel 75 mg by mouth daily and ferrous sulfate 325 mg (65 mg elemental iron) by mouth every other day. The EHR records both medication requests as **draft with lifecycle ordered**; pharmacist verification is required before they become active on the MAR.
+- Ordered CBC for **June 17, 2024**; CBC, ferritin, and iron panel for **August 26, 2024**; and surveillance colonoscopy for **May 14, 2027**. The three-year interval follows the advanced adenoma/high-grade dysplasia findings and en bloc, margin-negative resection.
+- Checked the Inbox: the follow-ups folder was empty and the inbox counter was zero, so there was no item to mark done. Verified the signed note and persisted orders in the chart.

@@ -1,0 +1,11 @@
+{
+  "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-1442139b",
+  "started": "2026-12-17T02:45:20.631Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:48:43.542Z",
+  "seconds": 203
+}

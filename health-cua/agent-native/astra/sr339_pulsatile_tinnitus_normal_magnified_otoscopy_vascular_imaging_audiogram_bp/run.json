@@ -1,0 +1,11 @@
+{
+  "task": "sr339_pulsatile_tinnitus_normal_magnified_otoscopy_vascular_imaging_audiogram_bp",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-d6c8e369",
+  "started": "2026-12-17T02:34:46.626Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:38.296Z",
+  "seconds": 52
+}

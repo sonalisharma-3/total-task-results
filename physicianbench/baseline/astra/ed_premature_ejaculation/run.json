@@ -1,0 +1,11 @@
+{
+  "task": "ed_premature_ejaculation",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-9b3c54e4",
+  "started": "2026-12-17T03:35:48.491Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:37:56.800Z",
+  "seconds": 128
+}

@@ -1,0 +1,8 @@
+{
+  "task": "thyroid_antibody_workup",
+  "all_passed": false,
+  "completion": 0.3333,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp2_thyroid_status - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_antibody_interpretation - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n4 failed, 2 passed in 70.83s (0:01:10)"
+}

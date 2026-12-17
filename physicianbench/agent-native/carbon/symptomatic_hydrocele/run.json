@@ -1,0 +1,11 @@
+{
+  "task": "symptomatic_hydrocele",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-f5cb2123",
+  "started": "2026-12-17T03:12:35.938Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:20:41.601Z",
+  "seconds": 486
+}

@@ -1,0 +1,1 @@
+EHR is working again. Opening the patient's orders.

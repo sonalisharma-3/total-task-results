@@ -1,0 +1,11 @@
+{
+  "task": "sr349_collagenous_colitis_lansoprazole_hypokalemia_budesonide_celiac_scheduled_bmp",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-bb4336f3",
+  "started": "2026-12-17T02:41:42.071Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:38.743Z",
+  "seconds": 57
+}

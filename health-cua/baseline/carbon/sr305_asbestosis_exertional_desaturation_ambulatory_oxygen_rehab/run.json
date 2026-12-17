@@ -1,0 +1,11 @@
+{
+  "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-5fe2eba8",
+  "started": "2026-12-17T02:45:11.785Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:36.749Z",
+  "seconds": 265
+}

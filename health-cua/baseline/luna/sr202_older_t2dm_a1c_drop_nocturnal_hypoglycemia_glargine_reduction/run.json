@@ -1,0 +1,10 @@
+{
+  "task": "sr202_older_t2dm_a1c_drop_nocturnal_hypoglycemia_glargine_reduction",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-gui-luna-877ce6fc",
+  "started": "2026-12-16T22:24:31.493Z",
+  "exit": 0,
+  "seconds": 164
+}

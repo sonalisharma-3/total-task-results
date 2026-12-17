@@ -1,0 +1,11 @@
+{
+  "task": "sr288_incidental_nodule_outside_ldct_growth_doubling_time_pet",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-9618c276",
+  "started": "2026-12-17T02:40:23.886Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:23.295Z",
+  "seconds": 119
+}

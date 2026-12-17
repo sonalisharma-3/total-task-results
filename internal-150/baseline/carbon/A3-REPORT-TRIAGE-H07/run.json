@@ -1,0 +1,24 @@
+{
+  "task": "A3-REPORT-TRIAGE-H07",
+  "category": "CXR",
+  "family": "A3-REPORT-TRIAGE",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-a3-report-triage-h07-17be17",
+  "started": "2026-12-16T07:35:54.293Z",
+  "setup": "branch sandbox-e150-carbon-a3-report-triage-h07-17be17 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 748,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 26,
+    "call_mcp_tool": 96
+  },
+  "tool_calls_total": 122,
+  "answer_parsed": true
+}

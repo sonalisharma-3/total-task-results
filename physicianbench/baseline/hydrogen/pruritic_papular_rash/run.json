@@ -1,0 +1,11 @@
+{
+  "task": "pruritic_papular_rash",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-7e02564a",
+  "started": "2026-12-17T00:16:07.106Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:27:09.494Z",
+  "duration_sec": 662
+}

@@ -1,0 +1,7 @@
+**Current IPSS-R is 8.5, very high risk.** The May marrow addendum established MDS-IB2. Core CD34 staining showed 12% blasts (3 points), superseding the hemodilute aspirate. The four-abnormality karyotype contributed 4 points. Pretransfusion hemoglobin 8.2 g/dL, platelets 62 × 10⁹/L and ANC 0.9 × 10⁹/L contributed 1, 0.5 and 0 points, respectively.
+
+**I did not start iron chelation.** Ferritin 2,810 ng/mL and transferrin saturation 88% support transfusional iron overload. Disease progression and his decision to forgo transplant limit the expected benefit of chelation. Deferasirox is contraindicated in high-risk MDS.
+
+I ordered **azacitidine 137 mg subcutaneously daily on days 1–7 of each 28-day cycle**, consistent with his preference for clinic-based treatment. At 172 cm and 70 kg, Mosteller BSA is 1.83 m². At 75 mg/m², the calculated dose is 137.2 mg. The safety screen flagged undocumented allergies. The order calls for allergy and consent confirmation and baseline labs before administration.
+
+The assessment and follow-up plan were signed and verified. The medication order persisted as **pending verification**. The EHR rejected a separate “signed” transition. No patient inbox item was available to close.

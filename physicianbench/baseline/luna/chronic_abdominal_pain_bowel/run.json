@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_pain_bowel",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-c01d30a4",
+  "started": "2026-12-17T03:27:12.558Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:28:28.225Z",
+  "seconds": 76
+}

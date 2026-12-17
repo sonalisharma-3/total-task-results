@@ -1,0 +1,11 @@
+{
+  "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-12cc0155",
+  "started": "2026-12-17T02:37:41.668Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:41.669Z",
+  "seconds": 300
+}

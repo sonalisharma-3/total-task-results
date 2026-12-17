@@ -1,0 +1,11 @@
+{
+  "task": "sr333_chronic_cough_lisinopril_normal_final_cxr_arb_statin_scheduled_labs",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-c7286738",
+  "started": "2026-12-17T02:52:49.673Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:33.484Z",
+  "seconds": 224
+}

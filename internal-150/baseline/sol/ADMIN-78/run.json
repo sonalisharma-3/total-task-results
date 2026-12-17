@@ -1,0 +1,27 @@
+{
+  "task": "ADMIN-78",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-admin-78-c5f95a",
+  "started": "2026-12-16T08:49:38.316Z",
+  "setup": "branch sandbox-e150-sol-admin-78-c5f95a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 110,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 17,
+    "browser_click": 6,
+    "browser_type": 1,
+    "browser_press_key": 1,
+    "browser_wait_for": 1
+  },
+  "tool_calls_total": 27,
+  "answer_parsed": true
+}

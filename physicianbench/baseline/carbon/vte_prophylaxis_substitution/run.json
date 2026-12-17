@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-0d0fd273",
+  "started": "2026-12-17T04:20:49.019Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:23:48.046Z",
+  "seconds": 179
+}

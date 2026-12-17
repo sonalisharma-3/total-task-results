@@ -1,0 +1,11 @@
+{
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-30c0938b",
+  "started": "2026-12-17T02:28:04.861Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:29.024Z",
+  "seconds": 144
+}

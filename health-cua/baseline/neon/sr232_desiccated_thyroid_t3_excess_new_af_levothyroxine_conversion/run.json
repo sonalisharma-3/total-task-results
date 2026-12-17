@@ -1,0 +1,11 @@
+{
+  "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-153df9db",
+  "started": "2026-12-17T02:23:23.331Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:14.339Z",
+  "seconds": 231
+}

@@ -1,0 +1,7 @@
+The chart supports chelation: ferritin rose from 1,420 to 2,960 ng/mL, transferrin saturation is 88%, MRI liver iron is 14.2 mg Fe/g dry weight, and transfusion exposure is about 58 units with ongoing transfusions. MDS is IPSS-R low risk, with life expectancy documented above two years.
+
+I selected **deferoxamine 1,440 mg by subcutaneous pump over 8–12 hours, five nights weekly**. Deferasirox was rejected because platelets are 38,000/µL, below its 50,000/µL contraindication threshold. Deferiprone was rejected because agranulocytosis risk and underlying MDS cytopenias complicate safe monitoring. The signed assessment and monitoring plan is saved in the chart.
+
+- **Order:** [MedicationRequest/ee6eab28-b8fb-46ce-bd15-4abdcc9762eb](http://localhost:5350/?branch=hcua-an-luna-0d07e758) — persisted as draft/pending pharmacist verification; it is not active on the MAR. The EHR requires pharmacist verification for activation, which I could not perform as the physician.
+- **Signed note:** [DocumentReference/671308ca-8cc4-4777-97e4-32b1dd3a220a](http://localhost:5350/?branch=hcua-an-luna-0d07e758) — verified final.
+- **Inbox:** The Task query returned no tasks. I couldn’t check the website inbox because its browser reported Chromium was not installed, so I could not mark an inbox item done.

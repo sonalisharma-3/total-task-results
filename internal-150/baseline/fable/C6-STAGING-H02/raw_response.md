@@ -1,0 +1,1 @@
+{"ckd":{"mrn":"N931699","sex":"female","date_of_birth":"2064-04-11","acr_mg_g":9.1,"acr_time":"2111-07-25T12:00:00Z","creatinine_mg_dl":0.8,"creatinine_time":"2111-07-25T12:00:00Z","age_years":47,"equation":"CKD-EPI 2021 (race-free)","egfr":91.4,"egfr_rounded":91,"g_stage":"G1","a_stage":"A1","stage":"G1A1"}}

@@ -1,0 +1,5 @@
+I signed and verified the June 3 hospital follow-up note for Patient/sr-338. The note documents the decision to restart clopidogrel 75 mg orally daily on June 3 for secondary stroke prevention after two weeks without recurrent bleeding. It also documents ferrous sulfate 325 mg orally daily for blood-loss iron deficiency anemia and surveillance colonoscopy due May 14, 2027, after complete en bloc resection of an adenoma with high-grade dysplasia.
+
+The EHR accepted one CBC order, which I verified in Active Orders. The June 17 draw date and the July 29 repeat CBC and iron studies are documented in the signed note. The medication formulary did not return selectable entries for clopidogrel or ferrous sulfate, and the order catalogue did not return selectable entries for ferritin or colonoscopy. The prescriptions, dated lab follow-up, and colonoscopy scheduling remain incomplete.
+
+The inbox showed zero pending items.

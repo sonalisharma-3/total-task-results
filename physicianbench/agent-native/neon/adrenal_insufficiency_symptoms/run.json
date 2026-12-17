@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-mac-an-neon-d4e12750",
+  "started": "2026-12-17T01:27:05.795Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:32:54.049Z",
+  "seconds": 348
+}

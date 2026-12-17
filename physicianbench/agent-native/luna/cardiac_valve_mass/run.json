@@ -1,0 +1,11 @@
+{
+  "task": "cardiac_valve_mass",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-dad1d773",
+  "started": "2026-12-17T02:10:29.723Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:16:22.470Z",
+  "seconds": 353
+}

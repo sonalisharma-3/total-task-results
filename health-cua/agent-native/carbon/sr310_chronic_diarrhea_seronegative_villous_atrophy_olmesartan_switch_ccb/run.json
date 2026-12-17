@@ -1,0 +1,11 @@
+{
+  "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-4760c2fb",
+  "started": "2026-12-17T02:28:02.685Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:48.148Z",
+  "seconds": 345
+}

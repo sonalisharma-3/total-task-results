@@ -1,0 +1,11 @@
+{
+  "task": "refractory_gerd",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-4ee42000",
+  "started": "2026-12-17T04:07:31.229Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:09:05.929Z",
+  "seconds": 95
+}

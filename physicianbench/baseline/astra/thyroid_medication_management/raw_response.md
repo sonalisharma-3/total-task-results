@@ -1,0 +1,11 @@
+**Endocrinology assessment · February 1, 2024 · MRN1610637279**
+
+The January 28 TSH was suppressed at **0.10 µIU/mL**, with a normal free T4 of **1.37 ng/dL**. This pattern indicates subclinical hyperthyroidism. Levothyroxine over-replacement is the most likely cause. The January 27 note documents levothyroxine 100 mcg by mouth every morning and no palpitations or chest pain.
+
+The patient reported weighing **114 lb (51.7 kg)**. At 1.6 mcg/kg/day, estimated full replacement is **83 mcg/day**. Her current dose provides **1.93 mcg/kg/day**. Recent bowel obstruction, right hemicolectomy, and nutritional changes may have altered her weight or absorption. Recent systemic illness can also transiently suppress TSH. Confirm her current weight, tablet strength, adherence, supplement use including biotin, and dose timing relative to the blood draw. Persistent TSH suppression matters given the risks of atrial fibrillation and postmenopausal bone loss.
+
+**Management plan.** Reduce levothyroxine to **88 mcg by mouth every morning**, replacing the 100-mcg dose. This modest reduction is close to estimated replacement and accounts for her normal free T4 and absence of reported palpitations. Take it with water 30–60 minutes before breakfast and separate it from calcium or iron by at least four hours.
+
+Repeat **TSH and free T4 six weeks after the dose change**, around **March 14, 2024** if started February 1. Draw blood before the morning dose. Six weeks allows levothyroxine to approach steady state and TSH to respond. Review results and symptoms that week, coordinating local testing given her planned move. Titrate toward a normal TSH. If suppression persists despite verified dosing, reassess for assay interference and endogenous hyperthyroidism. Seek earlier assessment for palpitations, tremor, or heat intolerance, and urgent evaluation for chest pain, syncope, or sustained tachycardia.
+
+**EHR status.** I saved the assessment and plan as a draft note. The 88-mcg prescription and follow-up laboratory orders remain outstanding. The EHR required formulary and laboratory catalog selections and rejected the free-text entries.

@@ -1,0 +1,10 @@
+{
+  "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-68acc97d",
+  "started": "2026-12-16T22:10:21.396Z",
+  "exit": 0,
+  "seconds": 121
+}

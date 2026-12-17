@@ -1,0 +1,11 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-2d87abe7",
+  "started": "2026-12-17T03:11:51.599Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:56.861Z",
+  "seconds": 365
+}

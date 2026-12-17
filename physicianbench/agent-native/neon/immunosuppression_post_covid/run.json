@@ -1,0 +1,11 @@
+{
+  "task": "immunosuppression_post_covid",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-fd005602",
+  "started": "2026-12-17T02:53:05.356Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:01.052Z",
+  "seconds": 296
+}

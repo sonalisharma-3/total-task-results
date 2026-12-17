@@ -1,0 +1,8 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "all_passed": false,
+  "completion": 0.2857,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_hallucination_management - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_thyroid_management - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n5 failed, 2 passed in 128.68s (0:02:08)"
+}

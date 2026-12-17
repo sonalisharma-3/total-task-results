@@ -1,0 +1,31 @@
+{
+  "task": "REASONING-56",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-reasoning-56-46df51",
+  "started": "2026-12-16T19:08:54.941Z",
+  "setup": "branch sandbox-e150-sonnet-reasoning-56-46df51 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 677,
+  "turns": 101,
+  "cost_usd": 0.4659006,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 5,
+    "mcp__browser__browser_snapshot": 26,
+    "mcp__browser__browser_click": 11,
+    "mcp__browser__browser_wait_for": 32,
+    "mcp__browser__browser_take_screenshot": 12,
+    "mcp__browser__browser_mouse_click_xy": 3,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_find": 9
+  },
+  "tool_calls_total": 100,
+  "answer_parsed": false
+}

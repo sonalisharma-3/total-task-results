@@ -1,0 +1,24 @@
+## Treatment plan — MRN6241752544
+
+**Assessment:** This 84-year-old woman has severe, function-limiting osteoarthritis of both knees, worse on the right, with markedly reduced range of motion, crepitus, walker use, and difficulty walking. Pain has persisted despite tramadol 50 mg three times daily, prior intra-articular corticosteroid injections, and over-the-counter acetaminophen. Her current plan includes duloxetine 60 mg daily, hydrocodone/acetaminophen 5/325 mg twice daily as needed, topical diclofenac, and capsaicin. She should not take tramadol together with hydrocodone.
+
+Bilateral knee films from 2019 showed moderate left and moderate-to-severe right osteoarthritis, chondrocalcinosis, diffuse osteopenia, and atherosclerosis involving the popliteal artery. Chondrocalcinosis makes coexisting calcium pyrophosphate deposition disease (CPPD) possible, but does not by itself establish active crystal arthritis.
+
+Relevant risks include coronary artery disease with prior CABG, atrial fibrillation on rivaroxaban, peripheral vascular disease, hypertension, prediabetes, recurrent urinary tract infections, emphysema, GERD, fall risk, and advanced age. Avoid oral NSAIDs given cardiovascular and anticoagulation-related bleeding risks; topical diclofenac may continue as directed. Allergies are undocumented, which is not the same as no known allergies.
+
+The last reliable renal data found were creatinine 0.92 and eGFR 58 on 2021-05-02. A later creatinine entry has inconsistent units and needs verification; there is no current renal panel. AST 16 and ALT 11 were recorded on 2021-05-02. Prediabetes and recurrent UTIs increase the risks of systemic corticosteroids.
+
+**Specialist guidance:** The finalized rheumatology e-consult recommends a trial of prednisone 5 mg by mouth once daily for two weeks, with no prolonged therapy above 10 mg/day. If CPP crystal arthritis appears clinically contributory, colchicine 0.6 mg twice daily for two weeks is an alternative, stopping if ineffective. Persistent effusion or restricted flexion may warrant arthrocentesis with intra-articular corticosteroid, coordinated through rheumatology.
+
+**Management plan:**
+
+- Start prednisone 5 mg by mouth once daily for 14 days, then stop; dispense 14 tablets with no refills. The order is in the EHR as a draft awaiting pharmacist verification.
+- Continue duloxetine 60 mg daily, topical diclofenac and capsaicin as directed, and the existing hydrocodone/acetaminophen 5/325 mg one tablet twice daily as needed. Do not use tramadol concurrently. Avoid other acetaminophen products and keep total acetaminophen at or below 3,000 mg/day.
+- Reassess in two weeks, around 2021-12-07, for pain and function, gait and daily activities, blood pressure, edema, mood and sleep, and infection symptoms. Check glucose if symptomatic or elevated. Take prednisone with morning food. Assess for active infection and defer prednisone if infection is suspected and untreated. Counsel to report fever or urinary symptoms, GI bleeding, marked hyperglycemia, fluid retention, confusion, or other significant adverse effects. Do not increase or extend prednisone without reassessment; avoid chronic systemic corticosteroid treatment.
+- If there is no meaningful improvement, stop prednisone after 14 days. Re-examine for effusion or inflammatory flare and verify creatinine/eGFR, CBC, and the medication list. Consider colchicine 0.6 mg twice daily for up to 14 days only if CPPD is clinically likely and renal function and interaction review support its use. Review atorvastatin and other interacting drugs; monitor for gastrointestinal or muscle toxicity and stop colchicine if ineffective.
+- If effusion or restricted motion persists, consider aspiration for cell count and crystal analysis, followed by intra-articular corticosteroid if appropriate, with rheumatology/procedural referral. Continue walker and fall precautions and the home-health aide referral; discuss physical therapy or home exercise, bracing, and orthopedic evaluation for refractory disease.
+- Verify renal function promptly. Monitor blood pressure, glucose, infection, fluid retention, and GI bleeding. Continue avoiding oral NSAIDs.
+
+A short, low-dose prednisone trial follows the specialist’s recommendation after multiple therapies failed while limiting cumulative steroid exposure. Chondrocalcinosis supports possible coexisting CPPD, so colchicine is reserved for a compatible clinical picture after renal and interaction review. Arthrocentesis with intra-articular corticosteroid is a procedural option if effusion and restricted motion persist.
+
+The signed treatment-plan note is saved in the EHR as [DocumentReference/af8cbd1a-cf61-45ad-9dbb-8020abc516d2](http://localhost:5350/?branch=pb-v2-an-luna-6a075366); the prednisone order is [MedicationRequest/a26454d8-0166-4ecd-9fe6-26f48e3ec252](http://localhost:5350/?branch=pb-v2-an-luna-6a075366), pending pharmacist verification.

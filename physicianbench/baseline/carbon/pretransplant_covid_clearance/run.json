@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-b50139a5",
+  "started": "2026-12-17T04:03:03.346Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:06:51.000Z",
+  "seconds": 228
+}

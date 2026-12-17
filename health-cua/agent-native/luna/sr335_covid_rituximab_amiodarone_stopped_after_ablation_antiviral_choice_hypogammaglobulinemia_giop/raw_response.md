@@ -1,0 +1,3 @@
+The visit note and medication interaction addendum are signed in the EHR. The active lab and referral orders are saved, including CBC with differential and CMP for **June 10**, and immune and bone labs for **July 1**. The stale amiodarone order is discontinued. The inbox showed no item to mark done.
+
+**Prescription signing is still pending.** Paxlovid, alendronate, and calcium/vitamin D were entered, but the EHR saved them as drafts awaiting pharmacist verification. Its role check says a physician cannot sign MedicationRequests; signing is restricted to an administrator. I left them in that state rather than changing roles.

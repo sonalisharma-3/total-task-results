@@ -1,0 +1,11 @@
+{
+  "task": "hyponatremia_siadh_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-2f549395",
+  "started": "2026-12-17T03:41:29.197Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:42:39.892Z",
+  "seconds": 71
+}

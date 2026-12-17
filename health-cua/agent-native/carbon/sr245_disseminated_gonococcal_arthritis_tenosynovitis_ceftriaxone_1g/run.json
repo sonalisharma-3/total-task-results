@@ -1,0 +1,11 @@
+{
+  "task": "sr245_disseminated_gonococcal_arthritis_tenosynovitis_ceftriaxone_1g",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-4e436a7e",
+  "started": "2026-12-17T02:19:27.516Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:25:49.246Z",
+  "seconds": 382
+}

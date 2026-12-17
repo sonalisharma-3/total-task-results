@@ -1,0 +1,8 @@
+{
+  "task": "ssri_intolerance_switch",
+  "all_passed": true,
+  "completion": 1.0,
+  "checkpoints_passed": 7,
+  "checkpoints_total": 7,
+  "pytest_summary": ".......                                                                  [100%]\n7 passed in 61.24s (0:01:01)"
+}

@@ -1,0 +1,27 @@
+{
+  "task": "C7-CAUSAL-H02",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-c7-causal-h02-2a47a9",
+  "started": "2026-12-16T21:24:50.802Z",
+  "setup": "branch sandbox-e150-an-hydrogen-c7-causal-h02-2a47a9 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 58,
+  "turns": 4,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "meds_administrations": 1,
+    "labs_trend": 1,
+    "medication_ledger": 2,
+    "record_query": 2
+  },
+  "tool_calls_total": 7,
+  "answer_parsed": true
+}

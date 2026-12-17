@@ -1,0 +1,24 @@
+{
+  "task": "REASONING-91",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "agent-native",
+  "model": "gpt-6-luna",
+  "model_key": "luna",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-luna-reasoning-91-d6cf3d",
+  "started": "2026-12-17T00:44:09.210Z",
+  "setup": "branch sandbox-e150-an-luna-reasoning-91-d6cf3d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 34,
+  "quota_hit": false,
+  "tool_calls": {
+    "meds_administrations": 1,
+    "agent_context": 1,
+    "write_commit": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

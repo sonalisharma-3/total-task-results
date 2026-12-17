@@ -1,0 +1,5 @@
+I signed the endocrinology e-consult for MRN SYN-3255009 and verified its signed status. **Both orders remain outstanding.** The EHR required catalog selections for levothyroxine and free T4, and neither search returned a selectable match. No order reached alert review or signature. I found no matching inbox item to mark done.
+
+The note recommends increasing levothyroxine from **100 to 125 mcg by mouth each morning** after confirming continued hydrocortisone coverage. The patient has central hypothyroidism after pituitary surgery, so free T4 guides dosing. It fell from 1.02 to 0.74 ng/dL despite consistent fasting administration, alongside fatigue, cold intolerance, constipation and weight gain. The suppressed TSH is unreliable in this setting.
+
+The documented follow-up is a **free T4 on July 15, 2024**, six weeks after the intended dose change, drawn before the morning dose. The target is the upper half of the reference range.

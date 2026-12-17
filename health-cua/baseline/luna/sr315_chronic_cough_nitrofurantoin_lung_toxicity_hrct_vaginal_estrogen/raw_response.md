@@ -1,0 +1,3 @@
+I reviewed the history, medication list, outside pharmacy record, urology note, chest radiograph summary, and PFT report. The pattern is most concerning for nitrofurantoin associated interstitial lung injury. I recommend declining the nitrofurantoin refill and stopping it, with high resolution chest CT and urgent pulmonology/ILD review.
+
+The assessment and plan are saved in [chronic_cough_refill_note.txt](/tmp/hcua-cwd-luna-cch5rj/chronic_cough_refill_note.txt). I also saved the note in the EHR, but its **Sign** control was disabled. I could not place the CT order: the EHR rejected the entered order names because they did not match a catalog item. The refill folder showed no request, so there was no inbox item to mark done. No diagnostic orders were signed.

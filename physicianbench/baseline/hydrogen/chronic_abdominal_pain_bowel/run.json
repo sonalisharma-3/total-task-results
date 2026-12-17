@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_pain_bowel",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-bf06c60d",
+  "started": "2026-12-17T03:27:13.801Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:28:52.883Z",
+  "seconds": 99
+}

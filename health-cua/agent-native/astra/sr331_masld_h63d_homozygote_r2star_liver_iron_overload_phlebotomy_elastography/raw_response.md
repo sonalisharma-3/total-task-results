@@ -1,0 +1,5 @@
+MRI confirms hepatic iron overload in Thanh Schoen. Calculated liver iron concentration is **5.54 mg Fe/g dry weight** (about 99 µmol/g), above the site’s upper limit of 1.8 mg/g. Fasting transferrin saturation is **53%**. Iron overload and metabolic fatty liver both contribute to persistent hyperferritinemia. Influenza pneumonia amplified the February ferritin peak. H63D homozygosity has low penetrance and does not independently establish the cause.
+
+I signed and verified the hepatology assessment and six active orders. These cover therapeutic phlebotomy, CBC and ferritin monitoring, repeat iron studies and liver tests, and transient elastography for the indeterminate **FIB-4 of 1.63**. The note includes phlebotomy targets and hold parameters, lifestyle counseling, and screening recommendations for adult first-degree relatives.
+
+I found no matching hepatology inbox item to mark done.

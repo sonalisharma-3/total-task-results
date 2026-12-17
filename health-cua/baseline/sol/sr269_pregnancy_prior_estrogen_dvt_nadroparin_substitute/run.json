@@ -1,0 +1,11 @@
+{
+  "task": "sr269_pregnancy_prior_estrogen_dvt_nadroparin_substitute",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-274a5f23",
+  "started": "2026-12-17T02:33:04.018Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:47.336Z",
+  "seconds": 103
+}

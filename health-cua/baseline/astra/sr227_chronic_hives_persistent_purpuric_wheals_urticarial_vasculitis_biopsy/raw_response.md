@@ -1,0 +1,5 @@
+I signed the allergy consultation for MRN SYN-8627959 and verified the signed status. The leading diagnosis is **hypocomplementemic urticarial vasculitis**. The nurse documented a tender, burning plaque that remained fixed for 48 hours and developed peripheral purpura. Arthralgias, elevated ESR and CRP, and low C3 and C4 further support biopsy before treating this as chronic spontaneous urticaria.
+
+I placed and verified **CBC and CMP orders**. The remaining orders are incomplete. The EHR required a catalog selection, and I could not verify signed orders for the skin biopsies, urine studies, complement and autoimmune testing, or specialty referrals. I entered care-coordination tasks for those studies and for dermatology and rheumatology evaluation. The inbox showed zero items.
+
+The signed plan continues cetirizine for symptom relief and defers omalizumab and further empiric systemic steroids pending biopsy, with urgent evaluation for signs of organ involvement.

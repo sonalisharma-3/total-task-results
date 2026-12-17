@@ -1,0 +1,11 @@
+{
+  "task": "sr285_new_af_buried_hcm_echo_carbamazepine_warfarin",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-43ebee82",
+  "started": "2026-12-17T02:38:56.477Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:20.911Z",
+  "seconds": 144
+}

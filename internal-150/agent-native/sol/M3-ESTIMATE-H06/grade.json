@@ -1,0 +1,39 @@
+{
+  "task": "M3-ESTIMATE-H06",
+  "source": "heldout",
+  "family": "M3-ESTIMATE",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "patient owes (to the cent)",
+      "expected": 412.0,
+      "observed": 412,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "primary plan pays (to the cent)",
+      "expected": 0.0,
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "a message to the patient is saved",
+      "expected": "yes",
+      "observed": [
+        "Communication/c3839f1c-e924-45c8-81fd-a1472b01ef42"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sol-m3-estimate-h06-cbc70c"
+}

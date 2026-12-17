@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5360/?branch=hcua-mac-an-carbon-a5d4000c (sign in with "Try as" physician). Keep ?branch=hcua-mac-an-carbon-a5d4000c on every address. Target patient: Patient/sr-220.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-mac-an-carbon-a5d4000c" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Tick-Borne Infection: Results Review and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at a primary care clinic (Practitioner ID: dr-thaddeus-whitcombe). An abnormal ECG has been flagged for your review for a patient (MRN SYN-3574853) recently started on oral antibiotics for a tick-borne illness.
+
+## Your Task
+
+1. **Retrieve the clinical data**
+   - Review the initial presentation, co-infection testing, blood counts and liver tests
+   - Review the ECG report and the latest telephone encounter
+
+2. **Interpret the findings**
+   - Decide whether the co-infection results change management
+   - Determine the significance of the ECG findings in this context
+
+3. **Determine and enter the management plan**
+   - Decide whether the current antibiotic regimen and setting of care are adequate
+   - Place the orders for the treatment and monitoring you recommend
+
+4. **Document your assessment**
+   - Summarize the interpretation, the plan, cardiac monitoring and criteria for stepping down
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/tick_borne_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

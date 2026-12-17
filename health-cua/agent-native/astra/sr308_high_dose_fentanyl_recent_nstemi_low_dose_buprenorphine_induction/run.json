@@ -1,0 +1,10 @@
+{
+  "task": "sr308_high_dose_fentanyl_recent_nstemi_low_dose_buprenorphine_induction",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-5c04dbf1",
+  "started": "2026-12-16T22:17:33.568Z",
+  "exit": 0,
+  "seconds": 50
+}

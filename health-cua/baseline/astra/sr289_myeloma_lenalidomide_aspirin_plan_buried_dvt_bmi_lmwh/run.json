@@ -1,0 +1,11 @@
+{
+  "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-7d7b59e1",
+  "started": "2026-12-17T02:40:35.479Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:26.243Z",
+  "seconds": 111
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-mac-gui-astra-6e8cd63d",
+  "started": "2026-12-17T01:34:22.529Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:36:28.737Z",
+  "seconds": 126
+}

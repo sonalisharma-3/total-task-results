@@ -1,0 +1,28 @@
+{
+  "task": "REASONING-47",
+  "category": "REASONING",
+  "family": "RULE-HYPONA",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-reasoning-47-ac36ab",
+  "started": "2026-12-16T18:52:40.136Z",
+  "setup": "branch sandbox-e150-fable-reasoning-47-ac36ab ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 61,
+  "turns": 26,
+  "cost_usd": 0.45339779999999996,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 5,
+    "mcp__browser__browser_click": 13,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 5
+  },
+  "tool_calls_total": 25,
+  "answer_parsed": true
+}

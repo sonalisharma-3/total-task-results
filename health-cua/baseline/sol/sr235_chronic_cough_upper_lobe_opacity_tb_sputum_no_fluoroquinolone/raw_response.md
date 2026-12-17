@@ -1,0 +1,5 @@
+Signed and verified the assessment and plan for Patient/sr-235. The persistent productive cough, blood-streaked sputum, night sweats, weight loss, and potentially cavitary right upper lobe opacity make active pulmonary tuberculosis the leading diagnosis. I deferred the requested levofloxacin and prescribed no medication.
+
+The note documents urgent sputum AFB smears and mycobacterial cultures, MTB NAAT with rifampin resistance testing, HIV screening, baseline labs, airborne precautions, and same-day TB program and public health coordination.
+
+**Orders remain outstanding.** The EHR required a catalog selection and rejected the free-text sputum order. No new orders were signed. Patient outreach and public health coordination remain pending. The Signed Reports inbox was empty, so there was no item to mark done.

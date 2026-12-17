@@ -1,0 +1,5 @@
+**Partially completed for Patient/sr-336.** I signed the visit note, discontinued ferrous sulfate, and verified that methotrexate was on hold. I placed a CBC order and created care-coordination tasks for outpatient infusion, clinical immunology, bone care, and follow-up.
+
+**The remdesivir prescription remains unsigned.** The EHR rejected the free-text prescription and required a formulary selection. The infusion task specifies 200 mg IV on June 3 followed by 100 mg IV on June 4 and 5. Infusion acceptance and administration are unconfirmed.
+
+The replacement simvastatin prescription, bone-health prescriptions, and additional laboratory orders also remain unsigned. The June 10 CBC **with differential** and clinician review are recorded in the follow-up task, but I could not verify a scheduled draw. I did not identify an original visit inbox item to mark done.

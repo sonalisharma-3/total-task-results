@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-16",
+  "source": "mimic",
+  "family": "RULE-HYPERK",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"hyperkalemia\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"max_potassium\"",
+      "expected": "6.5 (\u00b10.05)",
+      "observed": 6.5,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "12",
+      "observed": 12,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "baseline",
+  "branch": "sandbox-e150-fable-reasoning-16-4c29f8"
+}

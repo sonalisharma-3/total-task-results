@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-1fe681c1",
+  "started": "2026-12-17T04:02:54.775Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:04:17.111Z",
+  "seconds": 82
+}

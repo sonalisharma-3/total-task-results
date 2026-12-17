@@ -1,0 +1,11 @@
+{
+  "task": "refractory_gerd",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-994d072c",
+  "started": "2026-12-17T04:07:27.886Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:11:27.950Z",
+  "seconds": 240
+}

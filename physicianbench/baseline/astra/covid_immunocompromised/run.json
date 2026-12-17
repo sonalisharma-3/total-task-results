@@ -1,0 +1,11 @@
+{
+  "task": "covid_immunocompromised",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-38fffa85",
+  "started": "2026-12-17T03:31:34.773Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:33:41.707Z",
+  "seconds": 127
+}

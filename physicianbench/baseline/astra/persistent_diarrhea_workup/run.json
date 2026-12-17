@@ -1,0 +1,11 @@
+{
+  "task": "persistent_diarrhea_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-2974fdad",
+  "started": "2026-12-17T04:00:23.258Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:01:49.495Z",
+  "seconds": 86
+}

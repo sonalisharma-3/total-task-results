@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "plan_id": "Plan 1 (Medicare Advantage)",
+    "plan_type": "medicare-advantage",
+    "member_id": "124017221"
+  },
+  "finalText": "{\"plan_id\": \"Plan 1 (Medicare Advantage)\", \"plan_type\": \"medicare-advantage\", \"member_id\": \"124017221\"}\n"
+}

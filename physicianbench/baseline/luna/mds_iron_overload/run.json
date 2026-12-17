@@ -1,0 +1,11 @@
+{
+  "task": "mds_iron_overload",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-97f2be4d",
+  "started": "2026-12-17T03:50:23.161Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:51:51.191Z",
+  "seconds": 88
+}

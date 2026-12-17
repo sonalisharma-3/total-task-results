@@ -1,0 +1,11 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-079f5f29",
+  "started": "2026-12-17T02:19:28.249Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:35.098Z",
+  "seconds": 247
+}

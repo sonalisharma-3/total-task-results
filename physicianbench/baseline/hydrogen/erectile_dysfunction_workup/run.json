@@ -1,0 +1,11 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-ba938c8c",
+  "started": "2026-12-17T03:37:55.999Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:39:54.156Z",
+  "seconds": 118
+}

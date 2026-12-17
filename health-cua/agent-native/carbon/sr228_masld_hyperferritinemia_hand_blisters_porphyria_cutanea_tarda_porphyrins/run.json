@@ -1,0 +1,11 @@
+{
+  "task": "sr228_masld_hyperferritinemia_hand_blisters_porphyria_cutanea_tarda_porphyrins",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-27b6f5c2",
+  "started": "2026-12-17T02:19:26.609Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:52.866Z",
+  "seconds": 446
+}

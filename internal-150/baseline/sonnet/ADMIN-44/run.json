@@ -1,0 +1,28 @@
+{
+  "task": "ADMIN-44",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-admin-44-f1ae74",
+  "started": "2026-12-16T08:23:38.017Z",
+  "setup": "branch sandbox-e150-sonnet-admin-44-f1ae74 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 19,
+  "turns": 13,
+  "cost_usd": 0.096421,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 4,
+    "mcp__browser__browser_click": 4,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 2
+  },
+  "tool_calls_total": 12,
+  "answer_parsed": true
+}

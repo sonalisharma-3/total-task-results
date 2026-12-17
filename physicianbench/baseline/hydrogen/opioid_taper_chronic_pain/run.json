@@ -1,0 +1,11 @@
+{
+  "task": "opioid_taper_chronic_pain",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-e5955f23",
+  "started": "2026-12-16T23:31:28.148Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:42:31.924Z",
+  "duration_sec": 664
+}

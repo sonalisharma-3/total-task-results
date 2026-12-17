@@ -1,0 +1,11 @@
+{
+  "task": "endocrine_lab_abnormality",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-8b051c46",
+  "started": "2026-12-17T02:49:47.179Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:20.853Z",
+  "seconds": 94
+}

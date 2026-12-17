@@ -1,0 +1,11 @@
+{
+  "task": "trd_with_anxiety",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-5cfb37e1",
+  "started": "2026-12-17T04:18:56.582Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:20:01.664Z",
+  "seconds": 65
+}

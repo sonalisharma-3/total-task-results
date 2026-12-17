@@ -1,0 +1,11 @@
+{
+  "task": "new_onset_afib_young",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-32e4731f",
+  "started": "2026-12-16T23:27:32.507Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:41:49.684Z",
+  "duration_sec": 857
+}

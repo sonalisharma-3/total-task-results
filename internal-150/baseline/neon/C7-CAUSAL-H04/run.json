@@ -1,0 +1,28 @@
+{
+  "task": "C7-CAUSAL-H04",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-c7-causal-h04-c1fe05",
+  "started": "2026-12-16T17:10:52.474Z",
+  "setup": "branch sandbox-e150-neon-c7-causal-h04-c1fe05 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 502,
+  "turns": 57,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 32,
+    "browser_click": 18,
+    "browser_type": 2,
+    "browser_take_screenshot": 2,
+    "browser_mouse_click_xy": 1
+  },
+  "tool_calls_total": 56,
+  "answer_parsed": true
+}

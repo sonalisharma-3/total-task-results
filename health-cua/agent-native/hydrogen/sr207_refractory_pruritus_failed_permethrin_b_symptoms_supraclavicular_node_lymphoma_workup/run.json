@@ -1,0 +1,10 @@
+{
+  "task": "sr207_refractory_pruritus_failed_permethrin_b_symptoms_supraclavicular_node_lymphoma_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-2d0e8ac1",
+  "started": "2026-12-17T00:57:13.134Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:59:30.702Z",
+  "seconds": 138
+}

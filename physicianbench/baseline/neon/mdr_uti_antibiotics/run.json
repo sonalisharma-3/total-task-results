@@ -1,0 +1,11 @@
+{
+  "task": "mdr_uti_antibiotics",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-b84c6da1",
+  "started": "2026-12-17T03:50:09.529Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:53:38.035Z",
+  "seconds": 209
+}

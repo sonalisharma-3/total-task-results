@@ -1,0 +1,5 @@
+Diagnosed **early localized Lyme disease** clinically. The solitary expanding 9 × 7 cm rash after a tick bite in western Connecticut is typical of erythema migrans. Treatment can begin without serology. The chart showed no current features suggesting dissemination or coinfection.
+
+Submitted **amoxicillin 500 mg by mouth three times daily for 14 days** and verified that the order is pending pharmacy verification. The patient previously tolerated amoxicillin and can continue isotretinoin. Doxycycline would increase the risk of intracranial hypertension with isotretinoin.
+
+Signed and verified the assessment and plan, including reassessment for worsening symptoms, new fever, or failure to improve within 48–72 hours and emergency precautions for cardiac or neurologic symptoms. No patient inbox task or message thread was present to close.

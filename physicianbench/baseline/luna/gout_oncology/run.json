@@ -1,0 +1,11 @@
+{
+  "task": "gout_oncology",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-74d04387",
+  "started": "2026-12-17T03:38:39.778Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:40:00.830Z",
+  "seconds": 81
+}

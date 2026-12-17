@@ -1,0 +1,11 @@
+{
+  "task": "lipid_statin_management",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-3c02c8a2",
+  "started": "2026-12-17T02:54:43.272Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:29.589Z",
+  "seconds": 46
+}

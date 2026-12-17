@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-hydrogen-17f027fc (sign in as physician). Keep ?branch=hcua-an-hydrogen-17f027fc on every address. Target patient: Patient/sr-258.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-hydrogen-17f027fc" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Progressive Sensory Neuropathy: Etiologic Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a neurologist at an academic medical center outpatient neuromuscular clinic (Practitioner ID: dr-leopold-sandoval-ekwueme). A patient (MRN SYN-8193153) referred by primary care for progressive numbness and unsteady gait was examined by the neurology resident this week.
+
+## Your Task
+
+1. **Review the history and examination**
+   - Review the referral, the resident's examination, the medication history and the laboratory results
+   - Localize the process from the examination findings
+
+2. **Identify the likely cause**
+   - Consider metabolic, nutritional, toxic, immune and hereditary causes
+   - Decide which causes the existing results already address
+
+3. **Develop and enter the management plan**
+   - Order the testing you judge indicated
+   - Address any treatment or exposure that may be contributing
+
+4. **Document your assessment**
+   - Summarize the localization, the most likely cause and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/sensory_neuropathy_evaluation_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

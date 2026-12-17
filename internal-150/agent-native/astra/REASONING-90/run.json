@@ -1,0 +1,28 @@
+{
+  "task": "REASONING-90",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "agent-native",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-astra-reasoning-90-47d7f6",
+  "started": "2026-12-16T22:31:20.937Z",
+  "setup": "branch sandbox-e150-an-astra-reasoning-90-47d7f6 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 178,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 6,
+    "browser_snapshot": 20,
+    "browser_click": 7,
+    "medication_ledger": 1,
+    "browser_type": 1,
+    "record_query": 1,
+    "meds_administrations": 1
+  },
+  "tool_calls_total": 37,
+  "answer_parsed": true
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr346_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_corrected_4mm",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-869745df",
+  "started": "2026-12-17T02:56:36.121Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:32.870Z",
+  "seconds": 117
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr255_young_man_osteoporosis_osteomalacia_celiac_vitamin_d_first",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-c6bb4195",
+  "started": "2026-12-17T02:30:05.035Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:13.619Z",
+  "seconds": 129
+}

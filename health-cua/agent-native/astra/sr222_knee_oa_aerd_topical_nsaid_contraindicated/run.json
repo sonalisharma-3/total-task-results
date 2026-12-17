@@ -1,0 +1,10 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-3b228768",
+  "started": "2026-12-16T21:40:16.040Z",
+  "exit": 0,
+  "seconds": 45
+}

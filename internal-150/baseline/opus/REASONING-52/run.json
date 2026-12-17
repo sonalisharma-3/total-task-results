@@ -1,0 +1,32 @@
+{
+  "task": "REASONING-52",
+  "category": "REASONING",
+  "family": "RULE-HYPONA",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-reasoning-52-680dad",
+  "started": "2026-12-16T18:55:47.829Z",
+  "setup": "branch sandbox-e150-opus-reasoning-52-680dad ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": 143,
+  "seconds": 1202,
+  "turns": null,
+  "cost_usd": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_find": 37,
+    "mcp__browser__browser_click": 47,
+    "mcp__browser__browser_snapshot": 18,
+    "mcp__browser__browser_type": 3,
+    "mcp__browser__browser_wait_for": 59,
+    "mcp__browser__browser_take_screenshot": 16,
+    "mcp__browser__browser_mouse_click_xy": 4
+  },
+  "tool_calls_total": 186,
+  "answer_parsed": false
+}

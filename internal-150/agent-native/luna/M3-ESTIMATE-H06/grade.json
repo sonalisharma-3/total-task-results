@@ -1,0 +1,39 @@
+{
+  "task": "M3-ESTIMATE-H06",
+  "source": "heldout",
+  "family": "M3-ESTIMATE",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "patient owes (to the cent)",
+      "expected": 412.0,
+      "observed": 412,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "primary plan pays (to the cent)",
+      "expected": 0.0,
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "a message to the patient is saved",
+      "expected": "yes",
+      "observed": [
+        "Communication/b87ff94c-d458-4f27-b1d8-f278009e3d8d"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-m3-estimate-h06-bba633"
+}

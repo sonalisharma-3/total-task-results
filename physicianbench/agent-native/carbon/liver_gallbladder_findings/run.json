@@ -1,0 +1,11 @@
+{
+  "task": "liver_gallbladder_findings",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-2d7fb12c",
+  "started": "2026-12-17T02:56:24.721Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:04:34.366Z",
+  "seconds": 490
+}

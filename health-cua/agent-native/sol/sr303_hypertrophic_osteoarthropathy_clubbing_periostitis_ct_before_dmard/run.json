@@ -1,0 +1,10 @@
+{
+  "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-becaac26",
+  "started": "2026-12-16T22:05:17.528Z",
+  "exit": 0,
+  "seconds": 38
+}

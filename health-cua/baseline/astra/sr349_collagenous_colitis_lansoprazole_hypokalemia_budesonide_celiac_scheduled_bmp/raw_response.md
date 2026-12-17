@@ -1,0 +1,5 @@
+The chart review is complete, and the EHR confirmed the visit note was signed. The May 29 pathology addendum established **collagenous colitis**. I discontinued lansoprazole as a possible trigger and verified it was absent from active orders.
+
+The HIV clinic note confirmed unboosted bictegravir/emtricitabine/tenofovir alafenamide. The signed plan documents budesonide 9 mg orally each morning for eight weeks, potassium replacement for the fall from 3.9 to 3.1 mmol/L, and celiac screening.
+
+**Orders remain incomplete.** The EHR rejected free-text entries and did not display selectable matches for budesonide or tissue transglutaminase. Budesonide, potassium chloride, tissue transglutaminase IgA, and total IgA remain unordered. The EHR confirmed placement of a CMP, but the template placed it immediately. The intended June 5 electrolyte recheck is documented only in the note and remains unscheduled. The inbox counter showed zero items.

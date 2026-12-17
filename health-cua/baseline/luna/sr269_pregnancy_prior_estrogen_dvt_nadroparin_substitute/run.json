@@ -1,0 +1,11 @@
+{
+  "task": "sr269_pregnancy_prior_estrogen_dvt_nadroparin_substitute",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-d3bdc8a1",
+  "started": "2026-12-17T02:33:05.203Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:34.431Z",
+  "seconds": 149
+}

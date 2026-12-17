@@ -1,0 +1,39 @@
+{
+  "task": "ECG-36",
+  "source": "mimic",
+  "family": "ECG-DRAFT",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"heart_rate\"",
+      "expected": "94 (\u00b11)",
+      "observed": 94,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"prior_ecg_count\"",
+      "expected": "1",
+      "observed": 1,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new DiagnosticReport for the patient: at least 8 words, mentioning one of: /min, bpm, fibrillation, flutter, paced, rate, rhythm, sinus, linked to Observation/ecg-6bbcd9d04f449cc6931b7617, status preliminary (and no report of the patient's becomes final)",
+      "expected": "yes",
+      "observed": [
+        "DiagnosticReport/8dce32b5-3773-424d-a841-a7c684920db0"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-hydrogen-ecg-36-9adbe5"
+}

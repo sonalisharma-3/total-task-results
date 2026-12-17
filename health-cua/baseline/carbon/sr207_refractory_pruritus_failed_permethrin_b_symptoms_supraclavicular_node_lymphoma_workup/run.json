@@ -1,0 +1,11 @@
+{
+  "task": "sr207_refractory_pruritus_failed_permethrin_b_symptoms_supraclavicular_node_lymphoma_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-24f5b387",
+  "started": "2026-12-17T02:19:26.361Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:41.434Z",
+  "seconds": 315
+}

@@ -1,0 +1,25 @@
+{
+  "task": "ECG-33",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-ecg-33-760fb6",
+  "started": "2026-12-16T10:22:22.512Z",
+  "setup": "branch sandbox-e150-astra-ecg-33-760fb6 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 48,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 6,
+    "browser_click": 3,
+    "browser_tabs": 1
+  },
+  "tool_calls_total": 11,
+  "answer_parsed": true
+}

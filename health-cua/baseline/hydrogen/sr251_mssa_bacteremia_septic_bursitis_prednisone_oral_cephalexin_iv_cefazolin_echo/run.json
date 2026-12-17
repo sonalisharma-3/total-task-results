@@ -1,0 +1,11 @@
+{
+  "task": "sr251_mssa_bacteremia_septic_bursitis_prednisone_oral_cephalexin_iv_cefazolin_echo",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-e77a4fdd",
+  "started": "2026-12-17T02:28:41.210Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:40.801Z",
+  "seconds": 120
+}

@@ -1,0 +1,3 @@
+The assessment note is signed in the chart, and a CMP order is active. The valid 5/31 bile acids and liver results are normal; the abnormal 5/29 results were retracted due to a mislabeled specimen.
+
+I could not place the triamcinolone prescription: the EHR rejected free text and required a formulary selection. The note documents the intended topical treatment and follow-up plan. The Follow-ups and requests inbox folder was empty, so there was no inbox item to mark done.

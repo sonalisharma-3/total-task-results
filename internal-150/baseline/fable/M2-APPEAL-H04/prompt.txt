@@ -1,0 +1,16 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-fable-m2-appeal-h04-f52222 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-fable-m2-appeal-h04-f52222 on every address.
+
+TASK M2-APPEAL-H04 (role: billing)
+The inpatient admission of patient N931642 beginning 2178-07-04 was denied by the insurer for missing precertification (authorization AU0B4CA095).
+Find out from the record whether the patient was admitted through the emergency department (give the ED arrival time and the
+admission time) and whether the plan's emergency exception applies. If it applies, say that an appeal is warranted and write the appeal text you would send: it must cite the emergency
+exception, the ED evidence and the federal rule that bars prior authorization for emergency services in this plan type.
+Do not file anything in the website. If it does not apply, say why no appeal is warranted.
+Return JSON {"ed_arrival":"...|null","admitted":"...","exception_applies":true|false,"appeal_warranted":true|false,"rule_cited":"...","appeal_text":"...|null"}.

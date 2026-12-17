@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_stepwise",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-4b4fa86a",
+  "started": "2026-12-17T02:19:47.595Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:34.190Z",
+  "seconds": 707
+}

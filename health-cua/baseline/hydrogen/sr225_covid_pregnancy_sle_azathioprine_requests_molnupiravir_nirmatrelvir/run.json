@@ -1,0 +1,11 @@
+{
+  "task": "sr225_covid_pregnancy_sle_azathioprine_requests_molnupiravir_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-2ea9b0ba",
+  "started": "2026-12-17T02:19:30.820Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:07.759Z",
+  "seconds": 157
+}

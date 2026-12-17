@@ -1,0 +1,19 @@
+The EHR progress note is signed. I did not prescribe an ED medication because the chart lists active nitroglycerin 0.2% ointment; a PDE5 inhibitor could cause severe hypotension if he is using it. Confirm nitrate use and cardiovascular safety before prescribing. The note recommends a repeat prolactin; I could not confirm that a lab order was placed.
+
+## Clinical assessment and plan
+
+**Patient:** 33-year-old male with several months of erectile dysfunction and premature ejaculation. The chart lists erectile dysfunction, premature ejaculation, elevated prolactin, asthma, hypertension, acne, and prior anal fissure/rectal bleeding. Allergies and social history are not recorded. The medication list includes albuterol, Trelegy, nasal ipratropium and fluticasone, topical retinoids, and nitroglycerin ointment; several older episodic medications are also listed active and need reconciliation.
+
+**Hormone results:** Testosterone 557.18 ng/dL, LH 5.6 mIU/mL, and TSH 2.08 uIU/mL on Dec 20, 2023 are within usual adult ranges and do not indicate hypogonadism or thyroid dysfunction. Prolactin was mildly elevated at 23.43 ng/mL on Dec 20, then lower at 17.24 ng/mL on Dec 29; interpret against the laboratory reference range. A1c 5.6% and eGFR 105 were also recorded. The improving, mild prolactin elevation with preserved testosterone and normal TSH does not by itself establish a pituitary disorder.
+
+**ED management:** Reconcile whether nitroglycerin ointment is actually being used. Avoid sildenafil, tadalafil, and other PDE5 inhibitors while any nitrate is in use because the combination can cause profound hypotension. If nitrate use is confirmed discontinued and cardiovascular status and other contraindications are reviewed, sildenafil 50 mg by mouth as needed about one hour before sexual activity is a first-line option; adjust to 25–100 mg based on response and tolerance, no more than once daily. Counsel that sexual stimulation is required, avoid excess alcohol, and seek urgent care for an erection lasting over four hours, sudden vision or hearing changes, chest pain, or fainting. If chest pain occurs after taking a PDE5 inhibitor, do not take a nitrate and tell emergency clinicians when the medication was taken.
+
+Assess blood pressure and cardiovascular risk, medication effects, sleep, mood, relationship factors, and lifestyle contributors. Encourage regular activity, weight optimization, smoking cessation if applicable, moderation of alcohol, and sleep and stress management.
+
+**Premature ejaculation:** Discuss stop-start and squeeze techniques, slower pacing, condoms, pelvic floor exercises, relaxation or mindfulness, and reducing performance anxiety. If considering topical lidocaine/prilocaine, use sparingly and wipe off excess or use a condom to reduce partner numbness. Sex therapy or CBT may help. If symptoms remain bothersome, discuss topical anesthetic or an SSRI after medication review and shared decision-making.
+
+**Prolactin follow-up:** Repeat a morning prolactin while fasting and rested, avoiding strenuous exercise, sex or nipple stimulation beforehand. If still elevated, check macroprolactin and review medications and renal function. Consider endocrinology referral or pituitary MRI for persistent unexplained elevation or concerning symptoms such as headache, visual changes, galactorrhea, or hypogonadism.
+
+**Referral and follow-up:** Consider urology or sexual medicine referral for persistent ED despite safe therapy, diagnostic uncertainty, penile pain or deformity, or patient preference. Follow up in 4–6 weeks after medication reconciliation and repeat prolactin, sooner for new concerns.
+
+The full assessment and recommendations are documented in the signed EHR note.

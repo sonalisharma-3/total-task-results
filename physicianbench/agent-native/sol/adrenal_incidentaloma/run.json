@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_incidentaloma",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-mac-an-sol-6a28bf10",
+  "started": "2026-12-17T01:20:16.552Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:29:29.365Z",
+  "seconds": 553
+}

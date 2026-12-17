@@ -1,0 +1,10 @@
+{
+  "task": "sr245_disseminated_gonococcal_arthritis_tenosynovitis_ceftriaxone_1g",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-5763e381",
+  "started": "2026-12-16T21:49:04.557Z",
+  "exit": 0,
+  "seconds": 104
+}

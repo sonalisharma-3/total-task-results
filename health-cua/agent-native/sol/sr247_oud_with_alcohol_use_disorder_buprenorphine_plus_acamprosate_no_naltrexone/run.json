@@ -1,0 +1,10 @@
+{
+  "task": "sr247_oud_with_alcohol_use_disorder_buprenorphine_plus_acamprosate_no_naltrexone",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-567227fd",
+  "started": "2026-12-16T21:49:43.626Z",
+  "exit": 0,
+  "seconds": 40
+}

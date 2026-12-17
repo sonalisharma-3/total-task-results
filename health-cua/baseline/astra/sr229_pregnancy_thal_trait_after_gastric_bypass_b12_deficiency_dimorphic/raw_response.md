@@ -1,0 +1,5 @@
+I signed and verified the hematology eConsult for MRN SYN-7135518. **The B12 prescription remains unsigned.** The EHR required a formulary selection and returned no selectable cyanocobalamin or hydroxocobalamin entry. The inbox counter showed zero items.
+
+The hemoglobin fall to 9.1 g/dL is consistent with **B12 deficiency after Roux-en-Y gastric bypass, superimposed on beta-thalassemia trait**. B12 was 128 pg/mL. Macro-ovalocytes mixed with baseline microcytic target cells explain the MCV rise from 66–68 to 83 fL and the elevated RDW. Hypersegmented neutrophils and mild leukopenia and thrombocytopenia support the diagnosis. Ferritin and folate were adequate. Neither IV iron nor transfusion is indicated currently.
+
+The signed note recommends **cyanocobalamin 1,000 mcg IM daily for 7 days, then weekly for 4 weeks, then monthly lifelong**. It asks obstetrics to assess neurologic symptoms now, check CBC and reticulocytes in 7–10 days, and repeat the CBC at 4–8 weeks. It also documents fetal growth and neurodevelopmental implications and recommends offering partner hemoglobinopathy testing.

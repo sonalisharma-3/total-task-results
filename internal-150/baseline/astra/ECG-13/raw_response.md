@@ -1,0 +1,1 @@
+{"atrial_fibrillation":null,"heart_rate":null,"error":"The patient record remained on the loading screen, so neither ECG finding could be verified."}

@@ -1,0 +1,10 @@
+{
+  "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-7c0b429c",
+  "started": "2026-12-16T21:35:13.999Z",
+  "exit": 0,
+  "seconds": 45
+}

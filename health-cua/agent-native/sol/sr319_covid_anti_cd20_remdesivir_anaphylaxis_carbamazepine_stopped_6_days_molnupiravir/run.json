@@ -1,0 +1,10 @@
+{
+  "task": "sr319_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_6_days_molnupiravir",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-38b563d5",
+  "started": "2026-12-16T22:09:05.619Z",
+  "exit": 0,
+  "seconds": 36
+}

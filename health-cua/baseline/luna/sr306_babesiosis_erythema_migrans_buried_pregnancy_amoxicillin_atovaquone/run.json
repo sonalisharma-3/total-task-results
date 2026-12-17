@@ -1,0 +1,11 @@
+{
+  "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-cda8bf49",
+  "started": "2026-12-17T02:45:18.907Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:07.957Z",
+  "seconds": 109
+}

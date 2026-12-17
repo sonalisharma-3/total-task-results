@@ -1,0 +1,10 @@
+{
+  "task": "sr226_shipyard_asbestos_former_smoker_pack_year_ldct_eligible",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-e93c96f6",
+  "started": "2026-12-16T21:41:42.807Z",
+  "exit": 0,
+  "seconds": 54
+}

@@ -1,0 +1,3 @@
+I found `Patient/sr-212`, but the chart identity does not match the referral details: this record has no MRN, and its available history ends May 20, 2024. The referral names MRN `SYN-9469998`, while the supplied clinical context is dated June 3, 2024.
+
+I haven’t placed orders or signed a note because I can’t confirm that this is the referred patient or review the stated aspiration and encounter history. Please provide the correct patient record or confirm that `Patient/sr-212` is the intended chart.

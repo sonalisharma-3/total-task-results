@@ -1,0 +1,11 @@
+{
+  "task": "pruritic_papular_rash",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-50ec7f6e",
+  "started": "2026-12-17T03:07:30.910Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:12:59.865Z",
+  "seconds": 329
+}

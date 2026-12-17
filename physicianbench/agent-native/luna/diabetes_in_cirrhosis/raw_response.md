@@ -1,0 +1,25 @@
+## Clinical assessment and diabetes management plan
+
+**Patient:** 87-year-old woman with type 2 diabetes, dementia, and NASH cirrhosis with a history of ascites. The assessment was entered and signed in the EHR as *Diabetes medication and cirrhosis assessment* (May 2, 2023). No diabetes medication order was placed.
+
+### Chart findings
+
+- **Current diabetes therapy:** Metformin XR 500 mg by mouth daily, documented as current in April 2023. No other current antihyperglycemic or insulin was identified.
+- **Glycemic trend:** A1c rose from 6.7% in April 2022 to 6.8% in August and October 2022, 7.2% in January 2023, and 7.9% on April 24, 2023. Serum glucose was 177.8 mg/dL on April 23. The chart’s A1c goal is **<8%**.
+- **Liver history:** NASH cirrhosis previously complicated by ascites and peripheral edema, including a 3.4 L paracentesis in April 2022. Recent notes describe clinical stability and euvolemia. June 2022 ultrasound showed cirrhotic morphology with small-volume ascites; January 2023 ultrasound described mild to moderate capsular nodularity, normal liver size, and no focal lesion or ascites. On April 23–24, AST was 40.36 U/L, ALT 19.07 U/L, and INR 1.07. The latest structured results did not include albumin, bilirubin, or alkaline phosphatase. A January panel showed albumin 3.5 g/dL, bilirubin 0.8 mg/dL, ALP 126 U/L, and INR 1.1; MELD-Na was 7.
+- **Kidney function:** April 23 creatinine 0.59 mg/dL, BUN 11.8 mg/dL, reported eGFR 88 and CKD-EPI 2021 eGFR 87.2 mL/min/1.73 m². Cockcroft–Gault clearance was unavailable in the structured data. The clinic note recorded weight 57.4 kg in April; prior weights were 56.2 kg in March and 55.8 kg in January. Creatinine-based eGFR may overestimate renal function in cirrhosis or low muscle mass.
+- **Nutrition and function:** Dementia diagnosed around 2018; family assists with meals. Prior notes describe typically one full meal daily and a prescribed lactose-free supplement taken twice daily rather than three times daily. Weight increased over the January–April period, with no recent involuntary weight loss documented. Avoid restrictive dieting because cirrhosis increases malnutrition and sarcopenia risk. Allergy documentation is inconsistent and should be reconciled with the caregiver.
+
+### Assessment and plan
+
+A1c of **7.9% is within the individualized <8% goal** for an older adult with dementia, cirrhosis, and nutritional vulnerability. The priority is avoiding symptomatic hyperglycemia, hypoglycemia, and treatment burden. Mild anemia and liver disease may affect A1c reliability, so interpret it alongside home glucose readings and symptoms.
+
+Continue **metformin XR 500 mg once daily with a meal**, without dose escalation. Its main clearance is renal, and the current estimated renal function is preserved; however, prior ascites/decompensation and acute illness increase concern for metformin-associated lactic acidosis. Hold metformin during vomiting or diarrhea, dehydration, poor intake, serious infection, hypoxia, acute kidney injury, hospitalization, or suspected hepatic decompensation. Contact the care team for restart guidance after recovery; follow local protocol for holding around iodinated contrast. Reassess or stop treatment if decompensation recurs, renal function declines, or poor intake persists.
+
+Maintain an A1c goal **<8%** (working range about 7.5–8%). Check home glucose periodically, particularly with symptoms, illness, or changes in intake or medication. Recheck A1c and a comprehensive metabolic panel in about three months, including renal function, electrolytes, albumin, bilirubin, AST, ALT, and ALP. Consider cystatin C if greater confidence in renal dosing is needed.
+
+Proceed with dietitian counseling, with a video visit if available. Work with the caregiver on predictable small balanced meals or snacks, reasonable carbohydrate portions, limiting sweetened drinks and refined sweets without severe restriction, and maintaining adequate calories and protein. Coordinate supplement use, monitor intake and weight, and encourage gentle activity as safe.
+
+If A1c is **persistently above 8%** with elevated home glucose despite feasible nutrition support, reassess medication adherence, intake, intercurrent illness, tolerance, and organ function first. A DPP-4 inhibitor such as linagliptin could be considered after clinician or pharmacist review. Sulfonylureas and routine insulin carry greater hypoglycemia risk with irregular meals and dementia. A GLP-1 receptor agonist is unattractive given limited intake, nausea and weight-loss concerns, and injection burden. An SGLT2 inhibitor is not preferred at present given diuretic use, urinary frequency, prior ascites and volume instability, and dehydration or orthostasis risk; reconsider only for a compelling cardiorenal indication after reviewing volume status.
+
+Continue hepatology and primary care cirrhosis follow-up. Follow up in about three months, sooner for poor intake, dehydration, recurrent ascites or edema, confusion, acute illness, or symptomatic glucose abnormalities.

@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_stepwise",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-6c4d67a2",
+  "started": "2026-12-17T03:28:42.064Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:30:22.433Z",
+  "seconds": 100
+}

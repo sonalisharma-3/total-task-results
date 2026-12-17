@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-9fc4e4e9",
+  "started": "2026-12-17T03:04:17.299Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:05:16.034Z",
+  "seconds": 59
+}

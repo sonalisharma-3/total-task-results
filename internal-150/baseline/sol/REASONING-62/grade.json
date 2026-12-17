@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-62",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "2",
+      "observed": 2,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2185-06-16",
+      "observed": "2185-06-16",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"last_date\"",
+      "expected": "2185-06-17",
+      "observed": "2185-06-17",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sol-reasoning-62-66a4f0"
+}

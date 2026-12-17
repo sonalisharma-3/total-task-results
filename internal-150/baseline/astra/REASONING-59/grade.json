@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-59",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "9",
+      "observed": 9,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2201-11-06",
+      "observed": "2201-11-06",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"last_date\"",
+      "expected": "2201-12-13",
+      "observed": "2201-12-13",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "baseline",
+  "branch": "sandbox-e150-astra-reasoning-59-4c284c"
+}

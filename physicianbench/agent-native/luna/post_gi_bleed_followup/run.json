@@ -1,0 +1,11 @@
+{
+  "task": "post_gi_bleed_followup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-eec1e9c2",
+  "started": "2026-12-17T03:04:33.272Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:05:50.379Z",
+  "seconds": 77
+}

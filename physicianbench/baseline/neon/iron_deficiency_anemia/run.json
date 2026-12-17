@@ -1,0 +1,11 @@
+{
+  "task": "iron_deficiency_anemia",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-f48a74da",
+  "started": "2026-12-17T03:45:01.250Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:49:09.499Z",
+  "seconds": 248
+}

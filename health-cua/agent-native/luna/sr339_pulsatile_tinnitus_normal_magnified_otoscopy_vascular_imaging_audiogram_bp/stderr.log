@@ -1,0 +1,7 @@
+Reading additional input from stdin. Close stdin to start the turn.
+2026-12-17T02:37:48.834220Z ERROR codex_models_manager::manager: failed to load models cache: EOF while parsing a value at line 1 column 0
+2026-12-17T02:44:15.422338Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0 seconds
+Output:
+Failed to create parent directories for /workspace/output/pulsatile_tinnitus_visit_note.txt
+

@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-81ebbf88",
+  "started": "2026-12-17T02:56:31.393Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:14.453Z",
+  "seconds": 163
+}

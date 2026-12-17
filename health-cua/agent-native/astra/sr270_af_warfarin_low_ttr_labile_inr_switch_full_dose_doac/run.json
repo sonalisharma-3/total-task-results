@@ -1,0 +1,10 @@
+{
+  "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-a3784491",
+  "started": "2026-12-16T22:14:54.132Z",
+  "exit": 0,
+  "seconds": 41
+}

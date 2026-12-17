@@ -1,0 +1,10 @@
+{
+  "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-1adf3e4b",
+  "started": "2026-12-16T22:14:38.456Z",
+  "exit": 0,
+  "seconds": 48
+}

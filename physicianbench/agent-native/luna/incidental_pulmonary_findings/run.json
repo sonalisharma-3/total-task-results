@@ -1,0 +1,11 @@
+{
+  "task": "incidental_pulmonary_findings",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-d2a82ecd",
+  "started": "2026-12-17T02:53:42.154Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:23.189Z",
+  "seconds": 101
+}

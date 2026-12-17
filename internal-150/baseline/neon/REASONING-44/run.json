@@ -1,0 +1,28 @@
+{
+  "task": "REASONING-44",
+  "category": "REASONING",
+  "family": "RULE-HYPONA",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-reasoning-44-0420ea",
+  "started": "2026-12-16T18:50:35.320Z",
+  "setup": "branch sandbox-e150-neon-reasoning-44-0420ea ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 230,
+  "turns": 26,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 10,
+    "browser_click": 10,
+    "browser_type": 1,
+    "browser_take_screenshot": 2,
+    "browser_mouse_click_xy": 1
+  },
+  "tool_calls_total": 25,
+  "answer_parsed": true
+}

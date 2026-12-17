@@ -1,0 +1,26 @@
+{
+  "task": "C6-STAGING-H02",
+  "category": "REASONING",
+  "family": "C6-STAGING",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-c6-staging-h02-d75e41",
+  "started": "2026-12-16T21:23:23.653Z",
+  "setup": "branch sandbox-e150-an-fable-c6-staging-h02-d75e41 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 31,
+  "turns": 5,
+  "cost_usd": 0.394822,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__labs_query": 1,
+    "mcp__agentnative__patient_resolve": 1,
+    "mcp__agentnative__clinical_calculate": 2
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

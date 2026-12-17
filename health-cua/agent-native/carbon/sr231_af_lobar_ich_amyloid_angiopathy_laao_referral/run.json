@@ -1,0 +1,10 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-488a06b1",
+  "started": "2026-12-17T01:18:07.387Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:29:56.639Z",
+  "seconds": 709
+}

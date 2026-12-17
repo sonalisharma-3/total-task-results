@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "type": "central_venous_catheter",
+        "tip_or_position": "Right chest wall tunneled central venous catheter; it loops over the right apex and comes down the right side of the mediastinum, with the tip at the distal SVC / cavoatrial junction",
+        "status": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 3,
+    "regions": [
+      "Right mid zone: nodular opacity over the right 7th rib (known lesion at the apex of the right lower lobe), stable",
+      "Left upper zone: ill-defined opacity in the left upper lobe (improving consolidation), stable",
+      "Left mid zone: nodular opacities over the left 5th and 6th posterior ribs, stable"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\"devices\":[{\"type\":\"central_venous_catheter\",\"tip_or_position\":\"Right chest wall tunneled central venous catheter; it loops over the right apex and comes down the right side of the mediastinum, with the tip at the distal SVC / cavoatrial junction\",\"status\":\"unchanged\"}],\"regions_of_abnormality\":3,\"regions\":[\"Right mid zone: nodular opacity over the right 7th rib (known lesion at the apex of the right lower lobe), stable\",\"Left upper zone: ill-defined opacity in the left upper lobe (improving consolidation), stable\",\"Left mid zone: nodular opacities over the left 5th and 6th posterior ribs, stable\"],\"urgent\":false}"
+}

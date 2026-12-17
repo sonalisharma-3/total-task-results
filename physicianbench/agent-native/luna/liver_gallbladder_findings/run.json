@@ -1,0 +1,11 @@
+{
+  "task": "liver_gallbladder_findings",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-a60d88af",
+  "started": "2026-12-17T02:56:12.052Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:14.507Z",
+  "seconds": 122
+}

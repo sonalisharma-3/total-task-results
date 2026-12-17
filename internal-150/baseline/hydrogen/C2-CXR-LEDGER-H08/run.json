@@ -1,0 +1,24 @@
+{
+  "task": "C2-CXR-LEDGER-H08",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-c2-cxr-ledger-h08-c35a4b",
+  "started": "2026-12-17T04:44:25.055Z",
+  "setup": "branch sandbox-e150-hydrogen-c2-cxr-ledger-h08-c35a4b ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 179,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 23,
+    "call_mcp_tool": 41
+  },
+  "tool_calls_total": 64,
+  "answer_parsed": true
+}

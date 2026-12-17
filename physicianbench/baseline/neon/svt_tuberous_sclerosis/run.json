@@ -1,0 +1,11 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-166635b7",
+  "started": "2026-12-17T04:09:55.397Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:13:41.357Z",
+  "seconds": 226
+}

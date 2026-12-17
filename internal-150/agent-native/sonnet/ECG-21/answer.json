@@ -1,0 +1,7 @@
+{
+  "answer": {
+    "heart_rate": 96,
+    "prior_ecg_count": 2
+  },
+  "finalText": "{\"heart_rate\": 96, \"prior_ecg_count\": 2}"
+}

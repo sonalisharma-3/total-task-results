@@ -1,0 +1,33 @@
+{
+  "task": "REASONING-67",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-reasoning-67-e9f2fa",
+  "started": "2026-12-16T19:36:50.889Z",
+  "setup": "branch sandbox-e150-fable-reasoning-67-e9f2fa ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": 143,
+  "seconds": 1201,
+  "turns": null,
+  "cost_usd": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 46,
+    "mcp__browser__browser_click": 17,
+    "mcp__browser__browser_wait_for": 49,
+    "mcp__browser__browser_take_screenshot": 1,
+    "mcp__browser__browser_mouse_click_xy": 1,
+    "mcp__browser__browser_type": 5,
+    "mcp__browser__browser_press_key": 2,
+    "mcp__browser__browser_find": 10
+  },
+  "tool_calls_total": 133,
+  "answer_parsed": false
+}

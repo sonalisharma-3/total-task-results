@@ -1,0 +1,10 @@
+{
+  "task": "sr269_pregnancy_prior_estrogen_dvt_nadroparin_substitute",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-4f4ddd43",
+  "started": "2026-12-16T22:14:49.019Z",
+  "exit": 0,
+  "seconds": 102
+}

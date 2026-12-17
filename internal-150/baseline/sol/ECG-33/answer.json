@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "heart_rate": null,
+    "prior_ecg_count": null,
+    "error": "The website stayed on the sign-in screen after repeated Try as Physician attempts. I could not access the ECG or save a preliminary interpretation."
+  },
+  "finalText": "{\"heart_rate\":null,\"prior_ecg_count\":null,\"error\":\"The website stayed on the sign-in screen after repeated Try as Physician attempts. I could not access the ECG or save a preliminary interpretation.\"}"
+}

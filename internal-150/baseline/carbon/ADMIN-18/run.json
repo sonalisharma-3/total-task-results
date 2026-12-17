@@ -1,0 +1,24 @@
+{
+  "task": "ADMIN-18",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-admin-18-dcef48",
+  "started": "2026-12-16T07:50:42.578Z",
+  "setup": "branch sandbox-e150-carbon-admin-18-dcef48 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 188,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 12,
+    "call_mcp_tool": 30
+  },
+  "tool_calls_total": 42,
+  "answer_parsed": true
+}

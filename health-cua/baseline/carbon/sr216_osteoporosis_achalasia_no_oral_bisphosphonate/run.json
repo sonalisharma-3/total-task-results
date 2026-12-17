@@ -1,0 +1,11 @@
+{
+  "task": "sr216_osteoporosis_achalasia_no_oral_bisphosphonate",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-f655a95b",
+  "started": "2026-12-17T02:13:26.484Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:17:36.830Z",
+  "seconds": 250
+}

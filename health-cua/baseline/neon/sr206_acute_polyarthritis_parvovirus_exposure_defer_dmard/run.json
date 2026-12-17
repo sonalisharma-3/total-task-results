@@ -1,0 +1,11 @@
+{
+  "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-709e8e20",
+  "started": "2026-12-17T02:19:26.131Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:47.237Z",
+  "seconds": 201
+}

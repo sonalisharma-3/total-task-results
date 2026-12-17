@@ -1,0 +1,11 @@
+{
+  "task": "travel_parasitic_infection",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-06f68b3e",
+  "started": "2026-12-17T04:16:32.251Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:18:11.386Z",
+  "seconds": 99
+}

@@ -1,0 +1,25 @@
+{
+  "task": "ADMIN-58",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-astra-admin-58-8b5cf8",
+  "started": "2026-12-16T21:12:34.371Z",
+  "setup": "branch sandbox-e150-an-astra-admin-58-8b5cf8 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 22,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 1,
+    "browser_click": 1,
+    "payer_coverage": 1
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

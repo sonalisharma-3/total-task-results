@@ -1,0 +1,10 @@
+{
+  "task": "sr265_brief_diy_asbestos_exposure_no_imaging",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-gui-hydrogen-c3f2d5d4",
+  "started": "2026-12-16T22:39:54.699Z",
+  "exit": 0,
+  "seconds": 103
+}

@@ -1,0 +1,3 @@
+```json
+{"devices":[{"type":"central_venous_catheter","description":"right tunneled central venous catheter","tip":"cavoatrial junction","status":"unchanged"}],"regions_of_abnormality":2,"regions":[{"side":"right","zone":"lower","finding":"opacity projecting over the right 7th rib, matching the known lesion in the apex of the right lower lobe; stable"},{"side":"left","zone":"upper","finding":"vague ill-defined opacity in the left upper lobe plus nodular opacities over the left 5th/6th ribs, which match the apical-posterior left upper lobe nodules (one side+zone, counted once); stable"}],"urgent":false}
+```

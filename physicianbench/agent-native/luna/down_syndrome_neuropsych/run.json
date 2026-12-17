@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-2876bdee",
+  "started": "2026-12-17T02:45:11.734Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:03.350Z",
+  "seconds": 232
+}

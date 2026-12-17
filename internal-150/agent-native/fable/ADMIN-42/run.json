@@ -1,0 +1,24 @@
+{
+  "task": "ADMIN-42",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-admin-42-e927ee",
+  "started": "2026-12-16T21:08:15.216Z",
+  "setup": "branch sandbox-e150-an-fable-admin-42-e927ee ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 14,
+  "turns": 2,
+  "cost_usd": 0.09997360000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__payer_coverage": 1
+  },
+  "tool_calls_total": 1,
+  "answer_parsed": true
+}

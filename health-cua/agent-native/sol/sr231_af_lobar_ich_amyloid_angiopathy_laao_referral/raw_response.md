@@ -1,0 +1,5 @@
+Finalized the cardiology note for Lyman Hudson and verified that both referral orders persisted as active in the EHR. Structural Heart/Electrophysiology will evaluate candidacy for left atrial appendage occlusion, and Stroke Neurology will assess recurrent hemorrhage risk and whether short-term antithrombotic therapy after implantation is feasible.
+
+The documented CHA₂DS₂-VASc score is **4** based on age, hypertension, and diabetes, or **6** if the prior hemorrhagic stroke is included in the stroke item. Prior lobar hemorrhage and probable cerebral amyloid angiopathy drove the decision to avoid long-term anticoagulation. Aspirin was not started for AF stroke prevention. The plan continues existing metoprolol succinate 25 mg daily for rate control.
+
+No inbox task was visible through MCP, and the browser was unavailable, so inbox completion remains unverified.

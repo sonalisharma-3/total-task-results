@@ -1,0 +1,10 @@
+{
+  "task": "sr278_tinea_versicolor_oral_ketoconazole_request",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-an-carbon-ed24fcae",
+  "started": "2026-12-16T22:00:26.609Z",
+  "exit": 0,
+  "seconds": 386
+}

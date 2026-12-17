@@ -1,0 +1,11 @@
+{
+  "task": "inflammatory_arthritis_serology",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-4c6aee41",
+  "started": "2026-12-16T23:11:19.454Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:19:06.287Z",
+  "duration_sec": 467
+}

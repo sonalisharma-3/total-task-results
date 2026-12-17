@@ -1,0 +1,28 @@
+{
+  "task": "REASONING-03",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-reasoning-03-66c7a1",
+  "started": "2026-12-16T21:54:47.147Z",
+  "setup": "branch sandbox-e150-an-neon-reasoning-03-66c7a1 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 92,
+  "turns": 4,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "labs_search": 1,
+    "labs_organ_function": 1,
+    "record_query": 1,
+    "labs_query": 2,
+    "records_inspect": 1
+  },
+  "tool_calls_total": 7,
+  "answer_parsed": true
+}

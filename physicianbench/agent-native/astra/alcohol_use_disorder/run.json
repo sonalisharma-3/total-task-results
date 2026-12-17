@@ -1,0 +1,11 @@
+{
+  "task": "alcohol_use_disorder",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-85663433",
+  "started": "2026-12-17T02:19:43.305Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:40.866Z",
+  "seconds": 838
+}

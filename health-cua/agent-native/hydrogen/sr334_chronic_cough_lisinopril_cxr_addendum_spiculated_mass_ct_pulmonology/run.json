@@ -1,0 +1,11 @@
+{
+  "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-c6a43430",
+  "started": "2026-12-17T02:33:21.633Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:37.821Z",
+  "seconds": 196
+}

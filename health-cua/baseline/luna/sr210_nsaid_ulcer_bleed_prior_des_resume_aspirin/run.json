@@ -1,0 +1,10 @@
+{
+  "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-gui-luna-c534b0a2",
+  "started": "2026-12-16T22:27:49.662Z",
+  "exit": 0,
+  "seconds": 116
+}

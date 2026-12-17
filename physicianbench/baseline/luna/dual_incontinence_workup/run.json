@@ -1,0 +1,11 @@
+{
+  "task": "dual_incontinence_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-d39e1e19",
+  "started": "2026-12-17T03:34:28.769Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:37:25.249Z",
+  "seconds": 176
+}

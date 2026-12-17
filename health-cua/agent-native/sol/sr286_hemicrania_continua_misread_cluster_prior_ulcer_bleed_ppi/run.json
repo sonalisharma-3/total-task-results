@@ -1,0 +1,10 @@
+{
+  "task": "sr286_hemicrania_continua_misread_cluster_prior_ulcer_bleed_ppi",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-236e89ba",
+  "started": "2026-12-16T22:16:10.258Z",
+  "exit": 0,
+  "seconds": 43
+}

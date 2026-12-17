@@ -1,0 +1,11 @@
+{
+  "task": "sr253_ltbi_alcohol_associated_liver_disease_rifampin",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-1e17580c",
+  "started": "2026-12-17T02:29:14.315Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:03.439Z",
+  "seconds": 169
+}

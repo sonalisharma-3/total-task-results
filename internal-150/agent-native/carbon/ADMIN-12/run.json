@@ -1,0 +1,32 @@
+{
+  "task": "ADMIN-12",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "agent-native",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-carbon-admin-12-4123af",
+  "started": "2026-12-16T21:00:23.447Z",
+  "setup": "branch sandbox-e150-an-carbon-admin-12-4123af ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 253,
+  "turns": 16,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "problems_consolidate": 1,
+    "encounter_list": 1,
+    "record_query": 2,
+    "records_inspect": 1,
+    "browser_navigate": 1,
+    "browser_snapshot": 7,
+    "browser_click": 5,
+    "patient_snapshot": 1,
+    "browser_type": 1
+  },
+  "tool_calls_total": 21,
+  "answer_parsed": true
+}

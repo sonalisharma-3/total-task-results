@@ -1,0 +1,10 @@
+{
+  "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-5699f45d",
+  "started": "2026-12-17T01:11:20.792Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:22:28.429Z",
+  "seconds": 668
+}

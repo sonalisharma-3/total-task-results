@@ -1,0 +1,11 @@
+{
+  "task": "sr296_depression_after_sertraline_child_pugh_b_cirrhosis_no_duloxetine",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-833ce847",
+  "started": "2026-12-17T02:42:45.873Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:59.458Z",
+  "seconds": 134
+}

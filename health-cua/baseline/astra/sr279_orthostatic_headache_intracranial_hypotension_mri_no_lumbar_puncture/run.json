@@ -1,0 +1,11 @@
+{
+  "task": "sr279_orthostatic_headache_intracranial_hypotension_mri_no_lumbar_puncture",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-acb6250a",
+  "started": "2026-12-17T02:37:43.202Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:39:43.975Z",
+  "seconds": 121
+}

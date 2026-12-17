@@ -1,0 +1,1 @@
+{"devices":[{"device":"surgical_clips","position":"right upper mediastinal, right paratracheal, and right hilar region","status":"unchanged"}],"regions_of_abnormality":2,"regions":["right upper zone: post-surgical scarring, volume loss, and apical pleural thickening","left lower zone: mild basilar/retrocardiac linear atelectasis"],"urgent":false}

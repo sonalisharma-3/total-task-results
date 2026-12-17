@@ -1,0 +1,11 @@
+{
+  "task": "sr343_oud_fentanyl_missed_xr_naltrexone_cows_14_start_buprenorphine_naloxone_screening",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-529b9fed",
+  "started": "2026-12-17T02:37:46.955Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:00.107Z",
+  "seconds": 193
+}

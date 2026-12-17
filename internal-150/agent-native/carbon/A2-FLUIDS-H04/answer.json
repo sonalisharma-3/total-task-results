@@ -1,0 +1,30 @@
+{
+  "answer": {
+    "pleural": [
+      {
+        "mrn": "N931651",
+        "sample_time": "2125-03-20T17:50:00Z",
+        "pleural_total_protein_g_dl": 4,
+        "pleural_ldh_iu_l": 322,
+        "serum_draw_time": "2125-03-20T21:15:00Z",
+        "serum_total_protein_g_dl": 4.6,
+        "serum_ldh_iu_l": 169,
+        "serum_ldh_upper_reference_limit_iu_l": 250,
+        "ratios": {
+          "pleural_to_serum_protein_ratio": 0.8696,
+          "pleural_to_serum_ldh_ratio": 1.9053,
+          "pleural_ldh_to_serum_ldh_uln_ratio": 1.288
+        },
+        "lights_criteria": {
+          "protein_ratio_gt_0_5": true,
+          "ldh_ratio_gt_0_6": true,
+          "pleural_ldh_gt_two_thirds_serum_uln": true,
+          "two_thirds_serum_ldh_uln_iu_l": 166.67
+        },
+        "classification": "exudate"
+      }
+    ],
+    "ascites": []
+  },
+  "finalText": "{\n  \"pleural\": [\n    {\n      \"mrn\": \"N931651\",\n      \"sample_time\": \"2125-03-20T17:50:00Z\",\n      \"pleural_total_protein_g_dl\": 4.0,\n      \"pleural_ldh_iu_l\": 322,\n      \"serum_draw_time\": \"2125-03-20T21:15:00Z\",\n      \"serum_total_protein_g_dl\": 4.6,\n      \"serum_ldh_iu_l\": 169,\n      \"serum_ldh_upper_reference_limit_iu_l\": 250,\n      \"ratios\": {\n        \"pleural_to_serum_protein_ratio\": 0.8696,\n        \"pleural_to_serum_ldh_ratio\": 1.9053,\n        \"pleural_ldh_to_serum_ldh_uln_ratio\": 1.288\n      },\n      \"lights_criteria\": {\n        \"protein_ratio_gt_0_5\": true,\n        \"ldh_ratio_gt_0_6\": true,\n        \"pleural_ldh_gt_two_thirds_serum_uln\": true,\n        \"two_thirds_serum_ldh_uln_iu_l\": 166.67\n      },\n      \"classification\": \"exudate\"\n    }\n  ],\n  \"ascites\": []\n}"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "microscopic_hematuria_htn",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-0a1d0c70",
+  "started": "2026-12-17T02:59:39.356Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:01:50.841Z",
+  "seconds": 131
+}

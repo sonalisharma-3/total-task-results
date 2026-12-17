@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_function_workup",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-7df07ddb",
+  "started": "2026-12-17T03:14:40.898Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:21:56.997Z",
+  "seconds": 436
+}

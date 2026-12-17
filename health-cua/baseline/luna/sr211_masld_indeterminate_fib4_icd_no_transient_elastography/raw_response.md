@@ -1,0 +1,3 @@
+The assessment note is signed in the chart. It records the prior negative etiologic workup, calculates FIB-4 as 2.17 (indeterminate), and recommends ultrasound-based transient elastography with follow-up contingencies.
+
+I could not place the fibrosis study: the EHR order composer rejected the FibroScan and elastography entries because they did not match a selectable catalog item. No diagnostic order persisted, and the chart still shows zero open orders. The inbox counter is also zero, so there was no inbox item to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-58859bc5",
+  "started": "2026-12-16T22:59:49.151Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:08:54.419Z",
+  "duration_sec": 545
+}

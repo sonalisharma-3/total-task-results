@@ -1,0 +1,1 @@
+{"devices":null,"regions_of_abnormality":null,"regions":null,"urgent":null,"error":"PACS displayed the worklist but did not render the radiographs. Device changes, abnormal regions, and urgency could not be assessed."}

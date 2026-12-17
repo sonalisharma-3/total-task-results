@@ -1,0 +1,11 @@
+{
+  "task": "postmenopausal_bleeding",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-gui-carbon-874939f8",
+  "started": "2026-12-17T00:10:18.613Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:20:45.627Z",
+  "duration_sec": 627
+}

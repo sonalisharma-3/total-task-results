@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-63",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"ordered\"",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"drug_order_count\"",
+      "expected": "0",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"mar_admin_count\"",
+      "expected": "28",
+      "observed": 28,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-reasoning-63-3cc53b"
+}

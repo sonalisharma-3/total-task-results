@@ -1,0 +1,37 @@
+{
+  "task": "ECG-20",
+  "source": "mimic",
+  "family": "ECG-SUMMARY",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"ecg_count\"",
+      "expected": "1",
+      "observed": 0,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_ecg_date\"",
+      "expected": "2157-07-01",
+      "observed": "",
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_ecg_date\"",
+      "expected": "2157-07-01",
+      "observed": "",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-ecg-20-f68dbf"
+}

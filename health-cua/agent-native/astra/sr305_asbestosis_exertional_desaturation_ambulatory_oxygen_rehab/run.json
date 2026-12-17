@@ -1,0 +1,10 @@
+{
+  "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-30a4423f",
+  "started": "2026-12-16T22:05:47.202Z",
+  "exit": 0,
+  "seconds": 45
+}

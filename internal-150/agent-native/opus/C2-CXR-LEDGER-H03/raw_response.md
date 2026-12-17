@@ -1,0 +1,1 @@
+{"devices":[],"regions_of_abnormality":3,"regions":["left mid zone: patchy and reticular opacity (chronic left lung parenchymal disease)","left lower zone: patchy airspace and reticular opacity","right lower zone, medial base: patchy opacity"],"urgent":false}

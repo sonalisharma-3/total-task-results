@@ -1,0 +1,11 @@
+{
+  "task": "osteoporosis_metabolic_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-4a046da9",
+  "started": "2026-12-17T03:57:33.218Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:00:03.364Z",
+  "seconds": 150
+}

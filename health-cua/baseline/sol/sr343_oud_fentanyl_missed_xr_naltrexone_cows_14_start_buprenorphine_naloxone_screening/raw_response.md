@@ -1,0 +1,5 @@
+I signed the OUD visit note for Patient/sr-343 and verified that the CMP order appeared in Active Orders. The note documents the June 3, 2024 visit. The EHR used its current system date for the signature.
+
+The plan supports observed buprenorphine/naloxone induction on June 3 if repeat assessment confirms objective moderate withdrawal and no interval opioid use or sedation. Nursing documented COWS 14 about 18 hours after last IV fentanyl use. The only documented extended-release naltrexone injection was April 22, 42 days before the visit. The May 20 injection was missed.
+
+**Still pending in the EHR:** Buprenorphine/naloxone, rescue naloxone, and infectious disease screening orders. The order searches did not return selectable entries for the medications or HIV test. I documented June 4 follow-up in the signed note, but the booking dialog did not list MRN SYN-4949998, so the visit remains unbooked. The inbox showed zero items.

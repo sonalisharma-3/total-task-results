@@ -1,0 +1,1 @@
+{"child_pugh":{"class":"C","score":12,"bilirubin_mg_dl":8.9,"bilirubin_points":3,"albumin_g_dl":3,"albumin_points":2,"inr":2.9,"inr_points":3,"ascites_points":2,"encephalopathy_points":2}}

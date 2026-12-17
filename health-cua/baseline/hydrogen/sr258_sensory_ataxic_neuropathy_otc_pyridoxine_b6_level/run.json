@@ -1,0 +1,11 @@
+{
+  "task": "sr258_sensory_ataxic_neuropathy_otc_pyridoxine_b6_level",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-9e32b963",
+  "started": "2026-12-17T02:30:29.411Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:18.035Z",
+  "seconds": 109
+}

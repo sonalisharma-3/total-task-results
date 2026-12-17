@@ -1,0 +1,11 @@
+{
+  "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-f9594c92",
+  "started": "2026-12-17T02:39:42.589Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:43:02.009Z",
+  "seconds": 199
+}

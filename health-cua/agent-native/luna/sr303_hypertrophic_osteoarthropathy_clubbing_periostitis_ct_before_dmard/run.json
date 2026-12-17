@@ -1,0 +1,10 @@
+{
+  "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-b6322b9f",
+  "started": "2026-12-16T22:05:18.869Z",
+  "exit": 0,
+  "seconds": 60
+}

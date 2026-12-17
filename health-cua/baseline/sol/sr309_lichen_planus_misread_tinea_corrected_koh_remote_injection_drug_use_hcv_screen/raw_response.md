@@ -1,0 +1,3 @@
+Signed the assessment and plan for Patient/sr-309. The skin and oral findings favor cutaneous and erosive oral lichen planus. The corrected KOH and final fungal culture were negative. I stopped clotrimazole, ordered a comprehensive metabolic panel, and verified that the portal reply addressing the terbinafine request was sent.
+
+The EHR catalog did not return selectable entries for the planned hepatitis C testing or topical steroid prescriptions. Those orders, the planned hepatitis B and HIV tests, and specialist follow-up remain outstanding. The signed note records the intended treatment and testing. The inbox showed no patient message to mark done.

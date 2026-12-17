@@ -1,0 +1,10 @@
+{
+  "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-617becd7",
+  "started": "2026-12-16T22:03:59.244Z",
+  "exit": 0,
+  "seconds": 53
+}

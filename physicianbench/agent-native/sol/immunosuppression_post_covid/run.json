@@ -1,0 +1,11 @@
+{
+  "task": "immunosuppression_post_covid",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-9a9f15f0",
+  "started": "2026-12-17T02:53:04.274Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:37.491Z",
+  "seconds": 33
+}

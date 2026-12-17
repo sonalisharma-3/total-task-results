@@ -1,0 +1,11 @@
+{
+  "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-57a0f0e4",
+  "started": "2026-12-17T02:52:54.125Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:41.138Z",
+  "seconds": 167
+}

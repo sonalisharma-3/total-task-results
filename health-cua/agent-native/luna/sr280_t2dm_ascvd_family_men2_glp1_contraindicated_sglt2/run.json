@@ -1,0 +1,11 @@
+{
+  "task": "sr280_t2dm_ascvd_family_men2_glp1_contraindicated_sglt2",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-696b2938",
+  "started": "2026-12-17T02:22:35.484Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:28.576Z",
+  "seconds": 113
+}

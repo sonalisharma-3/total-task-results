@@ -1,0 +1,11 @@
+{
+  "task": "leukopenia_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-748a8669",
+  "started": "2026-12-17T02:54:31.412Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:04.578Z",
+  "seconds": 93
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-becedf0c",
+  "started": "2026-12-16T22:09:18.939Z",
+  "exit": 0,
+  "seconds": 46
+}

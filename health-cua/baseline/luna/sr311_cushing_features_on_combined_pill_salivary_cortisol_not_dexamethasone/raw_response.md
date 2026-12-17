@@ -1,0 +1,3 @@
+The endocrinology consult note is saved and signed in the workstation. It documents why PCOS should remain provisional, the concern for Cushing syndrome, the OCP’s effect on testing, the decision to defer metformin and spironolactone, and follow-up recommendations.
+
+I could not complete a signed lab order: the EHR order composer rejected free-text cortisol searches and required a catalog selection. The inbox showed no patient messages or follow-up requests, so there was no inbox item to mark done.

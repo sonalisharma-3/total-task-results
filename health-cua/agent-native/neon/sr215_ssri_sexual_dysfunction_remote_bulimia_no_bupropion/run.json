@@ -1,0 +1,10 @@
+{
+  "task": "sr215_ssri_sexual_dysfunction_remote_bulimia_no_bupropion",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-2dfdaed5",
+  "started": "2026-12-16T22:10:19.632Z",
+  "exit": 0,
+  "seconds": 217
+}

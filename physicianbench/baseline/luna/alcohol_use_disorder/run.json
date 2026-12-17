@@ -1,0 +1,11 @@
+{
+  "task": "alcohol_use_disorder",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-c2eeb80a",
+  "started": "2026-12-17T03:22:28.836Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:23:42.705Z",
+  "seconds": 74
+}

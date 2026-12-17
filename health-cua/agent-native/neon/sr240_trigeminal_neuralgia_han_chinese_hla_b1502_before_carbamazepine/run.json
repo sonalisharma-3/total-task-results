@@ -1,0 +1,10 @@
+{
+  "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-1e4f9332",
+  "started": "2026-12-16T21:47:07.346Z",
+  "exit": 0,
+  "seconds": 206
+}

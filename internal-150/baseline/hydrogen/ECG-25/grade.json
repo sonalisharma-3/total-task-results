@@ -1,0 +1,30 @@
+{
+  "task": "ECG-25",
+  "source": "mimic",
+  "family": "ECG-AF",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 2,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"atrial_fibrillation\"",
+      "expected": true,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"heart_rate\"",
+      "expected": "138 (\u00b11)",
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-hydrogen-ecg-25-d478ee"
+}

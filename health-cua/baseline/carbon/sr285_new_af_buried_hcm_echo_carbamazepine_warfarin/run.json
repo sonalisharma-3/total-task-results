@@ -1,0 +1,11 @@
+{
+  "task": "sr285_new_af_buried_hcm_echo_carbamazepine_warfarin",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-616e58a1",
+  "started": "2026-12-17T02:39:16.761Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:42.210Z",
+  "seconds": 205
+}

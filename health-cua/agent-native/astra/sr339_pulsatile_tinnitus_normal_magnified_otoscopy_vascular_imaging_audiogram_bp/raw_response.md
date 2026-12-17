@@ -1,0 +1,5 @@
+I signed the June 3 visit note and verified the active orders for **CTA of the head and neck with a venous phase, comprehensive audiometry with tympanometry, and ENT/neurotology consultation**. The persistent right-sided pulse-synchronous tinnitus warrants vascular imaging. Magnified otoscopy showed an intact, mobile tympanic membrane without a retrotympanic mass, and the eye examination showed no papilledema.
+
+Blood pressure remained elevated at **152/94** on repeat measurement, consistent with the home log. I increased amlodipine from 5 mg to **10 mg by mouth once daily**. The prescription is pending pharmacy verification.
+
+Follow-up is booked for **June 17, 2024 at 15:00 UTC** to review home blood pressures, medication tolerance, and the tinnitus workup. The patient messaging view showed no inbox thread to close.

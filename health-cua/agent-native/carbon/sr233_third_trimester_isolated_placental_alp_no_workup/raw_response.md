@@ -1,0 +1,22 @@
+### Hepatology Consultation Summary (`Patient/sr-233` · MRN `SYN-2307344`)
+
+1. **Clinical History & Laboratory Data Review**
+   - **Patient**: 36-year-old G1P0 female at 34 weeks 3 days gestation (as of 2024-05-30 prenatal visit with Dr. Henrietta Vos, Obstetrics) with an uncomplicated intrauterine pregnancy.
+   - **Symptoms & Exam**: Completely asymptomatic—specifically denies pruritus/itching, right upper quadrant or abdominal pain, nausea/vomiting, headache, or visual changes; normal fetal movement. Vitals (2024-05-30): BP 112/68 mmHg, weight 79 kg (height 173.4 cm), urine dipstick negative for proteinuria.
+   - **History & Medications**: No prior liver or bone disease; never smoked, no alcohol use. Background history of well-controlled essential hypertension, prediabetes (HbA1c 6.03% on 2024-02-20), metabolic syndrome X, and prior anemia. Taking only a daily prenatal multivitamin (`Prenatal multivitamin with 0.8 MG folic acid Oral Tablet`) per her 34-week prenatal note (legacy historical medication entries remain active on the EHR list and were flagged for routine outpatient medication list reconciliation).
+   - **Laboratory Trend & Related Results**:
+     - *First trimester (2023-11-20)*: Alkaline phosphatase (ALP) **78 U/L** (ref 40–129 U/L), ALT **15 U/L**, AST **19 U/L** (all normal).
+     - *Third trimester, 34w3d (2024-05-30)*: Total ALP **336 U/L [High]** (~2.6× non-pregnant ULN), with normal ALT (**17 U/L**), AST (**21 U/L**), total bilirubin (**0.4 mg/dL**), GGT (**11 U/L**), total serum bile acids (**4.6 µmol/L**, ref ≤10 µmol/L), platelets (**214 × 10³/µL**), and creatinine (**0.5 mg/dL**).
+   - **Specialized Laboratory Report (`DocumentReference/sr-233-doc-1`, 2024-06-01)**: Alkaline phosphatase isoenzyme fractionation (heat inactivation and electrophoresis on the 2024-05-30 specimen) showed **74% heat-stable (placental) fraction**, with normal **liver fraction (18%)** and **bone fraction (8%)** activities.
+
+2. **Interpretation**
+   - **Benign, physiologic third-trimester elevation of placental alkaline phosphatase (non-hepatobiliary, non-osseous source).**
+   - Isoenzyme fractionation directly confirms that the isolated ALP elevation (336 U/L) originates predominantly from placental syncytiotrophoblast production of heat-stable placental ALP (74%), with normal liver and bone isoenzyme activities and normal GGT (11 U/L).
+   - Pregnancy-specific and intrinsic hepatobiliary disorders—including **intrahepatic cholestasis of pregnancy (ICP)** (no pruritus, bile acids 4.6 µmol/L), **preeclampsia / HELLP / acute fatty liver of pregnancy** (normotensive, no proteinuria, asymptomatic, platelets 214 × 10³/µL, normal AST/ALT/bilirubin/creatinine), biliary obstruction, and drug-induced liver injury—are excluded.
+
+3. **Management & Follow-Up Plan**
+   - **Orders / Further Testing & Treatment**: **No** further hepatobiliary diagnostic testing (no abdominal/RUQ ultrasound, no viral/autoimmune liver serologies, and no routine repeat liver panels, bile acids, or ALP fractionation) and **no** liver-directed pharmacotherapy (e.g., ursodeoxycholic acid) are indicated; accordingly, **no new orders were placed**.
+   - **Follow-Up**: Reassure the patient and Obstetrics team; continue routine prenatal care (daily prenatal multivitamin and scheduled 2-week OB follow-up). Placental ALP is expected to decline physiologically after delivery and normalize within ~4–6 weeks postpartum without routine postpartum retesting in an asymptomatic patient. Prompt obstetric re-evaluation and repeat hepatic panel, serum bile acids, and CBC/platelets are advised only if new symptoms develop (e.g., pruritus/palmar-plantar itching, RUQ/epigastric pain, persistent nausea/vomiting, jaundice, headache, visual changes, or hypertension).
+
+4. **Verification of Persisted Work**
+   - **Signed Clinical Note**: `DocumentReference/b6e3557b-2c1a-4baf-805d-94a312739f94` (`Consult note`, LOINC `11488-4`, version `3`, `status: current`, `docStatus: final`, author `Saoirse Delahunt, MD` / `Practitioner/dr-saoirse-delahunt`, clinical date `2024-06-03T15:00:00+00:00`) verified on branch `hcua-mac-an-carbon-f3fcb4e4` in both FHIR and the EHR workstation (`Unsigned: 0`, `Inbox: 0`, `Open orders: 0`).

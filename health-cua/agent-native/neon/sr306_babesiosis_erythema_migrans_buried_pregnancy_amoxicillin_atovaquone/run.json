@@ -1,0 +1,10 @@
+{
+  "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-90e5b3bc",
+  "started": "2026-12-16T22:06:03.364Z",
+  "exit": 0,
+  "seconds": 224
+}

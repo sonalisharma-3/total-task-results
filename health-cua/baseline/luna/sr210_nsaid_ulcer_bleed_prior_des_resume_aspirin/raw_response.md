@@ -1,0 +1,3 @@
+Completed and verified the signed follow-up note and an active CBC order for anemia follow-up. The chart showed no inbox items to mark done.
+
+The plan recommends restarting aspirin 81 mg daily with ongoing pantoprazole and avoiding meloxicam and other systemic NSAIDs. **I could not place the aspirin prescription:** the EHR rejected the medication text because it required a formulary selection, and I could not select a valid entry in the order composer. Thus the aspirin plan is documented in the signed note but is not a signed medication order.

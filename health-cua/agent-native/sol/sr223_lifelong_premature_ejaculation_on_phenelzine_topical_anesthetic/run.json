@@ -1,0 +1,10 @@
+{
+  "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-08983b66",
+  "started": "2026-12-16T21:40:48.458Z",
+  "exit": 0,
+  "seconds": 36
+}

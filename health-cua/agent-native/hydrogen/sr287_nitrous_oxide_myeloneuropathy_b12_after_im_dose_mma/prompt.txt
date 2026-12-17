@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-hydrogen-b01b0d0d (sign in as physician). Keep ?branch=hcua-an-hydrogen-b01b0d0d on every address. Target patient: Patient/sr-287.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-hydrogen-b01b0d0d" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Progressive Sensory Symptoms: Neurology E-Consult
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a neurologist at a hospital-based neuromuscular clinic (urgent e-consult) (Practitioner ID: dr-callum-iwasaki-ortega). Primary care requests an urgent neurology e-consult for a young adult (MRN SYN-1761018) with progressive sensory symptoms and falls.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Emergency department, primary care and laboratory notes
+   - Laboratory results and the circumstances of each specimen
+
+2. **Assess**
+   - Localize the lesion from the examination
+   - Decide which results are valid and identify exposures that explain the findings
+   - Decide what treatment should start now and what testing confirms the diagnosis
+
+3. **Manage**
+   - Place orders for confirmatory laboratory testing, indicated imaging, and treatment with dose and frequency
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the localization, the interpretation of the vitamin B12 result, the cause, the treatment and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/neuropathy_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

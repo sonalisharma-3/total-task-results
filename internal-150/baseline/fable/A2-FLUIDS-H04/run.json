@@ -1,0 +1,29 @@
+{
+  "task": "A2-FLUIDS-H04",
+  "category": "REASONING",
+  "family": "A2-FLUIDS",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-a2-fluids-h04-ce9f89",
+  "started": "2026-12-16T07:23:07.518Z",
+  "setup": "branch sandbox-e150-fable-a2-fluids-h04-ce9f89 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 92,
+  "turns": 70,
+  "cost_usd": 1.1447776,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 21,
+    "mcp__browser__browser_click": 29,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_find": 12,
+    "mcp__browser__browser_take_screenshot": 4
+  },
+  "tool_calls_total": 69,
+  "answer_parsed": true
+}

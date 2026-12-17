@@ -1,0 +1,11 @@
+{
+  "task": "leukopenia_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-d65d0a6a",
+  "started": "2026-12-17T03:45:12.185Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:46:59.506Z",
+  "seconds": 107
+}

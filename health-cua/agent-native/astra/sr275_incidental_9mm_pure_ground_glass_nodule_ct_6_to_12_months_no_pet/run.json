@@ -1,0 +1,10 @@
+{
+  "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-dd92dc2c",
+  "started": "2026-12-16T22:15:25.640Z",
+  "exit": 0,
+  "seconds": 38
+}

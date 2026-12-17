@@ -1,0 +1,3 @@
+The signed iron chelation assessment is saved in the EHR. It documents the low-risk MDS prognosis, transfusion and iron burden, blood counts, organ function, chelator comparison, and proposed monitoring plan.
+
+I could not place the deferoxamine medication order: the prescribing form rejected it because it was not an available formulary selection. I left it out of the signed orders rather than submit a medication the EHR did not recognize. The note records the proposed regimen—1,400 mg subcutaneously by pump over 8–12 hours, five nights weekly—and states that the medication order still needs entry. The EHR inbox counter showed zero items.

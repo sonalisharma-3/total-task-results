@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-411214b6",
+  "started": "2026-12-17T02:56:34.606Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:04:25.051Z",
+  "seconds": 470
+}

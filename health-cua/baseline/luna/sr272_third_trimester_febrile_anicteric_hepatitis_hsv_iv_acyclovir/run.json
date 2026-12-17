@@ -1,0 +1,11 @@
+{
+  "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-6de8fcad",
+  "started": "2026-12-17T02:33:58.786Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:34.882Z",
+  "seconds": 156
+}

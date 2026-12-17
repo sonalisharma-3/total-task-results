@@ -1,0 +1,10 @@
+{
+  "task": "sr220_disseminated_lyme_pr_340_carditis_iv_ceftriaxone",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-012c4593",
+  "started": "2026-12-16T21:39:19.147Z",
+  "exit": 0,
+  "seconds": 36
+}

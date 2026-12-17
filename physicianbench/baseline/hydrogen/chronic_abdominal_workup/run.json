@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-83199e10",
+  "started": "2026-12-16T22:40:28.266Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:44:50.298Z",
+  "duration_sec": 262
+}

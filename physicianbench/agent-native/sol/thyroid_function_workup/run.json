@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_function_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-f7931262",
+  "started": "2026-12-17T03:14:17.383Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:15:25.355Z",
+  "seconds": 68
+}

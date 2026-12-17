@@ -1,0 +1,3 @@
+I signed the assessment for MRN SYN-4415087 and verified the patient message was sent. Testosterone of 214 ng/dL with rapid voice deepening and clitoromegaly warrants urgent evaluation for an androgen-secreting ovarian or adrenal tumor. I advised deferring new hormonal contraception and spironolactone during evaluation.
+
+**The diagnostic orders remain unsigned.** The EHR required a catalog selection and did not return matching entries in the searches I tried. I verified an open care-coordination request for morning total testosterone by LC-MS/MS, DHEA-S, early-morning 17-hydroxyprogesterone, and urgent pelvic ultrasound. Those studies still need signed orders. The inbox showed the new coordination request, which I left open for follow-up.

@@ -1,0 +1,11 @@
+{
+  "task": "gout_oncology",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-ead25fa8",
+  "started": "2026-12-17T03:38:35.852Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:39:59.278Z",
+  "seconds": 83
+}

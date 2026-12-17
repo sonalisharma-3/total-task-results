@@ -1,0 +1,32 @@
+{
+  "task": "REASONING-86",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-reasoning-86-e8f010",
+  "started": "2026-12-16T22:25:24.667Z",
+  "setup": "branch sandbox-e150-an-neon-reasoning-86-e8f010 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 593,
+  "turns": 41,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 3,
+    "meds_administrations": 2,
+    "record_query": 4,
+    "browser_navigate": 1,
+    "browser_snapshot": 22,
+    "browser_click": 10,
+    "browser_type": 2,
+    "browser_wait_for": 17,
+    "medication_ledger": 1,
+    "records_inspect": 4
+  },
+  "tool_calls_total": 66,
+  "answer_parsed": true
+}

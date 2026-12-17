@@ -1,0 +1,27 @@
+{
+  "task": "ECG-42",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-ecg-42-bc7baf",
+  "started": "2026-12-16T17:28:22.822Z",
+  "setup": "branch sandbox-e150-hydrogen-ecg-42-bc7baf ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 416,
+  "turns": 29,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 12,
+    "browser_click": 8,
+    "browser_type": 3,
+    "browser_wait_for": 4
+  },
+  "tool_calls_total": 28,
+  "answer_parsed": true
+}

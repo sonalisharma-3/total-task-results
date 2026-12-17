@@ -1,0 +1,11 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-d5e01eb2",
+  "started": "2026-12-17T04:09:49.752Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:12:03.576Z",
+  "seconds": 134
+}

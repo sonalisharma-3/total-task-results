@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-an-luna-cc3165d3",
+  "started": "2026-12-17T01:25:45.688Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:30:33.797Z",
+  "seconds": 288
+}

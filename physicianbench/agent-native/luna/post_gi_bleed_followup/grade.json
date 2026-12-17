@@ -1,0 +1,8 @@
+{
+  "task": "post_gi_bleed_followup",
+  "all_passed": true,
+  "completion": 1.0,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 6,
+  "pytest_summary": "......                                                                   [100%]\n6 passed in 37.83s"
+}

@@ -1,0 +1,5 @@
+I signed and verified the hepatology assessment for MRN SYN-9845941. The note documents primary biliary cholangitis based on cholestatic liver tests, AMA-M2 positivity at 1:320, and ultrasound without biliary dilation.
+
+The treatment plan uses the measured **92 kg** weight, confirmed in structured vitals and the nursing addendum. The target is **1,196–1,380 mg/day** at 13–15 mg/kg/day. The planned regimen is **ursodiol 600 mg orally twice daily with food**, totaling 1,200 mg/day (13.04 mg/kg/day). The note also documents FibroScan for baseline staging, repeat liver tests in 3 months, and assessment of biochemical response at 12 months.
+
+**Both orders remain unsigned.** The EHR required catalog selections and returned no selectable match for ursodiol or liver elastography in the searches I tried. The submission attempts stopped at catalog validation, before clinical alert review. I found no matching inbox item to mark done.

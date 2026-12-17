@@ -1,0 +1,11 @@
+{
+  "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-f54d0bb2",
+  "started": "2026-12-17T02:44:35.752Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:59.075Z",
+  "seconds": 143
+}

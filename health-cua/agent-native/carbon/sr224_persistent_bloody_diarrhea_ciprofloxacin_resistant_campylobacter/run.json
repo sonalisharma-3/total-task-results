@@ -1,0 +1,10 @@
+{
+  "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-fa20c1bd",
+  "started": "2026-12-17T01:14:00.334Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:22:38.734Z",
+  "seconds": 518
+}

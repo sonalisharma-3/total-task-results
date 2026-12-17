@@ -1,0 +1,10 @@
+{
+  "task": "sr233_third_trimester_isolated_placental_alp_no_workup",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-ec6ff909",
+  "started": "2026-12-16T21:44:19.422Z",
+  "exit": 0,
+  "seconds": 29
+}

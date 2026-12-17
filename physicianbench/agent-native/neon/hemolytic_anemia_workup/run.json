@@ -1,0 +1,11 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-e8e5dfeb",
+  "started": "2026-12-17T02:52:42.062Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:28.050Z",
+  "seconds": 346
+}

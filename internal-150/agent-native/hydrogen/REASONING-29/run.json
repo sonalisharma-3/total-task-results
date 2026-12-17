@@ -1,0 +1,25 @@
+{
+  "task": "REASONING-29",
+  "category": "REASONING",
+  "family": "RULE-HBDROP",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-reasoning-29-575ef8",
+  "started": "2026-12-16T22:05:08.667Z",
+  "setup": "branch sandbox-e150-an-hydrogen-reasoning-29-575ef8 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 37,
+  "turns": 3,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "labs_query": 2,
+    "encounter_list": 1
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

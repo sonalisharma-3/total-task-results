@@ -1,0 +1,3 @@
+I signed and verified the addiction medicine e-consult note for patient SYN-3989453. The pain specialist’s letter and PDMP support fentanyl 100 mcg/hour plus oxycodone 10 mg up to four times daily, for **240–300 MME/day**. The note documents a supervised seven-day low-dose overlap induction starting at **buprenorphine 0.5 mg sublingually on day 1**, with a plan to stop fentanyl and oxycodone on day 7 if tolerated. It also documents daily follow-up and naloxone rescue instructions.
+
+**Both prescriptions remain unsigned.** The EHR medication searches returned no selectable buprenorphine or naloxone product, and the order form rejected free-text medication entry. No medication orders were placed. The inbox showed zero items, so there was no item available to mark done.

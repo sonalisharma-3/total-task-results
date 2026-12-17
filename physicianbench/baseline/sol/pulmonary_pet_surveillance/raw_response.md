@@ -1,0 +1,26 @@
+# Pulmonary consultation — November 22, 2022, 08:00 UTC
+
+**MRN8534669743 · Pamela Monroe, MD · Pulmonary chart review**
+
+I signed the pulmonary consultation in the EHR. The order catalog search did not return a signable pulmonary function test, so the PFT request is documented in the note and still needs to be placed through primary care or the pulmonary lab. The imaging assessment uses the PET/CT findings documented in the oncology note.
+
+## Melanoma and surveillance imaging
+
+The patient has **stage IV melanoma** with biopsy-proven right upper arm dermal metastasis on January 9, 2022, and pulmonary, hepatic, nodal, and dermal/subcutaneous metastases on the February 1 PET/CT. That study also raised possible bowel or serosal involvement and showed indeterminate left posterior tibial uptake. The posterior and anterior scalp vertex primaries were stage IIA (pT3aN0) and stage IB (pT2aN0), respectively, and were excised with negative sentinel nodes in 2020. She also had prior right thigh and right neck melanomas. Liquid biopsy showed no BRAF V600E mutation and detected a CDKN2A mutation.
+
+Pembrolizumab began February 15, 2022. The May 2 PET/CT showed a marked response, and the August 1 study showed a complete metabolic response. Therapy was held after cycle 10 on August 28. The November 18 PET/CT remained stable with no new suspicious hypermetabolic lesions. Persistent uptake along a bronchovascular structure is nonspecific and favors a benign process. The tiny non-FDG-avid pulmonary nodules are below reliable PET characterization and are unlikely to explain the symptoms. Current findings support surveillance.
+
+Continue oncology surveillance with PET/CT in about three months, around February 2023. Compare the CT component with prior studies for nodule size and morphology and for any structural correlate of the bronchovascular uptake. Obtain a thin-section noncontrast diagnostic chest CT sooner if the surveillance CT cannot adequately characterize these findings, symptoms worsen, or pulmonary physiology is abnormal. Nodule growth, new lesions, suspicious morphology, increasing uptake, or adenopathy warrant expedited diagnostic CT and joint pulmonary and oncology review for possible tissue sampling. Defer biopsy and bronchoscopy now.
+
+## Cough and dyspnea
+
+She reports a mild morning cough and longstanding intermittent difficulty taking a deep breath. Symptoms are nonprogressive and improved off pembrolizumab. She has never smoked, has a history of pneumonia, and walks 3–4 miles daily without limitation. ECOG is 0. On November 20 her lungs were clear, respiratory rate was 16, and resting SpO₂ was 98%. Hemoglobin and TSH were normal. The November 21 stress echo reproduced dyspnea at 6 METs without inducible ischemia. LVEF was 64%, right ventricular function was normal, and estimated RVSP was 29 mmHg. Mild diastolic dysfunction with borderline filling pressures may contribute. A brief asymptomatic atrial tachycardia occurred in recovery.
+
+Consider upper airway cough syndrome, reflux, mild asthma or airway hyperreactivity, postinfectious change, and dysfunctional breathing. Clinically significant checkpoint inhibitor pneumonitis is less likely given the stable to improving symptoms, normal resting oxygenation, and absence of reported new infiltrates. Delayed pneumonitis remains possible. The current course also makes active pulmonary melanoma, infection, and pulmonary embolism less likely.
+
+## Management and follow-up
+
+- Obtain full PFTs within **2–4 weeks**, including pre- and post-bronchodilator spirometry, lung volumes, and DLCO. Check resting and ambulatory oximetry at follow-up.
+- If rhinitis or postnasal drainage is present, try nasal saline and daily intranasal fluticasone for 2–4 weeks. If reflux symptoms are present, avoid late meals, elevate the head of the bed, and review current famotidine use with primary care. If episodic wheeze or reversible obstruction emerges, assess for asthma and use an inhaled corticosteroid–containing regimen if supported. Defer systemic steroids and antibiotics at present.
+- Review symptoms and PFTs in **4–6 weeks**. Arrange in-person pulmonary evaluation if symptoms persist despite initial measures, PFTs are abnormal, oxygen saturation falls with exertion, or exercise tolerance declines. If the initial workup is unrevealing and symptoms persist, obtain thin-section chest CT. Consider bronchoprovocation if asthma remains suspected, laryngeal evaluation for inspiratory or throat symptoms, and cardiopulmonary exercise testing or cardiology reassessment for unexplained exertional limitation.
+- Worsening cough, fever, new exertional dyspnea, or desaturation warrants prompt examination and chest imaging. Notify oncology promptly if pneumonitis is suspected. Sudden or severe dyspnea, chest pain, hemoptysis, syncope, stridor, or resting SpO₂ of 92% or lower warrants emergency evaluation. Assess for pulmonary embolism and other acute causes as indicated, accounting for the reported iodinated contrast reaction.

@@ -1,0 +1,28 @@
+{
+  "task": "REASONING-14",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-reasoning-14-fddb7e",
+  "started": "2026-12-16T18:24:03.020Z",
+  "setup": "branch sandbox-e150-carbon-reasoning-14-fddb7e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 1132,
+  "turns": 116,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 67,
+    "browser_click": 29,
+    "browser_type": 2,
+    "browser_wait_for": 14,
+    "browser_close": 1
+  },
+  "tool_calls_total": 115,
+  "answer_parsed": true
+}

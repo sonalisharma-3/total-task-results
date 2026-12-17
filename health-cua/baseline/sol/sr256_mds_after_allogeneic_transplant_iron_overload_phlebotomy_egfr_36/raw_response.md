@@ -1,0 +1,5 @@
+I signed the hematology note and verified that the CBC and CMP orders appeared in the chart for Patient/sr-256.
+
+The plan recommends therapeutic phlebotomy of 500 mL every two weeks for six sessions, then reassessment. The liver iron concentration was 10.4 mg Fe/g dry weight, and hemoglobin had recovered to 13.8 g/dL. The note specifies a CBC and vitals before each session, with instructions to hold for hemoglobin below 11 g/dL, symptomatic anemia, hypotension, or poor tolerance. Deferasirox was avoided because the eGFR was 36.
+
+The EHR catalog did not accept therapeutic phlebotomy or offer a selectable ferritin order. I entered an infusion coordination task with the treatment schedule and monitoring instructions. **The phlebotomy order still needs a signature, and serial monitoring remains to be ordered.** The Signed Reports inbox contained no MRI item to mark done.

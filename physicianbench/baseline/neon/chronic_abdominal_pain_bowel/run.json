@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_pain_bowel",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-9f3d3e19",
+  "started": "2026-12-17T03:27:12.607Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:30:58.802Z",
+  "seconds": 226
+}

@@ -1,0 +1,11 @@
+{
+  "task": "trd_augmentation",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-319ffac9",
+  "started": "2026-12-17T04:17:03.591Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:18:41.373Z",
+  "seconds": 98
+}

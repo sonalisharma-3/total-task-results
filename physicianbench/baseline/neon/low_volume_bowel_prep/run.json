@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-1f8cc820",
+  "started": "2026-12-17T03:49:17.252Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:53:01.448Z",
+  "seconds": 224
+}

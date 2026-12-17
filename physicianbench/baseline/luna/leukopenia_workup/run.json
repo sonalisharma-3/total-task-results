@@ -1,0 +1,11 @@
+{
+  "task": "leukopenia_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-e7c2acbc",
+  "started": "2026-12-17T03:45:24.976Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:46:40.651Z",
+  "seconds": 76
+}

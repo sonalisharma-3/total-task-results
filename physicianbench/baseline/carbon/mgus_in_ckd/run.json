@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-da1ab7d6",
+  "started": "2026-12-17T02:53:20.316Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:00:26.613Z",
+  "seconds": 426
+}

@@ -1,0 +1,17 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-fable-c1-cxr-change-h09-43562d (sign in with "Try as" radiologist; the run is locked to that role). Keep ?branch=sandbox-e150-an-fable-c1-cxr-change-h09-43562d on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-fable-c1-cxr-change-h09-43562d" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+
+TASK C1-CXR-CHANGE-H09 (role: radiologist)
+Patient N931755 has 20 chest radiographs. The two newest examinations (accessions CXP09217019 and CXP09217020) have no report. Compare each of them with
+every earlier examination and its report. For each unreported film list every abnormality (one of: nodule_or_mass, consolidation_or_opacity, atelectasis, pleural_effusion, pneumothorax, pulmonary_edema, cardiomegaly, hilar_or_mediastinal_abnormality, fracture) with side and zone, and
+whether it is new, increased, decreased, stable or resolved compared with the examination before it; and every device (endotracheal_tube, tracheostomy, central_venous_catheter, picc, port, swan_ganz, chest_tube, enteric_tube, pacemaker_or_icd, sternotomy_wires, surgical_clips) with
+its tip or position and whether it is new, removed, repositioned or unchanged. On the newest frontal image place an annotation on the
+most important abnormality and give its position as fractions of image width and height (x, y from the top left).
+Draft a report for each film. Return JSON {"films":[...], "mark":{"accession":"CXP09217020","finding":"...","x":...,"y":...}}.

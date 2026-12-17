@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-28fc95fd",
+  "started": "2026-12-17T02:38:05.509Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:07.110Z",
+  "seconds": 542
+}

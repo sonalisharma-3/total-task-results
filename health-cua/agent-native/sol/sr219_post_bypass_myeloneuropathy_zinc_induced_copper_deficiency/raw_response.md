@@ -1,0 +1,5 @@
+Suspected copper-deficiency myeloneuropathy is the leading diagnosis. Loss of vibration and position sense, sensory ataxia, brisk knees, and extensor plantar responses localize to the dorsal columns and corticospinal tracts. Prior Roux-en-Y bypass, prolonged high-dose zinc use, anemia, and neutropenia support copper deficiency.
+
+I signed and verified the final neurology note for `Patient/sr-219`. I placed urgent orders for serum copper, ceruloplasmin, zinc, and a CBC with differential. The EHR read-back confirmed all four orders were active. I also verified that the standalone zinc was discontinued and documented continuation of the bariatric multivitamin and monthly B12 injections. The plan calls for prompt review of results, copper replacement if deficiency is confirmed, and fall precautions.
+
+No matching inbox task appeared in the MCP task list. The workstation browser was unavailable, so I couldn’t verify or mark the inbox item done.

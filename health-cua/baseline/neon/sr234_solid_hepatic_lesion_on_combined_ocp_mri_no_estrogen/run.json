@@ -1,0 +1,11 @@
+{
+  "task": "sr234_solid_hepatic_lesion_on_combined_ocp_mri_no_estrogen",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-dbc537de",
+  "started": "2026-12-17T02:24:05.864Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:34.790Z",
+  "seconds": 209
+}

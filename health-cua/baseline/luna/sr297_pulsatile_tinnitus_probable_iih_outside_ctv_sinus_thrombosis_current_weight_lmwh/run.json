@@ -1,0 +1,11 @@
+{
+  "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-637aa321",
+  "started": "2026-12-17T02:42:53.073Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:00.303Z",
+  "seconds": 127
+}

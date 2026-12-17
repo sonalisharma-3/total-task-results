@@ -1,0 +1,9 @@
+{
+  "answer": {
+    "primary_pays": 32,
+    "secondary_pays": null,
+    "patient_owes": 508,
+    "message_sent": true
+  },
+  "finalText": "{\"primary_pays\":32.00,\"secondary_pays\":null,\"patient_owes\":508.00,\"message_sent\":true}"
+}

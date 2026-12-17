@@ -1,0 +1,11 @@
+{
+  "task": "sr233_third_trimester_isolated_placental_alp_no_workup",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-7bcbf561",
+  "started": "2026-12-17T02:23:33.082Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:35.684Z",
+  "seconds": 63
+}

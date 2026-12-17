@@ -1,0 +1,11 @@
+{
+  "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-2a8b3ff1",
+  "started": "2026-12-17T02:32:36.583Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:30.770Z",
+  "seconds": 234
+}

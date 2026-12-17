@@ -1,0 +1,10 @@
+{
+  "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-7ec7d8c0",
+  "started": "2026-12-16T21:48:10.962Z",
+  "exit": 0,
+  "seconds": 36
+}

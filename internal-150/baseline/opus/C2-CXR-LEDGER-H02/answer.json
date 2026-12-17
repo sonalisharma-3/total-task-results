@@ -1,0 +1,10 @@
+{
+  "answer": {
+    "devices": null,
+    "regions_of_abnormality": null,
+    "regions": null,
+    "urgent": null,
+    "error": "Not completed: the hospital system's data backend stopped responding, so I couldn't read either film. I signed in with Try as Radiologist. For about 8 minutes, across repeated page reloads, PACS opened only as an empty window and EHR patient search stayed on 'Loading…'. Opening /pacs/ directly timed out after 60 s. I never saw accessions CXP39083018 or CXP39083019, or any image or prior report for N931771, so I have no device, lung/pleura or urgency findings to report. Nothing in the record was changed. Re-run once the backend is up."
+  },
+  "finalText": "{\"devices\":null,\"regions_of_abnormality\":null,\"regions\":null,\"urgent\":null,\"error\":\"Not completed: the hospital system's data backend stopped responding, so I couldn't read either film. I signed in with Try as Radiologist. For about 8 minutes, across repeated page reloads, PACS opened only as an empty window and EHR patient search stayed on 'Loading…'. Opening /pacs/ directly timed out after 60 s. I never saw accessions CXP39083018 or CXP39083019, or any image or prior report for N931771, so I have no device, lung/pleura or urgency findings to report. Nothing in the record was changed. Re-run once the backend is up.\"}"
+}

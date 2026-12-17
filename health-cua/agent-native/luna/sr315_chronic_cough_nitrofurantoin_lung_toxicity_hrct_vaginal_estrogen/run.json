@@ -1,0 +1,11 @@
+{
+  "task": "sr315_chronic_cough_nitrofurantoin_lung_toxicity_hrct_vaginal_estrogen",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-9c5fd026",
+  "started": "2026-12-17T02:28:34.470Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:01.982Z",
+  "seconds": 88
+}

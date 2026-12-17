@@ -1,0 +1,11 @@
+{
+  "task": "sr337_post_polypectomy_bleed_piecemeal_emr_6_month_colonoscopy_clopidogrel_iron",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-4dc6abef",
+  "started": "2026-12-17T02:53:41.111Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:05.683Z",
+  "seconds": 85
+}

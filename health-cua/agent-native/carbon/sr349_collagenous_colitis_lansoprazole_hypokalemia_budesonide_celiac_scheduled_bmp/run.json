@@ -1,0 +1,11 @@
+{
+  "task": "sr349_collagenous_colitis_lansoprazole_hypokalemia_budesonide_celiac_scheduled_bmp",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-c4a94987",
+  "started": "2026-12-17T02:42:17.569Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:24.665Z",
+  "seconds": 307
+}

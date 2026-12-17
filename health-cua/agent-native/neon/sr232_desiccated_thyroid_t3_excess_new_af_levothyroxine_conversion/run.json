@@ -1,0 +1,10 @@
+{
+  "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-9ed3e551",
+  "started": "2026-12-16T21:43:56.617Z",
+  "exit": 0,
+  "seconds": 178
+}

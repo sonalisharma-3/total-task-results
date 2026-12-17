@@ -1,0 +1,11 @@
+{
+  "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-db517c8c",
+  "started": "2026-12-17T02:25:28.316Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:56.891Z",
+  "seconds": 149
+}

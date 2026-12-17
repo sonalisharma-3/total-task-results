@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_function_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-a69e0a23",
+  "started": "2026-12-17T04:13:45.582Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:15:35.393Z",
+  "seconds": 110
+}

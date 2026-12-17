@@ -1,0 +1,11 @@
+{
+  "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-d808322a",
+  "started": "2026-12-17T02:46:33.894Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:50:49.536Z",
+  "seconds": 256
+}

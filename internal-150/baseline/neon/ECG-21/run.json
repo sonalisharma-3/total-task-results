@@ -1,0 +1,28 @@
+{
+  "task": "ECG-21",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-ecg-21-ef92b4",
+  "started": "2026-12-16T17:19:09.006Z",
+  "setup": "branch sandbox-e150-neon-ecg-21-ef92b4 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 438,
+  "turns": 68,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 31,
+    "browser_click": 19,
+    "browser_type": 2,
+    "browser_wait_for": 13,
+    "browser_take_screenshot": 1
+  },
+  "tool_calls_total": 67,
+  "answer_parsed": true
+}

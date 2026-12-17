@@ -1,0 +1,8 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp2_bp_med_decision - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_cardiac_monitor_order - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n3 failed, 3 passed in 32.36s"
+}

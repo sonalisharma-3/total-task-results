@@ -1,0 +1,5 @@
+I stopped olmesartan 40 mg daily and signed the GI e-consult note for Patient/sr-310. The leading diagnosis is **olmesartan-associated sprue-like enteropathy**. The biopsy findings, negative tTG-IgA with normal total IgA, and continued diarrhea and weight loss despite verified gluten avoidance support this assessment. I documented that olmesartan should not be refilled or restarted.
+
+**Two orders remain unsigned.** The EHR required catalog selections and returned no selectable match for amlodipine or HLA-DQ2/DQ8 testing. The signed note recommends amlodipine 5 mg orally once daily and HLA-DQ2/DQ8 genotyping. It also calls for same-day assessment of hydration and hypokalemia, follow-up within one week, and repeat duodenal biopsies in 3–6 months to assess recovery.
+
+I verified the signed note and that olmesartan had left the active order list. The patient-message and refill folders were empty, so there was no inbox item to mark done.

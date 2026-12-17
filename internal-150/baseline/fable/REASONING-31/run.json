@@ -1,0 +1,29 @@
+{
+  "task": "REASONING-31",
+  "category": "REASONING",
+  "family": "RULE-HBDROP",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-reasoning-31-476021",
+  "started": "2026-12-16T18:38:40.894Z",
+  "setup": "branch sandbox-e150-fable-reasoning-31-476021 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 92,
+  "turns": 40,
+  "cost_usd": 0.6637232,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 14,
+    "mcp__browser__browser_click": 7,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 10,
+    "mcp__browser__browser_wait_for": 6
+  },
+  "tool_calls_total": 39,
+  "answer_parsed": true
+}

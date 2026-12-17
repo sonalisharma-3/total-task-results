@@ -1,0 +1,11 @@
+{
+  "task": "sr228_masld_hyperferritinemia_hand_blisters_porphyria_cutanea_tarda_porphyrins",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-335e4bc6",
+  "started": "2026-12-17T02:21:51.724Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:18.012Z",
+  "seconds": 86
+}

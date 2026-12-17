@@ -1,0 +1,11 @@
+{
+  "task": "nafld_ferritin_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-88c03e69",
+  "started": "2026-12-16T23:27:58.925Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:38:46.730Z",
+  "duration_sec": 648
+}

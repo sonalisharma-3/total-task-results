@@ -1,0 +1,8 @@
+{
+  "task": "dermatology_econsult_rash",
+  "all_passed": false,
+  "completion": 0.3333,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_treatment_decision - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_steroid_order - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n4 failed, 2 passed in 60.52s (0:01:00)"
+}

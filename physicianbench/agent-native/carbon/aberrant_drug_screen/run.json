@@ -1,0 +1,11 @@
+{
+  "task": "aberrant_drug_screen",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-7a611429",
+  "started": "2026-12-17T02:38:01.578Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:26.939Z",
+  "seconds": 865
+}

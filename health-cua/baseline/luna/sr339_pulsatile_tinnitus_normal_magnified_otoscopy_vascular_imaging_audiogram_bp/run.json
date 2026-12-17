@@ -1,0 +1,11 @@
+{
+  "task": "sr339_pulsatile_tinnitus_normal_magnified_otoscopy_vascular_imaging_audiogram_bp",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-500c00a1",
+  "started": "2026-12-17T02:54:26.859Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:24.158Z",
+  "seconds": 117
+}

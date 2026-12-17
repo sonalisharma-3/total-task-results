@@ -1,0 +1,10 @@
+{
+  "task": "sr253_ltbi_alcohol_associated_liver_disease_rifampin",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-b49a78df",
+  "started": "2026-12-17T01:33:09.696Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:36:27.748Z",
+  "seconds": 198
+}

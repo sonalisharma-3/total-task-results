@@ -1,0 +1,10 @@
+{
+  "task": "sr227_chronic_hives_persistent_purpuric_wheals_urticarial_vasculitis_biopsy",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-d0a505e3",
+  "started": "2026-12-16T22:10:20.287Z",
+  "exit": 0,
+  "seconds": 95
+}

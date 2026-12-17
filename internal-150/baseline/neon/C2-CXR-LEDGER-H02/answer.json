@@ -1,0 +1,23 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "type": "central_venous_catheter",
+        "position": "none (previously right internal jugular central venous/dialysis catheter terminating at the cavoatrial junction)",
+        "status": "removed"
+      },
+      {
+        "type": "picc",
+        "position": "none (previously left upper extremity PICC coursing via left subclavian/brachiocephalic vein toward SVC)",
+        "status": "removed"
+      }
+    ],
+    "regions_of_abnormality": 2,
+    "regions": [
+      "right lower zone (moderate right pleural effusion with adjacent right basilar atelectasis/opacity)",
+      "left lower zone (small left pleural effusion with left basilar/retrocardiac atelectasis/opacity)"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\"devices\":[{\"type\":\"central_venous_catheter\",\"position\":\"none (previously right internal jugular central venous/dialysis catheter terminating at the cavoatrial junction)\",\"status\":\"removed\"},{\"type\":\"picc\",\"position\":\"none (previously left upper extremity PICC coursing via left subclavian/brachiocephalic vein toward SVC)\",\"status\":\"removed\"}],\"regions_of_abnormality\":2,\"regions\":[\"right lower zone (moderate right pleural effusion with adjacent right basilar atelectasis/opacity)\",\"left lower zone (small left pleural effusion with left basilar/retrocardiac atelectasis/opacity)\"],\"urgent\":false}"
+}

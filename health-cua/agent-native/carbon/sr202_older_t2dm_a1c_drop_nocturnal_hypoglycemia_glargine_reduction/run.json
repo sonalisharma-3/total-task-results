@@ -1,0 +1,10 @@
+{
+  "task": "sr202_older_t2dm_a1c_drop_nocturnal_hypoglycemia_glargine_reduction",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-an-carbon-6c04e5fd",
+  "started": "2026-12-16T21:33:35.117Z",
+  "exit": 0,
+  "seconds": 482
+}

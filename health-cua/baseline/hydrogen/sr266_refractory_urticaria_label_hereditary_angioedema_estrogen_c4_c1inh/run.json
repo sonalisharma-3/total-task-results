@@ -1,0 +1,11 @@
+{
+  "task": "sr266_refractory_urticaria_label_hereditary_angioedema_estrogen_c4_c1inh",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-0f617734",
+  "started": "2026-12-17T02:32:26.520Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:06.356Z",
+  "seconds": 100
+}

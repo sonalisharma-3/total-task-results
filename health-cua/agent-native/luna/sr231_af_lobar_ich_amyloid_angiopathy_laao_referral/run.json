@@ -1,0 +1,10 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-f1fbad77",
+  "started": "2026-12-16T22:10:20.723Z",
+  "exit": 0,
+  "seconds": 79
+}

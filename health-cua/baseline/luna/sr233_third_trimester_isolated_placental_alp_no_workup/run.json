@@ -1,0 +1,11 @@
+{
+  "task": "sr233_third_trimester_isolated_placental_alp_no_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-fe726d1c",
+  "started": "2026-12-17T02:23:35.427Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:38.908Z",
+  "seconds": 63
+}

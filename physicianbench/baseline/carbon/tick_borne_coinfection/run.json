@@ -1,0 +1,11 @@
+{
+  "task": "tick_borne_coinfection",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-efe7dc23",
+  "started": "2026-12-17T04:15:27.888Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:19:36.122Z",
+  "seconds": 248
+}

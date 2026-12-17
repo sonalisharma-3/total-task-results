@@ -1,0 +1,11 @@
+{
+  "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-20a29f01",
+  "started": "2026-12-17T02:35:14.534Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:42.117Z",
+  "seconds": 88
+}

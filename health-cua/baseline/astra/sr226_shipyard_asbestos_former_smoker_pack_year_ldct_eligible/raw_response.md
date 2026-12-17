@@ -1,0 +1,3 @@
+I signed the assessment and verified an active two-view chest radiograph order for Patient/sr-226. The note documents the elevated lifetime risk of mesothelioma and lung cancer after 16 years of daily unprotected shipyard exposure, the benign pleural plaques on the 2019 radiograph, and the plan for new symptoms or abnormal findings.
+
+The order catalog lacked pulmonary function testing. I entered and verified a care-coordination request for spirometry, lung volumes, and DLCO. That request remains open for scheduling and is the only inbox item.

@@ -1,0 +1,17 @@
+## Cardiology assessment
+
+**Patient:** 58-year-old woman with tuberous sclerosis complex (TSC), prior TIA/ischemic stroke, hypertension, and sirolimus use.
+
+**Ambulatory monitor:** The 12-day, 22-hour Zio recording (September 5–18, 2022) was of fair quality. Sinus rhythm predominated (average HR 72 bpm; range 45–207). It showed 33 brief episodes of atrial tachycardia/SVT, lasting up to 17.3 seconds, with a peak rate of 207 bpm; ectopic burden was under 1%, and events were rarely symptomatic. There were no pauses, high-grade AV block, wide-complex tachycardia, atrial fibrillation, or atrial flutter.
+
+**Blood pressure and medications:** Clinic readings ranged from 137–161/70–88 mmHg, most recently 153/77; reported home systolic readings were 135, 145, and 160 mmHg, with diastolic pressure averaging about 90. Recent outpatient documentation lists sirolimus 2 mg daily, aspirin 81 mg daily, and atorvastatin 40 mg daily. Erythromycin reaction is described in prior notes, although the structured allergy list is unreconciled. The chart’s derived heart-rate summary is inconsistent, so the monitor minimum of 45 bpm was used for medication safety.
+
+### Assessment and management
+
+- **Brief, low-burden atrial tachycardia/SVT:** Start metoprolol succinate ER 12.5 mg orally once daily for combined BP lowering and AV-nodal suppression. The low starting dose reflects the monitor minimum HR of 45 bpm. Hold for resting HR below 55 bpm or symptomatic bradycardia, dizziness, or hypotension; check home BP and pulse daily and reassess before titration. The medication request is in draft status pending pharmacist verification.
+- **Medication interaction:** A beta blocker offers dual rhythm and BP benefit. Diltiazem and verapamil may increase sirolimus exposure through CYP3A4 inhibition. Nifedipine may lower BP but does not suppress SVT; nephrology has recommended choosing antihypertensive therapy based on urine protein. Check urine albumin/creatinine or protein/creatinine ratio, BMP, and potassium, and coordinate with nephrology. If proteinuria is present, discuss losartan as recommended by nephrology; if not and BP remains elevated, consider nifedipine. Avoid amlodipine per nephrology’s concern about its interaction with sirolimus.
+- **Prior TIA/stroke:** No AF was detected on the initial fair-quality recording, but occult paroxysmal AF remains possible. A 30-day ambulatory ECG event monitor was ordered. If it is unrevealing and stroke remains cryptogenic or suspicion remains high, discuss an implantable loop recorder with stroke neurology. The monitor findings alone do not establish an indication for anticoagulation.
+- **Structural and embolic-source evaluation:** Prior TTE on April 19, 2022, showed LVEF 60–65% without reported significant valvular disease; bubble-study status is undocumented. A transthoracic echocardiogram with agitated-saline bubble study was ordered to reassess cardiac structure/function and evaluate for intracardiac shunt. Consider TEE with stroke neurology if the TTE is nondiagnostic and embolic concern persists.
+- **Follow-up:** Cardiology follow-up in 4–6 weeks with BP/HR log and monitor/echo results. Seek emergency evaluation for acute neurologic symptoms or sustained symptomatic tachycardia.
+
+The structured assessment was saved and signed in the EHR. The two diagnostic orders are active; the metoprolol request awaits pharmacist verification.

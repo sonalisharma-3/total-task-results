@@ -1,0 +1,39 @@
+{
+  "task": "REASONING-55",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "3",
+      "observed": 3,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2201-10-30",
+      "observed": "2201-10-30",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Task for the patient: at least 6 words, mentioning one of: cefazo, cefazolin",
+      "expected": "yes",
+      "observed": [
+        "Task/abe80e63-188f-470a-acd7-a27a464fcb41"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-hydrogen-reasoning-55-92da54"
+}

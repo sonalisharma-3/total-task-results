@@ -1,0 +1,10 @@
+{
+  "task": "sr247_oud_with_alcohol_use_disorder_buprenorphine_plus_acamprosate_no_naltrexone",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-fb7ec3ee",
+  "started": "2026-12-17T01:29:31.729Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:33:43.674Z",
+  "seconds": 252
+}

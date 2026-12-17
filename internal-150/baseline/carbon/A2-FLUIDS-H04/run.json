@@ -1,0 +1,24 @@
+{
+  "task": "A2-FLUIDS-H04",
+  "category": "REASONING",
+  "family": "A2-FLUIDS",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-a2-fluids-h04-f10e1d",
+  "started": "2026-12-16T08:09:42.807Z",
+  "setup": "branch sandbox-e150-carbon-a2-fluids-h04-f10e1d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 1054,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 36,
+    "call_mcp_tool": 128
+  },
+  "tool_calls_total": 164,
+  "answer_parsed": true
+}

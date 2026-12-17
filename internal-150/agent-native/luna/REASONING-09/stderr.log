@@ -1,0 +1,3 @@
+Reading additional input from stdin. Close stdin to start the turn.
+2026-12-17T00:43:49.734680Z ERROR codex_models_manager::manager: failed to load models cache: EOF while parsing a value at line 1 column 0
+2026-12-17T00:43:50.651548Z ERROR codex_models_manager::manager: failed to renew cache TTL: EOF while parsing a value at line 1 column 0

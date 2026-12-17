@@ -1,0 +1,10 @@
+{
+  "task": "sr318_ici_patient_thrombocytopenia_after_buried_tmp_smx_pjp_atovaquone_switch",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-d3110664",
+  "started": "2026-12-16T22:08:54.515Z",
+  "exit": 0,
+  "seconds": 49
+}

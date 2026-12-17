@@ -1,0 +1,8 @@
+{
+  "task": "vte_risk_benefit",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 5,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_anticoag_decision - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_vascular_referral - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n5 failed in 35.22s"
+}

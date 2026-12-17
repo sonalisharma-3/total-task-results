@@ -1,0 +1,3 @@
+I reviewed the chart and signed the office-based OUD visit note. It documents the two XR naltrexone injections (2024-04-22 and 2024-05-20), today’s COWS 1 and negative urine drug screen, the PMP result, and why buprenorphine should be deferred while the May injection may still be active. It recommends reassessment for induction no earlier than 2024-06-17, with withdrawal criteria, harm-reduction counseling, and infectious-disease screening.
+
+I did not complete the requested signed orders or schedule the follow-up appointment. The note records those plans, but they are not substitutes for placed orders or a scheduled visit. The EHR showed no inbox items to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "quantiferon_renal_tb",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-f90f5e1f",
+  "started": "2026-12-17T03:01:08.988Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:07:21.641Z",
+  "seconds": 373
+}

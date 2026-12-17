@@ -1,0 +1,10 @@
+{
+  "task": "sr283_nivolumab_total_gastrectomy_macrocytic_pancytopenia_b12",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-8e1e818f",
+  "started": "2026-12-16T22:16:03.138Z",
+  "exit": 0,
+  "seconds": 50
+}

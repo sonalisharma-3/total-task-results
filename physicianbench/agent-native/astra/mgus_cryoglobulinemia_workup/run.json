@@ -1,0 +1,11 @@
+{
+  "task": "mgus_cryoglobulinemia_workup",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-7e425806",
+  "started": "2026-12-17T02:58:20.168Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:45.734Z",
+  "seconds": 86
+}

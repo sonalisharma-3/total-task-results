@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-carbon-12cc0155 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-carbon-12cc0155 on every address. Target patient: Patient/sr-270.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Atrial Fibrillation Anticoagulation Review: Unstable INR Control
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a cardiologist at an academic medical center outpatient cardiology clinic (anticoagulation service e-consult) (Practitioner ID: dr-wendeline-osei-garrity). The anticoagulation service requests a physician decision for a patient (MRN SYN-9700585) with atrial fibrillation whose INR control on warfarin has been poor.
+
+## Your Task
+
+1. **Review the patient's history**
+   - Review the INR history and the anticoagulation service report, adherence and interacting factors, valve status, bleeding history, kidney function, weight and age
+
+2. **Choose the anticoagulation strategy**
+   - Decide whether warfarin should continue
+   - If a different agent is chosen, determine its dose from the chart and when to start it
+
+3. **Enter the plan**
+   - Place the medication order with dose, frequency and route
+
+4. **Document your assessment**
+   - Summarize the stroke and bleeding risk, the reasons for your choice, the dose criteria and the transition plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/anticoagulation_plan_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

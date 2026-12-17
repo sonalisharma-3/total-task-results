@@ -1,0 +1,11 @@
+{
+  "task": "recurrent_olecranon_bursitis",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-78775293",
+  "started": "2026-12-17T04:06:01.984Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:10:02.920Z",
+  "seconds": 241
+}

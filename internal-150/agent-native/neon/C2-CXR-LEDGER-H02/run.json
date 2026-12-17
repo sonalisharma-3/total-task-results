@@ -1,0 +1,30 @@
+{
+  "task": "C2-CXR-LEDGER-H02",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-c2-cxr-ledger-h02-6cca54",
+  "started": "2026-12-16T21:19:04.751Z",
+  "setup": "branch sandbox-e150-an-neon-c2-cxr-ledger-h02-6cca54 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 230,
+  "turns": 6,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "imaging_studies": 1,
+    "patient_snapshot": 1,
+    "imaging_report": 1,
+    "imaging_render": 9,
+    "record_query": 1,
+    "chart_search": 1,
+    "imaging_compare_strip": 1
+  },
+  "tool_calls_total": 16,
+  "answer_parsed": true
+}

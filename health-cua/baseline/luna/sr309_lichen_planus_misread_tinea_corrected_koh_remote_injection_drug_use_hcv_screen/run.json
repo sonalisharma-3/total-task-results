@@ -1,0 +1,11 @@
+{
+  "task": "sr309_lichen_planus_misread_tinea_corrected_koh_remote_injection_drug_use_hcv_screen",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-2e1a6045",
+  "started": "2026-12-17T02:46:17.384Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:16.538Z",
+  "seconds": 59
+}

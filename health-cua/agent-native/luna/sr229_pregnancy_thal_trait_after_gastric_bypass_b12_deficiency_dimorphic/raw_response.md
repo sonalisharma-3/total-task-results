@@ -1,0 +1,5 @@
+The chart shows a new hemoglobin decline from 11.2 g/dL in February 2024 to 9.1 on May 31. Known beta-thalassemia trait explains her baseline microcytosis. Severe B12 deficiency after Roux-en-Y gastric bypass explains the symptoms, smear findings, new cytopenias, and mixed cell sizes that raise the MCV to 83 fL. Ferritin and folate are normal.
+
+I signed the hematology eConsult note in the EHR. It recommends lifelong B12 replacement, follow-up blood counts and B12 monitoring, and coordination with obstetrics. It concludes that IV iron and transfusion are not indicated at present.
+
+The cyanocobalamin order was entered, but it remains in draft status. The permission check restricts prescription signing to an administrator and medication verification to a pharmacist, so I could not complete those steps as the physician. The Task inbox contains no records, and the website could not be opened because its browser runtime is unavailable. I could not mark an inbox item done.

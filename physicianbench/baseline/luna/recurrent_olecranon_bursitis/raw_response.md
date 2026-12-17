@@ -1,0 +1,19 @@
+## Clinical assessment
+
+The patient is markedly immunocompromised by proliferative CMML/AML and its treatment, with additional immunosuppression history from dermatomyositis. She also has diabetes, chronic anemia, and thrombocytopenia. The discharge medication plan lists linezolid 600 mg twice daily through January 29; confirm whether she completed it before considering further antibiotics. Sulfonamide and other medication allergies are recorded, so verify reactions before prescribing.
+
+During the January 3–8 hospitalization, right arm ultrasound showed an olecranon bursal collection measuring 2.5 × 0.5 cm. Orthopedics found no evidence of septic arthritis, and January 3 blood cultures were negative. She improved on IV vancomycin, then was prescribed oral linezolid. The January 24 oncology note describes persistent but milder elbow redness, warmth, swelling, and pain rated 3–4/10, without worsening or systemic symptoms; temperature was 98.1°F. WBC was 73.6 K/µL with a left shift, which is not a reliable infection marker in CMML. Hemoglobin was 7.3 g/dL and platelets 62 K/µL; creatinine was 0.81 mg/dL. The EHR imaging index had no imaging result beyond the ultrasound documented in the discharge summary.
+
+Persistent local symptoms could reflect slow resolution or a residual infected bursal collection; the available information does not establish relapse or microbiologic cause. Given her current stability and improving symptoms, symptoms alone do not establish antibiotic failure. Empirically extending or changing antibiotics before reassessment and sampling could obscure cultures. Further linezolid also warrants caution because of her severe baseline cytopenias and the risk of marrow suppression.
+
+## Management plan
+
+- Arrange in-person ID and Orthopedics reassessment within 24–48 hours. Examine and document erythema, fluctuance, drainage, skin integrity, range of motion, and distal neurovascular status.
+- Repeat focused right elbow ultrasound to assess the known collection and guide aspiration. If ultrasound is nondiagnostic or deep extension, osteomyelitis, or joint involvement is suspected, obtain MRI with and without contrast.
+- If fluid is accessible, aspirate under sterile conditions before starting or broadening antibiotics while she remains stable. Send cell count and differential, Gram stain, aerobic and anaerobic cultures, and crystal analysis. Consider fungal or mycobacterial cultures if routine studies are negative or the course is atypical. Avoid steroid injection. Orthopedics should assess the need for drainage if fluid is purulent, reaccumulates, or persists.
+- Check CBC with differential, CMP, CRP, and ESR; interpret WBC in the context of CMML. Obtain two sets of blood cultures and urgent sepsis evaluation if fever, rigors, hemodynamic change, or systemic illness develops.
+- If stable without progression, do not automatically extend or change antibiotics before obtaining bursal material. After aspiration, tailor therapy to results with ID oversight. If rapidly worsening or systemically ill, send to the ED or admit, obtain cultures if this will not delay treatment, and begin IV vancomycin plus cefepime pending cultures, adjusted for allergies, renal function, local guidance, and results.
+- Coordinate any ruxolitinib hold or restart with Hematology. Protect and elevate the elbow, avoid pressure or trauma, and maintain gentle range of motion as tolerated.
+- Immediate ED evaluation is indicated for fever ≥38°C, spreading redness, rapidly increasing pain or swelling, drainage, restricted or painful motion, confusion, weakness, or other systemic symptoms.
+
+The ID assessment was saved and signed in the EHR. CBC and CMP orders were placed; repeat ultrasound and aspiration recommendations are documented in the note.

@@ -1,0 +1,10 @@
+{
+  "task": "sr209_prep_rising_creatinine_dipstick_negative_proteinuria_myeloma_screen",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-6cc0cbc5",
+  "started": "2026-12-16T21:34:47.999Z",
+  "exit": 0,
+  "seconds": 271
+}

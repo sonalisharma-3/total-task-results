@@ -1,0 +1,24 @@
+{
+  "task": "REASONING-24",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-astra-reasoning-24-246439",
+  "started": "2026-12-16T22:02:24.686Z",
+  "setup": "branch sandbox-e150-an-astra-reasoning-24-246439 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 29,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_click": 1,
+    "labs_query": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

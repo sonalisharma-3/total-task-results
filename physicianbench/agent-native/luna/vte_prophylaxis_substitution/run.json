@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-6544627f",
+  "started": "2026-12-17T03:17:59.732Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:19:25.311Z",
+  "seconds": 86
+}

@@ -1,0 +1,3 @@
+The visit remains incomplete. I opened Patient/sr-335 and reviewed the pharmacist’s reconciliation. The patient confirmed cardiology stopped amiodarone, and the pharmacy documented no fills after June 2023. He continues simvastatin 40 mg nightly, which requires interruption if nirmatrelvir/ritonavir is prescribed. His June 3 CBC also showed new leukopenia and neutropenia, with ANC falling from 4.1 to 1.2 K/µL.
+
+I did not finish verifying symptom onset or reviewing the outside reports. No antiviral, medication change, or follow-up laboratory order was signed. No visit note was signed, and no inbox item was marked done.

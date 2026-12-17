@@ -1,0 +1,10 @@
+{
+  "task": "sr294_new_onset_diabetes_a1c_fall_weight_loss_pancreas_ct_no_glp1",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-aca3a974",
+  "started": "2026-12-16T22:16:55.453Z",
+  "exit": 0,
+  "seconds": 116
+}

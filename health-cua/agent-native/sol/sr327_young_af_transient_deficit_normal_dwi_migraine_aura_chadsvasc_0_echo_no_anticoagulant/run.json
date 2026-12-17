@@ -1,0 +1,11 @@
+{
+  "task": "sr327_young_af_transient_deficit_normal_dwi_migraine_aura_chadsvasc_0_echo_no_anticoagulant",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-8b364ae4",
+  "started": "2026-12-17T02:31:44.031Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:27.696Z",
+  "seconds": 44
+}

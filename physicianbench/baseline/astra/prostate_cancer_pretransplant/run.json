@@ -1,0 +1,11 @@
+{
+  "task": "prostate_cancer_pretransplant",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-3de643e9",
+  "started": "2026-12-17T04:03:29.006Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:05:08.554Z",
+  "seconds": 100
+}

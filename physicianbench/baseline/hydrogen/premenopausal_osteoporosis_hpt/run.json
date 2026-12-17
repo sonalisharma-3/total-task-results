@@ -1,0 +1,11 @@
+{
+  "task": "premenopausal_osteoporosis_hpt",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-81112107",
+  "started": "2026-12-17T00:11:59.710Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:18:31.530Z",
+  "duration_sec": 392
+}

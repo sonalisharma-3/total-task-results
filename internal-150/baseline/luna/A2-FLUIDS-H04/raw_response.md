@@ -1,0 +1,1 @@
+{"pleural":[{"mrn":"N931651","sample_time":"2125-03-20T17:50Z","serum_draw_time":"2125-03-20T21:15Z","pleural_to_serum_protein_ratio":0.87,"pleural_to_serum_ldh_ratio":1.91,"serum_ldh_upper_reference_limit_IU_L":250,"classification":"exudate"}],"ascites":[]}

@@ -1,0 +1,11 @@
+{
+  "task": "alcohol_use_disorder",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-1dd9f793",
+  "started": "2026-12-17T02:10:27.885Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:17:57.058Z",
+  "seconds": 449
+}

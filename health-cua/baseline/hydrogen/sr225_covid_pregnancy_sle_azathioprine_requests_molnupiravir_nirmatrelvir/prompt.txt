@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-2ea9b0ba (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-2ea9b0ba on every address. Target patient: Patient/sr-225.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# COVID-19 in an Immunocompromised Patient: Antiviral Treatment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic medical center infectious diseases clinic with an outpatient infusion center (Practitioner ID: dr-leopold-nakashima-reyes). A positive COVID-19 test has been reported for an outpatient (MRN SYN-2108853) receiving immunosuppressive therapy, and the patient has asked for a specific antiviral.
+
+## Your Task
+
+1. **Retrieve the clinical data**
+   - Review the immune status, the problem list, notes from other specialties and every active medication
+   - Review symptom onset, severity, and renal and hepatic function
+
+2. **Assess eligibility and select therapy**
+   - Decide whether antiviral treatment is indicated and within which time window
+   - Select an antiviral, checking drug interactions and any patient-specific restrictions, and respond to the patient's request
+
+3. **Enter the treatment**
+   - Place the antiviral medication order with dose and schedule
+
+4. **Document your assessment**
+   - Summarize the risk assessment, the antiviral choice, the reasons other options were not chosen, and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/covid_treatment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

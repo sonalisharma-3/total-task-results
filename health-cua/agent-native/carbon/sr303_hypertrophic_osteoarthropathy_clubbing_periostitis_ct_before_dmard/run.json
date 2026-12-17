@@ -1,0 +1,11 @@
+{
+  "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-10f3493e",
+  "started": "2026-12-17T02:27:20.787Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:55.446Z",
+  "seconds": 335
+}

@@ -1,0 +1,3 @@
+I signed and verified the dermatology eConsult note for Patient/sr-252. It documents recurrent HSV-1–associated erythema multiforme minor and recommends continuous valacyclovir 500 mg orally twice daily for at least six months, with reassessment at six months. It also explains why episodic antiviral therapy failed to prevent flares and advises avoiding repeated prednisone tapers.
+
+The medication order remains unsigned and was not placed. The EHR returned no selectable formulary entry for valacyclovir and rejected free-text medication entry. The physician inbox showed zero items, and the Follow-ups and requests folder was empty, so there was no item to mark done.

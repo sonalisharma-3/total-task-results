@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-abb33613",
+  "started": "2026-12-17T00:09:05.462Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:16:54.182Z",
+  "duration_sec": 469
+}

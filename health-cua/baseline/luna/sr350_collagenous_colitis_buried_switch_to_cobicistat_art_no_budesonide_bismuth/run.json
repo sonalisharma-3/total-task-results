@@ -1,0 +1,11 @@
+{
+  "task": "sr350_collagenous_colitis_buried_switch_to_cobicistat_art_no_budesonide_bismuth",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-2a3fa0e9",
+  "started": "2026-12-17T02:57:42.024Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:04.600Z",
+  "seconds": 83
+}

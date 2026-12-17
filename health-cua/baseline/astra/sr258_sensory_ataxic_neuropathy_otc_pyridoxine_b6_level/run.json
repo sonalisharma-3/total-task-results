@@ -1,0 +1,11 @@
+{
+  "task": "sr258_sensory_ataxic_neuropathy_otc_pyridoxine_b6_level",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-dc25ce67",
+  "started": "2026-12-17T02:30:21.603Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:03.915Z",
+  "seconds": 102
+}

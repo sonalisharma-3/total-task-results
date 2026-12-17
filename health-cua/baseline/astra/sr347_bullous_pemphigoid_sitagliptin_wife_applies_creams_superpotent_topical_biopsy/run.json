@@ -1,0 +1,11 @@
+{
+  "task": "sr347_bullous_pemphigoid_sitagliptin_wife_applies_creams_superpotent_topical_biopsy",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-eca22ab1",
+  "started": "2026-12-17T02:56:41.667Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:59.720Z",
+  "seconds": 138
+}

@@ -1,0 +1,17 @@
+## Osteoporosis assessment
+
+**Patient:** 63-year-old woman with age-related/postmenopausal osteoporosis, prior bilateral forearm fractures with malunion, alcoholic cirrhosis with ascites and esophageal varices, CKD stage 3a, and a history of vitamin D deficiency. The referral says she is receiving anabolic bone therapy, but I could not verify the drug or start date in the medication list.
+
+The EHR imaging review had **no linked finalized DXA report or prior comparison**, so I could not assess BMD values or response to therapy. The report and prior study should be obtained before drawing conclusions about treatment response.
+
+Available labs are historical: calcium 9.82 mg/dL and albumin 4.27 g/dL on 2023-08-09; calcium 10.04 mg/dL with albumin 4.27 on 2023-08-02; creatinine 1.2 mg/dL and eGFR 53 mL/min/1.73 m² on 2023-08-09; 25-OH vitamin D 69.87 ng/mL on 2023-08-02; and ALP 153.55 U/L (reference 44–147) with AST 40.5 on 2023-07-21. The listed supplement is cholecalciferol 1,000 IU daily; I found no calcium supplement listed.
+
+**Interpretation and plan:** The available calcium values do not establish hypercalcemia; the 9.82 value with albumin 4.27 corrects to approximately 9.6 mg/dL, while 10.04 is high-normal. Avoid empiric high-dose calcium and repeat calcium and albumin before changing therapy. Vitamin D was replete on the listed dose; continue D3 1,000 IU daily pending a repeat level, without increasing it now. Aim for a 25-OH vitamin D level around 30–50 ng/mL and adequate total calcium intake, preferably from diet, with supplementation only as needed after reassessment.
+
+The mild ALP elevation could reflect liver disease, increased bone turnover during anabolic treatment, or both. Repeat the hepatic panel and ALP, and assess GGT and ALP isoenzymes or bone-specific ALP to help distinguish the source. If the elevation persists or worsens, coordinate further evaluation with hepatology.
+
+Continue the prescribed anabolic treatment while confirming the exact agent and treatment duration with the bone-health prescriber. Do not add a bisphosphonate concurrently without specialist direction. When a teriparatide or abaloparatide course is complete, plan a timely antiresorptive transition to preserve BMD gains. Historical eGFR 53 may permit bisphosphonate consideration, subject to current renal function and calculated creatinine clearance. Esophageal varices warrant caution with oral bisphosphonates; IV zoledronic acid or denosumab may be considered after review of current renal and calcium status, hepatic context, and patient preference. Denosumab requires calcium/vitamin D monitoring and a plan for ongoing therapy or transition at discontinuation.
+
+Repeat monitoring should include calcium, albumin, renal and hepatic indices, 25-OH vitamin D, phosphorus, intact PTH, GGT, and ALP source testing. Review results and the finalized DXA with the referring bone specialist within 4–6 weeks; reassess sooner for a new fracture or symptoms concerning for hypercalcemia. Address fall prevention, activity as tolerated, nutrition, and alcohol abstinence support.
+
+I saved the assessment in the EHR as a draft note. A CMP is reflected as an open order; the other recommended monitoring tests and the DXA report still need follow-through.

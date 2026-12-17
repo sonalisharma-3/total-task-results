@@ -1,0 +1,10 @@
+{
+  "task": "sr266_refractory_urticaria_label_hereditary_angioedema_estrogen_c4_c1inh",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-e854e0ae",
+  "started": "2026-12-16T22:14:15.936Z",
+  "exit": 0,
+  "seconds": 53
+}

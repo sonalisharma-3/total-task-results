@@ -1,0 +1,11 @@
+{
+  "task": "sr344_oud_xr_naltrexone_given_2_weeks_ago_defer_buprenorphine_to_day_28_naloxone_screening",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-7eca253e",
+  "started": "2026-12-17T02:56:15.397Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:57.362Z",
+  "seconds": 222
+}

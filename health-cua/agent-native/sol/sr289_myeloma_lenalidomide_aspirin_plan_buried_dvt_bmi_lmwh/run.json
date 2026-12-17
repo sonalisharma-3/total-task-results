@@ -1,0 +1,10 @@
+{
+  "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-a94086d8",
+  "started": "2026-12-16T22:16:26.752Z",
+  "exit": 0,
+  "seconds": 40
+}

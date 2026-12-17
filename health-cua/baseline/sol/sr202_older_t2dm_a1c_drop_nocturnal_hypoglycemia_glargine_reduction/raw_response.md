@@ -1,0 +1,5 @@
+Signed and verified the endocrinology reassessment note for Patient/sr-202 (MRN SYN-1972686). A1c fell from 10.4% to 7.6% to 6.2%. Recurrent fasting lows and an overnight glucose of 48 mg/dL requiring a neighbor’s help supported reducing basal insulin.
+
+The note documents reducing glargine from 30 to 20 units subcutaneously at bedtime, stopping self-titration, continuing metformin and sitagliptin, reviewing home glucose within one week, and repeating A1c in three months. I verified that the same-day nursing outreach task persisted and left it open for follow-up.
+
+**Both orders remain pending.** The EHR required catalog selections and returned no selectable matches for insulin glargine or hemoglobin A1c. The existing 30-unit prescription remains active. I found no original A1c alert in the inbox to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "sr235_chronic_cough_upper_lobe_opacity_tb_sputum_no_fluoroquinolone",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-f8e75adc",
+  "started": "2026-12-17T02:24:22.370Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:16.738Z",
+  "seconds": 114
+}

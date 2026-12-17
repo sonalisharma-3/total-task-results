@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_function_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-134ce57b",
+  "started": "2026-12-17T04:14:10.357Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:18:01.298Z",
+  "seconds": 231
+}

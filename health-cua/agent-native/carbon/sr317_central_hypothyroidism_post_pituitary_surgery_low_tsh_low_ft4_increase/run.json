@@ -1,0 +1,11 @@
+{
+  "task": "sr317_central_hypothyroidism_post_pituitary_surgery_low_tsh_low_ft4_increase",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-0910c6e8",
+  "started": "2026-12-17T02:29:09.747Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:33.258Z",
+  "seconds": 264
+}

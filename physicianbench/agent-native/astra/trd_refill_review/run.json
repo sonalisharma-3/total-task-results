@@ -1,0 +1,11 @@
+{
+  "task": "trd_refill_review",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-1fa12ff7",
+  "started": "2026-12-17T03:16:10.758Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:21.166Z",
+  "seconds": 70
+}

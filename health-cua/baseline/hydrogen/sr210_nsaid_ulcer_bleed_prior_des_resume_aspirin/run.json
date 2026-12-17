@@ -1,0 +1,11 @@
+{
+  "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-b086f96b",
+  "started": "2026-12-17T02:19:27.111Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:31.770Z",
+  "seconds": 125
+}

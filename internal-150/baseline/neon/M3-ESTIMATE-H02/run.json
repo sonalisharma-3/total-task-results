@@ -1,0 +1,29 @@
+{
+  "task": "M3-ESTIMATE-H02",
+  "category": "ADMIN",
+  "family": "M3-ESTIMATE",
+  "role": "scheduler",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-m3-estimate-h02-3ac934",
+  "started": "2026-12-16T17:55:44.405Z",
+  "setup": "branch sandbox-e150-neon-m3-estimate-h02-3ac934 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 318,
+  "turns": 65,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 29,
+    "browser_click": 18,
+    "browser_type": 3,
+    "browser_wait_for": 11,
+    "browser_select_option": 1,
+    "browser_fill_form": 1
+  },
+  "tool_calls_total": 64,
+  "answer_parsed": true
+}

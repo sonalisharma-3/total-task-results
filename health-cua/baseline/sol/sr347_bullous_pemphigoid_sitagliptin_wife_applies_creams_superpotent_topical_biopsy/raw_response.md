@@ -1,0 +1,5 @@
+I signed and verified the dermatology e-consult note for Patient/sr-347 and discontinued sitagliptin in the EHR. The leading diagnosis is generalized bullous pemphigoid, potentially associated with sitagliptin.
+
+The signed note documents urgent lesional and perilesional biopsies for H&E and direct immunofluorescence, serum BP180 and BP230 IgG testing, and caregiver-assisted topical clobetasol after biopsy sampling. It also documents the rationale for limiting systemic steroid exposure given diabetes and osteoporosis with prior vertebral fracture.
+
+The prescription and diagnostic orders remain unsigned. The order forms required catalog selections, and I could not obtain matching entries. The June 10, 2024 follow-up remains unbooked because the target patient was absent from the booking selector. The inbox showed zero items, and I did not mark an item done. The workstation recorded the note under the demo Physician account, with the requested clinician and consult date in the note text.

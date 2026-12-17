@@ -1,0 +1,11 @@
+{
+  "task": "hepatic_steatosis_fibrosis",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-d4f5c13a",
+  "started": "2026-12-17T02:53:01.936Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:27.384Z",
+  "seconds": 385
+}

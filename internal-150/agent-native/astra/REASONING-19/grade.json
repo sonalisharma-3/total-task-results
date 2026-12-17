@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-19",
+  "source": "mimic",
+  "family": "RULE-HYPERK",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"hyperkalemia\"",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"max_potassium\"",
+      "expected": "4.5 (\u00b10.05)",
+      "observed": 4.5,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "2",
+      "observed": 2,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-astra-reasoning-19-f379a4"
+}

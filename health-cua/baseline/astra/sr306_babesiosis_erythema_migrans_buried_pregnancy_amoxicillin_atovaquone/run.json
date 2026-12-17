@@ -1,0 +1,11 @@
+{
+  "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-8623c69f",
+  "started": "2026-12-17T02:45:17.613Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:18.657Z",
+  "seconds": 121
+}

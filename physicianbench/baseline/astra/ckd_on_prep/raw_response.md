@@ -1,0 +1,20 @@
+**Nephrology assessment · 25 November 2023 · MRN4095476665**
+
+This 38-year-old transgender man has chronically elevated creatinine with preserved filtration by cystatin C and a normal urine albumin–creatinine ratio. **The available evidence does not establish stage G3 CKD or overt tenofovir-associated proximal tubulopathy.**
+
+### Renal findings and interpretation
+
+Creatinine ranged from 1.26 to 1.39 mg/dL in 2020–2022. In 2023 it was 1.50 in July, 1.36 in September, 1.39 in October and 1.53–1.54 in November. The November value followed a seven-day hold of daily emtricitabine/tenofovir disoproxil fumarate (FTC/TDF). The trend fluctuates around a longstanding baseline. The brief hold neither demonstrated reversibility nor excluded a TDF contribution.
+
+Creatinine-based eGFR was 59–61 mL/min/1.73 m², near the G2/G3a boundary. Cystatin C was 0.74 mg/L, with eGFRcys **117** and combined creatinine–cystatin C eGFR **90 mL/min/1.73 m²**. Weekly testosterone can increase lean mass and creatinine generation. This likely accounts for some of the discrepancy. Blood pressure was 106/70, and A1c was 5.7%, with impaired glucose tolerance but no established diabetes.
+
+Urinalysis showed trace protein, negative glucose and blood, and 0–2 RBCs. UACR was **<10 mg/g (A1)**. Serum glucose was 94 mg/dL, potassium 3.8 mmol/L and bicarbonate 24 mmol/L. These findings argue against active glomerular disease and overt Fanconi syndrome. A normal UACR can miss low-molecular-weight tubular protein loss, and phosphate wasting has yet to be assessed.
+
+### Management plan
+
+1. **Complete the tubular and structural evaluation.** Review the previously requested renal ultrasound for kidney size, echogenicity and obstruction. Obtain serum phosphate, urate and a repeat renal chemistry panel. Measure spot urine total protein/creatinine alongside UACR. If nonalbumin proteinuria, hypophosphatemia or normoglycemic glycosuria appears, check urine retinol-binding protein or beta-2 microglobulin and paired serum/urine phosphate and creatinine for fractional phosphate excretion.
+2. **Review modifiable contributors.** Ask about fluid losses from hyperhidrosis, NSAIDs, creatine supplements, recent heavy exercise and meat intake before testing. Review ciprofloxacin duration and ask about urinary retention on oxybutynin. Avoid NSAIDs and volume depletion. The current findings provide no renal indication to stop testosterone.
+3. **Coordinate PrEP promptly.** Before restarting or changing PrEP, review HIV antigen/antibody and HIV-1 RNA testing, hepatitis B serologies and exposure route. Use Cockcroft–Gault creatinine clearance for oral PrEP eligibility. Given BMI 32 and testosterone therapy, assess weight selection and the range using both sex coefficients. Obtain measured clearance or GFR if uncertainty changes prescribing. FTC/TDF requires clearance above 60 mL/min. If clearance is borderline or tubular injury emerges, discuss injectable cabotegravir for sexual exposure. FTC/TAF is an option at clearance ≥30 mL/min when protection from receptive vaginal exposure is not required. During interruption, discuss barrier protection and urgent PEP assessment after a qualifying exposure. If chronic hepatitis B is present, coordinate treatment or flare monitoring before withdrawing tenofovir.
+4. **Follow up.** Review labs and ultrasound within 2–4 weeks. Repeat creatinine, cystatin C, urine protein and urine glucose within 1–3 months after the PrEP decision, then monitor renal indices every 3–6 months if stable. Expedite nephrology reassessment for a sustained filtration decline greater than 20%, rising proteinuria, hematuria, phosphate wasting, acidosis or abnormal imaging. Rapid creatinine rise, oliguria or a severe electrolyte disturbance warrants urgent evaluation.
+
+**EHR status.** I signed the nephrology consultation. The prior clinician documented orders for urinalysis, UACR, cystatin C and renal ultrasound. The additional renal and tubular studies are documented recommendations; I could not verify matching order-catalog entries or place those additional orders.

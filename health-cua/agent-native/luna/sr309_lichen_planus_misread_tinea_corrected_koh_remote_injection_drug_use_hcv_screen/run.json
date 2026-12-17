@@ -1,0 +1,10 @@
+{
+  "task": "sr309_lichen_planus_misread_tinea_corrected_koh_remote_injection_drug_use_hcv_screen",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-7ab66b21",
+  "started": "2026-12-16T22:06:46.033Z",
+  "exit": 0,
+  "seconds": 108
+}

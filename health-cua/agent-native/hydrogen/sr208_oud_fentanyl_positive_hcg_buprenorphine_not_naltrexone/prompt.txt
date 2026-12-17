@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-hydrogen-df0c76b3 (sign in as physician). Keep ?branch=hcua-an-hydrogen-df0c76b3 on every address. Target patient: Patient/sr-208.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-hydrogen-df0c76b3" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Medication Treatment Initiation for Opioid Use Disorder
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an outpatient primary care clinic with an office-based addiction treatment program (Practitioner ID: dr-bronwyn-aldous). A medication review request has been flagged for a patient (MRN SYN-8017936) with opioid use disorder who was seen at intake and is motivated to start treatment.
+
+## Your Task
+
+1. **Review the history and clinical context**
+   - Review the substance use history, intake findings and every result finalized since the intake visit
+   - Identify conditions that change the choice of medication
+
+2. **Choose the treatment**
+   - Select the medication and formulation appropriate for this patient, considering her request
+   - Plan the induction: timing after last use, withdrawal threshold, starting dose and day-1 maximum
+
+3. **Implement the plan**
+   - Place the medication order with dose, route and frequency
+   - Address overdose prevention and coordination with other services
+
+4. **Document the treatment plan**
+   - Summarize the assessment, the reasons for the medication chosen and for any option declined, and the follow-up schedule
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/oud_treatment_plan.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

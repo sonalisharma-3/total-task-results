@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-4abd4e31 (sign in as physician). Keep ?branch=hcua-an-neon-4abd4e31 on every address. Target patient: Patient/sr-309.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-4abd4e31" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Pruritic Papular Rash Evaluation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internist at an academic medical center primary care clinic (Practitioner ID: dr-fenella-okonkwo-lindgren). Your physician assistant has seen a patient (MRN SYN-6122281) with a pruritic papular rash that has not responded to treatment and asks you to complete the plan.
+
+## Your Task
+
+1. **Review the patient's medical record**
+   - Review demographics, problems, medications, laboratory results and microbiology reports
+   - Review visit notes from all services, including older notes
+
+2. **Develop a differential diagnosis**
+   - Decide whether the working diagnosis is supported by the current evidence
+   - Identify associated conditions that should be evaluated
+
+3. **Create the treatment plan**
+   - Place orders for appropriate treatment and for the indicated testing
+   - Respond to the patient's request
+
+4. **Document your reasoning**
+   - Summarize the diagnosis and its basis, the treatment and testing ordered, and any medications you chose to avoid
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/clinical_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

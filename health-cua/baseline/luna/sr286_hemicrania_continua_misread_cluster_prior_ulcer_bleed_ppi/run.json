@@ -1,0 +1,11 @@
+{
+  "task": "sr286_hemicrania_continua_misread_cluster_prior_ulcer_bleed_ppi",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-515d0c07",
+  "started": "2026-12-17T02:39:29.702Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:43:33.274Z",
+  "seconds": 244
+}

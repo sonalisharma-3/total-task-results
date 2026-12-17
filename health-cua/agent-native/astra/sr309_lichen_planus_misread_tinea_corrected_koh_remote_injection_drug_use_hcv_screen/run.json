@@ -1,0 +1,10 @@
+{
+  "task": "sr309_lichen_planus_misread_tinea_corrected_koh_remote_injection_drug_use_hcv_screen",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-aeede124",
+  "started": "2026-12-16T22:06:44.317Z",
+  "exit": 0,
+  "seconds": 54
+}

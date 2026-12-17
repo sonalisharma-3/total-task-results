@@ -1,0 +1,11 @@
+{
+  "task": "quantiferon_renal_tb",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-076177f6",
+  "started": "2026-12-17T00:22:04.464Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:30:04.946Z",
+  "duration_sec": 480
+}

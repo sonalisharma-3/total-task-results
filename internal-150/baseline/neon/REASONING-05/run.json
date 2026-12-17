@@ -1,0 +1,24 @@
+{
+  "task": "REASONING-05",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-reasoning-05-5f02b1",
+  "started": "2026-12-17T04:58:43.558Z",
+  "setup": "branch sandbox-e150-neon-reasoning-05-5f02b1 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 490,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 36,
+    "call_mcp_tool": 57
+  },
+  "tool_calls_total": 93,
+  "answer_parsed": true
+}

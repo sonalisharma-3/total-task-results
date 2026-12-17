@@ -1,0 +1,11 @@
+{
+  "task": "endocrine_lab_abnormality",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-16a030eb",
+  "started": "2026-12-17T03:37:20.826Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:38:49.804Z",
+  "seconds": 89
+}

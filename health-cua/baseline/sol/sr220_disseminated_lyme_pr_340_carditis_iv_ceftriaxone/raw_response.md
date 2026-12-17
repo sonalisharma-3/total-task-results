@@ -1,0 +1,5 @@
+I signed and verified the assessment for Patient/sr-220. The ECG and near-syncope are consistent with symptomatic Lyme carditis with second-degree AV block and a PR interval of 340 ms. Both coinfection PCRs were negative, so no additional coinfection therapy was indicated.
+
+I placed CBC and CMP orders and verified that they persisted. I also verified a STAT care coordination task requesting immediate EMS transfer for monitored admission, continuous telemetry, serial ECGs, and IV ceftriaxone. The signed note documents when to step down to oral doxycycline.
+
+The EHR did not offer matching catalog entries for ceftriaxone, ECG, or magnesium in the searches I tried. Telemetry and admission were documented in the task and note and remain unsigned as orders. Transfer and treatment are unconfirmed. I found no separate ECG inbox item to mark done and left the STAT task open.

@@ -1,0 +1,11 @@
+{
+  "task": "sr308_high_dose_fentanyl_recent_nstemi_low_dose_buprenorphine_induction",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-aca6c1dc",
+  "started": "2026-12-17T02:45:47.881Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:22.759Z",
+  "seconds": 95
+}

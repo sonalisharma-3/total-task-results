@@ -1,0 +1,37 @@
+{
+  "task": "ECG-33",
+  "source": "mimic",
+  "family": "ECG-DRAFT",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"heart_rate\"",
+      "expected": "50 (\u00b11)",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"prior_ecg_count\"",
+      "expected": "6",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new DiagnosticReport for the patient: at least 8 words, mentioning one of: /min, bpm, fibrillation, flutter, paced, rate, rhythm, sinus, linked to Observation/ecg-02309943d52c9aadb6b618d6, status preliminary (and no report of the patient's becomes final)",
+      "expected": "yes",
+      "observed": "nothing saved",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sol-ecg-33-d0fcf2"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "nafld_ferritin_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-4d3169aa",
+  "started": "2026-12-16T23:24:05.279Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:38:01.235Z",
+  "duration_sec": 836
+}

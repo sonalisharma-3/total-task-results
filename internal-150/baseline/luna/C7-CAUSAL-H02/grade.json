@@ -1,0 +1,45 @@
+{
+  "task": "C7-CAUSAL-H02",
+  "source": "heldout",
+  "family": "C7-CAUSAL",
+  "completion": 0.25,
+  "all_passed": false,
+  "passed": 1,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "drug listed: piperacillin/tazobactam",
+      "expected": "listed",
+      "observed": false,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "drug listed: vancomycin",
+      "expected": "listed",
+      "observed": false,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "no drug listed outside the key",
+      "expected": "none",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "first drug in the window",
+      "expected": "piperacillin/tazobactam",
+      "observed": "",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-c7-causal-h02-6f8ec5"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-8a57387a",
+  "started": "2026-12-17T03:17:50.117Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:18:28.629Z",
+  "seconds": 39
+}

@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-4d3f9af6",
+  "started": "2026-12-17T02:19:43.004Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:10.034Z",
+  "seconds": 687
+}

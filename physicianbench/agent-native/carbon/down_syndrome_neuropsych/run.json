@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-ce61a028",
+  "started": "2026-12-17T02:45:23.774Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:35.580Z",
+  "seconds": 492
+}

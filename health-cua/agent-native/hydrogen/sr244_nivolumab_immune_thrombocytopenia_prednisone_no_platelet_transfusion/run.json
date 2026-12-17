@@ -1,0 +1,10 @@
+{
+  "task": "sr244_nivolumab_immune_thrombocytopenia_prednisone_no_platelet_transfusion",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-db6e5ae7",
+  "started": "2026-12-16T21:48:39.163Z",
+  "exit": 0,
+  "seconds": 107
+}

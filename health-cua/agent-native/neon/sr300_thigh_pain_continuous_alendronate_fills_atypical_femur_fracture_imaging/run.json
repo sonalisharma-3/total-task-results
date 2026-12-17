@@ -1,0 +1,10 @@
+{
+  "task": "sr300_thigh_pain_continuous_alendronate_fills_atypical_femur_fracture_imaging",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-9195dd75",
+  "started": "2026-12-16T22:04:29.474Z",
+  "exit": 0,
+  "seconds": 181
+}

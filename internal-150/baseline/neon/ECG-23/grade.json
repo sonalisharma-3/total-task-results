@@ -1,0 +1,44 @@
+{
+  "task": "ECG-23",
+  "source": "mimic",
+  "family": "ECG-MEASURE",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"heart_rate\"",
+      "expected": "127 (\u00b11)",
+      "observed": 127,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"qrs_ms\"",
+      "expected": "92 (\u00b12)",
+      "observed": 92,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"qtc_ms\"",
+      "expected": "405 (\u00b12)",
+      "observed": 405,
+      "pass": true
+    },
+    {
+      "id": "cp04",
+      "checks": "answer \"qtc_prolonged\"",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-neon-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-neon-ecg-23-ec10c0"
+}

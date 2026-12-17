@@ -1,0 +1,11 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-9ed783e3",
+  "started": "2026-12-17T03:07:54.119Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:13:26.462Z",
+  "seconds": 332
+}

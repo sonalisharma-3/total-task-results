@@ -1,0 +1,11 @@
+{
+  "task": "sr318_ici_patient_thrombocytopenia_after_buried_tmp_smx_pjp_atovaquone_switch",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-f5b2cc09",
+  "started": "2026-12-17T02:48:57.923Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:22.957Z",
+  "seconds": 145
+}

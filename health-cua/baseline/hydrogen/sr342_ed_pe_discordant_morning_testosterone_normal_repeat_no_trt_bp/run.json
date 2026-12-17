@@ -1,0 +1,11 @@
+{
+  "task": "sr342_ed_pe_discordant_morning_testosterone_normal_repeat_no_trt_bp",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-50cb3fb7",
+  "started": "2026-12-17T02:55:31.104Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:08.469Z",
+  "seconds": 97
+}

@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-carbon-be296838 (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-carbon-be296838 on every address. Target patient: Patient/sr-290.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-carbon-be296838" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Hyperferritinemia With Steatotic Liver Disease
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hepatologist at an academic hepatology clinic (e-consult) (Practitioner ID: dr-annelise-moreau-kaplan). Primary care requests a hepatology e-consult for a patient (MRN SYN-4244143) with steatotic liver disease, high ferritin and raised bilirubin.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Iron studies and liver tests with their dates
+   - Treatments given by other services, including infusion records
+
+2. **Assess**
+   - Compute the transferrin saturation and a non-invasive fibrosis score from the chart values
+   - Decide what the iron results mean for this patient
+   - Explain the bilirubin pattern
+
+3. **Manage**
+   - Place orders for fibrosis assessment and for any repeat testing, scheduled for the appropriate date
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the calculations, the interpretation of the iron studies, the bilirubin explanation and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/liver_ferritin_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

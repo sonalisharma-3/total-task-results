@@ -1,0 +1,11 @@
+{
+  "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-41675148",
+  "started": "2026-12-17T02:25:45.319Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:24.540Z",
+  "seconds": 99
+}

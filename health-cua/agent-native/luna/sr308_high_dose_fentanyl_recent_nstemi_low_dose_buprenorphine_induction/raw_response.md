@@ -1,0 +1,5 @@
+The **addiction medicine e-consult and quantity correction addendum are signed** in the chart. They document the confirmed regimen, the **300 MME/day** calculation, the seven-day low-dose overlap schedule, when to stop fentanyl and oxycodone, follow-up, and overdose precautions.
+
+The buprenorphine/naloxone and naloxone orders were placed and routed to **pending pharmacist verification**. The EHR requires pharmacist verification before these prescriptions become active, so I could not complete that final step as a physician. The safety screen showed no buprenorphine interaction alert; allergies are undocumented, and the current opioids are flagged high alert. The buprenorphine quantity is **39 films**, corrected and documented in the signed addendum.
+
+I found no Task or inbox item for this patient to mark done.

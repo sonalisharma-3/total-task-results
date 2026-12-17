@@ -1,0 +1,3 @@
+I signed and verified the cardiology e-consult note for Patient/sr-292. It documents persistent atrial fibrillation with transthyretin cardiac amyloidosis, recommends apixaban 5 mg orally twice daily, and explains why rate-control medication was deferred given borderline blood pressure, nocturnal bradycardia, and a 2.9-second pause.
+
+The orders remain incomplete. The prescription interface rejected free text and returned no selectable apixaban entry, so the prescription did not reach clinical alert review or signing. I found no referral-order entry for cardiac amyloidosis/advanced heart failure or electrophysiology. Both referrals are documented in the signed note. The inbox showed zero items, and I found no consult item to mark done.

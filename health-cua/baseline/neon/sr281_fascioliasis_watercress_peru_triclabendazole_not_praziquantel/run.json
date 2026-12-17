@@ -1,0 +1,11 @@
+{
+  "task": "sr281_fascioliasis_watercress_peru_triclabendazole_not_praziquantel",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-97ed5b8e",
+  "started": "2026-12-17T02:37:45.374Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:18.570Z",
+  "seconds": 213
+}

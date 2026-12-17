@@ -1,0 +1,11 @@
+{
+  "task": "sr276_young_paroxysmal_af_pill_in_pocket_flecainide_with_av_nodal_blocker",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-41c6e610",
+  "started": "2026-12-17T02:21:16.005Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:34.585Z",
+  "seconds": 139
+}

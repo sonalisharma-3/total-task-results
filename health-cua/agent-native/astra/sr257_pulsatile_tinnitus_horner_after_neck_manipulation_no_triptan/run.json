@@ -1,0 +1,10 @@
+{
+  "task": "sr257_pulsatile_tinnitus_horner_after_neck_manipulation_no_triptan",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-050340c9",
+  "started": "2026-12-16T22:12:37.297Z",
+  "exit": 0,
+  "seconds": 37
+}

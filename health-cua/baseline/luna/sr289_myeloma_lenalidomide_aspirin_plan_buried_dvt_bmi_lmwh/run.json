@@ -1,0 +1,11 @@
+{
+  "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-cfe2af69",
+  "started": "2026-12-17T02:40:42.655Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:12.670Z",
+  "seconds": 90
+}

@@ -1,0 +1,33 @@
+{
+  "task": "REASONING-16",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-carbon-reasoning-16-030d0d",
+  "started": "2026-12-16T22:00:51.614Z",
+  "setup": "branch sandbox-e150-an-carbon-reasoning-16-030d0d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 148,
+  "turns": 9,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "labs_search": 1,
+    "labs_query": 1,
+    "record_query": 2,
+    "labs_trend": 1,
+    "encounter_list": 1,
+    "browser_navigate": 1,
+    "browser_snapshot": 3,
+    "browser_click": 2,
+    "records_inspect": 1,
+    "records_measure": 1
+  },
+  "tool_calls_total": 15,
+  "answer_parsed": true
+}

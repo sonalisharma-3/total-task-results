@@ -1,0 +1,5 @@
+Placed and verified an urgent structural cardiology referral for severe calcific aortic stenosis with suspected Heyde syndrome. The referral requests an updated echocardiogram and valve replacement evaluation.
+
+Submitted IV iron sucrose 200 mg for five doses, totaling 1,000 mg, because ferritin was 8 ng/mL and oral iron was previously intolerable. The order is pending pharmacy verification. The safety screen flagged undocumented allergies, so the infusion plan calls for confirming allergy and prior IV iron reaction history before dosing.
+
+The finalized EHR note documents the link between aortic stenosis and recurrent jejunal angioectasia bleeding, the iron plan, follow-up labs, and emergency precautions. No inbox item was available through the MCP tools, and the browser could not launch, so inbox completion remains unverified.

@@ -1,0 +1,10 @@
+{
+  "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-f4a6ea4a",
+  "started": "2026-12-17T01:24:48.303Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:37:50.362Z",
+  "seconds": 782
+}

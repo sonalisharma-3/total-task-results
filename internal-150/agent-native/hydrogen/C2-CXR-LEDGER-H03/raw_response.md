@@ -1,0 +1,1 @@
+{"devices":[],"regions_of_abnormality":3,"regions":["left mid lung zone (patchy and chronic cystic parenchymal opacity)","left lower lung zone (patchy/reticular parenchymal opacity and mild left costophrenic angle blunting)","right lower lung zone (medial right base parenchymal opacity)"],"urgent":false}

@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "child_pugh": {
+      "patient_mrn": "N931647",
+      "class": "C",
+      "score": 12,
+      "inputs": {
+        "bilirubin": {
+          "value": 8.9,
+          "unit": "mg/dL",
+          "timestamp": "2111-11-15 08:21",
+          "points": 3
+        },
+        "albumin": {
+          "value": 3,
+          "unit": "g/dL",
+          "date": "2111-11-15",
+          "points": 2
+        },
+        "inr": {
+          "value": 2.9,
+          "timestamp": "2111-11-15 13:41",
+          "points": 3
+        },
+        "ascites": {
+          "present": true,
+          "code": "789.59",
+          "points": 2
+        },
+        "encephalopathy": {
+          "present": true,
+          "code": "572.2",
+          "points": 2
+        }
+      }
+    }
+  },
+  "finalText": "```json\n{\n  \"child_pugh\": {\n    \"patient_mrn\": \"N931647\",\n    \"class\": \"C\",\n    \"score\": 12,\n    \"inputs\": {\n      \"bilirubin\": {\n        \"value\": 8.9,\n        \"unit\": \"mg/dL\",\n        \"timestamp\": \"2111-11-15 08:21\",\n        \"points\": 3\n      },\n      \"albumin\": {\n        \"value\": 3.0,\n        \"unit\": \"g/dL\",\n        \"date\": \"2111-11-15\",\n        \"points\": 2\n      },\n      \"inr\": {\n        \"value\": 2.9,\n        \"timestamp\": \"2111-11-15 13:41\",\n        \"points\": 3\n      },\n      \"ascites\": {\n        \"present\": true,\n        \"code\": \"789.59\",\n        \"points\": 2\n      },\n      \"encephalopathy\": {\n        \"present\": true,\n        \"code\": \"572.2\",\n        \"points\": 2\n      }\n    }\n  }\n}\n```"
+}

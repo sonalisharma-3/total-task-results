@@ -1,0 +1,10 @@
+{
+  "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-gui-hydrogen-850ade4b",
+  "started": "2026-12-16T22:40:16.669Z",
+  "exit": 0,
+  "seconds": 447
+}

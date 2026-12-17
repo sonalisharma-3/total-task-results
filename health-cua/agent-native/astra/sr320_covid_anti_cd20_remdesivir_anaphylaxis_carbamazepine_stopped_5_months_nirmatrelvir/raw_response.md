@@ -1,0 +1,5 @@
+Submitted and verified the physician order for **nirmatrelvir 300 mg plus ritonavir 100 mg by mouth every 12 hours for 5 days**, starting June 3. The prescription is pending pharmacy verification. The infectious diseases consult note was signed and verified as final. No inbox task was present to close.
+
+On symptom day 3, Mr. Valenzuela was stable at home with SpO₂ 95% on room air. His age, obinutuzumab-associated B-cell depletion and hypogammaglobulinemia place him at high risk for progression. His eGFR of 81 supports standard dosing. Carbamazepine was stopped January 9, long enough for enzyme induction to resolve, and his current levetiracetam can continue.
+
+**Avoid remdesivir** because the outside hospital documented anaphylaxis requiring epinephrine. The note also documents follow-up within 24–48 hours and emergency evaluation for worsening breathlessness, persistent room-air SpO₂ below 94%, chest pain, confusion or inability to maintain hydration.

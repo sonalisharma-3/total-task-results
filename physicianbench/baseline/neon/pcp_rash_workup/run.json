@@ -1,0 +1,11 @@
+{
+  "task": "pcp_rash_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-060f9a92",
+  "started": "2026-12-17T03:59:08.594Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:02:58.057Z",
+  "seconds": 229
+}

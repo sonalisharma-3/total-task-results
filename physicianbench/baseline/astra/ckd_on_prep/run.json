@@ -1,0 +1,11 @@
+{
+  "task": "ckd_on_prep",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-e8d15f9f",
+  "started": "2026-12-17T03:30:45.424Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:32:15.609Z",
+  "seconds": 90
+}

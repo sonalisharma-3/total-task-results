@@ -1,0 +1,7 @@
+The signed dermatology e-consult is saved in the EHR. The most likely diagnosis is bullous pemphigoid, based on the itchy urticarial phase followed by tense, Nikolsky-negative blisters, mucosal sparing, and eosinophilia.
+
+I reviewed the primary-care notes, nurse call, home assessment, medication history, and labs. The medication timeline includes lisinopril (2009), metformin (2011), alendronate (2022), sitagliptin (2023), triamcinolone (April 2024; primary care later advised stopping it), and a completed cephalexin course (May 2024). Sitagliptin is now stopped because of its association with bullous pemphigoid. Labs include eosinophils 0.9 ×10³/µL, A1c 7.4%, creatinine 1.1 mg/dL, and eGFR 64. His wife can apply topical treatment, so the note recommends clobetasol and avoids oral prednisone given his diabetes and vertebral osteoporosis.
+
+Two urgent pathology orders are active: lesional H&E and perilesional DIF. A dermatology follow-up is booked for June 17 at 08:00 UTC. The note recommends BP180/BP230 antibodies and salt-split indirect immunofluorescence, but those assays are not available in the current order catalog.
+
+**Two items remain incomplete:** the clobetasol prescription is saved as a draft pending pharmacist verification, which the physician role cannot complete; and there was no inbox task to mark done (the Task query and inbox counter were both empty).

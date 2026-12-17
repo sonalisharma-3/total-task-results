@@ -1,0 +1,25 @@
+{
+  "task": "CXR-03",
+  "category": "CXR",
+  "family": "D2-IMAGING-PACS",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-cxr-03-1e6878",
+  "started": "2026-12-16T09:45:27.733Z",
+  "setup": "branch sandbox-e150-sol-cxr-03-1e6878 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 51,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 9,
+    "browser_click": 7,
+    "browser_type": 1
+  },
+  "tool_calls_total": 18,
+  "answer_parsed": true
+}

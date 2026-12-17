@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-f7849f71",
+  "started": "2026-12-17T03:22:28.391Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:23:54.347Z",
+  "seconds": 86
+}

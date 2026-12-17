@@ -1,0 +1,26 @@
+{
+  "task": "REASONING-16",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-reasoning-16-bd9cbe",
+  "started": "2026-12-16T18:24:03.125Z",
+  "setup": "branch sandbox-e150-astra-reasoning-16-bd9cbe ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 154,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 55,
+    "browser_click": 19,
+    "browser_type": 1,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 77,
+  "answer_parsed": true
+}

@@ -1,0 +1,17 @@
+**Gynecology assessment · February 6, 2022 · MRN2970753705**
+
+This 24-year-old has recurrent intermenstrual spotting beginning July 7, 2021, documented midcycle in three recent cycles. The bleeding has become heavier and lasts up to seven days, although she does not need pads or tampons. Ovulatory spotting is plausible, but the increasing duration warrants evaluation for an endometrial or endocervical polyp or a submucosal fibroid. **A complete pelvic ultrasound and CBC were ordered.**
+
+She reports no prior sexual activity, hormonal contraception, pelvic pain, new or worsening acne, hirsutism, or headaches. She uses topical acne treatments and reports increased work stress. BMI was 20.4 kg/m². The recent examination showed a normal vulva, vaginal vault, and cervix, with scant white discharge and no cervical motion tenderness. Stress-related ovulatory dysfunction is possible. The history provides little support for PCOS or cervicitis.
+
+October TSH was normal at 1.54 µIU/mL and prolactin was normal at 19.57 ng/mL. August hemoglobin was 13.81 g/dL and platelets were 369 K/µL, before the bleeding increased. Her first Pap was collected February 3. Cytology was pending at the February 6 consultation and was subsequently signed February 9 as satisfactory and negative for intraepithelial lesion or malignancy. Any separately processed infection assays require their own result review. No prior pelvic imaging was documented.
+
+**Diagnostic and management plan**
+
+1. Obtain the ultrasound preferably just after menses, when the endometrium is thin. Begin with transabdominal views. Offer transvaginal views for better detail of the endometrium and cervical canal, with explicit consent and as tolerated.
+2. Review the repeat CBC for anemia and check ferritin if iron deficiency is suspected. Clarify the last menstrual period, usual cycle regularity, and any possibility of pregnancy in private. Obtain hCG if exposure is possible or uncertain. Obtain STI testing if exposure or symptoms warrant it. Reserve coagulation studies for a suggestive bleeding history. Repeat thyroid, prolactin, or androgen testing is unnecessary at present.
+3. Track cycle dates, spotting days, and flow. Review imaging, CBC, and screening results within 4–6 weeks, sooner if bleeding worsens. If the evaluation is reassuring and symptoms are acceptable, observation is reasonable. If spotting is bothersome, offer a combined oral contraceptive after reviewing preferences, blood pressure, migraine with aura, thrombotic history, and other estrogen contraindications. A progestin is an alternative if estrogen is unsuitable. Reassess after 2–3 cycles.
+4. If ultrasound is equivocal or bleeding persists despite normal imaging, arrange gynecology follow-up for saline infusion sonohysterography or hysteroscopy. A focal lesion can be removed hysteroscopically and sent for histology. At age 24, initial endometrial biopsy can be deferred. Consider sampling for persistent unexplained bleeding, failed medical management, or risk factors such as prolonged unopposed estrogen exposure.
+5. Seek urgent evaluation for bleeding that soaks a pad hourly for two consecutive hours, fainting or near-fainting, or severe pelvic pain.
+
+The EHR assessment was saved as a preliminary gynecology consultation under `DocumentReference/37810506-6029-4c7a-bf06-afc189e25248`, with the attachment titled `aub_evaluation_note.txt`.

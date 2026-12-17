@@ -1,0 +1,11 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-ca606e12",
+  "started": "2026-12-17T02:47:10.784Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:00.667Z",
+  "seconds": 110
+}

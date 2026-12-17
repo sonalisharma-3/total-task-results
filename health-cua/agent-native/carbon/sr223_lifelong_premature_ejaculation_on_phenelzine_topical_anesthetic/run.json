@@ -1,0 +1,10 @@
+{
+  "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-cc798a3a",
+  "started": "2026-12-17T01:12:37.990Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:22:26.078Z",
+  "seconds": 588
+}

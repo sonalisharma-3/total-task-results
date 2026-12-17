@@ -1,0 +1,11 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-04651eaa",
+  "started": "2026-12-17T03:11:44.795Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:12:58.154Z",
+  "seconds": 73
+}

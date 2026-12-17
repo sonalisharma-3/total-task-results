@@ -1,0 +1,5 @@
+**PrEP was held.** Condomless receptive anal sex during the refill gap, followed by fever, pharyngitis, oral ulcers, lymphadenopathy and rash, raises concern for acute HIV. The May 31 rapid antibody test could have been negative before seroconversion.
+
+I signed and verified the assessment and plan in the chart and verified an active comprehensive metabolic panel order. If acute HIV is excluded, the plan favors daily FTC/TAF for this exposure given the rising creatinine and trace proteinuria, provided updated creatinine clearance is at least 30 mL/min.
+
+**Three lab orders remain outstanding.** The EHR catalog did not return selectable orders for venous fourth-generation HIV Ag/Ab testing or plasma HIV-1 RNA, and I did not sign a urinalysis order. I created a same-day care coordination task for all three tests and left it open.

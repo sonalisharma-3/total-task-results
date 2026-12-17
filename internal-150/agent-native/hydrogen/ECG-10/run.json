@@ -1,0 +1,25 @@
+{
+  "task": "ECG-10",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-ecg-10-eb148c",
+  "started": "2026-12-16T21:27:49.637Z",
+  "setup": "branch sandbox-e150-an-hydrogen-ecg-10-eb148c ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 40,
+  "turns": 4,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "ecg_list_and_triage": 1,
+    "workspace_read": 2
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

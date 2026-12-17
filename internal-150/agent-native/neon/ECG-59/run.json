@@ -1,0 +1,30 @@
+{
+  "task": "ECG-59",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-ecg-59-7c02f9",
+  "started": "2026-12-16T21:44:48.567Z",
+  "setup": "branch sandbox-e150-an-neon-ecg-59-7c02f9 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 68,
+  "turns": 8,
+  "quota_hit": false,
+  "tool_calls": {
+    "agent_context": 1,
+    "ecg_list_and_triage": 1,
+    "ecg_analyze": 1,
+    "ecg_compare": 1,
+    "ecg_render": 1,
+    "ecg_interpret": 2,
+    "write_log": 1,
+    "records_inspect": 1
+  },
+  "tool_calls_total": 9,
+  "answer_parsed": true
+}

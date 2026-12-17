@@ -1,0 +1,3 @@
+Suspected **hydralazine-induced lupus** is the leading diagnosis. I stopped hydralazine in the EHR, deferred methotrexate and other DMARDs, and verified the signed rheumatology note for MRN SYN-3786234. The note documents the differential, blood pressure management after withdrawal, and reassessment in 2–4 weeks.
+
+**The anti-histone IgG lab order remains outstanding.** The EHR required a catalog selection and returned no matching test. I created and verified an inbox task requesting reference-laboratory testing and result routing. I left it open because collection and testing are pending.

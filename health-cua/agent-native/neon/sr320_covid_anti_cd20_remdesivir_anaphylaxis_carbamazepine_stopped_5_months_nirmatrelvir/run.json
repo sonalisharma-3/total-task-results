@@ -1,0 +1,11 @@
+{
+  "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-an-neon-2e9d8fbe",
+  "started": "2026-12-17T02:30:01.863Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:36.929Z",
+  "seconds": 275
+}

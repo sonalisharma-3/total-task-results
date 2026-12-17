@@ -1,0 +1,5 @@
+I entered and verified an active **STAT CTA of the head and neck with IV contrast** and signed the assessment and plan. The new painful right partial Horner syndrome and right pulse-synchronous tinnitus after neck manipulation localize to the right internal carotid artery region. Cervical internal carotid artery dissection is the leading concern and requires immediate stroke-capable emergency evaluation.
+
+I declined the sumatriptan refill and escalation, advised holding triptans and ergots during the vascular evaluation, and sent a portal message instructing the patient to call 911 immediately. Message delivery was recorded in the EHR. Patient receipt and EMS transfer remain unconfirmed.
+
+The CTA persisted as an active physician order. The interface exposed no separate order signature status. I could not mark the inbox item done because the browser was unavailable and the EHR task query returned no items.

@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_initiation",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-c5609ef4",
+  "started": "2026-12-17T03:25:31.511Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:27:14.080Z",
+  "seconds": 103
+}

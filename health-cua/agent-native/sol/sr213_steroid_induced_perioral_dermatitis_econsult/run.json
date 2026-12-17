@@ -1,0 +1,10 @@
+{
+  "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-0385a991",
+  "started": "2026-12-16T21:36:28.628Z",
+  "exit": 0,
+  "seconds": 57
+}

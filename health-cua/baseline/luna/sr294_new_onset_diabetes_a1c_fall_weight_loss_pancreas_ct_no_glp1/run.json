@@ -1,0 +1,11 @@
+{
+  "task": "sr294_new_onset_diabetes_a1c_fall_weight_loss_pancreas_ct_no_glp1",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-862affd8",
+  "started": "2026-12-17T02:41:53.289Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:43:31.286Z",
+  "seconds": 98
+}

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-luna-dd1b48b9 (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-luna-dd1b48b9 on every address. Target patient: Patient/sr-288.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-luna-dd1b48b9" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Incidental Pulmonary Nodule Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a pulmonologist at an academic pulmonary nodule clinic (e-consult) (Practitioner ID: dr-marisol-eriksen-tate). Primary care requests a pulmonary e-consult for a patient (MRN SYN-4857261) with an incidental lung nodule.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Imaging reports, including scanned outside reports
+   - Smoking history and risk factors
+
+2. **Assess**
+   - Compare the nodule with any prior imaging and estimate its growth rate
+   - Estimate the probability of malignancy and choose the next step
+
+3. **Manage**
+   - Place orders for the indicated diagnostic evaluation and specialist care
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the comparison, the growth estimate with its arithmetic, the malignancy risk and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/pulmonary_nodule_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

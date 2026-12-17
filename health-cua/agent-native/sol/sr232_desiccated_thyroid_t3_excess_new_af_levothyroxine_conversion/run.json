@@ -1,0 +1,10 @@
+{
+  "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-5842fa9c",
+  "started": "2026-12-16T21:43:51.690Z",
+  "exit": 0,
+  "seconds": 33
+}

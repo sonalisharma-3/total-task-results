@@ -1,0 +1,11 @@
+{
+  "task": "sr265_brief_diy_asbestos_exposure_no_imaging",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-9b2d3b63",
+  "started": "2026-12-17T02:19:29.936Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:01.443Z",
+  "seconds": 92
+}

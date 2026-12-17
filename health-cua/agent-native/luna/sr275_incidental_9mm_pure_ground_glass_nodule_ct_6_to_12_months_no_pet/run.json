@@ -1,0 +1,11 @@
+{
+  "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-cdddea37",
+  "started": "2026-12-17T02:20:49.755Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:29.686Z",
+  "seconds": 100
+}

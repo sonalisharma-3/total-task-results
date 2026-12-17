@@ -1,0 +1,11 @@
+{
+  "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-9aee689b",
+  "started": "2026-12-17T00:57:13.495Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:57:38.937Z",
+  "seconds": 25
+}

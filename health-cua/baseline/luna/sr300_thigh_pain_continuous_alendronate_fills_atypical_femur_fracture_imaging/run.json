@@ -1,0 +1,11 @@
+{
+  "task": "sr300_thigh_pain_continuous_alendronate_fills_atypical_femur_fracture_imaging",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-08305e39",
+  "started": "2026-12-17T02:43:41.915Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:29.417Z",
+  "seconds": 108
+}

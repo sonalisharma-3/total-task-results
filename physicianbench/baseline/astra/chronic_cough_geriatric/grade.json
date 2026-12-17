@@ -1,0 +1,8 @@
+{
+  "task": "chronic_cough_geriatric",
+  "all_passed": false,
+  "completion": 0.3333,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 9,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_ics_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_ppi_escalation - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_sputum_culture_order - Asse...\n6 failed, 3 passed in 57.87s"
+}

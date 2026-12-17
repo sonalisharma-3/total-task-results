@@ -1,0 +1,11 @@
+{
+  "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-99e4f383",
+  "started": "2026-12-17T02:39:37.754Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:38.609Z",
+  "seconds": 121
+}

@@ -1,0 +1,30 @@
+{
+  "task": "C6-STAGING-H01",
+  "source": "heldout",
+  "family": "C6-STAGING",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 2,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "Child-Pugh class N931647",
+      "expected": "C",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "Child-Pugh total N931647",
+      "expected": 12,
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sonnet-c6-staging-h01-c40857"
+}

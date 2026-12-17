@@ -1,0 +1,1 @@
+I reviewed the chart and saved an allergy consultation note as a draft. I did not complete the requested signed note or place signed diagnostic orders, and I could not mark an inbox item done. The note recommends C4, C1 esterase inhibitor level and function, and C1q testing, with the chart findings and counseling documented.

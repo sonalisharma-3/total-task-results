@@ -1,0 +1,11 @@
+{
+  "task": "sr316_osteoporosis_persistently_low_alp_hypophosphatasia_no_bisphosphonate",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-fee332e2",
+  "started": "2026-12-17T02:28:56.395Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:01.468Z",
+  "seconds": 65
+}

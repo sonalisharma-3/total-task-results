@@ -1,0 +1,20 @@
+**Hematology assessment, September 26, 2023 — MRN1189536311**
+
+The findings support **mild, likely chronic DAT-negative hemolytic anemia with concurrent iron restriction**. The patient is a 50-year-old man with anemia and intermittent hyperbilirubinemia documented since 2011. He runs long distances and completed eight miles before his preventive visit. At that visit he denied dyspnea and chest pain and had no pallor, scleral icterus or palpable hepatosplenomegaly. Relevant history includes dyslipidemia, elevated lipoprotein(a), elevated blood pressure and prior colonic adenomas. Medications are atorvastatin 40 mg daily and oral cetirizine. A prior note lists a penicillin allergy with unknown reaction.
+
+| Finding | Interpretation |
+|---|---|
+| Hemoglobin 12.75 g/dL, hematocrit 37.9%, MCV 98.01 fL, MCH 33.27 pg, MCHC 33.85 g/dL, RDW 11.71% | Mild isolated normocytic anemia. WBC 6.18 K/µL and platelets 236 K/µL are preserved. No reticulocyte result was available to assess marrow compensation. |
+| Haptoglobin <30, LDH 270.2 U/L, total bilirubin 2.8 mg/dL, indirect 2.5 and direct 0.28 mg/dL | Low haptoglobin, modest LDH elevation and predominantly indirect hyperbilirubinemia support hemolysis. Extravascular clearance is plausible. Repetitive foot-strike hemolysis could contribute an intravascular component. The panel alone cannot establish the predominant site. |
+| Broad DAT and saline control negative | A nonimmune mechanism is more likely. Chronicity warrants consideration of a red-cell membrane disorder, enzyme deficiency or hemoglobinopathy. Gilbert syndrome could amplify the bilirubin elevation. Preserved platelets and creatinine of 1.0 mg/dL make active thrombotic microangiopathy unlikely. |
+| Iron 16.62 µg/dL, TIBC 320.41 µg/dL, transferrin saturation 4.76%, ferritin 374.96 ng/mL, B12 463.8 pg/mL | Iron availability is markedly reduced despite preserved ferritin. Inflammation or mixed iron deficiency could blunt the reticulocyte response. Absolute iron deficiency remains unconfirmed. |
+
+**Diagnostic and management plan**
+
+1. Within **1–2 weeks**, after several days without strenuous running, repeat CBC, absolute and percentage reticulocytes, manual peripheral smear, LDH, haptoglobin, fractionated bilirubin and liver chemistries. Calculate the corrected reticulocyte production index. Obtain urinalysis with microscopy to assess for heme pigment or urinary blood loss. Review prior CBCs, family history of anemia, jaundice, early gallstones or splenectomy, and personal history of transfusion, valve disease, infection and oxidant exposures.
+2. Obtain a **complete abdominal ultrasound** to measure spleen size and assess the gallbladder for stones and the liver and biliary tree for abnormalities.
+3. Repeat the iron profile with CRP. Assess for gastrointestinal and urinary blood loss. Confirmed absolute iron deficiency in this adult man warrants gastrointestinal evaluation even with a previous colonoscopy. Defer empiric iron, corticosteroids and transfusion at the current hemoglobin and clinical status.
+4. If hemolysis persists after rest, use the smear and history to guide further testing. Spherocytes would prompt eosin-5-maleimide binding for hereditary spherocytosis. Consider quantitative G6PD testing and hemoglobin electrophoresis as indicated. Repeat G6PD testing in steady state if initially normal during reticulocytosis. Unexplained intravascular hemolysis or hemoglobinuria warrants PNH flow cytometry. Consider enhanced DAT testing if subsequent findings suggest immune hemolysis.
+5. Review results with hematology and primary care in **2–4 weeks**, earlier for declining hemoglobin. Seek urgent evaluation for chest pain, dyspnea, syncope, rapidly increasing jaundice, dark urine or severe abdominal pain.
+
+**EHR completion:** I signed the hematology consultation and verified creation of a care-coordination task for the ultrasound, laboratory studies and follow-up. The order interface did not confirm a signed imaging or laboratory requisition, so those orders remain outstanding.

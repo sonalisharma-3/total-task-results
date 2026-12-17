@@ -1,0 +1,10 @@
+{
+  "task": "sr340_pulsatile_tinnitus_retrotympanic_mass_temporal_bone_metanephrines_no_beta_blocker",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-ace1ea2f",
+  "started": "2026-12-16T22:32:50.269Z",
+  "exit": 0,
+  "seconds": 47
+}

@@ -1,0 +1,5 @@
+I signed and verified the prenatal hemoglobinopathy assessment for Patient/sr-268. I also verified three active physician orders on the requested EHR branch: expedited maternal HBA1/HBA2 deletion and duplication testing with reflex sequencing, urgent prenatal genetic counseling, and urgent maternal-fetal medicine consultation.
+
+At 11 weeks, the marked microcytosis, ferritin of 62 ng/mL, and normal hemoglobin fractions favor alpha-thalassemia trait. With the partner’s documented cis `--SEA` deletion, a maternal cis two-gene deletion would confer a 25% risk of Hb Bart hydrops fetalis. Other maternal alpha-globin variants can confer risk of HbH disease. The note records the plan to review maternal results promptly and discuss CVS within the first-trimester window or amniocentesis from 15 weeks if indicated.
+
+The inbox item remains open. The browser could not start because Chromium was missing.

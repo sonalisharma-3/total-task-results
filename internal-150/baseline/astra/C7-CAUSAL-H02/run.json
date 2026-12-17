@@ -1,0 +1,26 @@
+{
+  "task": "C7-CAUSAL-H02",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-c7-causal-h02-7476dc",
+  "started": "2026-12-16T09:10:45.148Z",
+  "setup": "branch sandbox-e150-astra-c7-causal-h02-7476dc ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 153,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 42,
+    "browser_click": 20,
+    "browser_type": 1,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 65,
+  "answer_parsed": true
+}

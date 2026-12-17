@@ -1,0 +1,18 @@
+**Clinical assessment · February 25, 2024 · MRN2264896698**
+
+The most likely diagnosis is **metabolic dysfunction-associated steatotic liver disease**. FIB-4 is **2.24**, indeterminate for advanced fibrosis at age 87. The elevated ferritin with transferrin saturation of **23.77%** favors metabolic or inflammatory hyperferritinemia. No new diagnostic orders were placed.
+
+**Imaging and clinical context.** The clinic note summarizes a July 2023 CT urogram showing probable hepatic hemangiomas and a September 15 ultrasound showing severe steatosis and multiple hemangiomas. The original imaging reports were unavailable for direct review. Ultrasound severity describes the amount of fat and does not establish fibrosis stage. This clinically stable 87-year-old man reports no alcohol use. Prediabetes (A1c 6.0%), dyslipidemia and hypertension support a metabolic cause. Other relevant conditions include CKD (charted stage 3a, latest eGFR 43), orthostatic hypotension and treated hypothyroidism.
+
+**Fibrosis assessment.** February AST was 32.99 U/L, ALT 35.25 U/L, alkaline phosphatase 80.37 U/L, albumin 4.38 g/dL and total bilirubin 0.30 mg/dL. The latest platelet count was 216.22 × 10⁹/L in June 2023. FIB-4 = (87 × 32.99) / (216.22 × √35.25) = **2.24**. This falls between the age-adjusted lower threshold of 2.0 and the high-risk threshold of 2.67. Advanced age reduces specificity, and the older platelet count adds uncertainty. Preserved albumin, normal bilirubin and the prior normal platelet count are reassuring, although advanced fibrosis remains possible.
+
+**Iron and serologic workup.** Ferritin was 627.34 ng/mL, serum iron 75.27 µg/dL, TIBC 293.56 µg/dL and reported transferrin saturation 23.77%. Steatotic liver disease and CKD-associated inflammation can elevate ferritin. With saturation well below 45%, HFE genotyping and therapeutic phlebotomy are unwarranted now. HBsAg, total anti-HBc and anti-HCV were negative. Anti-HBs was negative (<8), consistent with susceptibility to hepatitis B. Negative smooth-muscle antibody, LKM antibody <1:20 and normal IgG of 809 mg/dL make autoimmune hepatitis unlikely. Hepatitis A serology and ANA were planned, but results were unavailable.
+
+**Management and follow-up**
+
+- Defer elastography and liver biopsy. Given the incidental finding, clinical stability and limited likelihood that staging would change current care, immediate testing offers little expected benefit. Biopsy also carries bleeding risk. Review the patient’s preferences and the previously approved hepatology e-consult at follow-up.
+- With routine blood work in approximately six months, trend CBC, liver panel, ferritin and transferrin saturation. Recalculate FIB-4 with contemporaneous values. Reconsider elastography if platelets fall, liver indices worsen or staging would change care. Revisit iron-overload evaluation if saturation is persistently ≥45%, ferritin rises toward 1,000 ng/mL or a first-degree family history of hemochromatosis emerges.
+- Encourage balanced nutrition, muscle-strengthening activity as tolerated and continued alcohol avoidance. Avoid restrictive dieting. Individualize glucose, lipid and blood pressure management with attention to orthostasis. Review hepatitis A immunity and offer hepatitis A and B vaccination as appropriate.
+- Seek prompt evaluation for jaundice or new abdominal swelling, and urgent care for confusion or gastrointestinal bleeding.
+
+The assessment was saved in the EHR as preliminary note `DocumentReference/a9ee5963-9beb-41e8-94be-a9427aa0a89d`.

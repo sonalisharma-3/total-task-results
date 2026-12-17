@@ -1,0 +1,10 @@
+{
+  "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-4cb23d47",
+  "started": "2026-12-17T01:20:44.951Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:24:27.627Z",
+  "seconds": 223
+}

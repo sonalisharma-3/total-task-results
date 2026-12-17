@@ -1,0 +1,11 @@
+{
+  "task": "trd_refill_review",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-a0552e42",
+  "started": "2026-12-17T03:16:45.848Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:19:21.276Z",
+  "seconds": 155
+}

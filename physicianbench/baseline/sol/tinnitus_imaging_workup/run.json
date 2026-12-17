@@ -1,0 +1,11 @@
+{
+  "task": "tinnitus_imaging_workup",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-ad7abae6",
+  "started": "2026-12-17T04:15:41.573Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:17:06.869Z",
+  "seconds": 85
+}

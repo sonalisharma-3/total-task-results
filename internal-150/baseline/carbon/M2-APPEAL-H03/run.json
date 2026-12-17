@@ -1,0 +1,32 @@
+{
+  "task": "M2-APPEAL-H03",
+  "category": "ADMIN",
+  "family": "M2-APPEAL",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-m2-appeal-h03-f6a9f9",
+  "started": "2026-12-16T17:51:19.341Z",
+  "setup": "branch sandbox-e150-carbon-m2-appeal-h03-f6a9f9 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 45,
+    "browser_click": 33,
+    "browser_wait_for": 20,
+    "browser_type": 2,
+    "browser_hover": 8,
+    "browser_take_screenshot": 7,
+    "browser_press_key": 4,
+    "browser_select_option": 1
+  },
+  "tool_calls_total": 121,
+  "answer_parsed": false
+}

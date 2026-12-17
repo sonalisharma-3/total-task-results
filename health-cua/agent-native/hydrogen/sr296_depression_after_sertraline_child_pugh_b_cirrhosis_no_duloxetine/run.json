@@ -1,0 +1,10 @@
+{
+  "task": "sr296_depression_after_sertraline_child_pugh_b_cirrhosis_no_duloxetine",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-55a82d4c",
+  "started": "2026-12-16T22:03:23.169Z",
+  "exit": 0,
+  "seconds": 138
+}

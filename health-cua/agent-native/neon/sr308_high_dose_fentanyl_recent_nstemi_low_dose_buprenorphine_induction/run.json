@@ -1,0 +1,10 @@
+{
+  "task": "sr308_high_dose_fentanyl_recent_nstemi_low_dose_buprenorphine_induction",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-d9b60a11",
+  "started": "2026-12-16T22:06:32.610Z",
+  "exit": 0,
+  "seconds": 219
+}

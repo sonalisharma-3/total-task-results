@@ -1,0 +1,10 @@
+{
+  "task": "sr219_post_bypass_myeloneuropathy_zinc_induced_copper_deficiency",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-e62b3e19",
+  "started": "2026-12-16T21:39:02.323Z",
+  "exit": 0,
+  "seconds": 48
+}

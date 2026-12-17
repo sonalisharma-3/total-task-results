@@ -1,0 +1,11 @@
+{
+  "task": "trd_with_anxiety",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-df2e1905",
+  "started": "2026-12-17T04:18:55.054Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:20:39.481Z",
+  "seconds": 104
+}

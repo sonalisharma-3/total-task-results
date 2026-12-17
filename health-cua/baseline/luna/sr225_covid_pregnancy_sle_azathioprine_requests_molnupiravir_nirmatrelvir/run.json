@@ -1,0 +1,11 @@
+{
+  "task": "sr225_covid_pregnancy_sle_azathioprine_requests_molnupiravir_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-40118c90",
+  "started": "2026-12-17T02:19:30.449Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:56.762Z",
+  "seconds": 146
+}

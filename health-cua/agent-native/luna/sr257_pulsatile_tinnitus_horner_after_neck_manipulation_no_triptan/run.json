@@ -1,0 +1,11 @@
+{
+  "task": "sr257_pulsatile_tinnitus_horner_after_neck_manipulation_no_triptan",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-e827d5d8",
+  "started": "2026-12-17T01:50:33.139Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:59:05.313Z",
+  "seconds": 512
+}

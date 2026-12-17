@@ -1,0 +1,10 @@
+{
+  "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-fa87e42b",
+  "started": "2026-12-16T22:12:05.489Z",
+  "exit": 0,
+  "seconds": 219
+}

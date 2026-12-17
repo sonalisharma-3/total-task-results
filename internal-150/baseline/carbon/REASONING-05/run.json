@@ -1,0 +1,31 @@
+{
+  "task": "REASONING-05",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-reasoning-05-de3fe0",
+  "started": "2026-12-17T07:57:50.148Z",
+  "setup": "branch sandbox-e150-carbon-reasoning-05-de3fe0 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 918,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 17,
+    "call_mcp_tool": 131
+  },
+  "tool_calls_total": 148,
+  "answer_parsed": true,
+  "usage": {
+    "input_tokens": 365892,
+    "output_tokens": 23405,
+    "thinking_tokens": 16583,
+    "cache_read_tokens": 9153887,
+    "total_tokens": 389297
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr288_incidental_nodule_outside_ldct_growth_doubling_time_pet",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-b4327e41",
+  "started": "2026-12-16T22:02:00.415Z",
+  "exit": 0,
+  "seconds": 294
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr331_masld_h63d_homozygote_r2star_liver_iron_overload_phlebotomy_elastography",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-533f33fe",
+  "started": "2026-12-16T22:21:08.634Z",
+  "exit": 0,
+  "seconds": 82
+}

@@ -1,0 +1,11 @@
+{
+  "task": "ckd_on_prep",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-9e1366f5",
+  "started": "2026-12-17T03:31:31.547Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:33:03.346Z",
+  "seconds": 92
+}

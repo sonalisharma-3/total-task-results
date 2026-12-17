@@ -1,0 +1,11 @@
+{
+  "task": "sr335_covid_rituximab_amiodarone_stopped_after_ablation_antiviral_choice_hypogammaglobulinemia_giop",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-c45ac26e",
+  "started": "2026-12-17T02:33:22.117Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:22.530Z",
+  "seconds": 60
+}

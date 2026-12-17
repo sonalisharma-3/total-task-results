@@ -1,0 +1,11 @@
+{
+  "task": "prostate_cancer_pretransplant",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-edeeae1c",
+  "started": "2026-12-17T03:06:51.559Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:08:22.829Z",
+  "seconds": 91
+}

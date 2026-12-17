@@ -1,0 +1,11 @@
+{
+  "task": "sr269_pregnancy_prior_estrogen_dvt_nadroparin_substitute",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-3fdfa738",
+  "started": "2026-12-17T02:33:24.638Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:14.145Z",
+  "seconds": 110
+}

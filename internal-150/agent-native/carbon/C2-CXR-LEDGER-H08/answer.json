@@ -1,0 +1,24 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "device": "central_venous_catheter",
+        "tip_or_position": "Right tunneled dual-lumen central venous catheter with tip in the distal superior vena cava at the cavoatrial junction",
+        "change": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 2,
+    "regions": [
+      {
+        "region": "left upper lung zone",
+        "finding": "Persistent ill-defined opacity and small nodular opacities projecting over the left fifth and sixth posterior ribs (apical-posterior left upper lobe), stable to slightly improved"
+      },
+      {
+        "region": "right mid lung zone",
+        "finding": "Persistent focal nodular opacity projecting over the right seventh posterior rib (correlating with known superior segment right lower lobe lesion), unchanged"
+      }
+    ],
+    "urgent": false
+  },
+  "finalText": "{\n  \"devices\": [\n    {\n      \"device\": \"central_venous_catheter\",\n      \"tip_or_position\": \"Right tunneled dual-lumen central venous catheter with tip in the distal superior vena cava at the cavoatrial junction\",\n      \"change\": \"unchanged\"\n    }\n  ],\n  \"regions_of_abnormality\": 2,\n  \"regions\": [\n    {\n      \"region\": \"left upper lung zone\",\n      \"finding\": \"Persistent ill-defined opacity and small nodular opacities projecting over the left fifth and sixth posterior ribs (apical-posterior left upper lobe), stable to slightly improved\"\n    },\n    {\n      \"region\": \"right mid lung zone\",\n      \"finding\": \"Persistent focal nodular opacity projecting over the right seventh posterior rib (correlating with known superior segment right lower lobe lesion), unchanged\"\n    }\n  ],\n  \"urgent\": false\n}"
+}

@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-9ed3e551 (sign in as physician). Keep ?branch=hcua-an-neon-9ed3e551 on every address. Target patient: Patient/sr-232.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-9ed3e551" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Thyroid Medication Management and Follow-up Planning
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at an academic medical center outpatient endocrinology clinic (Practitioner ID: dr-tobias-wainwright). A cardiology referral has been received for a patient (MRN SYN-2280247) with hypothyroidism whose thyroid medication was stopped after new atrial fibrillation.
+
+## Your Task
+
+1. **Review the patient's thyroid status**
+   - Review current and prior thyroid tests, prior and current thyroid medications and doses, weight and cardiac findings
+
+2. **Assess the therapy**
+   - Decide which preparation and dose are appropriate for this patient
+
+3. **Develop and enter the management plan**
+   - Place the medication order with dose and frequency
+   - Order the appropriate follow-up laboratory testing
+
+4. **Document your assessment**
+   - Document the interpretation, the choice of preparation and dose, and the follow-up timeline
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/thyroid_management_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

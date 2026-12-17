@@ -1,0 +1,10 @@
+{
+  "task": "sr259_erythema_migrans_isotretinoin_no_doxycycline",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-10390e9d",
+  "started": "2026-12-17T01:37:50.314Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:41:29.357Z",
+  "seconds": 219
+}

@@ -1,0 +1,5 @@
+I submitted **enoxaparin 40 mg (0.4 mL) subcutaneously once daily** and verified that the order persisted in the EHR as **pending pharmacy verification**. The prescription directs the patient to start enoxaparin when her next nadroparin dose would be due after her final injection, without overlap or interruption.
+
+I verified that the hematology note was finalized. At 13 weeks’ gestation, her prior left femoral-popliteal DVT associated with combined estrogen-progestin contraception warrants prophylaxis throughout pregnancy and for six weeks postpartum. Her weight of 71 kg, creatinine of 0.6 mg/dL, and platelet count of 248,000/µL support standard prophylactic dosing. The note addresses her request to resume rivaroxaban and documents why injectable LMWH is preferred during pregnancy.
+
+The inbox item remains unconfirmed. The MCP task query returned no items, and the browser could not launch because Chromium was missing.

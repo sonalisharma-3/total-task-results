@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-luna-f1fbad77 (sign in as physician). Keep ?branch=hcua-an-luna-f1fbad77 on every address. Target patient: Patient/sr-231.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-luna-f1fbad77" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Atrial Fibrillation in an Older Adult: Stroke Prevention Decision
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a cardiologist at an academic medical center outpatient cardiology clinic (Practitioner ID: dr-henrik-avellaneda). A referral has been received from primary care for a patient (MRN SYN-0783781) whose ambulatory monitor shows paroxysmal atrial fibrillation.
+
+## Your Task
+
+1. **Review the monitoring results and history**
+   - Review the patch monitor report, the echocardiogram and current medications
+   - Review the neurology history and other specialty notes
+
+2. **Assess stroke and bleeding risk**
+   - Calculate a stroke-risk score
+   - Identify contraindications to the usual stroke-prevention therapy
+
+3. **Develop and enter the management plan**
+   - Place the medication, diagnostic or referral orders you judge indicated for stroke prevention and rhythm management
+
+4. **Document your assessment**
+   - Summarize the risk assessment, the stroke-prevention strategy and the reasons for it
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/af_stroke_prevention_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

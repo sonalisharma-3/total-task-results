@@ -1,0 +1,11 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-f97bfcaa",
+  "started": "2026-12-17T02:52:29.416Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:54:04.210Z",
+  "seconds": 95
+}

@@ -1,0 +1,11 @@
+{
+  "task": "opioid_use_disorder",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-8c1b92a1",
+  "started": "2026-12-17T03:56:22.240Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:02:04.704Z",
+  "seconds": 342
+}

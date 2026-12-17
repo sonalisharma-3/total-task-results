@@ -1,0 +1,20 @@
+### Clinical Evaluation & Management Summary (`Patient/sr-246`, MRN `SYN-0059342`)
+
+1. **History Review**
+   - **Exposures & Contacts:** Spent the weekend of May 30–31, 2024 at a hotel and used a hot tub for several hours each evening (~24–48 hours before rash onset on June 1, 2024). Two friends who used the same hot tub developed similar itchy bumps.
+   - **Symptoms & Exam:** Two-day history of pruritic erythematous lesions without fever, chills, ear pain (otitis externa), eye symptoms, breast tenderness (mastitis), angioedema, dyspnea, or systemic symptoms. Afebrile (`36.9 °C`, HR `72 /min`, BP `122/76 mmHg`), otherwise healthy and immunocompetent, with scattered 3–6 mm follicular erythematous papules and pustules across the trunk, buttocks, and proximal thighs—densest in the swimsuit-covered area—without fluctuance/abscess, cellulitis, or lymphadenopathy.
+   - **Medications & Allergies:** Taking no current medications; reports no known drug allergies at clinic intake (no prior structured `AllergyIntolerance` record on file).
+   - **Patient Request:** Requested an antibiotic prescription to clear the rash quickly before a wedding next week.
+
+2. **Diagnosis & Expected Course**
+   - **Diagnosis:** **Hot tub folliculitis (*Pseudomonas aeruginosa* folliculitis / pseudomonal folliculitis)**.
+   - **Expected Course:** Benign, **self-limited** superficial follicular infection in immunocompetent hosts that typically resolves spontaneously within **7 to 10 days (1–2 weeks)** without scarring once exposure to the contaminated water ceases—meaning natural improvement/resolution is expected ahead of next week's wedding without antibiotic treatment.
+
+3. **Treatment Plan & Order Decision**
+   - **Medication / Diagnostic Orders:** **None indicated (0 EHR orders placed).** Uncomplicated *Pseudomonas aeruginosa* hot tub folliculitis in an afebrile, immunocompetent adult without cellulitis, abscess, mastitis, or systemic illness does not benefit from oral or topical antibiotics (anti-pseudomonal fluoroquinolones such as ciprofloxacin do not shorten the course and carry unnecessary risks of GI upset, photosensitivity, tendinopathy, *C. difficile*, and resistance; standard anti-staphylococcal beta-lactams lack *Pseudomonas* activity; corticosteroids may worsen bacterial folliculitis).
+   - **Supportive Care:** Avoid further use of the implicated hot tub until drained, cleaned, and properly chlorinated/brominated; launder the swimsuit in hot soapy water and dry completely; gently cleanse affected skin with mild soap and water; wear loose breathable clothing; avoid scratching, picking, squeezing lesions, or shaving over affected skin; use cool damp (or dilute white vinegar/acetic acid) compresses and optional OTC antipruritic measures (e.g., soothing anti-itch lotion or OTC non-sedating oral antihistamine) as needed for itching.
+   - **Return Precautions:** Return or seek prompt medical evaluation if lesions fail to improve or persist beyond 7–10 days, continue to spread despite avoiding the hot tub, or if any warning signs of secondary/deep/systemic infection arise—including fever ($\ge 38.0\text{ }^\circ\text{C}$ / $100.4\text{ }^\circ\text{F}$) or chills, spreading erythema/warmth/swelling/pain (cellulitis), painful fluctuant nodules/abscesses or purulent drainage, tender lymphadenopathy, or new ear pain, eye symptoms, or breast tenderness; seek emergency care for severe systemic symptoms, facial/throat swelling, or difficulty breathing.
+
+4. **Verification of Persisted EHR Work**
+   - **Signed Clinical Note:** `DocumentReference/5f59cd46-6bfb-475a-9bc0-b4a4f814a831` (*Family Medicine Outpatient Clinic Visit - Pruritic Papular Rash Evaluation*, LOINC `11506-3` Progress note), authored and signed (`docStatus: "final"`) by **Ambrose Kettering, MD (`Practitioner/dr-ambrose-kettering`)** at `2024-06-03T15:00:00+00:00` on branch `hcua-mac-an-carbon-d00272b1`.
+   - **Orders & Inbox:** Verified `0` `MedicationRequest` / `ServiceRequest` orders and `0` open inbox/task items.

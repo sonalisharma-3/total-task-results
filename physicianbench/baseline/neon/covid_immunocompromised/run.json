@@ -1,0 +1,11 @@
+{
+  "task": "covid_immunocompromised",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-61441d41",
+  "started": "2026-12-17T03:31:48.459Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:36:21.311Z",
+  "seconds": 273
+}

@@ -1,0 +1,11 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-4ac5595b",
+  "started": "2026-12-17T03:11:58.982Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:15:23.903Z",
+  "seconds": 205
+}

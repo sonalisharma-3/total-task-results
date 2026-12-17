@@ -1,0 +1,11 @@
+{
+  "task": "sr302_mds_progressed_very_high_risk_azacitidine_not_chelation",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-b44cf7a3",
+  "started": "2026-12-17T02:44:34.803Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:48:55.538Z",
+  "seconds": 261
+}

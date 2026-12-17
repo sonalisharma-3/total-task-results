@@ -1,0 +1,24 @@
+{
+  "task": "ECG-12",
+  "category": "ECG",
+  "family": "ECG-SUMMARY",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-ecg-12-f6f808",
+  "started": "2026-12-16T21:28:07.631Z",
+  "setup": "branch sandbox-e150-an-sonnet-ecg-12-f6f808 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 12,
+  "turns": 2,
+  "cost_usd": 0.0315411,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__ecg_list_and_triage": 1
+  },
+  "tool_calls_total": 1,
+  "answer_parsed": true
+}

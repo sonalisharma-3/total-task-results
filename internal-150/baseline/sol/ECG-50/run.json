@@ -1,0 +1,27 @@
+{
+  "task": "ECG-50",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-ecg-50-92e6d2",
+  "started": "2026-12-16T17:35:07.189Z",
+  "setup": "branch sandbox-e150-sol-ecg-50-92e6d2 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 99,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 28,
+    "browser_click": 5,
+    "browser_type": 1,
+    "browser_press_key": 1,
+    "browser_wait_for": 2
+  },
+  "tool_calls_total": 38,
+  "answer_parsed": true
+}

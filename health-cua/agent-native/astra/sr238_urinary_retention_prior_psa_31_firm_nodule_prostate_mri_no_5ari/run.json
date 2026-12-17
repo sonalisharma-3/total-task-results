@@ -1,0 +1,10 @@
+{
+  "task": "sr238_urinary_retention_prior_psa_31_firm_nodule_prostate_mri_no_5ari",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-9d32a62d",
+  "started": "2026-12-16T21:46:20.482Z",
+  "exit": 0,
+  "seconds": 45
+}

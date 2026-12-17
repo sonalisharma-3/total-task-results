@@ -1,0 +1,10 @@
+{
+  "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-b556b387",
+  "started": "2026-12-16T21:36:02.355Z",
+  "exit": 0,
+  "seconds": 49
+}

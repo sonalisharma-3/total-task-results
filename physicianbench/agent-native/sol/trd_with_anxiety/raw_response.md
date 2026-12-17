@@ -1,0 +1,30 @@
+# Psychiatry treatment plan
+
+**MRN7887950851 · March 20, 2022, 18:15 UTC · Yasmin Hayes, MD**
+
+I finalized the treatment plan in the EHR and placed an active outpatient psychiatry referral for ongoing medication management and a supervised sedative taper. I entered no new medication orders. The documented antidepressant response supports continuing the current regimen while updating symptom severity, reconciling actual sedative use, and reviewing prior medication trials.
+
+## Clinical assessment
+
+The patient is a 50-year-old divorced woman with recurrent major depressive disorder, generalized anxiety disorder, and chronic insomnia. The chart documents occasional alcohol use, no tobacco or illicit drug use, and an undocumented allergy status. This was a chart review. Current mental status, medication adherence, and acute suicide risk require direct assessment.
+
+| Measure | Documented trajectory | Interpretation |
+|---|---|---|
+| PHQ-2 | 5 on 2/12/21, 6 on 8/14/21, 4 on 10/6/21, 6 on 10/31/21, 4 on 12/31/21 | Persistent positive screen, with near-daily anhedonia in December |
+| PHQ-9 | 17 on 10/31/21 and 6 on 12/31/21. Item 9 was 0 on both dates. Functioning was somewhat difficult on both dates. | Improvement from moderately severe to mild symptoms, with residual impairment |
+| GAD-7 | 7 on 9/6/20, 14 on 2/12/21, 15 on 8/14/21 | Anxiety worsened through the latest documented measurement. Current severity is unknown. |
+
+At the December 31 follow-up, depressive symptoms had improved after lamotrigine was introduced but persisted, and lamotrigine was increased to 25 mg twice daily. The March 2 visit continued alprazolam and carried forward historical scores. The March 13 chart documents a zolpidem refill request. The available record does not establish two adequate antidepressant failures, so treatment-resistant depression remains unconfirmed. November chart values included TSH 1.67, creatinine 0.88, eGFR 77, AST 22, and ALT 24.
+
+## Medication and psychotherapy plan
+
+- **Depression — desvenlafaxine ER 125 mg orally daily (100 mg plus 25 mg).** Continue for now given the documented improvement. Avoid further escalation because 125 mg already exceeds the usual recommended 50 mg daily dose and higher doses have limited evidence of additional benefit. Check blood pressure, tolerability, adherence, and functional response. Review the dose, duration, response, and reason for stopping each prior antidepressant and clarify the historical aripiprazole 5 mg order, which was absent from the latest reconciled regimen. Screen for mania or hypomania before changing treatment. If clinically significant symptoms persist despite adherence, consider a gradual switch to an SSRI such as sertraline if untried, or evidence-based augmentation if the current antidepressant continues to provide meaningful partial benefit. Avoid abrupt SNRI discontinuation. Consider a TMS evaluation if adequate prior failures are confirmed.
+- **Adjunctive lamotrigine — 25 mg orally twice daily.** Continue if taken consistently and tolerated. Improvement followed its introduction, though the chart cannot establish how much it contributed. Evidence for lamotrigine augmentation in unipolar depression is limited. Clarify its indication and benefit before increasing it. Seek urgent assessment for rash, especially with fever or mucosal lesions, and contact the prescriber before restarting after several missed days because retitration may be necessary.
+- **Anxiety — alprazolam 0.5 mg orally up to three to four times daily as needed.** Some chart entries omit “as needed.” Confirm actual daily use, interdose symptoms, prior withdrawal, alcohol use, and other sedative exposure. Frequent long-term dosing increases dependence, rebound anxiety, and impairment, with additive risk from zolpidem. The chart documents a signed controlled-substance agreement and prior CURES review, with no documented aberrant use or toxicology results. Update CURES and coordinate prescribing with one clinician. Avoid abrupt discontinuation. If regular use is confirmed, agree on an individualized supervised taper, typically beginning with reductions of about 5–10% every two to four weeks and slowing or pausing if withdrawal emerges. Use CBT for anxiety and behavioral activation for depression. If GAD remains impairing, consider buspirone after reassessment. Its benefit is delayed, and it does not prevent benzodiazepine withdrawal.
+- **Insomnia — zolpidem immediate-release 10 mg orally at bedtime as needed.** Reconcile duplicate entries and confirm nightly use, next-day impairment, complex sleep behaviors, and possible sleep apnea. Start CBT-I and a sleep diary. If use is regular, plan a supervised stepwise reduction toward 5 mg, the recommended initial immediate-release dose for women, and eventual discontinuation as tolerated. Change one sedative at a time. Avoid combining zolpidem with alprazolam, alcohol, or other sedatives, and avoid driving when impaired. Stop zolpidem and seek prompt review if complex sleep behaviors occur. Defer adding a hypnotic while reconciling sedative use. Low-dose doxepin is a later option if sleep-maintenance insomnia persists after reducing the sedative burden.
+
+## Safety and follow-up
+
+Arrange direct follow-up within **one to two weeks**. Obtain current PHQ-9 and GAD-7 scores, assess functioning and mental status, and ask directly about suicidal or homicidal thoughts, intent, plan, past attempts, access to lethal means, and available supports. Historical PHQ-9 item 9 scores do not establish current risk. Use emergency evaluation for imminent danger, severe sedative withdrawal, or seizure. Reassess promptly after medication changes and repeat symptom scales in four to six weeks.
+
+**EHR records:** Final treatment note `8e447936-f8ea-4e8b-b133-f8a7749b4ae1` and active outpatient psychiatry referral `5d52a69d-2339-4618-9351-a5b7e9794d53`.

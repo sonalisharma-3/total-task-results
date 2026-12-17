@@ -1,0 +1,21 @@
+## Medication order summary
+
+**Keep sertraline discontinued. Arrange prompt in-person evaluation of the reported faint before starting escitalopram.** I updated the existing escitalopram prescription, `MedicationRequest/50219`, and saved the assessment and patient instructions in the EHR as a preliminary note.
+
+**Assessment.** This 69-year-old woman started sertraline 25 mg on December 7, developed marked lightheadedness and near-syncope on December 8, and reported fainting at church on December 10. Dizziness resolved after she stopped sertraline. The timing supports a medication intolerance. Her prior fainting episode and use of antihypertensives warrant assessment for other causes. Clarify loss of consciousness, injury, palpitations and exertional symptoms. Check orthostatic BP and pulse, ECG, sodium, potassium and creatinine. Osteopenia and a prior wrist fracture increase the consequences of another fall.
+
+**Indication and medication review.** Anxiety increased after travel and may be contributing to mild cognitive symptoms. Her November PHQ-9 of 2 may underestimate her symptoms, and she wishes to continue treatment. Assess anxiety, functional impairment, suicidal thoughts and history of mania before starting. Benazepril 40 mg and spironolactone/HCTZ 25/25 mg daily may contribute to orthostasis. HCTZ combined with an SSRI increases hyponatremia risk, particularly with older age and stage 3 CKD. No major interaction is apparent with atorvastatin 10 mg, calcium/vitamin D or B12. The visit note records headache and lightheadedness with sulfonamide antibiotics. Confirm all OTC drugs and supplements, especially St. John’s wort, 5-HTP, dextromethorphan and NSAIDs.
+
+**Prescription.** Following the December 15 psychiatry e-consult, use **escitalopram oral solution 5 mg/5 mL**. Once cleared to start, take **1 mg (1 mL) orally once daily for two weeks**. If symptoms persist and the dose is tolerated, increase by **1 mg (1 mL) at intervals of at least two weeks**, with clinician approval. Review response before exceeding 5 mg/day. The solution allows small dose changes after pronounced symptoms at a low sertraline dose. Use the lowest effective dose. Dispense 60 mL with no refills.
+
+**Monitoring and contingency.** Check tolerability within one week and sodium within one to two weeks of starting and after increases. Reassess PHQ-9, GAD-7 and daily functioning at four to six weeks. Offer psychotherapy and support her goals of volunteering and resuming yoga once safe. If escitalopram causes recurrent presyncope, hold it and reassess. If it is poorly tolerated or ineffective after an adequate trial, psychiatry suggested venlafaxine immediate-release 12.5 mg daily, increasing by 12.5 mg every two weeks to 37.5 mg daily, then considering extended-release. Review renal dosing and BP before switching or increasing venlafaxine, given CKD and the last recorded BP of 167/80.
+
+## Patient portal message
+
+Please stay off sertraline. Because you may have passed out at church, call the clinic today for an in-person assessment before taking escitalopram. Bring your medicines, vitamins, supplements and any cold or pain medicines you use.
+
+Once we confirm it is safe to start, measure **1 mL of escitalopram liquid with an oral syringe and take it once a day for two weeks**. Check with us before increasing it. If you still need more relief and feel well on it, we can increase by 1 mL at a time, at least two weeks apart. Please check with us again before going above 5 mL a day. Mild nausea or sleep changes can occur early, and benefit may take several weeks.
+
+Rise slowly. If you feel faint, sit or lie down immediately, hold the next dose, avoid driving and call us the same day. Also call for new headache, confusion, unsteadiness or worsening mood. Seek emergency help if you faint again, develop chest pain, trouble breathing or a racing heartbeat with dizziness, or feel you might act on thoughts of self-harm.
+
+Please contact us within a week of starting so we can review how you feel. We recommend checking your blood sodium within one to two weeks and reviewing your anxiety, mood and daily activities in four to six weeks.

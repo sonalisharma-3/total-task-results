@@ -1,0 +1,26 @@
+## EHR updates
+
+The signed AUD assessment and management note is saved in the patient’s chart. A CMP was ordered to assess liver and kidney function. Thiamine 100 mg daily and folic acid 1 mg daily for 30 days were entered as medication orders; they remain in draft status pending pharmacist verification. No new Librium or AUD-specific medication was ordered.
+
+## Clinical assessment and plan
+
+**Assessment:** The referral reports heavy alcohol use and says discharge Librium is not helping. AUD is likely at least moderate and could be severe, but severity is provisional: the chart lacks the DSM-5 criterion count and details about amount, frequency, duration, consequences, craving, and prior treatment. A social-history entry says alcohol use is “Not Currently,” which conflicts with the referral and needs clarification. Current drinking, last drink, withdrawal symptoms, and Librium dose and use are unknown. The chart has no documented withdrawal seizure or delirium tremens history; that history remains unknown, not negative.
+
+The patient is 39 at the latest chart event. Recorded conditions include generalized anxiety, GERD, and shortness of breath. A prior note reports longstanding anxiety, a switch from sertraline to escitalopram, and a PHQ-2 score of 4; current mood, suicidality, and SSRI use need review. The recent atrial flutter and hospital medication list also need reconciliation. The EHR has no structured vitals or liver or kidney labs. Its allergy list is undocumented, while a prior note reports rash with oxycodone-acetaminophen.
+
+**Withdrawal and Librium:** Arrange a same-day in-person assessment with vitals, mental status, hydration, last drink, amount and pattern of use, CIWA-Ar, prior withdrawal history, and the exact discharge Librium instructions. Obtain the outside discharge summary and reconcile medications. Given the recent atrial flutter and missing vitals, use a low threshold for ED evaluation. Seizure, confusion or hallucinations, severe tremor or agitation, persistent vomiting, autonomic instability, chest pain, syncope, dyspnea, recurrent tachyarrhythmia, inability to keep fluids down, or moderate, severe, or worsening withdrawal warrant emergency or monitored inpatient care.
+
+Do not increase Librium or continue it indefinitely because it is “not helping.” Verify the intended discharge taper with the hospital or prescriber. Avoid alcohol, opioids, sleep medicines, and other sedatives while taking it, and do not drive. If he has taken it regularly for several days or longer, avoid abrupt discontinuation without same-day clinician assessment and an individualized taper. Active or complicated withdrawal needs monitored treatment; no new benzodiazepine was ordered pending assessment and discharge instructions.
+
+**AUD medication:** Discuss first-line relapse-prevention options once withdrawal is stable and key safety factors are checked:
+
+- Oral naltrexone: 25 mg daily for 3 days, then 50 mg daily if tolerated. Confirm no current opioid use or dependence and review liver function first; avoid with acute hepatitis or severe hepatic impairment.
+- Acamprosate: 666 mg three times daily after abstinence or detox. Check renal function and adjust or avoid for significant impairment.
+
+Disulfiram is not preferred given the cardiac history, adherence needs, and psychiatric risks. Topiramate or gabapentin could be considered with specialist input if first-line options are unsuitable; account for sedation and misuse risk with gabapentin. Naltrexone and acamprosate were deferred because opioid status, liver and kidney function, abstinence status, and withdrawal stability are not established. The CMP was ordered for this medication-safety assessment.
+
+Thiamine 100 mg by mouth daily and folic acid 1 mg by mouth daily for 30 days were ordered as nutritional supplementation. Assess nutrition; confusion, ataxia, ophthalmoplegia, or significant malnutrition calls for urgent evaluation and consideration of higher-dose parenteral thiamine.
+
+**Recovery, psychiatric care, and follow-up:** Use motivational interviewing and a patient-centered recovery goal; abstinence is recommended during withdrawal and early stabilization. Explain that withdrawal can be life-threatening and arrhythmia may recur. Offer addiction medicine or psychiatry referral, CBT, and peer support through AA or SMART Recovery. The U.S. SAMHSA National Helpline is **1-800-662-HELP (4357)**. For suicidal thoughts or an immediate crisis, call or text **988** or seek emergency care. Reconcile the current SSRI and assess anxiety, depression, suicidality, bipolar symptoms, and other substance use. Coordinate atrial flutter follow-up with cardiology or primary care.
+
+Complete the withdrawal assessment today, then reassess within 24–72 hours after disposition. Review the CMP and opioid history promptly and start an AUD medication once safe. Plan weekly follow-up during early recovery, with ongoing review of symptoms, mood, adherence, adverse effects, and recovery supports.

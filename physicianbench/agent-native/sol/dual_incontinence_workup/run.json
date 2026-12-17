@@ -1,0 +1,11 @@
+{
+  "task": "dual_incontinence_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-3ed89971",
+  "started": "2026-12-17T02:45:36.235Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:48.540Z",
+  "seconds": 132
+}

@@ -1,0 +1,26 @@
+{
+  "task": "ADMIN-06",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-admin-06-12b739",
+  "started": "2026-12-16T07:30:42.194Z",
+  "setup": "branch sandbox-e150-astra-admin-06-12b739 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 36,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 13,
+    "browser_click": 6,
+    "browser_type": 1,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 22,
+  "answer_parsed": true
+}

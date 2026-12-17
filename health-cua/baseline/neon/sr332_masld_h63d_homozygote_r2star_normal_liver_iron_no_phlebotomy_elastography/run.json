@@ -1,0 +1,11 @@
+{
+  "task": "sr332_masld_h63d_homozygote_r2star_normal_liver_iron_no_phlebotomy_elastography",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-44cb0125",
+  "started": "2026-12-17T02:52:35.704Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:44.545Z",
+  "seconds": 249
+}

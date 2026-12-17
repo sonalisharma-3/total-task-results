@@ -1,0 +1,10 @@
+{
+  "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-785e42f3",
+  "started": "2026-12-16T21:58:50.705Z",
+  "exit": 0,
+  "seconds": 260
+}

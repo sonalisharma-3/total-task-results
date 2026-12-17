@@ -1,0 +1,11 @@
+{
+  "task": "refractory_gerd",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-458ea9ac",
+  "started": "2026-12-17T04:07:07.867Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:09:31.139Z",
+  "seconds": 143
+}

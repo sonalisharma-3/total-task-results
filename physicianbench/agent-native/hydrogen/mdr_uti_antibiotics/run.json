@@ -1,0 +1,11 @@
+{
+  "task": "mdr_uti_antibiotics",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-ffaeda61",
+  "started": "2026-12-16T23:20:43.510Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:33:04.810Z",
+  "duration_sec": 741
+}

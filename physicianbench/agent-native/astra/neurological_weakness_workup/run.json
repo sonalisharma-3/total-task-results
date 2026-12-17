@@ -1,0 +1,11 @@
+{
+  "task": "neurological_weakness_workup",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-1eecc7f0",
+  "started": "2026-12-17T03:00:19.400Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:01:18.719Z",
+  "seconds": 59
+}

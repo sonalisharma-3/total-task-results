@@ -1,0 +1,1 @@
+{"heart_rate": 96, "prior_ecg_count": 2}

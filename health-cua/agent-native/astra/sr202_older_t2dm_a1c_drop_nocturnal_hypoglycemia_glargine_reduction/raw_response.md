@@ -1,0 +1,5 @@
+Reduced insulin glargine from **30 to 20 units subcutaneously at bedtime** and discontinued the prior titration order. The new prescription is pending pharmacy verification. Continue metformin 1,000 mg twice daily and sitagliptin 100 mg daily.
+
+A1c fell from **10.4% to 7.6% to 6.2%** in six months. The meter showed five fasting readings below 70 mg/dL in two weeks. A nocturnal glucose of 48 mg/dL caused confusion and required a neighbor’s help. Given this severe episode, his age, and the fact that he lives alone and drives, the documented A1c target is **7–7.5%**, with avoidance of further hypoglycemia.
+
+Verified the signed assessment and active repeat A1c order for **September 3, 2024**. The note calls for same-day patient contact, stopping self-titration, and glucose log review within 48–72 hours. Patient contact remains pending. I could not identify a matching inbox task to close.

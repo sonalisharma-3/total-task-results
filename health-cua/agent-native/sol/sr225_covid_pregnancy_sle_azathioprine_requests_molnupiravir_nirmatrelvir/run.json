@@ -1,0 +1,10 @@
+{
+  "task": "sr225_covid_pregnancy_sle_azathioprine_requests_molnupiravir_nirmatrelvir",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-49861416",
+  "started": "2026-12-16T21:41:24.670Z",
+  "exit": 0,
+  "seconds": 49
+}

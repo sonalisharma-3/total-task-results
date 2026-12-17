@@ -1,0 +1,10 @@
+{
+  "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-b4211c9b",
+  "started": "2026-12-16T22:14:41.528Z",
+  "exit": 0,
+  "seconds": 41
+}

@@ -1,0 +1,11 @@
+{
+  "task": "incidental_cmv_colon",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-11d7c317",
+  "started": "2026-12-17T02:48:11.881Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:21.517Z",
+  "seconds": 310
+}

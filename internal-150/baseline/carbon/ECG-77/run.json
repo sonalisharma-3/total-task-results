@@ -1,0 +1,27 @@
+{
+  "task": "ECG-77",
+  "category": "ECG",
+  "family": "ECG-SUMMARY",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-ecg-77-ca2210",
+  "started": "2026-12-16T17:50:03.733Z",
+  "setup": "branch sandbox-e150-carbon-ecg-77-ca2210 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 145,
+  "turns": 27,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 13,
+    "browser_click": 8,
+    "browser_type": 2,
+    "browser_wait_for": 2
+  },
+  "tool_calls_total": 26,
+  "answer_parsed": true
+}

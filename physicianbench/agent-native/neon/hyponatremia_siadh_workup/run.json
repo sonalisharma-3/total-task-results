@@ -1,0 +1,11 @@
+{
+  "task": "hyponatremia_siadh_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-1f7dae13",
+  "started": "2026-12-17T02:53:02.783Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:53.914Z",
+  "seconds": 291
+}

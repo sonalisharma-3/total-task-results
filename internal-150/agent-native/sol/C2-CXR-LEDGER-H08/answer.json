@@ -1,0 +1,18 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "type": "central_venous_catheter",
+        "position": "Right tunneled catheter with tip projecting at the cavoatrial junction",
+        "change": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 2,
+    "regions": [
+      "Left upper lung zone: ill-defined and nodular opacities",
+      "Right midlung zone: nodular opacity corresponding to the superior segment of the right lower lobe"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\n  \"devices\": [\n    {\n      \"type\": \"central_venous_catheter\",\n      \"position\": \"Right tunneled catheter with tip projecting at the cavoatrial junction\",\n      \"change\": \"unchanged\"\n    }\n  ],\n  \"regions_of_abnormality\": 2,\n  \"regions\": [\n    \"Left upper lung zone: ill-defined and nodular opacities\",\n    \"Right midlung zone: nodular opacity corresponding to the superior segment of the right lower lobe\"\n  ],\n  \"urgent\": false\n}"
+}

@@ -1,0 +1,5 @@
+I signed the June 3 visit note for **Patient/sr-341**. Two fasting morning testosterone results, 238 ng/dL on May 14 and 226 ng/dL on May 28, together with compatible symptoms, support hypogonadism. I deferred testosterone pending hematocrit, updated PSA and contraindication review.
+
+I verified four active laboratory orders: CBC, fasting lipid panel, baseline CMP and repeat CMP for June 17. The EHR recorded its current system timestamp on the orders. The intended testing dates appear in the order reasons.
+
+**Outstanding:** Losartan, sildenafil and topical lidocaine/prilocaine were documented but remain unprescribed. The workstation required formulary selection and rejected free-text prescribing. I created coordination tasks for the prescriptions, baseline PSA, and June 17 and July 1 visits. The PSA order and appointment bookings remain unverified. The inbox counter showed zero items.

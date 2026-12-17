@@ -1,0 +1,11 @@
+{
+  "task": "travel_parasitic_infection",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-705ed49e",
+  "started": "2026-12-17T03:15:58.103Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:18:34.783Z",
+  "seconds": 157
+}

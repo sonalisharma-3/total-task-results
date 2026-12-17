@@ -1,0 +1,11 @@
+{
+  "task": "sr296_depression_after_sertraline_child_pugh_b_cirrhosis_no_duloxetine",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-1d572bdb",
+  "started": "2026-12-17T02:42:40.842Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:51.963Z",
+  "seconds": 131
+}

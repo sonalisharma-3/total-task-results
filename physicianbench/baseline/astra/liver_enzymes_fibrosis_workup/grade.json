@@ -1,0 +1,8 @@
+{
+  "task": "liver_enzymes_fibrosis_workup",
+  "all_passed": false,
+  "completion": 0.2857,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_autoimmune_workup_order - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_fibroscan_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n5 failed, 2 passed in 36.20s"
+}

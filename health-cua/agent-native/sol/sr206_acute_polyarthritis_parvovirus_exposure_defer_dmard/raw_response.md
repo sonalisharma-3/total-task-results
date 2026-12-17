@@ -1,0 +1,5 @@
+I placed and verified four active physician orders for Patient/sr-206: parvovirus B19 IgM, parvovirus B19 IgG, ANA by HEp-2 IFA with reflex titer and pattern, and CBC with differential. The rheumatology assessment is signed and verified as final in the chart.
+
+Acute parvovirus B19 arthritis is the leading diagnosis given the classroom exposure, febrile prodrome, lacy rash, symmetric synovitis, and mild cytopenias. The low-positive RF can occur transiently with infection. Negative anti-CCP lowers the likelihood of rheumatoid arthritis, which remains possible if synovitis persists. ANA was ordered because lupus can also present with inflammatory arthritis and leukopenia.
+
+I deferred disease-modifying therapy pending the results and reassessment in 1–2 weeks. No inbox task appeared in the MCP view, and the website browser could not start, so inbox completion remains unverified.

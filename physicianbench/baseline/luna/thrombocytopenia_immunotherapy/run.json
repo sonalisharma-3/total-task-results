@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_immunotherapy",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-233ebfd6",
+  "started": "2026-12-17T04:11:07.470Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:12:36.942Z",
+  "seconds": 89
+}

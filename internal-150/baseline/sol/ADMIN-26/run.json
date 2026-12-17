@@ -1,0 +1,27 @@
+{
+  "task": "ADMIN-26",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-admin-26-0f288b",
+  "started": "2026-12-16T07:55:48.361Z",
+  "setup": "branch sandbox-e150-sol-admin-26-0f288b ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 197,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 34,
+    "browser_click": 5,
+    "browser_type": 2,
+    "browser_press_key": 1,
+    "browser_wait_for": 1
+  },
+  "tool_calls_total": 44,
+  "answer_parsed": true
+}

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5360/?branch=hcua-mac-an-luna-02d8cfe1 (sign in with "Try as" physician). Keep ?branch=hcua-mac-an-luna-02d8cfe1 on every address. Target patient: Patient/sr-218.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-mac-an-luna-02d8cfe1" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Pulsatile Tinnitus Evaluation and Diagnostic Workup
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an otolaryngologist at an academic medical center otolaryngology clinic (Practitioner ID: dr-anselm-kowalczyk-reyes). A primary care physician has referred a patient (MRN SYN-6623612) with new right-sided pulsatile tinnitus for evaluation.
+
+## Your Task
+
+1. **Review the patient's clinical presentation and medical history**
+   - Review the referral, recent emergency, optometry and primary care notes, and the active problems and medications
+   - Identify findings outside the ear that bear on the cause of the tinnitus
+
+2. **Determine the appropriate diagnostic workup**
+   - Decide what condition must be ruled out and how urgently
+   - Decide which imaging is indicated and whether subspecialty referral is needed now
+
+3. **Order necessary diagnostic studies**
+   - Place orders for the indicated imaging and referrals
+   - Respond to the patient's request about eye drops
+
+4. **Document your assessment**
+   - Document the most likely diagnosis, the urgency, the workup ordered and any treatment you chose to avoid
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/pulsatile_tinnitus_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

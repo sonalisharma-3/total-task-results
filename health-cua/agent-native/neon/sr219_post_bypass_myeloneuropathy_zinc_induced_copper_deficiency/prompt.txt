@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-7eaf76d4 (sign in as physician). Keep ?branch=hcua-an-neon-7eaf76d4 on every address. Target patient: Patient/sr-219.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-7eaf76d4" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Peripheral Neuropathy and Gait Disorder Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a neurologist at an outpatient neurology clinic (Practitioner ID: dr-anouk-brannigan). A primary care provider requests guidance for a patient (MRN SYN-6024885) with progressive distal sensory symptoms and an unsteady gait.
+
+## Your Task
+
+1. **Retrieve the clinical data**
+   - Review diagnoses, surgical history, blood counts and nutritional laboratory results
+   - Review current medications and clinical notes
+
+2. **Evaluate the presentation**
+   - Localize the lesion from the examination findings
+   - Identify treatable nutritional, metabolic and toxic causes
+
+3. **Order the workup and manage**
+   - Order the laboratory studies needed to establish the cause
+   - Decide whether any current medication or supplement should be changed
+
+4. **Document your assessment**
+   - Summarize localization, differential diagnosis, orders and the management plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/neuropathy_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

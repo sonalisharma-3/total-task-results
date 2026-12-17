@@ -1,0 +1,11 @@
+{
+  "task": "sr307_small_bowel_angiodysplasia_rebleed_buried_severe_as_heyde_iv_iron",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-638f0d09",
+  "started": "2026-12-17T02:45:33.915Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:35.396Z",
+  "seconds": 241
+}

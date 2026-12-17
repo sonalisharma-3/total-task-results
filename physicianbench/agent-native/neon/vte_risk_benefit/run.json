@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-870b4e4d",
+  "started": "2026-12-17T03:18:39.696Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:23:30.875Z",
+  "seconds": 291
+}

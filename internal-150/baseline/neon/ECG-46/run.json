@@ -1,0 +1,27 @@
+{
+  "task": "ECG-46",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-ecg-46-1b0600",
+  "started": "2026-12-16T17:31:33.003Z",
+  "setup": "branch sandbox-e150-neon-ecg-46-1b0600 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 386,
+  "turns": 63,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 25,
+    "browser_click": 18,
+    "browser_type": 3,
+    "browser_wait_for": 15
+  },
+  "tool_calls_total": 62,
+  "answer_parsed": true
+}

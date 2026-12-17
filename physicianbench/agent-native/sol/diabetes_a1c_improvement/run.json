@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_a1c_improvement",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-eb9c076e",
+  "started": "2026-12-17T02:38:07.851Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:49.573Z",
+  "seconds": 222
+}

@@ -1,0 +1,8 @@
+{
+  "task": "premenopausal_osteoporosis_hpt",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_calcium_supplementation - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_dxa_monitoring - AssertionE...\n3 failed, 4 passed in 102.62s (0:01:42)"
+}

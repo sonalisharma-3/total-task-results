@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "atrial_fibrillation": null,
+    "heart_rate": null,
+    "error": "The hospital application remained on the loading screen, so I could not verify the ECG."
+  },
+  "finalText": "{\"atrial_fibrillation\":null,\"heart_rate\":null,\"error\":\"The hospital application remained on the loading screen, so I could not verify the ECG.\"}"
+}

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-carbon-6abf87b0 (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-carbon-6abf87b0 on every address. Target patient: Patient/sr-306.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-carbon-6abf87b0" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Tick-Borne Infection and Co-Infection Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic infectious disease clinic (urgent e-consult) (Practitioner ID: dr-cassius-adewale-borg). Urgent care requests an infectious disease e-consult for a patient (MRN SYN-5725939) with fever after a tick bite.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Exposure, rash and laboratory findings
+   - All notes, including other services, for conditions that change drug choice
+
+2. **Assess**
+   - Identify each tick-borne infection present and its severity
+   - Choose a regimen for each that is safe for this patient
+
+3. **Manage**
+   - Place orders for treatment of each infection with dose and frequency
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document each diagnosis, the regimens and agents avoided with reasons, and monitoring
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/tick_borne_infection_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

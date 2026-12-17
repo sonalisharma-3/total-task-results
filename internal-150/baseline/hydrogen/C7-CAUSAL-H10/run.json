@@ -1,0 +1,24 @@
+{
+  "task": "C7-CAUSAL-H10",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-c7-causal-h10-d5501d",
+  "started": "2026-12-17T04:44:33.799Z",
+  "setup": "branch sandbox-e150-hydrogen-c7-causal-h10-d5501d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 475,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 58,
+    "call_mcp_tool": 70
+  },
+  "tool_calls_total": 128,
+  "answer_parsed": true
+}

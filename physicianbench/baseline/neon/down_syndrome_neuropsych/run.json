@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-4de2aee9",
+  "started": "2026-12-16T22:52:32.958Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:59:54.228Z",
+  "duration_sec": 441
+}

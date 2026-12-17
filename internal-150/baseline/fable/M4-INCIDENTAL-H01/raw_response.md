@@ -1,0 +1,1 @@
+Still hunting for the prior-authorization step: the audit log shows payer checks happen from the Patient Portal view, so I'm reopening it.

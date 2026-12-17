@@ -1,0 +1,5 @@
+I signed the infectious diseases assessment for MRN SYN-8143624 and verified its final status. The diagnosis is **acute hepatic fascioliasis due to *Fasciola hepatica***. The positive serology, eosinophilia and subcapsular liver tracks support the migratory phase, when stool ova testing can still be negative.
+
+**The prescription remains unsigned.** The EHR formulary returned no match for triclabendazole or Egaten and rejected free-text prescribing. I created a pharmacy and travel medicine task to obtain **triclabendazole 750 mg orally with food, repeated once 12 hours later** (10 mg/kg per dose at 75 kg). Praziquantel is ineffective against Fasciola.
+
+The signed note documents follow-up CBC with differential and liver tests in 2–4 weeks, stool testing at 1–2 months and repeat liver imaging at 2–3 months. The signed-reports inbox was empty. The medication-access task remains open.

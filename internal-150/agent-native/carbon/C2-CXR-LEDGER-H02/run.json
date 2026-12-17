@@ -1,0 +1,24 @@
+{
+  "task": "C2-CXR-LEDGER-H02",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-carbon-c2-cxr-ledger-h02-2a2a50",
+  "started": "2026-12-17T04:39:46.971Z",
+  "setup": "branch sandbox-e150-an-carbon-c2-cxr-ledger-h02-2a2a50 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 146,
+  "turns": 1,
+  "quota_hit": false,
+  "tool_calls": {
+    "read_file": 8,
+    "call_mcp_tool": 3
+  },
+  "tool_calls_total": 11,
+  "answer_parsed": false
+}

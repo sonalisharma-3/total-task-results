@@ -1,0 +1,11 @@
+{
+  "task": "snri_to_ssri_titration",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-13d5a04a",
+  "started": "2026-12-17T03:10:40.354Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:11:41.754Z",
+  "seconds": 61
+}

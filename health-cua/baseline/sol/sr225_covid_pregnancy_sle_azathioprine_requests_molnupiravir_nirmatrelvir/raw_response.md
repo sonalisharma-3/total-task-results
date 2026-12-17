@@ -1,0 +1,3 @@
+I signed and verified the infectious disease assessment and plan for Patient/sr-225. The note recommends starting Paxlovid within five days of symptom onset at nirmatrelvir 300 mg plus ritonavir 100 mg orally twice daily for five days. It explains why molnupiravir should be avoided during pregnancy and documents remdesivir as the fallback if Paxlovid cannot be obtained promptly.
+
+**The antiviral order remains unsigned.** The EHR returned no selectable Paxlovid product under either the brand or generic name and rejected free-text prescribing. The patient response is documented in the note, and direct outreach remains pending. The physician inbox showed zero items, so there was no item available to mark done.

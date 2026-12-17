@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_incidentaloma",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-an-carbon-75057122",
+  "started": "2026-12-16T23:54:08.810Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:03:03.668Z",
+  "duration_sec": 535
+}

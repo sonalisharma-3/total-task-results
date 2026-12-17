@@ -1,0 +1,11 @@
+{
+  "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-452d8d56",
+  "started": "2026-12-17T02:40:42.202Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:25.011Z",
+  "seconds": 103
+}

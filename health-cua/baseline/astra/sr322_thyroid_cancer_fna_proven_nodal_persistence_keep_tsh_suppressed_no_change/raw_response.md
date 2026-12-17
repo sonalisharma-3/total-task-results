@@ -1,0 +1,5 @@
+**Continue levothyroxine 137 mcg daily.** The left level IV node is biopsy-proven metastatic papillary thyroid carcinoma, establishing a **structurally incomplete response**. The current TSH of **0.06 mIU/L** meets the suppression target of **<0.1 mIU/L**. She reports no symptoms of excess thyroid hormone, has no documented arrhythmia, and has normal femoral-neck bone density.
+
+At 66 kg, the current dose is **2.08 mcg/kg/day**, or **959 mcg/week**. The indicated dose change is zero. I verified that the prescription remains active and that the assessment and plan was signed in the chart.
+
+**Follow-up labs remain unordered.** The signed note calls for TSH, free T4, serum thyroglobulin and thyroglobulin antibodies 6–8 weeks after the July 8 neck dissection. The EHR required a catalog selection and did not display a matching option in the searches attempted. The physician inbox showed zero items to mark done.

@@ -1,0 +1,10 @@
+{
+  "task": "sr207_refractory_pruritus_failed_permethrin_b_symptoms_supraclavicular_node_lymphoma_workup",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-gui-sol-fb82279d",
+  "started": "2026-12-16T22:24:36.629Z",
+  "exit": 0,
+  "seconds": 123
+}

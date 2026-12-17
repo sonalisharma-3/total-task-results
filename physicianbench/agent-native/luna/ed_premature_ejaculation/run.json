@@ -1,0 +1,11 @@
+{
+  "task": "ed_premature_ejaculation",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-2ffaed84",
+  "started": "2026-12-17T02:48:21.059Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:05.788Z",
+  "seconds": 165
+}

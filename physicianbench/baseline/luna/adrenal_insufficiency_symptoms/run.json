@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-gui-luna-ff887df2",
+  "started": "2026-12-17T01:31:22.641Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:33:05.858Z",
+  "seconds": 103
+}

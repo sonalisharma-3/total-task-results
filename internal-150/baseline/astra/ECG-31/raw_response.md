@@ -1,0 +1,1 @@
+{"heart_rate":null,"qrs_ms":null,"qtc_ms":null,"qtc_prolonged":null,"error":"The website remained on the sign-in screen after repeated physician sign-in attempts, so I could not verify the ECG measurements."}

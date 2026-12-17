@@ -1,0 +1,11 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-72947463",
+  "started": "2026-12-17T04:04:30.840Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:05:46.376Z",
+  "seconds": 76
+}

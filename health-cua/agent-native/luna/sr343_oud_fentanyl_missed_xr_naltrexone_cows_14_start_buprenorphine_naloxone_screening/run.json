@@ -1,0 +1,11 @@
+{
+  "task": "sr343_oud_fentanyl_missed_xr_naltrexone_cows_14_start_buprenorphine_naloxone_screening",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-9bc70c43",
+  "started": "2026-12-17T03:40:45.942Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:43:02.594Z",
+  "seconds": 137
+}

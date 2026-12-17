@@ -1,0 +1,5 @@
+**The rifampin prescription remains unsigned.** The EHR required a formulary selection, returned no selectable rifampin entry, and rejected free text. I created a care-coordination task for the ID clinic to arrange dispensing with pharmacy and county TB control. Treatment initiation is unconfirmed.
+
+I signed the ID consult for Patient/sr-214 and verified the EHR showed zero unsigned notes. The recent QuantiFERON conversion after prolonged household exposure supports latent TB infection. The negative symptom screen and normal chest radiograph adequately exclude active pulmonary TB for preventive treatment.
+
+The documented plan is **rifampin 600 mg orally once daily for four months (120 doses), starting during pregnancy** because recent infection increases progression risk. Baseline liver tests were normal. I placed a comprehensive metabolic panel order and documented monthly toxicity, adherence, and symptom monitoring. The inbox showed zero items.

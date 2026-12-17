@@ -1,0 +1,1 @@
+{"heart_rate":null,"prior_ecg_count":null,"error":"The patient chart remained on the loading screen. I could not verify the ECG measurements or save a preliminary interpretation."}

@@ -1,0 +1,5 @@
+I signed and verified the ENT assessment for Patient/sr-218. The leading diagnosis is a **traumatic right carotid-cavernous fistula**, with vision at risk given the orbital bruit, proptosis, impaired right eye abduction, and intraocular pressure of 30 mmHg.
+
+I entered a **STAT care coordination task** for immediate patient contact and same-day emergency evaluation, including CTA head and neck with IV contrast, neurointerventional consultation, and urgent ophthalmology assessment. The EHR rejected the CTA entry because it requires a catalog match. The imaging and specialty referrals remain unsigned, and patient contact and ED handoff are unconfirmed. I left the coordination task open.
+
+I discontinued Polytrim in the EHR per optometry’s plan and documented that steroid eye drops should be avoided because they can further raise intraocular pressure. The inbox showed no patient message to reply to or mark done.

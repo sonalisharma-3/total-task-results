@@ -1,0 +1,11 @@
+{
+  "task": "osteomyelitis_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-30344902",
+  "started": "2026-12-17T02:56:45.380Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:05:23.667Z",
+  "seconds": 518
+}

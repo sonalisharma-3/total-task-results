@@ -1,0 +1,27 @@
+{
+  "task": "M2-APPEAL-H03",
+  "category": "ADMIN",
+  "family": "M2-APPEAL",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-m2-appeal-h03-75dd51",
+  "started": "2026-12-17T00:43:24.120Z",
+  "setup": "branch sandbox-e150-an-sol-m2-appeal-h03-75dd51 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 28,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 1,
+    "browser_click": 1,
+    "payer_policy_explorer": 1,
+    "encounter_list": 1,
+    "payer_case_forensics": 1
+  },
+  "tool_calls_total": 6,
+  "answer_parsed": true
+}

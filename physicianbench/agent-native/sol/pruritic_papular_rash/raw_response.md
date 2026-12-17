@@ -1,0 +1,21 @@
+## Clinical assessment and management
+
+**April 23, 2023, 07:00 UTC · Adrian Dixon, MD · MRN8121374291**
+
+The assessment note was signed in the EHR, and prescriptions for cetirizine and triamcinolone were entered.
+
+**History and chart review.** This 42-year-old woman reports one week of severe, constant itching with bite-like papules that began on both ankles and spread to the legs and back. She has recently cared for a dog and notes cherry blossoms outside her home. No household contacts report a similar rash. Diphenhydramine provided little relief. This episode feels different from her prior stress-associated chest and upper back rashes. No current skin examination or vitals were available. The last recorded blood pressure was 118/73 on April 18.
+
+The chart lists trazodone 50 mg, senna 8.6 mg, naproxen 500 mg, and an unspecified oral contraceptive. Confirm actual use, recent starts or dose changes, and medication allergies, since allergy history is undocumented. Relevant history includes insomnia, obstructive sleep apnea, constipation, prior elevated blood pressure readings, and uterine fibroids with abnormal bleeding.
+
+**Assessment.** Acute pruritic papular eruption (R21). Arthropod-bite hypersensitivity is the leading diagnosis, particularly flea bites given the ankle onset and recent dog exposure. Look for grouped papules with central puncta and ask about fleas or bedbugs. Contact dermatitis is also possible, especially with a new skin product, detergent, or direct plant exposure. Urticaria becomes more likely if individual lesions fade within 24 hours and recur elsewhere. Review medication and supplement timing for a possible drug eruption. The April 18 vaccine and trazodone refill appear to follow the reported onset.
+
+**Scabies remains possible.** Severe itch is compatible with scabies, and household contacts can be asymptomatic during incubation. The ankle-first pattern and dog exposure favor arthropod bites. Ask about nighttime worsening, prolonged skin contact, and shared bedding. Examine the finger webs, wrists, axillae, waist, umbilicus, buttocks, and genital region as appropriate for burrows and characteristic papules. Assess for excoriations, secondary infection, and mucosal involvement. Use dermoscopy or skin scraping on a suspicious lesion if available. A negative scraping does not exclude scabies.
+
+### Management
+
+- **Cetirizine 10 mg orally once daily as needed for itch for up to 14 days.** Stop diphenhydramine and avoid combining antihistamines or using alcohol. Cetirizine can add to trazodone-related drowsiness. Avoid driving if impaired.
+- **Triamcinolone 0.1% cream** in a thin layer on itchy, inflamed papules on the legs and back twice daily for up to seven days. Avoid the face, groin, skin folds, and broken skin. Use cool compresses and fragrance-free moisturizer, and avoid scratching.
+- Check the dog and bedding for fleas. If fleas are found, arrange veterinarian-guided treatment, launder bedding, and vacuum affected areas. Routine laboratory testing is unnecessary initially for this acute eruption with visible primary lesions by history.
+- **Defer empiric scabies treatment pending prompt skin examination.** If typical lesions or burrows, a compatible contact history, or persistent high clinical suspicion supports scabies, treat even if scraping is negative or unavailable. Apply permethrin 5% cream from the neck down, including folds, nail margins, and soles. Wash off after 8–14 hours and repeat in seven days. Treat household and close skin contacts simultaneously. Hot wash and hot dry clothing, towels, and bedding used in the preceding three days, or seal unwashable items for at least 72 hours. Itch may persist for several weeks after successful treatment.
+- Arrange a skin examination within **one to two days** given the severity and spread. Reassess within one week if the rash is not clearly improving, or sooner if it progresses. Seek same-day care for fever, painful spreading redness, pus, blistering, or mucosal lesions. Seek emergency care for breathing difficulty or lip or tongue swelling.

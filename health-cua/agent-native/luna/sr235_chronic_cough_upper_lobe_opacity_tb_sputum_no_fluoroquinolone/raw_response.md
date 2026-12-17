@@ -1,0 +1,5 @@
+Completed for Patient/sr-235. The finalized chest radiograph shows right upper lobe nodular opacities with possible early cavitation. Given the persistent cough, blood-streaked sputum, night sweats, weight loss, and Vietnam birthplace, active pulmonary TB is the leading concern.
+
+Three urgent active orders are saved: CT chest, sputum AFB smear and mycobacterial culture on three specimens with MTB nucleic-acid amplification on the first, and HIV-1/2 antigen/antibody screening. The sputum order includes specimen timing and airborne collection precautions.
+
+The assessment and plan is saved as a **final, signed EHR note**. It documents the differential, infection-control steps, urgent follow-up, and the decision to defer levofloxacin and other empiric antibiotics pending evaluation. No inbox Task was present to mark done.

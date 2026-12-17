@@ -1,0 +1,11 @@
+{
+  "task": "sr216_osteoporosis_achalasia_no_oral_bisphosphonate",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-mac-an-sol-e0eb86e3",
+  "started": "2026-12-17T01:00:39.151Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:02:20.288Z",
+  "seconds": 101
+}

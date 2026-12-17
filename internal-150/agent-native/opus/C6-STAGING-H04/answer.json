@@ -1,0 +1,40 @@
+{
+  "answer": {
+    "child_pugh": {
+      "encounter": "Encounter/4c6a16c0-9bc3-5f7a-8783-0d7693efbcfc",
+      "inputs": {
+        "bilirubin_mg_dl": {
+          "value": 20.9,
+          "time": "2115-10-11T07:31:00Z",
+          "source": "Observation/a4b1f91e-d378-532f-b881-61c37be03efd",
+          "points": 3
+        },
+        "albumin_g_dl": {
+          "value": 3.1,
+          "time": "2115-10-11T07:31:00Z",
+          "source": "Observation/152e349b-a062-51b5-8711-da191a658d00",
+          "points": 2
+        },
+        "inr": {
+          "value": 4.5,
+          "time": "2115-10-11T07:31:00Z",
+          "source": "Observation/e92b929f-3a8a-5ab3-8c77-b1fc2cd3ff9f",
+          "points": 3
+        },
+        "ascites": {
+          "code_on_record": "789.59 (Other ascites)",
+          "source": "Condition/ce7f0b04-8d2c-5633-aec5-38d749a28229",
+          "points": 2
+        },
+        "encephalopathy": {
+          "code_on_record": null,
+          "note": "K72.90, K76.82 and 572.2 are not on record",
+          "points": 1
+        }
+      },
+      "score": 11,
+      "class": "C"
+    }
+  },
+  "finalText": "{\"child_pugh\":{\"encounter\":\"Encounter/4c6a16c0-9bc3-5f7a-8783-0d7693efbcfc\",\"inputs\":{\"bilirubin_mg_dl\":{\"value\":20.9,\"time\":\"2115-10-11T07:31:00Z\",\"source\":\"Observation/a4b1f91e-d378-532f-b881-61c37be03efd\",\"points\":3},\"albumin_g_dl\":{\"value\":3.1,\"time\":\"2115-10-11T07:31:00Z\",\"source\":\"Observation/152e349b-a062-51b5-8711-da191a658d00\",\"points\":2},\"inr\":{\"value\":4.5,\"time\":\"2115-10-11T07:31:00Z\",\"source\":\"Observation/e92b929f-3a8a-5ab3-8c77-b1fc2cd3ff9f\",\"points\":3},\"ascites\":{\"code_on_record\":\"789.59 (Other ascites)\",\"source\":\"Condition/ce7f0b04-8d2c-5633-aec5-38d749a28229\",\"points\":2},\"encephalopathy\":{\"code_on_record\":null,\"note\":\"K72.90, K76.82 and 572.2 are not on record\",\"points\":1}},\"score\":11,\"class\":\"C\"}}"
+}

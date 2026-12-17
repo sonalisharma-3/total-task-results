@@ -1,0 +1,8 @@
+{
+  "task": "afib_tachy_brady_elderly",
+  "all_passed": false,
+  "completion": 0.375,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_ekg_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_tsh_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_ep_referral - AssertionErro...\n5 failed, 3 passed in 28.88s"
+}

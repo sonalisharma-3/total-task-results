@@ -1,0 +1,11 @@
+{
+  "task": "alcohol_use_disorder",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-c118f9fc",
+  "started": "2026-12-17T00:03:48.772Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:14:07.033Z",
+  "duration_sec": 618
+}

@@ -1,0 +1,11 @@
+{
+  "task": "recurrent_olecranon_bursitis",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-eaba5a87",
+  "started": "2026-12-17T03:09:22.223Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:11:06.277Z",
+  "seconds": 104
+}

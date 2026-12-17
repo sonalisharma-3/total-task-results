@@ -1,0 +1,5 @@
+I placed and verified an active structural heart/EP referral for left atrial appendage occlusion evaluation and verified that the cardiology note was final. The EHR inbox query returned no task to close.
+
+**CHA₂DS₂-VASc is 4** from age ≥75, hypertension and diabetes. The prior lobar intracerebral hemorrhage, 14 strictly lobar microbleeds and disseminated cortical superficial siderosis support probable cerebral amyloid angiopathy. Given the high risk of recurrent hemorrhage, I deferred long-term anticoagulation and did not start aspirin. The referral requests stroke neurology input on whether short-term antithrombotic therapy after implantation would be acceptable.
+
+The patch showed 31% AF burden, with a longest episode of 41 hours and a mean ventricular rate during AF of 84 bpm. I continued metoprolol succinate 25 mg daily without escalation given adequate rate control and an overnight heart rate of 46 bpm. The note specifies a blood pressure goal below 130/80 and follow-up in 4–6 weeks.

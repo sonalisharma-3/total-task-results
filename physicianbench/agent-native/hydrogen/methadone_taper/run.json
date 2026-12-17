@@ -1,0 +1,11 @@
+{
+  "task": "methadone_taper",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-ecee036d",
+  "started": "2026-12-16T23:22:51.234Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:30:06.688Z",
+  "duration_sec": 435
+}

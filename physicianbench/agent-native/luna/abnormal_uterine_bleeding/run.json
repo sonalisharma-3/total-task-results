@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-an-luna-e74c9dba",
+  "started": "2026-12-17T01:10:00.802Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:21:34.312Z",
+  "seconds": 694
+}

@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-fcfd6deb",
+  "started": "2026-12-17T04:21:15.730Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:23:00.131Z",
+  "seconds": 104
+}

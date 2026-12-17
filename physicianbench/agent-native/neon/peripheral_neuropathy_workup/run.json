@@ -1,0 +1,11 @@
+{
+  "task": "peripheral_neuropathy_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-06876322",
+  "started": "2026-12-17T00:15:29.671Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:26:18.495Z",
+  "duration_sec": 649
+}

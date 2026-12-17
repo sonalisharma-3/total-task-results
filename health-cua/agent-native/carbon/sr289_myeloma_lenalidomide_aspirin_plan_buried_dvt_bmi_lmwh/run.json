@@ -1,0 +1,11 @@
+{
+  "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-47d74337",
+  "started": "2026-12-17T02:26:03.511Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:51.841Z",
+  "seconds": 348
+}

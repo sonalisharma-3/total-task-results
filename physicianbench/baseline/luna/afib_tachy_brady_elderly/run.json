@@ -1,0 +1,11 @@
+{
+  "task": "afib_tachy_brady_elderly",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-413d1cc3",
+  "started": "2026-12-17T03:22:28.440Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:23:59.664Z",
+  "seconds": 91
+}

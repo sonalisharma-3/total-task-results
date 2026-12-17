@@ -1,0 +1,1 @@
+Chart reloaded after a retry; I've re-opened the MAR tab and am waiting for the dose list to appear.

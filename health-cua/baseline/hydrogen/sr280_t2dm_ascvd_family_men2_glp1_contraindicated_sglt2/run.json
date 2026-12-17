@@ -1,0 +1,11 @@
+{
+  "task": "sr280_t2dm_ascvd_family_men2_glp1_contraindicated_sglt2",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-a8abd899",
+  "started": "2026-12-17T02:37:44.874Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:39:36.307Z",
+  "seconds": 111
+}

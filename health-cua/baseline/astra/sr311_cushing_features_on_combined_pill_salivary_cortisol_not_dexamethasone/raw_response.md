@@ -1,0 +1,5 @@
+Signed the endocrinology e-consult for **MRN SYN-6198936** and verified the repeat potassium order in the chart.
+
+The rapid onset of oligomenorrhea and hirsutism, wide violaceous striae, easy bruising, proximal weakness, hypertension and hypokalemia warrant evaluation for **endogenous Cushing syndrome** before diagnosing PCOS. I deferred metformin and spironolactone.
+
+**The cortisol order remains outstanding.** I selected late-night salivary cortisol on two separate nights because her estrogen-containing contraceptive can cause a falsely elevated serum cortisol after dexamethasone. The EHR catalogue lacked a cortisol assay and rejected the free-text order. I created a care coordination task to arrange send-out collection and route both results to endocrinology. The EHR confirmed task creation. No matching inbox item was available to mark done.

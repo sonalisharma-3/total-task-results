@@ -1,0 +1,5 @@
+I reviewed the withdrawal management and recovery clinic notes, nursing assessment, urine drug screen, prescription monitoring report, and prior infectious disease screening. I signed the OBOT visit note for Patient/sr-344 and verified that the EHR showed zero draft notes.
+
+The note documents deferring buprenorphine on June 3 because the May 20 extended-release naltrexone injection may still be active. It records both injection dates, April 22 and May 20, and plans a supervised reassessment on June 17, 28 days after the last injection. It also documents naloxone, safer injection counseling, and repeat HIV and hepatitis C screening.
+
+The order form rejected the HIV screening entry because it required a catalog selection. No new signed orders or scheduled appointment were verified. The inbox counter showed zero, and no item was marked done.

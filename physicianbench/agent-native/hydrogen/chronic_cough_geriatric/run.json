@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_geriatric",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-ba4bccf8",
+  "started": "2026-12-17T02:38:05.350Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:50:32.272Z",
+  "seconds": 747
+}

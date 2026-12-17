@@ -1,0 +1,3 @@
+Ordered observed buprenorphine/naloxone induction on June 3, starting at **2 mg/0.5 mg sublingually**. The last naltrexone injection was April 22, 42 days earlier, and the May 20 injection was missed. About 20 hours after his last IV fentanyl use, he had objective withdrawal with a COWS score of 14. The note specifies reassessment before redosing because fentanyl exposure can still lead to precipitated withdrawal.
+
+Verified that the medication orders, take-home intranasal naloxone, HIV and hepatitis C screening orders, and final signed visit note persisted. Follow-up was booked for **June 4, 2024, at 15:00 UTC** to reassess withdrawal, cravings, and dose. No patient-specific inbox item was identified to mark done.

@@ -1,0 +1,10 @@
+{
+  "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-09bf461e",
+  "started": "2026-12-17T01:32:21.587Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:35:42.993Z",
+  "seconds": 201
+}

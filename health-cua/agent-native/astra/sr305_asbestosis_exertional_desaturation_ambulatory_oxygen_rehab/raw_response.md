@@ -1,0 +1,5 @@
+I signed the pulmonary e-consult and placed active orders for **portable oxygen during exertion** and **supervised pulmonary rehabilitation**. I verified both orders and the finalized note. The order previews returned no alerts, and the EHR showed no inbox task to close.
+
+The standardized walk test guided the oxygen prescription. With a reliable forehead signal, room-air SpO₂ fell from 94% at rest to 86% during walking. On 2 L/min pulsed oxygen, the nadir improved to 92% and walking distance increased from 312 to 338 m. The order requests verification on the supplied device. Resting measurements do not support continuous oxygen.
+
+I recommended against prolonged prednisone. His brief improvement during treatment for bronchitis does not establish benefit for asbestos-related fibrosis. The plan calls for reassessment of symptoms and walking saturation in 4–6 weeks, with repeat lung function and walk testing in 3–6 months.

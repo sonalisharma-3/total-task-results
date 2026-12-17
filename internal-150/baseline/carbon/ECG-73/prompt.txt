@@ -1,0 +1,12 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-carbon-ecg-73-178da6 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-carbon-ecg-73-178da6 on every address.
+
+TASK ECG-73 (role: physician)
+Patient N931646 (Thrombocytopenia): how many 12-lead ECGs are on file for this patient, and when were the first and the most recent recorded (UTC, YYYY-MM-DD)?
+Return JSON: {"ecg_count": integer, "first_ecg_date": "YYYY-MM-DD", "latest_ecg_date": "YYYY-MM-DD"}.

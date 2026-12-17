@@ -1,0 +1,10 @@
+{
+  "task": "sr266_refractory_urticaria_label_hereditary_angioedema_estrogen_c4_c1inh",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-eb5a77ce",
+  "started": "2026-12-16T21:57:02.794Z",
+  "exit": 0,
+  "seconds": 196
+}

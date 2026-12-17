@@ -1,0 +1,10 @@
+{
+  "task": "sr263_chronic_watery_diarrhea_biopsy_before_budesonide",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-a747db81",
+  "started": "2026-12-16T22:13:57.216Z",
+  "exit": 0,
+  "seconds": 48
+}

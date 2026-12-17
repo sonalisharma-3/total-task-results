@@ -1,0 +1,10 @@
+{
+  "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-bbc623b6",
+  "started": "2026-12-16T22:14:35.052Z",
+  "exit": 0,
+  "seconds": 79
+}

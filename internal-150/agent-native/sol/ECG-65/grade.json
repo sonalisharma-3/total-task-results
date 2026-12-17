@@ -1,0 +1,44 @@
+{
+  "task": "ECG-65",
+  "source": "mimic",
+  "family": "ECG-MEASURE",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"heart_rate\"",
+      "expected": "81 (\u00b11)",
+      "observed": 81,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"qrs_ms\"",
+      "expected": "96 (\u00b12)",
+      "observed": 96,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"qtc_ms\"",
+      "expected": "500 (\u00b12)",
+      "observed": 500,
+      "pass": true
+    },
+    {
+      "id": "cp04",
+      "checks": "answer \"qtc_prolonged\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sol-ecg-65-690fbe"
+}

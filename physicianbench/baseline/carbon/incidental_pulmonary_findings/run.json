@@ -1,0 +1,11 @@
+{
+  "task": "incidental_pulmonary_findings",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-a69dcce5",
+  "started": "2026-12-17T03:44:07.920Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:49:37.434Z",
+  "seconds": 330
+}

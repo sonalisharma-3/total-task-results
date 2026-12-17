@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-51",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN4 or Plan 4 (Commercial (marketplace))",
+      "observed": "PLAN4",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "805179942",
+      "observed": "805179942",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 4, plan 4 (commercial (marketplace)), plan4",
+      "expected": "yes",
+      "observed": [
+        "Communication/587c7c2d-eb8e-4445-bb9a-37e61d4653c8"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-neon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-neon-admin-51-5db45c"
+}

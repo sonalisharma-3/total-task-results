@@ -1,0 +1,11 @@
+{
+  "task": "symptomatic_hydrocele",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-ec64a37c",
+  "started": "2026-12-17T03:12:18.004Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:13:48.533Z",
+  "seconds": 91
+}

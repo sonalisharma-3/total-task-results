@@ -1,0 +1,11 @@
+{
+  "task": "sr330_refractory_retention_pressure_flow_booi_16_bci_37_intermittent_catheterization",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-26085841",
+  "started": "2026-12-17T02:51:55.784Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:20.075Z",
+  "seconds": 84
+}

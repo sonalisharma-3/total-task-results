@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-38",
+  "source": "mimic",
+  "family": "RULE-HBDROP",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"hb_drop_met\"",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"lowest_hemoglobin\"",
+      "expected": "13.2 (\u00b10.05)",
+      "observed": 13.2,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "2",
+      "observed": 2,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sonnet-reasoning-38-e139c0"
+}

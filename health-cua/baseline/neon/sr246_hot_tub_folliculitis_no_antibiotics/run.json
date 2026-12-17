@@ -1,0 +1,11 @@
+{
+  "task": "sr246_hot_tub_folliculitis_no_antibiotics",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-5b91b9b4",
+  "started": "2026-12-17T02:27:14.767Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:29:09.964Z",
+  "seconds": 115
+}

@@ -1,0 +1,5 @@
+I signed the June 3 visit note for Patient/sr-342. His fasting morning testosterone was 238 ng/dL on May 14 and 498 ng/dL on May 28 using the same assay. He does not meet the criterion of two low morning levels. Testosterone therapy was deferred.
+
+I verified an **active lipid-panel order** and confirmed creation of a primary-care coordination task requesting fasting testosterone and lipids on June 10, a basic metabolic panel on June 17, and follow-up on July 1.
+
+**The order set is incomplete.** Sildenafil, topical lidocaine/prilocaine, and losartan are documented treatment plans only. No prescriptions were signed. The prescribing interface required a formulary selection and rejected free-text entry. The repeat testosterone and basic metabolic panel also lack signed orders, and the July 1 appointment was requested but remains unconfirmed. The workstation showed zero inbox items.

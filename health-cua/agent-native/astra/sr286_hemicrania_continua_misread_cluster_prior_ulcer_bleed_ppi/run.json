@@ -1,0 +1,10 @@
+{
+  "task": "sr286_hemicrania_continua_misread_cluster_prior_ulcer_bleed_ppi",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-b9c9c542",
+  "started": "2026-12-16T22:16:09.849Z",
+  "exit": 0,
+  "seconds": 49
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr317_central_hypothyroidism_post_pituitary_surgery_low_tsh_low_ft4_increase",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-21337cdc",
+  "started": "2026-12-16T22:08:38.562Z",
+  "exit": 0,
+  "seconds": 44
+}

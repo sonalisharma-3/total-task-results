@@ -1,0 +1,11 @@
+{
+  "task": "aortic_aneurysm_cad",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-b368c0cd",
+  "started": "2026-12-17T03:22:29.211Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:26:38.845Z",
+  "seconds": 250
+}

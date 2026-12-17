@@ -1,0 +1,5 @@
+I signed the ID consult note for MRN SYN-9469998 and verified that the EHR showed zero unsigned notes.
+
+The leading diagnosis is **persistent *Mycobacterium marinum* olecranon bursitis with cutaneous involvement**. The December nurse visit documented an abrasion near the elbow while cleaning a saltwater aquarium. The subsequent lymphocyte-predominant aspirate, two negative routine cultures, violaceous nodules, and persistence through two beta-lactam courses support that assessment. Microbiologic confirmation is pending.
+
+**The diagnostic orders remain incomplete.** The EHR rejected the free-text order and its catalog did not return matching studies. I verified an open care-coordination request for bursal aspiration and nodule biopsy, with instructions for mycobacterial, fungal, and routine bacterial studies and separate tissue for histopathology. I left that inbox request open because specimen collection is outstanding. The signed note recommends holding empiric antibiotics while clinically stable and avoiding intrabursal steroids.

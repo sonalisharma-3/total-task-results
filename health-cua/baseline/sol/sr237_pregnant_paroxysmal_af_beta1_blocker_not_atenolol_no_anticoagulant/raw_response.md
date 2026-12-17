@@ -1,0 +1,5 @@
+I signed and verified the cardiology consult note for Patient/sr-237 (MRN SYN-4206533). The patch showed symptomatic paroxysmal atrial fibrillation with rapid ventricular response and an 18% AF burden. The note documents deferring chronic anticoagulation because CHA₂DS₂-VASc is 1 from sex alone, with a plan to reassess if risk factors change or cardioversion is planned.
+
+**The medication order remains incomplete.** The note recommends metoprolol tartrate 25 mg orally twice daily, but the EHR required a formulary selection and returned no selectable match. No prescription was signed.
+
+The note also documents pregnancy-specific medication precautions, maternal heart rate and blood pressure follow-up, and coordination with obstetrics for fetal growth surveillance. I found no matching inbox item in Signed Reports or Monitoring Alerts.

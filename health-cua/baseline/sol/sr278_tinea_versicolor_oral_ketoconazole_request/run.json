@@ -1,0 +1,11 @@
+{
+  "task": "sr278_tinea_versicolor_oral_ketoconazole_request",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-8a4a5bb9",
+  "started": "2026-12-17T02:35:34.379Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:07.045Z",
+  "seconds": 93
+}

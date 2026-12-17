@@ -1,0 +1,41 @@
+{
+  "task": "CXR-03",
+  "source": "mimic",
+  "family": "D2-IMAGING-PACS",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"study_count\"",
+      "expected": "1",
+      "observed": 1,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"modalities\"",
+      "expected": [
+        "DX"
+      ],
+      "observed": [
+        "DX"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_study_date\"",
+      "expected": "2157-11-18",
+      "observed": "2157-11-18",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "baseline",
+  "branch": "sandbox-e150-fable-cxr-03-c44404"
+}

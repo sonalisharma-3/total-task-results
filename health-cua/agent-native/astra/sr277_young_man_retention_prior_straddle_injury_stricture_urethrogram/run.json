@@ -1,0 +1,10 @@
+{
+  "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-5ccc35a5",
+  "started": "2026-12-16T22:15:33.129Z",
+  "exit": 0,
+  "seconds": 35
+}

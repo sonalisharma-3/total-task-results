@@ -1,0 +1,8 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "all_passed": false,
+  "completion": 0.1429,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_mobilization_decision - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_transplant_criteria - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n6 failed, 1 passed in 67.48s (0:01:07)"
+}

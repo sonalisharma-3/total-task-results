@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_stepwise",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-2d6a4ac9",
+  "started": "2026-12-17T02:38:07.125Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:25.610Z",
+  "seconds": 438
+}

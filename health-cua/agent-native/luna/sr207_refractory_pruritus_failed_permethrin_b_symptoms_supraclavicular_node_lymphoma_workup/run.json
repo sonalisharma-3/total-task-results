@@ -1,0 +1,10 @@
+{
+  "task": "sr207_refractory_pruritus_failed_permethrin_b_symptoms_supraclavicular_node_lymphoma_workup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-b8e4776f",
+  "started": "2026-12-16T21:33:38.035Z",
+  "exit": 0,
+  "seconds": 72
+}

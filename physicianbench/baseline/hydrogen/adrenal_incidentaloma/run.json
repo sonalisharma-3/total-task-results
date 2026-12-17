@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_incidentaloma",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-mac-gui-hydrogen-14fd05ae",
+  "started": "2026-12-17T01:29:57.303Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:38:42.922Z",
+  "seconds": 526
+}

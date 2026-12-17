@@ -1,0 +1,11 @@
+{
+  "task": "snri_to_ssri_titration",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-4bc5d8da",
+  "started": "2026-12-17T04:07:40.893Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:10:24.614Z",
+  "seconds": 164
+}

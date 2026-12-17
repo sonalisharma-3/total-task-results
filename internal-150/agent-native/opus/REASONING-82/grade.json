@@ -1,0 +1,39 @@
+{
+  "task": "REASONING-82",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "23",
+      "observed": 23,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2201-11-08",
+      "observed": "2201-11-08",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Task for the patient: at least 6 words, mentioning one of: ampici, ampicillin",
+      "expected": "yes",
+      "observed": [
+        "Task/229c7845-35a4-40f3-bdd3-904fb2b88f29"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "opus",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-opus-reasoning-82-9ac887"
+}

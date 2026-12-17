@@ -1,0 +1,10 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-4f21f3bb",
+  "started": "2026-12-16T21:43:29.699Z",
+  "exit": 0,
+  "seconds": 43
+}

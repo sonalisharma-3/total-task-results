@@ -1,0 +1,17 @@
+## Hematology assessment · January 22, 2023 · MRN9742590886
+
+**The elevated serum free light chains are most consistent with reduced renal clearance. The results do not meet criteria for light-chain MGUS, and dedicated hematology surveillance can be discontinued.** The assessment was finalized in the EHR under Samuel Yang, MD.
+
+The patient is an 88-year-old man with known renal insufficiency, hypertension, prediabetes, dyslipidemia, prior coronary bypass and aortic valve replacement, thoracic aortic aneurysm, and gout.
+
+- **Serum free light chains, November 17.** Kappa 4.67 mg/dL and lambda 2.86 mg/dL. The calculated κ/λ ratio is 1.63, close to the reported 1.62. Both are within the conventional reference interval of 0.26–1.65 and the eGFR-adjusted intervals of 0.48–3.38 at eGFR 30–44 and 0.46–2.62 at eGFR 45–59. Elevation of both chains with a preserved ratio supports polyclonal retention. Light-chain MGUS requires an abnormal ratio with elevation of the corresponding involved chain. The ratio is also far below the myeloma-defining threshold of 100.
+- **Monoclonal protein studies.** Serum immunofixation electrophoresis on November 18 found no monoclonal immunoglobulin, and no M-spike was reported. Urine electrophoresis and immunofixation finalized January 15 showed no significant electrophoretic protein and no immunoglobulin by immunofixation. Spot urine protein/creatinine ratio was 0.18 mg/mg.
+- **Immunoglobulins and beta-2 microglobulin, November 27.** IgG 1,124.95, IgA 425.63, and IgM 117.88 mg/dL, without immunoparesis. Beta-2 microglobulin was 4.22 mg/L, a nonspecific elevation compatible with reduced renal clearance.
+- **CRAB review.** Calcium was 8.95 mg/dL on November 27, with no hypercalcemia. Creatinine improved from 1.76 mg/dL (eGFR 37) on November 12 to 1.31 mg/dL (eGFR 50) on November 27. The January 12 CBC showed hemoglobin 11.73 g/dL, hematocrit 38%, MCV 84.21 fL, WBC 8.34 K/µL, and platelets 251.12 K/µL. Hemoglobin was 11.92 g/dL in November. This mild, stable normocytic anemia may be CKD-related or multifactorial. There is no evidence attributing the anemia or renal impairment to a plasma cell clone. No lytic lesions are documented, and dedicated skeletal imaging was unavailable for review.
+
+## Management and monitoring
+
+1. **Stop dedicated MGUS surveillance now.** No scheduled hematology follow-up, bone marrow biopsy, skeletal imaging, or serial beta-2 microglobulin is indicated on the available findings.
+2. **Continue routine CKD and anemia follow-up** with primary care or nephrology. Recheck CBC, creatinine/eGFR, calcium, and urine albumin or protein quantification in **3–6 months**, then every **6–12 months** if stable, individualized to CKD risk.
+3. **A single confirmatory panel at about six months is optional** if the patient or referring clinician prefers. Repeat serum free light chains, SPEP with immunofixation, CBC, and CMP. If the ratio remains within the applicable renal interval and monoclonal studies remain negative, stop dedicated testing. Given his age, comorbidities, and goals of care, it is reasonable to omit this draw.
+4. **Reassess sooner** for a new M-protein, a free light chain ratio outside the applicable renal interval, unexplained renal decline or rising proteinuria, worsening unexplained anemia, hypercalcemia, persistent focal bone pain, or a pathologic fracture.

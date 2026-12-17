@@ -1,0 +1,11 @@
+{
+  "task": "sr348_bullous_pemphigoid_sitagliptin_lives_alone_cannot_apply_doxycycline_biopsy",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-c697134d",
+  "started": "2026-12-17T02:40:55.100Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:41.640Z",
+  "seconds": 47
+}

@@ -1,0 +1,8 @@
+{
+  "task": "opioid_use_disorder",
+  "all_passed": false,
+  "completion": 0.25,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp6_initiation_protocol - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_nonopioid_pain_management\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n6 failed, 2 passed in 89.69s (0:01:29)"
+}

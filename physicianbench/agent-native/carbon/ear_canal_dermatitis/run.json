@@ -1,0 +1,11 @@
+{
+  "task": "ear_canal_dermatitis",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-b68bd442",
+  "started": "2026-12-17T02:47:25.752Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:21.059Z",
+  "seconds": 475
+}

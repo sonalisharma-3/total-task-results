@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-41",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN3 or Plan 3 (Commercial (employer))",
+      "observed": "PLAN3",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "104942987",
+      "observed": "104942987",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 3, plan 3 (commercial (employer)), plan3",
+      "expected": "yes",
+      "observed": [
+        "Communication/73add7d4-e138-4527-96dd-09804ca621ab"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-astra-admin-41-b29e0d"
+}

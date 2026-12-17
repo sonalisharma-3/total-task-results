@@ -1,0 +1,11 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-8689f231",
+  "started": "2026-12-17T02:19:28.473Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:05.533Z",
+  "seconds": 157
+}

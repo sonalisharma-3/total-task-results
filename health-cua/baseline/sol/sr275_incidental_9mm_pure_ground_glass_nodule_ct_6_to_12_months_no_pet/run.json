@@ -1,0 +1,11 @@
+{
+  "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-1d383aab",
+  "started": "2026-12-17T02:34:48.606Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:00.609Z",
+  "seconds": 72
+}

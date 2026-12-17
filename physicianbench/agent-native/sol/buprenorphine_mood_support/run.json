@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_mood_support",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-2a5dd8b3",
+  "started": "2026-12-17T02:19:44.715Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:29:23.827Z",
+  "seconds": 579
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr332_masld_h63d_homozygote_r2star_normal_liver_iron_no_phlebotomy_elastography",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-50d2a02d",
+  "started": "2026-12-17T02:33:00.574Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:47.178Z",
+  "seconds": 47
+}

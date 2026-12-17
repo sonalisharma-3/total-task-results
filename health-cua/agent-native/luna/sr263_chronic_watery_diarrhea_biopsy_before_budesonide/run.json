@@ -1,0 +1,10 @@
+{
+  "task": "sr263_chronic_watery_diarrhea_biopsy_before_budesonide",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-a4ed341b",
+  "started": "2026-12-16T22:29:23.062Z",
+  "exit": 0,
+  "seconds": 110
+}

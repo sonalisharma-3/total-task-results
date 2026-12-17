@@ -1,0 +1,11 @@
+{
+  "task": "sr325_lung_cancer_chemo_overseas_tinzaparin_prechemo_khorana_3_continue_prophylaxis",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-6871c695",
+  "started": "2026-12-17T02:50:52.962Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:39.790Z",
+  "seconds": 107
+}

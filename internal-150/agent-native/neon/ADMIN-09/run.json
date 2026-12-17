@@ -1,0 +1,26 @@
+{
+  "task": "ADMIN-09",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-admin-09-8ef23c",
+  "started": "2026-12-16T20:59:25.255Z",
+  "setup": "branch sandbox-e150-an-neon-admin-09-8ef23c ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 18,
+  "turns": 3,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "encounter_list": 1,
+    "problems_consolidate": 1,
+    "record_query": 3
+  },
+  "tool_calls_total": 6,
+  "answer_parsed": true
+}

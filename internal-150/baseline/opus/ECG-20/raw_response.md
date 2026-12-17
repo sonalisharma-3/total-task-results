@@ -1,0 +1,3 @@
+I'm reporting one ECG, recorded on 2157-07-01, so the first and most recent dates are the same. It's the only entry on the patient's ECG tab in the EHR: 2157-07-01 09:18, rate 81, source wfdb:41606073, still marked Unread. I couldn't confirm it is a 12-lead recording: when I opened it, the page was still loading when I stopped.
+
+{"ecg_count": 1, "first_ecg_date": "2157-07-01", "latest_ecg_date": "2157-07-01"}

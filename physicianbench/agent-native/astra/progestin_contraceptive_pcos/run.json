@@ -1,0 +1,11 @@
+{
+  "task": "progestin_contraceptive_pcos",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-069e4e2a",
+  "started": "2026-12-17T03:06:08.788Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:06:49.733Z",
+  "seconds": 41
+}

@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-defc0a39",
+  "started": "2026-12-17T02:56:27.487Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:45.195Z",
+  "seconds": 78
+}

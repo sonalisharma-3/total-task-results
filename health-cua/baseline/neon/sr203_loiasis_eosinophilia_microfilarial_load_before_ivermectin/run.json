@@ -1,0 +1,10 @@
+{
+  "task": "sr203_loiasis_eosinophilia_microfilarial_load_before_ivermectin",
+  "arm": "baseline",
+  "model_key": "neon",
+  "branch": "hcua-mac-gui-neon-2b1c2c60",
+  "started": "2026-12-17T01:03:28.111Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:16:04.343Z",
+  "seconds": 756
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-b02e052c",
+  "started": "2026-12-16T22:13:53.990Z",
+  "exit": 0,
+  "seconds": 92
+}

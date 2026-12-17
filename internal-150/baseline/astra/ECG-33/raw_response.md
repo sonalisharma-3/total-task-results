@@ -1,0 +1,1 @@
+{"heart_rate":null,"prior_ecg_count":null,"error":"The physician sign-in screen persisted after repeated attempts. The ECG measurements could not be verified, and no preliminary interpretation was saved."}

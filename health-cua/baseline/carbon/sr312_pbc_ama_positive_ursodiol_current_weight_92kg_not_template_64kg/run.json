@@ -1,0 +1,11 @@
+{
+  "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-7ff32824",
+  "started": "2026-12-17T02:47:09.114Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:50:34.683Z",
+  "seconds": 206
+}

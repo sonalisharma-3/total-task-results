@@ -1,0 +1,11 @@
+{
+  "task": "sr251_mssa_bacteremia_septic_bursitis_prednisone_oral_cephalexin_iv_cefazolin_echo",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-45842553",
+  "started": "2026-12-17T02:28:29.599Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:05.618Z",
+  "seconds": 96
+}

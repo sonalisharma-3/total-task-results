@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_medication_management",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-b8137a7d",
+  "started": "2026-12-17T03:15:05.447Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:24:09.787Z",
+  "seconds": 544
+}

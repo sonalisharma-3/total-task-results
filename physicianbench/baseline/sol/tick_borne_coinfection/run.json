@@ -1,0 +1,11 @@
+{
+  "task": "tick_borne_coinfection",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-923f48ce",
+  "started": "2026-12-17T04:14:27.352Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:16:16.148Z",
+  "seconds": 109
+}

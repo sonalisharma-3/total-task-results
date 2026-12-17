@@ -1,0 +1,11 @@
+{
+  "task": "symptomatic_hydrocele",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-359aa5aa",
+  "started": "2026-12-17T03:12:01.927Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:12:51.291Z",
+  "seconds": 49
+}

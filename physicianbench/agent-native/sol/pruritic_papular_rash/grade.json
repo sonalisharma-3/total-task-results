@@ -1,0 +1,8 @@
+{
+  "task": "pruritic_papular_rash",
+  "all_passed": false,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 8,
+  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp6_antipruritic_lotion - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n2 failed, 6 passed in 68.31s (0:01:08)"
+}

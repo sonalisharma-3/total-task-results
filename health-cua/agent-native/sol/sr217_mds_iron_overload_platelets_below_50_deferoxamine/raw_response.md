@@ -1,0 +1,5 @@
+I entered deferoxamine 2,160 mg by subcutaneous pump over 10 hours overnight, Monday through Friday, for severe transfusional hepatic iron overload. The EHR accepted the physician order and shows it as **pending pharmacy verification**. Treatment is to start after baseline review, allergy verification, and pump training.
+
+The signed consult documents why chelation is indicated despite the route burden. Liver iron was 14.2 mg Fe/g dry weight after approximately 58 red-cell units, with ferritin rising to 2,960 ng/mL and continued transfusion dependence. Deferasirox is contraindicated at the current platelet count of 38,000/µL. Deferiprone was avoided because of agranulocytosis risk in the setting of MDS and concurrent carbamazepine.
+
+I verified the final consult and active orders for CBC with differential, CMP, ferritin, audiology, ophthalmology, repeat liver iron MRI, and home infusion support. The inbox item remains unmarked. No matching task was visible through MCP, and the website browser could not launch.

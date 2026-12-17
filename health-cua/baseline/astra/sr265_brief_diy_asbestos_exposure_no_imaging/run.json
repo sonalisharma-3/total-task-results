@@ -1,0 +1,11 @@
+{
+  "task": "sr265_brief_diy_asbestos_exposure_no_imaging",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-6027eb47",
+  "started": "2026-12-17T02:32:12.493Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:25.699Z",
+  "seconds": 73
+}

@@ -1,0 +1,32 @@
+{
+  "task": "REASONING-19",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-reasoning-19-e5f528",
+  "started": "2026-12-16T18:25:37.745Z",
+  "setup": "branch sandbox-e150-neon-reasoning-19-e5f528 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 836,
+  "turns": 110,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 29,
+    "browser_click": 14,
+    "browser_type": 4,
+    "browser_wait_for": 20,
+    "browser_press_key": 1,
+    "browser_take_screenshot": 17,
+    "browser_mouse_click_xy": 9,
+    "browser_mouse_move_xy": 3,
+    "browser_mouse_wheel": 11
+  },
+  "tool_calls_total": 109,
+  "answer_parsed": true
+}

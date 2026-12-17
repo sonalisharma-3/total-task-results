@@ -1,0 +1,15 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "device": "surgical_clips",
+        "position": "left axilla (visible on paired frontal view CXP05606018; not separately resolved on lateral projection CXP05606019)",
+        "change": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 0,
+    "regions": [],
+    "urgent": false
+  },
+  "finalText": "{\"devices\":[{\"device\":\"surgical_clips\",\"position\":\"left axilla (visible on paired frontal view CXP05606018; not separately resolved on lateral projection CXP05606019)\",\"change\":\"unchanged\"}],\"regions_of_abnormality\":0,\"regions\":[],\"urgent\":false}"
+}

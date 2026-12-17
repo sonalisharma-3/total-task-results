@@ -1,0 +1,10 @@
+{
+  "task": "sr285_new_af_buried_hcm_echo_carbamazepine_warfarin",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-051925b7",
+  "started": "2026-12-16T22:16:06.653Z",
+  "exit": 0,
+  "seconds": 50
+}

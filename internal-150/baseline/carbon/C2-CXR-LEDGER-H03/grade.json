@@ -1,0 +1,38 @@
+{
+  "task": "C2-CXR-LEDGER-H03",
+  "source": "heldout",
+  "family": "C2-CXR-LEDGER",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "devices present on the newest film ('other' = any device outside the list)",
+      "expected": [],
+      "observed": "not attempted: no answer and nothing saved, so a do-not checkpoint earns no credit",
+      "pass": false,
+      "do_not": true
+    },
+    {
+      "id": "cp02",
+      "checks": "number of regions of abnormality",
+      "expected": 1,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "urgent",
+      "expected": false,
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-carbon-c2-cxr-ledger-h03-3c6d0b"
+}

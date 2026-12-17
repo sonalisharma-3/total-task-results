@@ -1,0 +1,11 @@
+{
+  "task": "osteomyelitis_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-a174f046",
+  "started": "2026-12-16T23:38:29.145Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:49:07.455Z",
+  "duration_sec": 638
+}

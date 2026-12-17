@@ -1,0 +1,29 @@
+{
+  "task": "C7-CAUSAL-H10",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-c7-causal-h10-224093",
+  "started": "2026-12-16T17:14:24.970Z",
+  "setup": "branch sandbox-e150-carbon-c7-causal-h10-224093 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 77,
+    "browser_click": 28,
+    "browser_type": 2,
+    "browser_wait_for": 18,
+    "browser_mouse_click_xy": 13
+  },
+  "tool_calls_total": 139,
+  "answer_parsed": false
+}

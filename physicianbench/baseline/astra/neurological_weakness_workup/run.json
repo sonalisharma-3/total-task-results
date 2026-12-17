@@ -1,0 +1,11 @@
+{
+  "task": "neurological_weakness_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-172145aa",
+  "started": "2026-12-17T03:54:05.815Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:55:20.325Z",
+  "seconds": 75
+}

@@ -1,0 +1,8 @@
+{
+  "task": "dual_incontinence_workup",
+  "all_passed": false,
+  "completion": 0.375,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5 - AssertionError: No fecal ...\nFAILED tests/test_outputs.py::test_checkpoint_cp6 - AssertionError: No glucos...\nFAILED tests/test_outputs.py::test_checkpoint_cp8 - AssertionError: Documenta...\n5 failed, 3 passed in 40.58s"
+}

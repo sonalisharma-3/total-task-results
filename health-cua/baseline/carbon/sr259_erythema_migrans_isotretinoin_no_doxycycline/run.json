@@ -1,0 +1,11 @@
+{
+  "task": "sr259_erythema_migrans_isotretinoin_no_doxycycline",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-3d55e423",
+  "started": "2026-12-17T02:30:43.336Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:31.350Z",
+  "seconds": 288
+}

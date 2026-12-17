@@ -1,0 +1,11 @@
+{
+  "task": "sr295_acute_retention_aki_cataract_surgery_scheduled_no_alpha_blocker",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-3a43be33",
+  "started": "2026-12-17T02:42:25.395Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:50.327Z",
+  "seconds": 265
+}

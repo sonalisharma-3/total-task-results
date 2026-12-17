@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-525749ae",
+  "started": "2026-12-17T02:38:04.354Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:48.229Z",
+  "seconds": 404
+}

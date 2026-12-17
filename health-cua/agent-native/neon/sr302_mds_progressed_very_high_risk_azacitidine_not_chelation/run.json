@@ -1,0 +1,11 @@
+{
+  "task": "sr302_mds_progressed_very_high_risk_azacitidine_not_chelation",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-an-neon-a83434b0",
+  "started": "2026-12-17T02:27:16.776Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:03.629Z",
+  "seconds": 347
+}

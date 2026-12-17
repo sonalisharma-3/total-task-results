@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-58",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN4 or Plan 4 (Commercial (marketplace))",
+      "observed": "",
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"plan_type\"",
+      "expected": "commercial-marketplace or Commercial (marketplace)",
+      "observed": "",
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"member_id\"",
+      "expected": "424861599",
+      "observed": "",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-admin-58-54b638"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-0cef31c5",
+  "started": "2026-12-17T02:37:42.478Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:18.105Z",
+  "seconds": 216
+}

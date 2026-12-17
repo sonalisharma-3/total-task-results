@@ -1,0 +1,8 @@
+{
+  "task": "thrombocytopenia_oncology_consult",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_bone_marrow_biopsy_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp5_steroid_trial_threshold - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n6 failed in 60.89s (0:01:00)"
+}

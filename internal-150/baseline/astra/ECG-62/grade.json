@@ -1,0 +1,37 @@
+{
+  "task": "ECG-62",
+  "source": "mimic",
+  "family": "ECG-SUMMARY",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"ecg_count\"",
+      "expected": "2",
+      "observed": 2,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_ecg_date\"",
+      "expected": "2153-09-18",
+      "observed": "2153-09-18",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_ecg_date\"",
+      "expected": "2153-09-19",
+      "observed": "2153-09-19",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "baseline",
+  "branch": "sandbox-e150-astra-ecg-62-aa7d07"
+}

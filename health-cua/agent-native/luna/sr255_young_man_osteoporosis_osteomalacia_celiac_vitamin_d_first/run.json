@@ -1,0 +1,10 @@
+{
+  "task": "sr255_young_man_osteoporosis_osteomalacia_celiac_vitamin_d_first",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-4ec40f4e",
+  "started": "2026-12-16T22:12:15.913Z",
+  "exit": 0,
+  "seconds": 114
+}

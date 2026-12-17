@@ -1,0 +1,11 @@
+{
+  "task": "sr311_cushing_features_on_combined_pill_salivary_cortisol_not_dexamethasone",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-5408fc74",
+  "started": "2026-12-17T02:28:03.053Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:58.114Z",
+  "seconds": 295
+}

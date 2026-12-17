@@ -1,0 +1,11 @@
+{
+  "task": "progestin_contraceptive_pcos",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-2fdb2648",
+  "started": "2026-12-17T00:13:41.089Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:27:57.985Z",
+  "duration_sec": 857
+}

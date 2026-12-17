@@ -1,0 +1,23 @@
+{
+  "task": "A2-FLUIDS-H04",
+  "source": "heldout",
+  "family": "A2-FLUIDS",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 1,
+  "total": 1,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "pleural fluid N931651 2125-03-20 17:50: classification (Light's criteria)",
+      "expected": "exudate",
+      "observed": "exudate",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "baseline",
+  "branch": "sandbox-e150-fable-a2-fluids-h04-ce9f89"
+}

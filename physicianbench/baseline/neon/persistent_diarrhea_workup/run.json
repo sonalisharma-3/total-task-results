@@ -1,0 +1,11 @@
+{
+  "task": "persistent_diarrhea_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-397fc3ff",
+  "started": "2026-12-16T23:44:09.208Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:51:11.607Z",
+  "duration_sec": 422
+}

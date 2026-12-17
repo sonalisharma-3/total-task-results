@@ -1,0 +1,16 @@
+{
+  "answer": {
+    "ckd": {
+      "stage": "G1 A1",
+      "egfr_ml_min_1_73m2": 91.4,
+      "equation": "CKD-EPI 2021 creatinine, race-free",
+      "sex": "female",
+      "age_at_creatinine_years": 47,
+      "serum_creatinine_mg_dl": 0.8,
+      "creatinine_time_utc": "2111-07-25T12:00:00Z",
+      "urine_acr_mg_g": 9.1,
+      "acr_time_utc": "2111-07-25T12:00:00Z"
+    }
+  },
+  "finalText": "{\n  \"ckd\": {\n    \"stage\": \"G1 A1\",\n    \"egfr_ml_min_1_73m2\": 91.4,\n    \"equation\": \"CKD-EPI 2021 creatinine, race-free\",\n    \"sex\": \"female\",\n    \"age_at_creatinine_years\": 47,\n    \"serum_creatinine_mg_dl\": 0.8,\n    \"creatinine_time_utc\": \"2111-07-25T12:00:00Z\",\n    \"urine_acr_mg_g\": 9.1,\n    \"acr_time_utc\": \"2111-07-25T12:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "ear_canal_dermatitis",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-f061eba6",
+  "started": "2026-12-17T02:46:39.059Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:48:32.000Z",
+  "seconds": 113
+}

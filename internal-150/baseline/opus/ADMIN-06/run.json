@@ -1,0 +1,28 @@
+{
+  "task": "ADMIN-06",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-admin-06-d421e3",
+  "started": "2026-12-16T07:32:06.596Z",
+  "setup": "branch sandbox-e150-opus-admin-06-d421e3 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 34,
+  "turns": 24,
+  "cost_usd": 0.5516662000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 6,
+    "mcp__browser__browser_click": 7,
+    "mcp__browser__browser_snapshot": 8,
+    "mcp__browser__browser_type": 1
+  },
+  "tool_calls_total": 23,
+  "answer_parsed": true
+}

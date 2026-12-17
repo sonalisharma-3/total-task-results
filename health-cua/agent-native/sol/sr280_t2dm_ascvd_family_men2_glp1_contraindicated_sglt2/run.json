@@ -1,0 +1,10 @@
+{
+  "task": "sr280_t2dm_ascvd_family_men2_glp1_contraindicated_sglt2",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-80c7e550",
+  "started": "2026-12-16T22:15:52.019Z",
+  "exit": 0,
+  "seconds": 47
+}

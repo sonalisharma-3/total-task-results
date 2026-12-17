@@ -1,0 +1,10 @@
+{
+  "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-e3648b75",
+  "started": "2026-12-16T21:43:49.566Z",
+  "exit": 0,
+  "seconds": 41
+}

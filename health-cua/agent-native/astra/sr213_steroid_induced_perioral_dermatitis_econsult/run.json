@@ -1,0 +1,10 @@
+{
+  "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-201740ed",
+  "started": "2026-12-16T21:36:27.176Z",
+  "exit": 0,
+  "seconds": 54
+}

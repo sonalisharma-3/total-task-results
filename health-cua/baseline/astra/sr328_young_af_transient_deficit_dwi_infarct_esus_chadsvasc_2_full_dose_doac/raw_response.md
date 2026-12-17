@@ -1,0 +1,5 @@
+I signed the cardiology assessment for Patient/sr-328 and verified its signed status. **The apixaban prescription remains outstanding.** The EHR returned no selectable apixaban entry and rejected free-text prescribing.
+
+The monitor confirmed symptomatic paroxysmal AF. MRI and neurology confirmed an ischemic stroke despite resolution of the deficits. **CHA₂DS₂-VASc is 2**, entirely from the prior stroke. Estimated creatinine clearance is 119 mL/min, supporting **apixaban 5 mg orally twice daily**. The signed plan specifies stopping aspirin when apixaban starts and avoiding naproxen to reduce bleeding risk. Aspirin remains active pending anticoagulant initiation.
+
+The prior ECG, echocardiogram, ambulatory monitor, TSH, CBC and metabolic testing covered the initial AF evaluation. No additional diagnostic orders were indicated. The workstation showed zero inbox items.

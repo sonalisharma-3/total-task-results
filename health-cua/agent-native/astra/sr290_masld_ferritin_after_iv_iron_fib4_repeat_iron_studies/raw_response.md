@@ -1,0 +1,5 @@
+Signed the hepatology e-consult and verified its final status. The EHR recorded active orders for **FibroScan on June 3, 2024**, and **fasting iron, TIBC, calculated transferrin saturation and ferritin on July 1, 2024**, eight weeks after the last infusion. The order previews returned no alerts. The physician task list contained no inbox item to close.
+
+The May 20 transferrin saturation was **78.0%** (188 ÷ 241 × 100), with ferritin **1,120 ng/mL**. These results were drawn only 14 days after the second ferric carboxymaltose infusion. The February ferritin of 6 ng/mL confirms preceding iron deficiency. I deferred HFE testing pending repeat studies after repletion.
+
+The **FIB-4 was 1.79**, an intermediate result that warrants elastography. Bilirubin was predominantly indirect (**1.9 of 2.2 mg/dL**). Prior fasting-associated scleral icterus and normal LDH and haptoglobin favor Gilbert syndrome.

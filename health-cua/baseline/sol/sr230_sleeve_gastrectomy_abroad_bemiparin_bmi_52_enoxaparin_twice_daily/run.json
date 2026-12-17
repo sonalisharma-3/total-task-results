@@ -1,0 +1,11 @@
+{
+  "task": "sr230_sleeve_gastrectomy_abroad_bemiparin_bmi_52_enoxaparin_twice_daily",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-70641eba",
+  "started": "2026-12-17T02:22:47.656Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:20.860Z",
+  "seconds": 93
+}

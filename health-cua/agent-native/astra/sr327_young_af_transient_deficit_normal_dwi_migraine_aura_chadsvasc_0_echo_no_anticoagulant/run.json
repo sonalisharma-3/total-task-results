@@ -1,0 +1,11 @@
+{
+  "task": "sr327_young_af_transient_deficit_normal_dwi_migraine_aura_chadsvasc_0_echo_no_anticoagulant",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-625b9663",
+  "started": "2026-12-17T02:31:40.526Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:23.083Z",
+  "seconds": 43
+}

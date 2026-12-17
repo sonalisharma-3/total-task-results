@@ -1,0 +1,11 @@
+{
+  "task": "opioid_use_disorder",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-de16aa65",
+  "started": "2026-12-16T23:37:31.944Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:44:22.456Z",
+  "duration_sec": 411
+}

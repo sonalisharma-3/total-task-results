@@ -1,0 +1,10 @@
+{
+  "task": "sr281_fascioliasis_watercress_peru_triclabendazole_not_praziquantel",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-e62cd10c",
+  "started": "2026-12-16T22:15:55.466Z",
+  "exit": 0,
+  "seconds": 41
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-3fa5709d",
+  "started": "2026-12-16T21:36:49.670Z",
+  "exit": 0,
+  "seconds": 50
+}

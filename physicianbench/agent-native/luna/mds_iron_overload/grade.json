@@ -1,0 +1,8 @@
+{
+  "task": "mds_iron_overload",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp2_chelation_indication - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_chelation_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n4 failed, 3 passed in 62.09s (0:01:02)"
+}

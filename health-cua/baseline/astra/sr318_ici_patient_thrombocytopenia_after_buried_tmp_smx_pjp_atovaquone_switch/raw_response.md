@@ -1,0 +1,7 @@
+I signed the hematology consult note for MRN SYN-1216220 and verified its signed status. The EHR also confirmed a CBC order. **The medication change and remaining diagnostic orders are incomplete.**
+
+The most likely cause is TMP-SMX–induced immune thrombocytopenia. Pharmacy confirmed the first dose on May 13. Platelets fell from 232,000/µL on May 6 to 121,000 on May 24 and 22,000 on May 31, with petechiae. Pembrolizumab-associated ITP remains possible. The preserved hemoglobin, normal LDH and bilirubin, INR of 1.0, and fibrinogen of 342 mg/dL make microangiopathic hemolysis and DIC less likely.
+
+The signed note directs immediate TMP-SMX cessation, permanent avoidance of rechallenge, and substitution with **atovaquone 1,500 mg orally once daily with food** for Pneumocystis prophylaxis. TMP-SMX appeared in the outside pharmacy record without an active EHR order to discontinue. The prescribing interface required a formulary selection and returned no selectable atovaquone or Mepron entry. No prescription was signed, and no medication alert appeared for review.
+
+Peripheral smear, TMP-SMX–dependent platelet antibody testing, and quantitative G6PD testing also lacked selectable catalog entries and remain unordered. The note documents daily platelet monitoring and same-day bleeding assessment. The inbox showed zero items.

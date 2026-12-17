@@ -1,0 +1,3 @@
+I signed and verified the psychiatry e-consult note for Patient SYN-2654414. It recommends escitalopram 5 mg by mouth daily, with a maximum of 10 mg/day because of Child-Pugh B cirrhosis, and gabapentin 100 mg by mouth at bedtime for neuropathic pain. The note explains why duloxetine and tricyclics were avoided and documents sodium monitoring and follow-up.
+
+Neither medication order was placed or signed. The EHR returned no selectable formulary entry for either drug and rejected free-text prescribing, so the orders never reached alert review. I found no matching inbox item to mark done.

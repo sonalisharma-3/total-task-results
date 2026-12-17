@@ -1,0 +1,10 @@
+{
+  "task": "sr239_inverse_psoriasis_groin_folds_no_superpotent_steroid",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-e7bd2ea3",
+  "started": "2026-12-16T21:46:38.207Z",
+  "exit": 0,
+  "seconds": 61
+}

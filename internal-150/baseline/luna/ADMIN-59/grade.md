@@ -1,0 +1,9 @@
+# ADMIN-59: 0 of 3 checkpoints passed (completion 0.00)
+
+Branch `sandbox-e150-luna-admin-59-f3e88a`. Observed = what the grader read: the answer field, or the records saved on the branch.
+
+| # | Checks | Expected | Observed | Pass |
+|---|---|---|---|---|
+| cp01 | answer "plan_id" | PLAN2 or Plan 2 (Medicaid managed care) |  | **no** |
+| cp02 | answer "member_id" | 369224667 |  | **no** |
+| cp03 | saves a new Communication for the patient: at least 12 words, mentioning one of: plan 2, plan 2 (medicaid managed care), plan2 | yes | nothing saved | **no** |

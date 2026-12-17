@@ -1,0 +1,11 @@
+{
+  "task": "mdr_uti_antibiotics",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-7eacc0b0",
+  "started": "2026-12-16T23:20:31.701Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:32:12.989Z",
+  "duration_sec": 701
+}

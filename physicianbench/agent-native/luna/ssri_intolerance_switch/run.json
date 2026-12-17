@@ -1,0 +1,11 @@
+{
+  "task": "ssri_intolerance_switch",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-8deb7d96",
+  "started": "2026-12-17T03:11:05.118Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:13:00.574Z",
+  "seconds": 115
+}

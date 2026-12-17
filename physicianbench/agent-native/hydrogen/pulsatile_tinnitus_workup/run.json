@@ -1,0 +1,11 @@
+{
+  "task": "pulsatile_tinnitus_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-08e7ac0f",
+  "started": "2026-12-17T03:08:27.413Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:12:17.942Z",
+  "seconds": 231
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr271_hashimoto_rising_tsh_suspected_addison_cortisol_before_lt4",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-9e374290",
+  "started": "2026-12-16T22:15:01.734Z",
+  "exit": 0,
+  "seconds": 37
+}

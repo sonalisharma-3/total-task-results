@@ -1,0 +1,11 @@
+{
+  "task": "alcohol_use_disorder",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-cae91310",
+  "started": "2026-12-17T02:10:27.936Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:15:03.050Z",
+  "seconds": 275
+}

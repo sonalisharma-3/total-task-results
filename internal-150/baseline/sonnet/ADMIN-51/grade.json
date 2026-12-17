@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-51",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN4 or Plan 4 (Commercial (marketplace))",
+      "observed": "Plan 4 (Commercial (marketplace))",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "805179942",
+      "observed": "805179942",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 4, plan 4 (commercial (marketplace)), plan4",
+      "expected": "yes",
+      "observed": [
+        "Communication/b83ce705-753c-4fdf-902c-01cc2d92fe90"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "baseline",
+  "branch": "sandbox-e150-sonnet-admin-51-646fba"
+}

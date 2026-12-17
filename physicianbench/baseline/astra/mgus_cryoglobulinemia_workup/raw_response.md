@@ -1,0 +1,17 @@
+## Hematology e-consult · 31 January 2024 · MRN5951406973
+
+**The IgG lambda MGUS appears stable.** The new imbalance warrants targeted evaluation for cryoglobulinemia and rheumatologic disease. The available findings support deferring bone marrow biopsy, PET/CT, and clone-directed therapy.
+
+**MGUS status and risk.** The monoclonal protein was identified in 2005. The M-spike remained 1.8 g/dL on serial January 2024 serum studies. Free kappa was 1.05 mg/dL, free lambda 3.15 mg/dL, and the reported kappa/lambda ratio was normal at 0.39. Urine electrophoresis and immunofixation found no monoclonal protein. I could not verify quantitative IgA and IgM levels, so suppression of uninvolved immunoglobulins remains undetermined. The January oncology review documented no hypercalcemia, renal impairment, or anemia, and recent spine MRI showed no lytic lesions. The M-spike of at least 1.5 g/dL is the sole Mayo risk factor, placing her in the **low-intermediate-risk** group. The historical estimate of approximately 21% progression at 20 years applies from diagnosis, before accounting for competing mortality.
+
+**Balance symptoms.** Imbalance and cognitive fog began in April 2023 and had been stable for six months. Normal November EMG and nerve conduction studies make a clinically significant large-fiber paraproteinemic neuropathy less likely. IgM has a stronger association with demyelinating neuropathy than IgG. Continue neurologic and vestibular evaluation, including assessment for migraine and spinal or proprioceptive contributors, along with balance rehabilitation and fall precautions.
+
+**Autoimmune findings and diagnostic plan.** ESR was 123.83 mm/h, RF was greater than 100, anti-CCP was negative, and ANA was 1:640 with a speckled pattern. The paraprotein can elevate ESR, but the RF and ANA findings warrant expedited rheumatology review. High RF raises the possibility of mixed cryoglobulinemia. A monoclonal IgG can also form a type I cryoglobulin. The prior negative cryoglobulin screen lowers the likelihood, although premature specimen cooling can cause a false negative.
+
+- Repeat serum cryoglobulins with collection, transport, clotting, and serum separation at 37°C. Request cold observation for up to seven days, with cryocrit and immunofixation of any precipitate.
+- Check C3, C4, hepatitis C antibody with reflex RNA, urinalysis, urine protein/creatinine ratio, and quantitative IgG, IgA, and IgM. Review results with hematology and rheumatology.
+- Purpura, digital ischemia, hematuria, renal decline, or a painful or rapidly progressive focal neuropathy should prompt urgent evaluation for organ involvement.
+
+**Surveillance.** Repeat SPEP, serum free light chains, CBC, creatinine/eGFR, and calcium annually while stable. Reassess sooner for a ≥50% rise in M-spike with an absolute increase of ≥0.5 g/dL, a ≥50% rise in involved free light chain, unexplained anemia, renal impairment or proteinuria, hypercalcemia, persistent focal bone pain, fracture, or progressive neurologic deficits. Reconsider marrow examination and whole-body imaging if these findings emerge.
+
+**EHR completion.** The consultation note was signed. The order catalog did not accept the free-text cryoglobulin order. I created a hematology care-coordination task specifying the send-out assay, specimen handling, and accompanying tests. **Laboratory order placement and specimen collection remain pending.**

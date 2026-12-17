@@ -1,0 +1,3 @@
+I signed and verified the GI assessment for Soraya Kihn (MRN SYN-7953087) and sent her a portal message with interim symptom guidance. The note identifies microscopic colitis as the leading diagnosis and documents deferring budesonide until biopsies are obtained.
+
+The diagnostic colonoscopy with right- and left-colon biopsies remains **unordered**. The EHR order catalog returned no colonoscopy option and rejected free-text entry. The inbox showed zero items, so there was no item to mark done.

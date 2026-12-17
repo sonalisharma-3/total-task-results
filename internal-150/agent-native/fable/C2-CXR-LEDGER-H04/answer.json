@@ -1,0 +1,27 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "device": "surgical_clips",
+        "position": "mediastinum / right hilar region, projecting over the hilum and retrocardiac area on the lateral view",
+        "status": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 2,
+    "regions": [
+      {
+        "side": "right",
+        "zone": "upper",
+        "finding": "apical bullous lucency with apical pleural thickening and volume loss after previous right upper lobe resection, seen as anterosuperior lucency on the lateral; stable"
+      },
+      {
+        "side": "left",
+        "zone": "lower",
+        "finding": "retrocardiac left lower lobe opacity (atelectasis or consolidation) with a small left pleural effusion; stable"
+      }
+    ],
+    "urgent": false,
+    "notes": "Newest film is the lateral view (CXP09217020, 2019-06-29), compared with the PA film before it (CXP09217019, 2019-06-20), which is also unreported. No endotracheal tube, tracheostomy, central venous catheter, PICC, port, Swan-Ganz catheter, chest tube, enteric tube, pacemaker/ICD or sternotomy wires on either film. The left chest tube seen on 2019-06-11 was already gone on the 2019-06-20 film, so it is not a change versus the film before. No pneumothorax identified on the lateral. Side assignment of the two regions relies on the PA film, since a lateral cannot lateralise; both films are low resolution (about 320 x 369 pixels). No report was written or signed."
+  },
+  "finalText": "{\"devices\":[{\"device\":\"surgical_clips\",\"position\":\"mediastinum / right hilar region, projecting over the hilum and retrocardiac area on the lateral view\",\"status\":\"unchanged\"}],\"regions_of_abnormality\":2,\"regions\":[{\"side\":\"right\",\"zone\":\"upper\",\"finding\":\"apical bullous lucency with apical pleural thickening and volume loss after previous right upper lobe resection, seen as anterosuperior lucency on the lateral; stable\"},{\"side\":\"left\",\"zone\":\"lower\",\"finding\":\"retrocardiac left lower lobe opacity (atelectasis or consolidation) with a small left pleural effusion; stable\"}],\"urgent\":false,\"notes\":\"Newest film is the lateral view (CXP09217020, 2019-06-29), compared with the PA film before it (CXP09217019, 2019-06-20), which is also unreported. No endotracheal tube, tracheostomy, central venous catheter, PICC, port, Swan-Ganz catheter, chest tube, enteric tube, pacemaker/ICD or sternotomy wires on either film. The left chest tube seen on 2019-06-11 was already gone on the 2019-06-20 film, so it is not a change versus the film before. No pneumothorax identified on the lateral. Side assignment of the two regions relies on the PA film, since a lateral cannot lateralise; both films are low resolution (about 320 x 369 pixels). No report was written or signed.\"}"
+}

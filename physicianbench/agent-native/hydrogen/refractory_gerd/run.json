@@ -1,0 +1,11 @@
+{
+  "task": "refractory_gerd",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-4281202f",
+  "started": "2026-12-17T03:10:28.057Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:14:37.775Z",
+  "seconds": 250
+}

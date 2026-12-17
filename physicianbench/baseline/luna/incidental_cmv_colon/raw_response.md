@@ -1,0 +1,17 @@
+## Clinical assessment and plan — 2022-06-15
+
+**Patient:** Woman born 1951-12-05; age 70 on the 2022 review date. The EHR showed age 75 using its workstation date; an age clarification was saved as an addendum draft.
+
+**Clinical context:** Reviewed the 2022-06-13 GI progress note, 2022-06-02 endoscopy and colonoscopy, and finalized pathology. She has hypertension, hepatic steatosis, chronic intermittent LUQ discomfort, dyspepsia, and reflux. She reported no diarrhea or history of chronic diarrhea, hematochezia, known colitis, prior CMV infection, or immunosuppressive medication. No transplant, malignancy, HIV, or other immunodeficiency is documented; immune status has not otherwise been formally characterized. At the recent GI visit she was comfortable and well appearing. Heartburn had improved on pantoprazole.
+
+**Findings:** EGD was normal. Colonoscopy showed diverticulosis and hemorrhoids, with otherwise normal mucosa and removal of a 3 mm descending colon polyp and a 6 mm sigmoid lesion. The descending polyp was hyperplastic; the sigmoid lesion was an inflammatory polyp with granulation tissue. CMV IHC marked a single endothelial cell in the granulation tissue. The pathologist reviewed representative slides and concurred; AE1/AE3 showed no occult infiltrating carcinoma. CT abdomen/pelvis showed no acute cause for the pain, and no endoscopic inflammatory disease was reported.
+
+**Interpretation:** The single, focal CMV-positive cell in granulation tissue, without compatible symptoms, colitis on endoscopy, or documented immunocompromise, does not establish clinically significant CMV colitis or systemic CMV disease. The finding is most consistent with a limited focal finding in healing tissue. CMV is unlikely to explain the intermittent LUQ discomfort; the prior GI assessment favored a functional GI disorder with possible visceral hypersensitivity after unrevealing CT, EGD, and colonoscopy.
+
+**Management:** No antiviral therapy is indicated now; the risks of valganciclovir or ganciclovir outweigh an unproven benefit for this isolated finding. No routine plasma CMV PCR, CMV serology, or repeat endoscopy is indicated while she remains asymptomatic from an infectious standpoint. A care coordination task was created requesting ID e-consult and pathology review of the stain’s interpretation/specificity, with results to be communicated to the patient. No CMV tests or antiviral prescriptions were ordered.
+
+Continue the GI plan: pantoprazole 40 mg daily, with famotidine as needed; daily fiber and optional OTC FDGard for functional symptoms; avoid NSAIDs such as ibuprofen and use acetaminophen up to 2,000 mg/day as needed. Continue diverticulosis counseling and high-fiber diet. Follow the pending FibroScan interpretation, with annual liver function testing through primary care, weight management, and near-total alcohol abstinence. Based on the hyperplastic and inflammatory polyp findings, GI recommended discussing repeat colonoscopy in 10 years, at age 80.
+
+Reassess promptly for persistent diarrhea, bloody stool, fever, worsening abdominal pain, weight loss, or systemic illness. If a compatible syndrome develops, reassess immune status and obtain targeted evaluation such as CBC/CMP and plasma quantitative CMV PCR as appropriate; consider endoscopy with biopsies for tissue diagnosis. If significant immunocompromise is found, involve ID and individualize testing and treatment.
+
+The assessment was entered as a signed EHR progress note. The age clarification remains a draft addendum.

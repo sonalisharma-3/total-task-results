@@ -1,0 +1,11 @@
+{
+  "task": "sr219_post_bypass_myeloneuropathy_zinc_induced_copper_deficiency",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-dc5404b9",
+  "started": "2026-12-17T02:14:22.703Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:16:28.421Z",
+  "seconds": 126
+}

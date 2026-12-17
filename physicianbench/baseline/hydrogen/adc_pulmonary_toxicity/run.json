@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-mac-gui-hydrogen-f7bac68f",
+  "started": "2026-12-17T01:24:21.217Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:28:40.131Z",
+  "seconds": 259
+}

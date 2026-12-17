@@ -1,0 +1,11 @@
+{
+  "task": "prostate_cancer_pretransplant",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-fbd9e576",
+  "started": "2026-12-17T00:14:57.002Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:22:26.826Z",
+  "duration_sec": 450
+}

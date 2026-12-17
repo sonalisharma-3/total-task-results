@@ -1,0 +1,5 @@
+The stool culture grew *Campylobacter jejuni* resistant to ciprofloxacin and tetracycline and susceptible to erythromycin. The May 31 telephone encounter documented six bloody stools daily and fever of 38.4°C on illness day 11 despite completing ciprofloxacin. Persistent febrile dysentery warrants treatment.
+
+I submitted **azithromycin 500 mg by mouth once daily for 3 days** and verified that the order reached pending pharmacy verification. I signed the assessment and verified its final status.
+
+The note calls for same-day reassessment of fever, bleeding, and hydration, oral rehydration, and avoidance of loperamide and diphenoxylate while stools are bloody or fever persists. It includes follow-up within 24–48 hours and emergency precautions. Patient contact remains pending. The EHR task query returned no inbox item to close.

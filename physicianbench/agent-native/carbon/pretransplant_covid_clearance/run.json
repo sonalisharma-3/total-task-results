@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-61a71710",
+  "started": "2026-12-17T03:05:59.086Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:14:58.712Z",
+  "seconds": 540
+}

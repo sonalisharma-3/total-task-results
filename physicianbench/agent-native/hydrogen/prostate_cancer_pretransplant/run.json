@@ -1,0 +1,11 @@
+{
+  "task": "prostate_cancer_pretransplant",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-891a49ce",
+  "started": "2026-12-17T03:07:00.817Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:10:33.329Z",
+  "seconds": 213
+}

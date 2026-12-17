@@ -1,0 +1,11 @@
+{
+  "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-93cc5b72",
+  "started": "2026-12-17T02:15:18.988Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:17:08.716Z",
+  "seconds": 110
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr253_ltbi_alcohol_associated_liver_disease_rifampin",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-88602de2",
+  "started": "2026-12-16T22:11:44.178Z",
+  "exit": 0,
+  "seconds": 33
+}

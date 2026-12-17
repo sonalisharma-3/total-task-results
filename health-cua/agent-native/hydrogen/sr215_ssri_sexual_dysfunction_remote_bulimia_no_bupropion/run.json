@@ -1,0 +1,10 @@
+{
+  "task": "sr215_ssri_sexual_dysfunction_remote_bulimia_no_bupropion",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-7cc92419",
+  "started": "2026-12-17T01:03:03.448Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:06:31.278Z",
+  "seconds": 208
+}

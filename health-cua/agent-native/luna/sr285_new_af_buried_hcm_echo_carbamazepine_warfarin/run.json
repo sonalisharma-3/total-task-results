@@ -1,0 +1,10 @@
+{
+  "task": "sr285_new_af_buried_hcm_echo_carbamazepine_warfarin",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-a20833d5",
+  "started": "2026-12-16T22:16:07.396Z",
+  "exit": 0,
+  "seconds": 113
+}

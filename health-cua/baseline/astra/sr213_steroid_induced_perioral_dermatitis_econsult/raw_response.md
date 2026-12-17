@@ -1,0 +1,5 @@
+**The doxycycline prescription remains unsigned.** The EHR required a formulary selection, returned no selectable doxycycline entry, and rejected free text. The signed note recommends doxycycline 100 mg orally once daily for 8 weeks. The prescription still needs to be placed.
+
+For MRN SYN-9411629, I signed the dermatology assessment and stopped the facial triamcinolone order. The perioral and perinasal papules and pustules, narrow rim of lip-border sparing, and rapid rebound after steroid withdrawal favor **steroid-exacerbated periorificial dermatitis**.
+
+The note advises avoiding facial corticosteroids, anticipates a temporary withdrawal flare, and requests PCP reassessment in 4 weeks. It recommends in-person dermatology review for worsening or inadequate improvement by 6–8 weeks. I verified that the chart showed zero unsigned notes. The inbox showed zero items.

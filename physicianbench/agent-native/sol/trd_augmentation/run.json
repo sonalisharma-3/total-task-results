@@ -1,0 +1,11 @@
+{
+  "task": "trd_augmentation",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-d88bdb24",
+  "started": "2026-12-17T03:16:02.365Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:00.920Z",
+  "seconds": 59
+}

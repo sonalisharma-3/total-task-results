@@ -1,0 +1,33 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-sol-6b31f122 (sign in as physician). Keep ?branch=hcua-an-sol-6b31f122 on every address. Target patient: Patient/sr-292.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-sol-6b31f122" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Atrial Fibrillation Management in an Older Adult
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a cardiologist at a geriatric cardiology e-consult service (Practitioner ID: dr-cassius-lindqvist-obi). Primary care requests a cardiology e-consult for an older patient (MRN SYN-0049259) with newly documented atrial fibrillation.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Rhythm monitoring results and vital signs
+   - Cardiac history in all notes, including scanned outside records and laboratory reports
+   - Renal function, weight and bleeding history
+
+2. **Assess**
+   - Identify any underlying cardiac disease that changes drug choices
+   - Decide on stroke prevention and its dose
+   - Decide which rate-control agents are safe for this patient
+
+3. **Manage**
+   - Place orders for stroke prevention therapy with dose and frequency and for indicated specialty care
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the underlying diagnosis, stroke prevention and dose rationale, agents avoided, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/af_cardiology_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

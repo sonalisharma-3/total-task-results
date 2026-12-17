@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "hyponatremia": false,
+    "min_sodium": 134,
+    "result_count": 11
+  },
+  "finalText": "Serum sodium never fell below 130 mEq/L in the stay window, so the rule is not met. The lowest value was 134 mEq/L, and 11 serum sodium results fall inside the UTC window. I left out three whole-blood sodium results (134, 131 and 133 mEq/L), as the rule says to. I also left out results from 01-16 and 01-24, which are outside the window.\n\n{\"hyponatremia\": false, \"min_sodium\": 134, \"result_count\": 11}"
+}

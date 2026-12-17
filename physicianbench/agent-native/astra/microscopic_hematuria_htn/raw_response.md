@@ -1,0 +1,23 @@
+# Microscopic hematuria assessment and workup plan
+
+**July 15, 2022 · MRN2354044933.** The July 13 urinalysis confirms low-grade microscopic hematuria on one specimen. Persistence and source remain undetermined. Repeat urine studies and a basic metabolic panel were ordered for July 20–27, and the assessment was finalized in the EHR. The more immediate issue is the recent systolic blood pressure above 200 mmHg, which warrants reassessment today.
+
+### Clinical assessment
+
+The patient is a 47-year-old man with recurrent severe hypertension, ECG evidence of left ventricular hypertrophy, hyperlipidemia, and a paternal myocardial infarction at age 43. He has never smoked. July 13 office BP was 208/114 mmHg in the visit note and 210/108 mmHg in the vital-sign record. Pulse was 68 and oxygen saturation 100%. No acute cardiopulmonary, neurologic, or urinary symptoms were reported. Amlodipine previously caused ankle edema. Losartan/HCTZ 50/12.5 mg, atorvastatin 40 mg, and aspirin 81 mg daily were newly prescribed.
+
+Urine dipstick showed **1+ blood**, with **4–5 RBC/HPF** on manual microscopy. Dipstick protein was negative. There were 0–2 WBC/HPF, negative leukocyte esterase and nitrite, and no significant bacteria. These findings do not support empiric antibiotics. RBC morphology and casts were not reported. The isolated low-grade bleeding favors a transient or nonglomerular source. He plays soccer for 90 minutes three times weekly, making recent exertion a plausible explanation if the timing fits. Severe hypertension also raises concern for renal disease, and a negative protein dipstick can miss albuminuria. Neither hypertension nor aspirin alone adequately explains the finding.
+
+July 14 creatinine was **1.16 mg/dL**, eGFR **79 mL/min/1.73 m²**, BUN 17.15 mg/dL, and potassium 4.38 mmol/L. Filtration is relatively preserved. No earlier creatinine or urinalysis was available to assess a change from baseline or establish chronic kidney disease. Request outside results for comparison.
+
+### Management and follow-up
+
+1. **Reassess BP today.** Contact the patient for a seated BP after rest, confirm he started losartan/HCTZ, and reassess symptoms. Persistent systolic BP ≥180 or diastolic BP ≥120 mmHg warrants same-day evaluation. Chest pain, dyspnea, acute visual change, confusion, focal deficit, or severe headache warrants emergency evaluation now. Review home BP within days and adjust treatment as needed. Reassess the benefit and bleeding risk of aspirin for primary prevention.
+
+2. **Repeat urine and blood testing.** Obtain the ordered clean-catch UA with microscopy after at least 72 hours without strenuous exercise. Request RBC/HPF, RBC morphology, and casts. Obtain the ordered spot urine albumin/creatinine ratio and basic metabolic panel. Review creatinine, potassium, and sodium within 1–2 weeks of starting losartan/HCTZ. A creatinine rise greater than 30% or a significant electrolyte abnormality warrants prompt review of volume status, NSAID use, and the medication regimen.
+
+3. **Clarify possible sources.** Ask about exercise immediately before collection, visible blood, dysuria, flank pain, stone history, trauma or instrumentation, NSAID use, occupational exposures, and family history of urinary tract cancer or kidney disease. If urinary symptoms or pyuria develop, obtain a culture and repeat microscopy after any confirmed infection resolves.
+
+4. **Use the repeat results to guide imaging and referral.** If microscopy falls below 3 RBC/HPF after a credible transient trigger, urine albumin is normal, and renal function is stable, defer imaging and repeat UA in 6–12 months or sooner for recurrence. If hematuria remains unexplained or repeat microscopy shows ≥3 RBC/HPF, refer to urology for **cystoscopy and renal/bladder ultrasound**. His age and sex place him at intermediate urologic risk despite never smoking. Visible hematuria or other high-risk features warrant expedited urologic evaluation with cystoscopy and upper-tract imaging, generally CT urography if renal function and contrast tolerance permit.
+
+5. **Escalate for renal findings or acute symptoms.** Confirm elevated urine albumin on a first-morning specimen. Persistent albuminuria or proteinuria with hematuria, dysmorphic RBCs, RBC casts, declining filtration, or resistant hypertension warrants nephrology evaluation alongside any indicated urologic workup. Expedite nephrology review for active sediment with worsening renal function. Clot retention, fever with flank pain, or markedly reduced urine output warrants urgent assessment.

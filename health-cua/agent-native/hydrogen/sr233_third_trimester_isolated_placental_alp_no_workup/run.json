@@ -1,0 +1,10 @@
+{
+  "task": "sr233_third_trimester_isolated_placental_alp_no_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-2c7e1955",
+  "started": "2026-12-17T01:21:35.419Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:24:02.803Z",
+  "seconds": 147
+}

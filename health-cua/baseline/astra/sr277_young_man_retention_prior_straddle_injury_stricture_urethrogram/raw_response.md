@@ -1,0 +1,3 @@
+I signed and verified the urology assessment for MRN SYN-3689038. The history and examination favor a traumatic anterior urethral stricture. The note addresses the prostate-pill request, continued suprapubic drainage, catheter care, and return precautions.
+
+**The imaging orders remain unsigned.** The EHR rejected the free-text order and required a catalog selection. I created a care-coordination task requesting a retrograde urethrogram and a voiding cystourethrogram through the suprapubic tube. Those studies still require signed orders. I left the inbox item open.

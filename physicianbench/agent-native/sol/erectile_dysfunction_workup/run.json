@@ -1,0 +1,11 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-5babfabb",
+  "started": "2026-12-17T02:50:21.357Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:48.973Z",
+  "seconds": 88
+}

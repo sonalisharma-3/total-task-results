@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-db82e493",
+  "started": "2026-12-17T02:56:44.448Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:01:46.535Z",
+  "seconds": 302
+}

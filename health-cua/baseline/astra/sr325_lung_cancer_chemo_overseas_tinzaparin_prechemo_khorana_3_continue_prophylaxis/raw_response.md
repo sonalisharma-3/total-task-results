@@ -1,0 +1,5 @@
+**Continue primary VTE prophylaxis. The assessment is signed, but the medication order remains outstanding.** The EHR required a formulary selection and returned no selectable enoxaparin entry. No substitute order was signed. Tinzaparin remains listed as active.
+
+The Khorana score was **3** using the April 8 prechemotherapy values: lung primary +1, platelets 412 K/µL +1, WBC 12.6 K/µL +1, hemoglobin 12.1 g/dL without ESA +0, and BMI 27.2 +0. The outside team reached the same score using the March pneumonia CBC. The May 2 duplex ruled out DVT. May 28 platelets were 236 K/µL and creatinine was 0.78 mg/dL, with no reported bleeding.
+
+The documented plan is **enoxaparin 40 mg subcutaneously once daily**, replacing tinzaparin at the next scheduled dose without overlap. Avoid therapeutic dosing and avoid apixaban or rivaroxaban with cobicistat. I verified the signed note, including bleeding and thrombosis precautions. The inbox counter showed zero items.

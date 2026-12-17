@@ -1,0 +1,28 @@
+{
+  "task": "REASONING-14",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-reasoning-14-ebb337",
+  "started": "2026-12-16T18:24:03.049Z",
+  "setup": "branch sandbox-e150-hydrogen-reasoning-14-ebb337 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 568,
+  "turns": 115,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 59,
+    "browser_click": 31,
+    "browser_type": 3,
+    "browser_wait_for": 18,
+    "browser_tabs": 1
+  },
+  "tool_calls_total": 114,
+  "answer_parsed": true
+}

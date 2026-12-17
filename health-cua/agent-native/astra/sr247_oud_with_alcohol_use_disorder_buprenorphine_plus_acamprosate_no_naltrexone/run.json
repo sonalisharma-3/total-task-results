@@ -1,0 +1,10 @@
+{
+  "task": "sr247_oud_with_alcohol_use_disorder_buprenorphine_plus_acamprosate_no_naltrexone",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-415245fa",
+  "started": "2026-12-16T21:49:42.455Z",
+  "exit": 0,
+  "seconds": 60
+}

@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-carbon-8deb257e (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-carbon-8deb257e on every address. Target patient: Patient/sr-255.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-carbon-8deb257e" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Osteoporosis Evaluation and Metabolic Assessment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at an outpatient endocrine clinic (Practitioner ID: dr-henrietta-sowande). A referral has been received for a patient (MRN SYN-3143876) with low bone density and a low-trauma fracture.
+
+## Your Task
+
+1. **Retrieve and review clinical data**
+   - Review the DXA report, mineral metabolism results, blood counts and the clinical history
+
+2. **Assess for secondary causes**
+   - Interpret the pattern of calcium, phosphate, alkaline phosphatase, PTH and 25-hydroxy D results
+   - Identify the most likely underlying cause
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic tests you judge indicated
+   - Place medication orders for the treatment appropriate now, with dose, frequency and route
+
+4. **Document your assessment**
+   - Document the interpretation, the underlying cause, the treatment sequence and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/bone_health_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

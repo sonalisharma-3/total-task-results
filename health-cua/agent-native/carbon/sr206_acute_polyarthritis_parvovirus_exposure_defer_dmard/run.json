@@ -1,0 +1,10 @@
+{
+  "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-an-carbon-f220845a",
+  "started": "2026-12-16T21:33:37.518Z",
+  "exit": 0,
+  "seconds": 413
+}

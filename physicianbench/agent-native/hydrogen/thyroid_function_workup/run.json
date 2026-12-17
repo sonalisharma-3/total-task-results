@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_function_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-d400f8b8",
+  "started": "2026-12-17T03:14:44.057Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:36.587Z",
+  "seconds": 173
+}

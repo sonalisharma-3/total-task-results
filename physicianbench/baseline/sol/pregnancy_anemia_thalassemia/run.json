@@ -1,0 +1,11 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-117f706e",
+  "started": "2026-12-17T04:02:38.903Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:04:06.198Z",
+  "seconds": 87
+}

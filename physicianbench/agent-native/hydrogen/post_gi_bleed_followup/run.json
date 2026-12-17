@@ -1,0 +1,11 @@
+{
+  "task": "post_gi_bleed_followup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-54d6f9bf",
+  "started": "2026-12-17T03:04:43.867Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:07:21.930Z",
+  "seconds": 158
+}

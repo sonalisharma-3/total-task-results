@@ -1,0 +1,30 @@
+{
+  "task": "ECG-30",
+  "source": "mimic",
+  "family": "ECG-AF",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 2,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"atrial_fibrillation\"",
+      "expected": true,
+      "observed": false,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"heart_rate\"",
+      "expected": "102 (\u00b11)",
+      "observed": 92,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-ecg-30-0b95a0"
+}

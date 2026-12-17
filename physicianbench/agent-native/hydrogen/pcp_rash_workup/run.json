@@ -1,0 +1,11 @@
+{
+  "task": "pcp_rash_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-c1638ea8",
+  "started": "2026-12-16T23:45:18.961Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:51:34.584Z",
+  "duration_sec": 376
+}

@@ -1,0 +1,11 @@
+{
+  "task": "symptomatic_hydrocele",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-ae855376",
+  "started": "2026-12-17T03:12:25.338Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:21.030Z",
+  "seconds": 296
+}

@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-e28e5901",
+  "started": "2026-12-17T02:58:38.483Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:25.252Z",
+  "seconds": 47
+}

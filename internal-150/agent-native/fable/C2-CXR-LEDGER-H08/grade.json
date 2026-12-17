@@ -1,0 +1,51 @@
+{
+  "task": "C2-CXR-LEDGER-H08",
+  "source": "heldout",
+  "family": "C2-CXR-LEDGER",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "devices present on the newest film ('other' = any device outside the list)",
+      "expected": [
+        "central_venous_catheter"
+      ],
+      "observed": [
+        "central_venous_catheter",
+        "chest_tube",
+        "endotracheal_tube",
+        "enteric_tube",
+        "pacemaker_or_icd",
+        "picc",
+        "port",
+        "sternotomy_wires",
+        "surgical_clips",
+        "swan_ganz",
+        "tracheostomy"
+      ],
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "number of regions of abnormality",
+      "expected": 3,
+      "observed": 3.0,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "urgent",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-fable-c2-cxr-ledger-h08-b2e7f2"
+}

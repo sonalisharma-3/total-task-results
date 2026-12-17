@@ -1,0 +1,10 @@
+{
+  "task": "sr238_urinary_retention_prior_psa_31_firm_nodule_prostate_mri_no_5ari",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-daa9b868",
+  "started": "2026-12-17T01:22:26.417Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:34:39.879Z",
+  "seconds": 733
+}

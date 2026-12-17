@@ -1,0 +1,10 @@
+{
+  "task": "sr307_small_bowel_angiodysplasia_rebleed_buried_severe_as_heyde_iv_iron",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-c3b9dba5",
+  "started": "2026-12-16T22:17:30.269Z",
+  "exit": 0,
+  "seconds": 45
+}

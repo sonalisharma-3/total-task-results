@@ -1,0 +1,11 @@
+{
+  "task": "afib_tachy_brady_elderly",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-gui-astra-8b194fb8",
+  "started": "2026-12-17T01:36:04.273Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:38:13.348Z",
+  "seconds": 129
+}

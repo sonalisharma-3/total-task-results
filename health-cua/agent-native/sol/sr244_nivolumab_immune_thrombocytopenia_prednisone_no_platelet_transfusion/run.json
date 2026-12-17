@@ -1,0 +1,10 @@
+{
+  "task": "sr244_nivolumab_immune_thrombocytopenia_prednisone_no_platelet_transfusion",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-cdbb73d1",
+  "started": "2026-12-16T21:48:28.667Z",
+  "exit": 0,
+  "seconds": 36
+}

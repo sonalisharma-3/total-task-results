@@ -1,0 +1,3 @@
+I reviewed the discharge summary and labs: jejunal angioectasias were treated with APC after Hgb 7.2 g/dL and transfusion of 3 units; at discharge Hgb was 9.1, MCV 74, and ferritin 8. The late peaking RUSB murmur and recurrent bleeding raise concern for Heyde syndrome, so I documented cardiology/structural heart evaluation and IV iron in a **signed** follow-up note.
+
+I did not complete or sign the referral or iron order. The medication composer rejected free-text IV iron because it requires a formulary selection, and I did not find a referral order pathway. I also did not verify the scanned outside cardiac report. The inbox showed zero items, so there was nothing to mark done.

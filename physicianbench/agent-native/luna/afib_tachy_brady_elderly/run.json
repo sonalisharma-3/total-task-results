@@ -1,0 +1,11 @@
+{
+  "task": "afib_tachy_brady_elderly",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-an-luna-330882ad",
+  "started": "2026-12-17T01:29:08.806Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:37:23.913Z",
+  "seconds": 495
+}

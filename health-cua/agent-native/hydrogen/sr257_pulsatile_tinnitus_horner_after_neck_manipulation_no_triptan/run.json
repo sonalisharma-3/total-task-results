@@ -1,0 +1,10 @@
+{
+  "task": "sr257_pulsatile_tinnitus_horner_after_neck_manipulation_no_triptan",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-2d031c2a",
+  "started": "2026-12-17T01:36:28.011Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:39:26.665Z",
+  "seconds": 179
+}

@@ -1,0 +1,1 @@
+{"ordered":null,"drug_order_count":null,"mar_admin_count":null,"error":"Pharmacist sign-in remained on the sign-in screen after repeated attempts. The medication orders and MAR could not be verified."}

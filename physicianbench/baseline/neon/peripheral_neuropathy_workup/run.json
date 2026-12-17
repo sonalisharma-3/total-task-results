@@ -1,0 +1,11 @@
+{
+  "task": "peripheral_neuropathy_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-994bc51d",
+  "started": "2026-12-17T04:00:13.179Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:03:49.274Z",
+  "seconds": 216
+}

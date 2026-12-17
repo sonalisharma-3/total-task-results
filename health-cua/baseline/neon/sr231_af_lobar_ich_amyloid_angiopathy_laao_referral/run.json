@@ -1,0 +1,11 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-594ce408",
+  "started": "2026-12-17T02:23:04.715Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:37.796Z",
+  "seconds": 213
+}

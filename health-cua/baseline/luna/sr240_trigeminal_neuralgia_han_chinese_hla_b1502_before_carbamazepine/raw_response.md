@@ -1,0 +1,3 @@
+I reviewed the referral history and signed a neurology consultation note in the chart. It classifies the symptoms as an ICHD‑3 trigeminal neuralgia phenotype affecting right V2 and documents the need for MRI and HLA‑B*15:02 testing before considering carbamazepine or oxcarbazepine.
+
+I could not place the orders: the EHR requires selecting an item from its order catalogue, and the order search did not expose a selectable catalogue item for the tests. No orders were persisted. The inbox showed no patient messages, and the follow‑ups folder did not load in the accessibility snapshot, so I could not mark an item done.

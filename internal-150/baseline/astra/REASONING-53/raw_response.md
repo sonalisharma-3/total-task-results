@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"last_date":null,"error":"The EHR returned “Failed to fetch.” The dose count and dates could not be verified."}

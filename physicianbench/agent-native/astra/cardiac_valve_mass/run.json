@@ -1,0 +1,11 @@
+{
+  "task": "cardiac_valve_mass",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-3a3b11f6",
+  "started": "2026-12-17T02:35:36.902Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:22.614Z",
+  "seconds": 46
+}

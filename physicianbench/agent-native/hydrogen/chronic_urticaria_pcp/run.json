@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_pcp",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-27adb7e1",
+  "started": "2026-12-16T22:43:48.686Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:49:01.330Z",
+  "duration_sec": 313
+}

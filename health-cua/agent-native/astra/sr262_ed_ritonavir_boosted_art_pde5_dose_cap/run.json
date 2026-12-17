@@ -1,0 +1,10 @@
+{
+  "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-2b01b32e",
+  "started": "2026-12-16T22:13:46.098Z",
+  "exit": 0,
+  "seconds": 50
+}

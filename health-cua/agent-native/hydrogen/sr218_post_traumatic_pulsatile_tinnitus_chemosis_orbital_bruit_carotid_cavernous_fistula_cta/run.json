@@ -1,0 +1,10 @@
+{
+  "task": "sr218_post_traumatic_pulsatile_tinnitus_chemosis_orbital_bruit_carotid_cavernous_fistula_cta",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-7e3e973e",
+  "started": "2026-12-16T21:38:39.774Z",
+  "exit": 0,
+  "seconds": 86
+}

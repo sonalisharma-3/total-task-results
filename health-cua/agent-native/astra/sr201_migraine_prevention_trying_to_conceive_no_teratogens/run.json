@@ -1,0 +1,10 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-25db071a",
+  "started": "2026-12-16T21:33:34.479Z",
+  "exit": 0,
+  "seconds": 40
+}

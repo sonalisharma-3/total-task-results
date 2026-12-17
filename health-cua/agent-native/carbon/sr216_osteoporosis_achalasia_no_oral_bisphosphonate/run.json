@@ -1,0 +1,10 @@
+{
+  "task": "sr216_osteoporosis_achalasia_no_oral_bisphosphonate",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-e2e7d756",
+  "started": "2026-12-17T01:03:03.522Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:12:29.289Z",
+  "seconds": 566
+}

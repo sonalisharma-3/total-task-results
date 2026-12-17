@@ -1,0 +1,11 @@
+{
+  "task": "dual_incontinence_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-606e0f95",
+  "started": "2026-12-17T03:34:59.853Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:36:01.714Z",
+  "seconds": 62
+}

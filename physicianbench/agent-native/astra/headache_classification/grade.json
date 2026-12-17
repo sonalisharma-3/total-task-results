@@ -1,0 +1,8 @@
+{
+  "task": "headache_classification",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_red_flag_assessment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_imaging_decision - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n3 failed, 4 passed in 78.95s (0:01:18)"
+}

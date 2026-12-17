@@ -1,0 +1,11 @@
+{
+  "task": "sr343_oud_fentanyl_missed_xr_naltrexone_cows_14_start_buprenorphine_naloxone_screening",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-a3235d74",
+  "started": "2026-12-17T02:55:31.629Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:18.939Z",
+  "seconds": 107
+}

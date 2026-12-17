@@ -1,0 +1,11 @@
+{
+  "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-fb89d8ab",
+  "started": "2026-12-17T02:39:44.791Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:34.445Z",
+  "seconds": 110
+}

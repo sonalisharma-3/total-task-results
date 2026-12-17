@@ -1,0 +1,10 @@
+{
+  "task": "sr265_brief_diy_asbestos_exposure_no_imaging",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-e96bd0db",
+  "started": "2026-12-16T22:14:13.779Z",
+  "exit": 0,
+  "seconds": 150
+}

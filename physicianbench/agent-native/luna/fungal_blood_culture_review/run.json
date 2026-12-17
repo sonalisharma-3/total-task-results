@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-620eeaf7",
+  "started": "2026-12-17T02:50:50.307Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:30.678Z",
+  "seconds": 160
+}

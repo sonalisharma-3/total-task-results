@@ -1,0 +1,11 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-dab87474",
+  "started": "2026-12-17T03:40:07.784Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:42:03.721Z",
+  "seconds": 116
+}

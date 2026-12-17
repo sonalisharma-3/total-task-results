@@ -1,0 +1,30 @@
+{
+  "task": "ECG-63",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-ecg-63-eceb4c",
+  "started": "2026-12-16T17:42:19.322Z",
+  "setup": "branch sandbox-e150-fable-ecg-63-eceb4c ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 322,
+  "turns": 72,
+  "cost_usd": 1.0468352,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 17,
+    "mcp__browser__browser_click": 10,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_wait_for": 21,
+    "mcp__browser__browser_find": 17,
+    "mcp__browser__browser_take_screenshot": 3
+  },
+  "tool_calls_total": 71,
+  "answer_parsed": true
+}

@@ -1,0 +1,3 @@
+The assessment is signed in the chart for Patient SYN-9700585. It documents the INR history, adherence and interacting factors, risk scores, renal function, weight, apixaban dose criteria, and transition plan.
+
+I could not place the medication order: the EHR composer rejected the apixaban text because it requires a formulary selection, and I couldn’t select a catalog entry. **No apixaban order was signed.** The inbox showed no matching request to mark done.

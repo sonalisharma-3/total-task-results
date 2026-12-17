@@ -1,0 +1,10 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-adee0ee2",
+  "started": "2026-12-16T22:17:49.091Z",
+  "exit": 0,
+  "seconds": 220
+}

@@ -1,0 +1,3 @@
+Signed the assessment note for Patient SYN-9224214. It documents the ATA intermediate initial risk, the surveillance results showing biopsy-proven structural recurrence, a TSH target of <0.1 mIU/L, and the decision to continue levothyroxine 137 mcg daily (959 mcg/week) because TSH 0.06 meets that target. No medication change was ordered.
+
+The note recommends repeat TSH, free T4, thyroglobulin, and thyroglobulin antibody testing 6–8 weeks after the planned neck dissection. **I could not get those lab orders to persist through the order composer**; the chart still showed no new orders. I also checked the inbox folders and found no item for this patient to mark done.

@@ -1,0 +1,2 @@
+Reading additional input from stdin. Close stdin to start the turn.
+2026-12-16T21:22:03.007211Z ERROR rmcp::transport::streamable_http_client: fail to delete session: Client error: HTTP request failed: http/request failed: error sending request for url (http://localhost:5350/agent-native/mcp?branch=sandbox-e150-an-luna-c2-cxr-ledger-h03-4ffa8d) session_id="5c91cc26-58b7-4626-81f1-bbff9b3d6e70"

@@ -1,0 +1,11 @@
+{
+  "task": "svt_tuberous_sclerosis",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-2fc90538",
+  "started": "2026-12-17T03:11:45.414Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:14:16.358Z",
+  "seconds": 151
+}

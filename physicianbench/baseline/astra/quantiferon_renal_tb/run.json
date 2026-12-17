@@ -1,0 +1,11 @@
+{
+  "task": "quantiferon_renal_tb",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-881c99dc",
+  "started": "2026-12-17T04:05:31.885Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:08:11.903Z",
+  "seconds": 160
+}

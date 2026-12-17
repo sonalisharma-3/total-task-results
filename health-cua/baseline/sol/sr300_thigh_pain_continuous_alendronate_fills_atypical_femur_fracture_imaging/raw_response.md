@@ -1,0 +1,5 @@
+Signed and verified the rheumatology consult for patient sr-300 (MRN SYN-5506238). The radiology addendum and pharmacy reconciliation raise concern for an incomplete atypical right femoral fracture after approximately 12 years of uninterrupted alendronate exposure. Hip osteoarthritis may contribute to symptoms, but it does not adequately explain the focal thigh pain.
+
+The signed plan calls for stopping alendronate, declining the renewal, protecting weight bearing, and continuing acetaminophen up to 3,000 mg/day. It defers the hip steroid injection and avoids systemic NSAIDs given the prior bleeding ulcer, CKD, and heart failure.
+
+The EHR rejected the femur imaging entry because it required a catalog selection. I verified that an urgent care coordination task persisted for same-day bilateral full-length femur radiographs and orthopedic evaluation. **The imaging and referral remain unsigned.** The refill inbox was empty, and the coordination task remains open because those actions are pending.

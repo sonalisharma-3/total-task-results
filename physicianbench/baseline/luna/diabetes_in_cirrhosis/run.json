@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_in_cirrhosis",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-0e0bb445",
+  "started": "2026-12-17T03:33:31.700Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:34:41.047Z",
+  "seconds": 69
+}

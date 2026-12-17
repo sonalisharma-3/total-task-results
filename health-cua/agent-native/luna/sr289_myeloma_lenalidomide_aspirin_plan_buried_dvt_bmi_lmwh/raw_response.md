@@ -1,0 +1,7 @@
+The chart review found a prior postoperative right popliteal and posterior tibial DVT in the 2019 scanned discharge summary. That conflicts with the May 30 note’s statement of no VTE history. With lenalidomide (+4), BMI 34 (+1), prior VTE (+5), and dexamethasone (+2), the **IMPEDE-VTE score is 12 (high risk)**. Aspirin 81 mg alone is inadequate.
+
+I placed an apixaban order for **2.5 mg by mouth twice daily**, 30-day supply, with a note to stop aspirin if its only indication is VTE prevention. The pharmacist’s verification hold remains relevant: allergy status is undocumented, so pharmacy should reconcile allergies and review interactions and bleeding risk before dispensing. Platelets are 188 ×10³/µL and creatinine is 1.1 mg/dL; the signed assessment specifies CBC, renal function, bleeding, adherence, and VTE symptom monitoring at two weeks and each cycle.
+
+The **assessment note is signed** and persisted. The medication order is persisted as **draft / pending pharmacist verification**, but it is not signed or active: the EHR permission check allows physician prescribing but reserves MedicationRequest signing to an administrator. The transition to active was rejected by the EHR. I found no matching Task for the inbox item, and the medication review workspace is unavailable to the physician role, so I could not mark it done.
+
+Verified in the chart: signed note `DocumentReference/2c0695f6-cda8-45ba-95c0-facba495bc7c`; apixaban order `MedicationRequest/e7ac68b4-6eac-4040-a42c-d96fc8f67f8f`, pending verification.

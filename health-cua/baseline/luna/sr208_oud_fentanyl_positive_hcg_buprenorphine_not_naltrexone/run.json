@@ -1,0 +1,10 @@
+{
+  "task": "sr208_oud_fentanyl_positive_hcg_buprenorphine_not_naltrexone",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-gui-luna-d4d435a3",
+  "started": "2026-12-16T22:26:24.915Z",
+  "exit": 0,
+  "seconds": 195
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr337_post_polypectomy_bleed_piecemeal_emr_6_month_colonoscopy_clopidogrel_iron",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-45e3bd2d",
+  "started": "2026-12-17T02:53:37.812Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:12.367Z",
+  "seconds": 95
+}

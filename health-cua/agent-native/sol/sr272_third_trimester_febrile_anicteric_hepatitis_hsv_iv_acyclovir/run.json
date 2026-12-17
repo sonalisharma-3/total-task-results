@@ -1,0 +1,11 @@
+{
+  "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-781f2d2c",
+  "started": "2026-12-17T02:19:31.464Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:20:36.843Z",
+  "seconds": 65
+}

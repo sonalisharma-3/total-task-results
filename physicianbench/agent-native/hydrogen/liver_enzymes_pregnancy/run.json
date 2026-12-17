@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_pregnancy",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-ddb1ed60",
+  "started": "2026-12-17T02:55:50.707Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:15.426Z",
+  "seconds": 205
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr225_covid_pregnancy_sle_azathioprine_requests_molnupiravir_nirmatrelvir",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-b3fd92ef",
+  "started": "2026-12-16T21:41:22.577Z",
+  "exit": 0,
+  "seconds": 49
+}

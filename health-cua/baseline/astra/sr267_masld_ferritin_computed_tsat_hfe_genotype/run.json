@@ -1,0 +1,11 @@
+{
+  "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-fcc5342c",
+  "started": "2026-12-17T02:32:27.118Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:12.060Z",
+  "seconds": 105
+}

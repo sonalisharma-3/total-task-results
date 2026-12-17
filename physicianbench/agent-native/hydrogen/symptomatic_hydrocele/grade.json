@@ -1,0 +1,8 @@
+{
+  "task": "symptomatic_hydrocele",
+  "all_passed": false,
+  "completion": 0.125,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_supportive_measures - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_followup_plan - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n7 failed, 1 passed in 122.45s (0:02:02)"
+}

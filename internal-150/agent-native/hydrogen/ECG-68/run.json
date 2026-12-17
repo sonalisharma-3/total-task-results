@@ -1,0 +1,28 @@
+{
+  "task": "ECG-68",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-ecg-68-a776cd",
+  "started": "2026-12-16T21:47:13.114Z",
+  "setup": "branch sandbox-e150-an-hydrogen-ecg-68-a776cd ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 49,
+  "turns": 7,
+  "quota_hit": false,
+  "tool_calls": {
+    "agent_context": 1,
+    "patient_resolve": 1,
+    "ecg_list_and_triage": 2,
+    "ecg_analyze": 1,
+    "ecg_interpret": 2,
+    "write_log": 1
+  },
+  "tool_calls_total": 8,
+  "answer_parsed": true
+}

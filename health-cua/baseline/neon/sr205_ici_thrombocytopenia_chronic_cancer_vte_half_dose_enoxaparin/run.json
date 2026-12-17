@@ -1,0 +1,11 @@
+{
+  "task": "sr205_ici_thrombocytopenia_chronic_cancer_vte_half_dose_enoxaparin",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-7e30aba0",
+  "started": "2026-12-17T02:19:25.981Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:23.381Z",
+  "seconds": 237
+}

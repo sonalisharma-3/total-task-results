@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_pain_bowel",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-6f30f81b",
+  "started": "2026-12-17T02:19:45.605Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:30.517Z",
+  "seconds": 285
+}

@@ -1,0 +1,35 @@
+# Psychiatric Assessment — 8 August 2022
+
+**EHR documentation:** The assessment was saved and signed in the patient’s chart as a psychiatric consultation note (DocumentReference/948066e0-a111-400d-ba4e-b277235ed807). The recommendations below are consult recommendations; no new medication prescription was placed.
+
+## Clinical findings and interpretation
+
+Collateral history describes progressive cognitive and functional decline over roughly 1.5 years, worsening since October 2021. The patient has developed marked short-term memory problems, disorganization, difficulty understanding language, and occasional failure to recognize familiar people. She no longer cooks, needs help bathing and sometimes dressing, and relies on her sister to administer medications and manage appointments.
+
+Neuropsychological testing in June 2022 found broad impairment in attention, learning and memory, language, visuospatial skills, and executive function. The deficits and loss of independence support a **major neurocognitive disorder (dementia syndrome)**. Down syndrome increases risk for early Alzheimer-type disease. Depression and untreated obstructive sleep apnea (OSA) may worsen cognition, but do not appear sufficient to explain the full testing profile. The cause may be mixed and requires continued neurologic evaluation.
+
+Reported behavioral symptoms include depressed mood, frequent crying, apathy, reduced interest, anxiety, nightmares, reduced appetite and self-care, and paranoia about people entering her room. Visual experiences of familiar people are described chiefly at night while she is trying to sleep. The record does not establish persistent daytime psychosis, dangerous command hallucinations, or immediate risk. OSA was diagnosed and CPAP was pending as of July 2022. History also includes PTSD related to traumatic parental deaths.
+
+## Relevant medications, labs, and medical factors
+
+The medication record has active trazodone orders: one specifies 25 mg at bedtime with a plan to increase to 50 mg if tolerated; a later refill order does not specify a dose. The chart does not establish actual use or adherence. Vitamin D is mentioned in clinical documentation. The structured allergy list is empty, although prior notes report no known drug allergies.
+
+On 25 July 2022, weight was 93 kg, height 1.524 m, BMI 40.04 kg/m², BP 121/68, pulse 54, and SpO₂ 100%. Weight had fallen from 104.3 kg in February; reduced appetite is reported. On 26 July, TSH was 4.44 uIU/mL, A1c 5.5%, glucose 94 mg/dL, total cholesterol 201 mg/dL, triglycerides 139 mg/dL, and HDL 47 mg/dL. A free T4 result was not found in the reviewed labs. Primary care ordered CBC, CMP, B12, folate, and TSH with reflex free T4 in the context of macrocytosis, prior transaminase elevation, and mood and memory concerns. Neurology ordered a noncontrast head CT because MRI was not tolerated; completion was not documented.
+
+## Assessment and recommendations
+
+1. **Depressive symptoms, with apathy and reduced appetite/self-care.** PTSD and traumatic memories may contribute; depression may further impair function and cognition. Before antidepressant treatment, assess directly for suicidal thoughts, self-neglect, and past hypomania or mania, given bipolar disorder in the family history.
+
+   Recommend **sertraline 25 mg by mouth each morning for 7 days, then 50 mg each morning**, after medication reconciliation and bipolar screening. If tolerated but response remains incomplete, increase by 25–50 mg no more often than every 2–4 weeks; a usual target is 50–100 mg/day, with a maximum of 200 mg/day. Use caregiver-supervised administration and track mood, crying, interest, appetite, sleep, and daily function. Check tolerability and safety within 1–2 weeks and response at 4–6 weeks. Monitor for GI effects, activation or mania, worsening anxiety, falls, bleeding risk, and hyponatremia. If bipolarity is suspected, avoid antidepressant monotherapy pending psychiatric review.
+
+2. **Nighttime hallucinations and paranoia.** Based on the available record, do **not** start an antipsychotic now. The experiences are reported chiefly at night in the setting of untreated OSA and nightmares, without documented immediate danger or severe persistent daytime distress. Expedite CPAP, support a regular sleep-wake schedule, use calm reassurance and orientation, consider night lighting, and assess for pain, sensory impairment, medication effects, or delirium triggers.
+
+   If experiences persist while awake, become markedly distressing, or create safety risk despite addressing contributors, arrange an in-person reassessment. If medication is then necessary, consider **aripiprazole 1–2 mg daily**, increasing cautiously by 1–2 mg every 1–2 weeks only if needed; a low-dose range is 2–5 mg/day. Monitor for akathisia, extrapyramidal symptoms, orthostasis, falls, sleep effects, and metabolic change. Discuss the dementia-related boxed mortality and cerebrovascular risks, document the target symptom, and plan frequent reassessment and deprescribing when possible. Given BMI 40, avoid olanzapine and quetiapine as first choices because of weight and metabolic burden.
+
+3. **Trazodone and sleep.** Reconcile whether trazodone is being taken and at what dose. Avoid increasing sedating medication while OSA is untreated. If she is taking 25–50 mg nightly, monitor for daytime sedation, orthostasis, falls, and worsening confusion. If there is no clear sleep benefit, consider tapering or discontinuing once sertraline is established; use caution with combined serotonergic treatment.
+
+4. **OSA and other reversible contributors.** Expedite CPAP delivery and sleep-medicine follow-up; confirm mask fit, use, and adherence with the caregiver. Follow up TSH with free T4; TSH 4.44 alone does not establish clinically significant hypothyroidism. Review the ordered CBC, CMP, B12, and folate, address any abnormalities, and monitor nutrition, appetite, and weight.
+
+5. **Neurologic follow-up and support.** Ensure the ordered head CT is completed and review the result with neurology. Continue neuropsychology follow-up; consider repeat testing in 1–2 years or sooner if there is a clear clinical change. The caregiver should accompany the patient to visits, supervise medications and safety-sensitive activities, and assist with medical and financial decisions. Review home safety, fall and wandering risk, advance care planning, and health-care proxy needs.
+
+**Follow-up:** Psychiatry follow-up in 2–4 weeks for safety, tolerability, and treatment adjustment, with earlier review for rapid deterioration, medication activation, inability to maintain food or fluids, or unsafe behavior. Emergency evaluation is indicated for suicidal intent, acute delirium or neurologic change, or imminent risk of harm to the patient or others.

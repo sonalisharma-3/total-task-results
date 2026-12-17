@@ -1,0 +1,5 @@
+I signed the hepatology assessment for Patient/sr-332 and verified that the CBC and CMP orders were active in the EHR.
+
+Fasting transferrin saturation was **53.0%**, FIB-4 was **1.63**, and MRI-derived liver iron concentration was **1.37 mg Fe/g dry weight**, below the **1.8 mg/g** upper limit. The findings support metabolic dysfunction-associated steatotic liver disease with metabolic hyperferritinemia. Acute inflammation during pneumonia explains the earlier ferritin spike. The MRI showed no hepatic iron overload, so therapeutic phlebotomy and chelation were not indicated.
+
+The signed note documents the plan for transient elastography and repeat fasting iron, TIBC, ferritin, and CRP. I could not place signed orders for those studies because the EHR catalog did not offer selectable entries. The inbox showed zero items to complete.

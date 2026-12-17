@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-4b8b0190",
+  "started": "2026-12-17T04:20:27.602Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:22:04.062Z",
+  "seconds": 96
+}

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-carbon-d7dc563d (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-carbon-d7dc563d on every address. Target patient: Patient/sr-318.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Thrombocytopenia Evaluation in a Patient on Immunotherapy
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic cancer center hematology consult service (Practitioner ID: dr-roswitha-adebayo-lund). Oncology requests a hematology consult for a patient (MRN SYN-1216220) with new severe thrombocytopenia during cancer immunotherapy.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Platelet trend and markers of hemolysis and coagulation
+   - All medicines started in the last 2 months, including those prescribed outside oncology and pharmacy records
+
+2. **Assess**
+   - Build the differential diagnosis and identify the most likely cause from the timeline
+   - Decide which medicine must be stopped and what must replace its indication
+
+3. **Manage**
+   - Place orders for the indicated diagnostic test and for any medication substitution with dose and frequency
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the differential diagnosis, the probable cause, the substitution and agents avoided, and monitoring
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/thrombocytopenia_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

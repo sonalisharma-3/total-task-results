@@ -1,0 +1,11 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-d85758e2",
+  "started": "2026-12-17T03:40:18.907Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:44:49.715Z",
+  "seconds": 271
+}

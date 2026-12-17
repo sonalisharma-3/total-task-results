@@ -1,0 +1,5 @@
+The signed assessment documents **acute hepatic migratory fascioliasis due to *Fasciola hepatica***. Stream-grown watercress exposure in Peru, eosinophilia, subcapsular hepatic tracks and positive serology support the diagnosis. Three negative stool examinations are expected during migration, before immature flukes produce eggs.
+
+I ordered **triclabendazole 750 mg orally with food every 12 hours for two doses**, based on 10 mg/kg per dose at the recorded weight of 75 kg. It treats both immature and adult flukes. Praziquantel is ineffective, and albendazole is unreliable.
+
+I verified the finalized note and active orders for a CBC with differential and hepatic function panel in 2–4 weeks. The medication order persisted as **pending verification**. The EHR rejected a separate signed status for this prescription. I could not identify a matching inbox item to close.

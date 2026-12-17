@@ -1,0 +1,34 @@
+# Psychiatry medication consultation
+
+**March 15, 2023, 07:00 PDT | Kyle Tucker, MD | MRN5398432401**
+
+**Recommendation:** If direct assessment confirms unipolar depression and the patient still derives meaningful benefit from venlafaxine, continue venlafaxine XR 225 mg daily and add aripiprazole 2 mg each morning. Reassess in 1–2 weeks and increase to 5 mg daily if tolerated and symptoms persist. If venlafaxine provides little benefit or hypertension remains uncontrolled, favor a gradual switch.
+
+The chart consultation was saved and verified in the EHR as a preliminary note. Medication initiation is pending direct assessment, medication reconciliation, and shared decision-making.
+
+## Assessment and interpretation
+
+The patient is a 64-year-old woman with documented major depressive disorder and anxiety, now worsening per the PCP. Prior primary care documentation describes improvement with psychotherapy and pharmacotherapy. PHQ-9 scores were 22 in February 2022, 20 in June, and 16 in November, with extreme functional difficulty. Item 9 was positive in February and zero on the two later screens. Current severity and suicide risk require direct assessment.
+
+Venlafaxine XR 225 mg daily, taken as 150 mg plus 75 mg per the March refill note, is at the usual labeled maximum for MDD. Confirm use of both strengths, refill access, benefit, and at least 6–8 weeks of consistent treatment at the target dose. Bupropion around 2016 caused sleepiness per the consultation history, with dose, duration, and benefit unclear. Duloxetine 30 mg daily was an inadequate dose trial for depression. The course is consistent with difficult-to-treat depression, but the available history does not establish two adequate antidepressant failures.
+
+Potential contributors include chronic facial and jaw pain, prior thalamic infarct, marked sleep disruption, OSA, sedating medications, treated hypothyroidism, and fragmented care. Prior polysomnography showed an AHI of 15.6. Sleep medicine documented profound hypersomnolence, possible parasomnia, and periods of up to 48 hours awake. Clarify whether prolonged wakefulness reflects insomnia or a decreased need for sleep with increased energy, mood elevation or irritability, and impulsivity. Expedite psychiatric assessment before proceeding with this regimen if bipolarity, mixed symptoms, or psychosis is suspected.
+
+## Medication and monitoring plan
+
+1. **Before starting augmentation**, obtain current PHQ-9 and GAD-7 scores and document functional impairment. Ask directly about suicidal thoughts, intent, plan, access to means, prior attempts, and protective supports. Make a safety plan as indicated, with same-day crisis evaluation for concerning findings and emergency evaluation for imminent risk. Reconcile medications and allergies, including narrative documentation of phenytoin anaphylaxis.
+2. **Start aripiprazole 2 mg orally each morning** if the assessment supports augmentation. Increase to 5 mg after 1–2 weeks if needed and tolerated. With a partial response, increase by 2–5 mg at intervals of at least 1–2 weeks toward 5–10 mg daily. Use the lowest effective dose, with a usual maximum of 15 mg daily for MDD augmentation. Aripiprazole has a lower expected sedative and metabolic burden than quetiapine, which matters given hypersomnolence, OSA, and vascular risk. Confirm whether terbinafine, a CYP2D6 inhibitor, is still used and whether neurology plans carbamazepine, a CYP3A4 inducer. Review dosing with pharmacy before initiation and with any change in either medication.
+3. **Monitor benefit and adverse effects.** Record baseline weight/BMI, BP and orthostatics, A1c or fasting glucose, lipids, and a movement exam with AIMS. The chart lists A1c 4.9% and LDL 138 mg/dL in 2021, and creatinine 1.00 mg/dL, sodium 139 mmol/L, and ALT 25 U/L in December 2022. Discuss akathisia, insomnia or sedation, orthostasis and falls, metabolic changes, abnormal movements, and new compulsive urges. Follow up in 1–2 weeks and after dose changes. Reduce or stop for significant adverse effects. Recheck PHQ-9 and function after 4–6 weeks at a tolerated therapeutic dose and taper off if there is no meaningful benefit. Check weight at 4, 8, and 12 weeks, repeat glucose and lipids around 12 weeks and periodically thereafter, and monitor BP and movements.
+4. **Address hypertension and sedative burden.** December BP was 167/97 in the narrative and 169/92 in the structured chart. Obtain current readings and a home log and coordinate BP treatment with primary care. Avoid further venlafaxine escalation. Reconcile clonazepam 1 mg twice daily, baclofen, PRN codeine, and PRN promethazine given additive sedation, falls, and respiratory risk. If appropriate, coordinate a gradual supervised clonazepam taper. Avoid abrupt discontinuation of clonazepam or venlafaxine.
+
+## Alternatives and contingencies
+
+- **If aripiprazole is poorly tolerated**, consider brexpiprazole 0.5 mg daily for one week, then 1 mg daily for one week, then 2 mg daily as tolerated. Apply similar monitoring and interaction review. Deprioritize quetiapine XR and mirtazapine given somnolence and OSA. Deprioritize bupropion given prior sleepiness, hypertension, and neurologic risk factors.
+- **If venlafaxine has little benefit or BP remains uncontrolled**, consider a gradual switch to sertraline. If BP is controlled and treatment of pain is also a goal, a monitored duloxetine retrial is reasonable at 30 mg daily for one week, then 60 mg daily as tolerated. Individualize the venlafaxine taper and avoid overlap at full SNRI doses.
+- **If depression remains disabling after adequate trials**, consider specialist-guided lithium augmentation after reviewing renal function, thyroid function, calcium, interactions, and monitoring feasibility. Refer to interventional psychiatry for TMS, ECT, or supervised esketamine with BP and cerebrovascular eligibility review. Expedite ECT assessment if illness becomes severe and urgent.
+
+## Referrals and care coordination
+
+Arrange longitudinal psychiatry and confirm access to ongoing psychotherapy, including CBT or behavioral activation. Coordinate with sleep medicine to complete the planned in-lab polysomnogram and reassess OSA, hypersomnolence, and parasomnia. Follow up with neurology and pain care for facial pain and possible trigeminal neuralgia. Reconcile the levothyroxine dose with primary care or endocrinology and repeat TSH/free T4 as indicated. The December TSH was 3.32.
+
+Missed calls, variable phone and portal preferences, limited clinician availability, and multiple specialty handoffs have complicated follow-up. Offer a scheduled telehealth visit and a single care coordinator. Confirm whether the previously documented 2:30–3:00 p.m. phone window still works, which messages should go through the portal, and whether the documented preference for a female PCP can be accommodated.

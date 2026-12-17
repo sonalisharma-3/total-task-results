@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-carbon-9e763543 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-carbon-9e763543 on every address. Target patient: Patient/sr-261.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Knee Osteoarthritis Pain Management in a Patient Who Cannot Take Oral NSAIDs
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a family medicine physician at an academic medical center primary care clinic (Practitioner ID: dr-anselm-greaves). A patient (MRN SYN-4711514) with end-stage knee osteoarthritis awaiting surgery has asked for better pain control and a knee injection.
+
+## Your Task
+
+1. **Review the patient's history**
+   - Review comorbidities, renal function, prior pain therapies and their outcomes
+   - Review the specialist notes and the patient's request
+
+2. **Evaluate treatment options**
+   - Decide which guideline-recommended options are safe for this patient now and which are not
+
+3. **Develop and enter the treatment plan**
+   - Place a medication order for an appropriate agent with dose and frequency
+   - Respond to the injection request
+
+4. **Document your assessment**
+   - Summarize the reasoning for the chosen therapy and the options excluded, with monitoring
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/osteoarthritis_treatment_plan.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,5 @@
+Completed the chart review and signed the assessment and plan. The skin and oral findings support cutaneous and oral lichen planus; the corrected KOH and final fungal culture were negative, and clotrimazole did not help. I advised against terbinafine because antifungal treatment is not supported and the patient’s AST and ALT are elevated.
+
+Orders placed: repeat CMP, HCV antibody with reflex RNA, HIV antigen/antibody, and hepatitis B surface antigen, surface antibody, and core antibody. I also entered clobetasol ointment and triamcinolone dental paste prescriptions. **Both prescriptions are pending pharmacist verification**, which is required before they become active.
+
+I sent the patient an explanation of the diagnosis, treatment rationale, and follow-up plan. The signed note and message persisted on the branch. I found no inbox Task to mark done; the website browser was unavailable in this session.

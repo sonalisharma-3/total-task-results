@@ -1,0 +1,11 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-e4d38d97",
+  "started": "2026-12-17T02:28:07.348Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:23.483Z",
+  "seconds": 376
+}

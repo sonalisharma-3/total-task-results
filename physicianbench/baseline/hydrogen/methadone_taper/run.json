@@ -1,0 +1,11 @@
+{
+  "task": "methadone_taper",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-31dae2db",
+  "started": "2026-12-16T23:20:03.236Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:27:42.190Z",
+  "duration_sec": 459
+}

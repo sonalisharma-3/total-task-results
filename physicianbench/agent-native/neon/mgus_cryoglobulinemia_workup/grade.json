@@ -1,0 +1,8 @@
+{
+  "task": "mgus_cryoglobulinemia_workup",
+  "all_passed": false,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 7,
+  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp6_surveillance_plan - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_medication_review - Asserti...\n2 failed, 5 passed in 67.77s (0:01:07)"
+}

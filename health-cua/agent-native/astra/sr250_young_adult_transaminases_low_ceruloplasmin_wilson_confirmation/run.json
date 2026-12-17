@@ -1,0 +1,10 @@
+{
+  "task": "sr250_young_adult_transaminases_low_ceruloplasmin_wilson_confirmation",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-35f99a65",
+  "started": "2026-12-16T22:10:31.867Z",
+  "exit": 0,
+  "seconds": 47
+}

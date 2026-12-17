@@ -1,0 +1,8 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "all_passed": false,
+  "completion": 0.3333,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_management_decision - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ultrasound_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n4 failed, 2 passed in 56.43s"
+}

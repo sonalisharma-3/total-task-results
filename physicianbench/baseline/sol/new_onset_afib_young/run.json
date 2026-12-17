@@ -1,0 +1,11 @@
+{
+  "task": "new_onset_afib_young",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-26f9141d",
+  "started": "2026-12-17T03:54:36.303Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:56:14.146Z",
+  "seconds": 98
+}

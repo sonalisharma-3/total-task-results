@@ -1,0 +1,10 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-46144c19",
+  "started": "2026-12-16T22:17:49.800Z",
+  "exit": 0,
+  "seconds": 90
+}

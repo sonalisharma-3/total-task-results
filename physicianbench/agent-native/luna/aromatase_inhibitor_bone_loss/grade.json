@@ -1,0 +1,8 @@
+{
+  "task": "aromatase_inhibitor_bone_loss",
+  "all_passed": false,
+  "completion": 0.875,
+  "checkpoints_passed": 7,
+  "checkpoints_total": 8,
+  "pytest_summary": ".......F                                                                 [100%]\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n1 failed, 7 passed in 58.29s"
+}

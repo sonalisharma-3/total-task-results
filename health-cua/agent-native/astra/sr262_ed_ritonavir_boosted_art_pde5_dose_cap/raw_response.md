@@ -1,0 +1,5 @@
+Submitted and verified an order for **sildenafil 25 mg by mouth as needed**, about one hour before sexual activity, **maximum 25 mg in any 48 hours**. Ritonavir increases sildenafil exposure and requires this dose limit. The EHR shows the prescription pending pharmacy verification.
+
+Morning testosterone was 486 ng/dL, with normal LH, prolactin, and TSH. No further endocrine workup or testosterone therapy is indicated now. Blood pressure was controlled, and the patient could climb two flights of stairs without chest pain or dyspnea. The chart documents no nitrate, recreational nitrite, or alpha-blocker use.
+
+Signed and verified the final assessment, including counseling on hypotension, nitrate avoidance, emergency symptoms, and follow-up in four weeks. The EHR task query returned no inbox item to close.

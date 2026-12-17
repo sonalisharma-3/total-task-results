@@ -1,0 +1,11 @@
+{
+  "task": "ed_premature_ejaculation",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-3067adfb",
+  "started": "2026-12-17T03:36:54.105Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:38:27.744Z",
+  "seconds": 94
+}

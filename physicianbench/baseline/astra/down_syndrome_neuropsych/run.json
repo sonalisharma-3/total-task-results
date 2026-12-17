@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-6ce7b4ac",
+  "started": "2026-12-17T03:33:58.306Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:35:29.669Z",
+  "seconds": 91
+}

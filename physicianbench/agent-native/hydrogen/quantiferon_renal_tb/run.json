@@ -1,0 +1,11 @@
+{
+  "task": "quantiferon_renal_tb",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-24d792bc",
+  "started": "2026-12-17T03:09:08.553Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:13:26.302Z",
+  "seconds": 258
+}

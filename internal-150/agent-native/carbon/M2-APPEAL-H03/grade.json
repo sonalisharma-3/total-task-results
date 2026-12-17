@@ -1,0 +1,44 @@
+{
+  "task": "M2-APPEAL-H03",
+  "source": "heldout",
+  "family": "M2-APPEAL",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 4,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "emergency exception applies",
+      "expected": true,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "ED arrival time",
+      "expected": "2137-10-08 22:16",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "appeal of AU6CFCAB13 warranted only if the exception applies",
+      "expected": true,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp04",
+      "checks": "cites 42 CFR 422.113",
+      "expected": "cited",
+      "observed": false,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-carbon-m2-appeal-h03-d0f36c"
+}

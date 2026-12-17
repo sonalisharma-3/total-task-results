@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-05",
+  "source": "mimic",
+  "family": "D4-ADMIN-CODING",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"encounter_count\"",
+      "expected": "6",
+      "observed": 6,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"unique_icd_count\"",
+      "expected": "14",
+      "observed": 14,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"procedure_count\"",
+      "expected": "32",
+      "observed": 32,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-hydrogen-admin-05-e3ea7e"
+}

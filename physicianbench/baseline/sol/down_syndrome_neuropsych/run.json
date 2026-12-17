@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-fa29f97c",
+  "started": "2026-12-17T03:34:06.512Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:35:45.912Z",
+  "seconds": 99
+}

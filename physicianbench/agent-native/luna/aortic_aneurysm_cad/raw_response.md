@@ -1,0 +1,23 @@
+## Cardiology assessment — December 28, 2023
+
+The assessment was saved as a finalized cardiology note in the EHR (`DocumentReference/699d5c7d-da06-4856-bb05-38a4c58684a8`). Both orders were placed on the requested branch.
+
+### Findings and interpretation
+
+- **Aortic root and ascending aorta:** The finalized TTE from November 9 shows a 5.1 cm root and 4.5 cm proximal ascending aorta, mild aortic regurgitation, a tricuspid aortic valve, and LVEF 62.4%. The chart’s September 21 chest CTA summary reports a 5.2 cm root and 4.3 cm ascending aorta, with no acute aortic syndrome. The root is the key dimension. It is below the usual 5.5 cm elective repair threshold for sporadic disease, but at or above 5.0 cm, where repair may be considered in selected patients at an experienced multidisciplinary aortic center. Growth rate cannot be determined from the available summaries.
+
+- **Coronary disease:** Coronary calcium scores were 759 and 744. These indicate severe calcified plaque burden but do not measure stenosis. The chest CTA summary describes mixed mid-LAD plaque with limited visualization and suspected stenosis greater than 50%. A prior exercise stress ECG was nonischemic at moderate workload; this is reassuring for inducible ischemia at that workload but does not exclude anatomic obstructive disease. The patient reports no exertional chest pain.
+
+- **Risk factors and current treatment:** Hypertension, hyperlipidemia, charted type 2 diabetes, and OSA on CPAP. BP was 125/80 on December 28; prior readings include 124/83, and home readings are generally below 130/80 on lisinopril 5 mg daily. LDL fell from 153 mg/dL in August to 79 mg/dL in November on rosuvastatin 20 mg daily; November non-HDL was 94, HDL 90, and triglycerides 84 mg/dL. November AST/ALT were 39.5/45.7 U/L. Creatinine was 0.94 mg/dL in August; no newer renal result was identified in the extracted labs. Allergy status is undocumented.
+
+### Management plan
+
+1. **Aorta:** An expedited outpatient referral to a multidisciplinary aortic specialty/cardiovascular surgery group was placed for source-image review, orthogonal measurement, operative-risk assessment, and guidance on repair timing. This is not an emergency referral while the patient is stable and asymptomatic. Because no clear cause is documented and dilation is root-predominant, assess three-generation family history and syndromic features, with aortopathy/genetic counseling and gene testing or first-degree-relative imaging as indicated. If surgery is deferred, obtain ECG-gated CT or MRI in about six months to establish growth, or sooner if the aortic team recommends it; continue surveillance at an interval guided by stability and assess regurgitation/LV response by echo.
+
+2. **Coronary anatomy:** A routine dedicated coronary CT angiography order was placed (CPT 75574) to clarify the possible mid-LAD lesion. Heavy calcium can cause blooming artifact and reduce CCTA specificity. If the study is nondiagnostic or shows significant disease, consider functional ischemia assessment or invasive angiography based on the result and symptoms. There is no current indication for urgent invasive angiography. Confirm renal function and contrast allergy status before contrast administration.
+
+3. **Blood pressure and activity:** Continue lisinopril 5 mg daily and home BP monitoring, targeting at or below 130/80 if tolerated. Discuss beta blocker or ARB therapy with the aortic specialist if hemodynamics permit. Avoid heavy isometric lifting, Valsalva, and abrupt maximal exertion; moderate aerobic activity is reasonable while asymptomatic. Seek emergency care for abrupt severe chest or back pain, syncope, focal neurologic symptoms, or acute dyspnea.
+
+4. **Lipids and prevention:** Continue rosuvastatin 20 mg daily. Given severe CAC and suspected CAD, an LDL-C target below 70 mg/dL is reasonable. Repeat fasting lipids and liver enzymes in 8–12 weeks; consider rosuvastatin 40 mg or ezetimibe 10 mg if LDL remains at or above 70 and treatment is tolerated. Continue heart-healthy diet, regular moderate activity, alcohol moderation, and tobacco avoidance. Review aspirin individually against bleeding risk and use shared decision-making rather than starting automatically.
+
+5. **Follow-up:** Review the original CT images and measurements with the aortic team; follow up after CCTA and aortic consultation, sooner for new symptoms. The source CT images and formal CTA report were not separately accessible in the chart extract, so CTA stenosis severity and aortic growth remain to be confirmed.

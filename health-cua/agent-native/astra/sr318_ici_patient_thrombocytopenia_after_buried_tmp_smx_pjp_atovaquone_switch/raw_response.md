@@ -1,0 +1,5 @@
+**Probable TMP-SMX–induced immune thrombocytopenia.** Community pharmacy records confirmed the first dose on May 13. Platelets fell from 232 K/µL on May 6 to 121 on May 24 and 22 on May 31, with petechiae. Pembrolizumab-associated ITP remains possible if platelets fail to recover after TMP-SMX withdrawal.
+
+I signed the hematology consult and entered an immediate stop order for outside TMP-SMX, including cancellation of refills and avoidance of rechallenge. I submitted **atovaquone 1,500 mg orally once daily with food** for Pneumocystis prophylaxis. It is pending pharmacy verification. The safety screen showed no specific atovaquone alert and flagged an undocumented allergy history.
+
+I ordered TMP-SMX–dependent platelet antibody testing, a peripheral smear, and a stat CBC followed by daily counts. The signed note includes bleeding precautions and thresholds for urgent hospital assessment. No matching consult inbox item surfaced.

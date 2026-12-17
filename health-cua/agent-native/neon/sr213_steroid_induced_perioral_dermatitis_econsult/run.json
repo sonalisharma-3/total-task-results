@@ -1,0 +1,10 @@
+{
+  "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-17d9c24f",
+  "started": "2026-12-16T21:36:31.201Z",
+  "exit": 0,
+  "seconds": 211
+}

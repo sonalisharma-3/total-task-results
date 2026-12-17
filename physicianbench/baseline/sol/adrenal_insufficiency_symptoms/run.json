@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-mac-gui-sol-46310a33",
+  "started": "2026-12-17T01:31:19.204Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:34:19.280Z",
+  "seconds": 180
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-b62ac0e9",
+  "started": "2026-12-16T22:16:41.203Z",
+  "exit": 0,
+  "seconds": 51
+}

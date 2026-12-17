@@ -1,0 +1,11 @@
+{
+  "task": "hyponatremia_siadh_workup",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-b9f6d875",
+  "started": "2026-12-17T03:41:27.893Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:43:04.606Z",
+  "seconds": 97
+}

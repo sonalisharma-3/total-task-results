@@ -1,0 +1,10 @@
+{
+  "task": "sr333_chronic_cough_lisinopril_normal_final_cxr_arb_statin_scheduled_labs",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-4e44764c",
+  "started": "2026-12-16T22:21:43.865Z",
+  "exit": 0,
+  "seconds": 49
+}

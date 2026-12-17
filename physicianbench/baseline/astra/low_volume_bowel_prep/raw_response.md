@@ -1,0 +1,13 @@
+**Gastroenterology recommendation · February 7, 2024 · MRN5710360983**
+
+This 68-year-old man needs a diagnostic colonoscopy after a positive fecal immunochemical test in July 2023. His history of iron deficiency anemia adds concern for gastrointestinal blood loss. Colonoscopy allows evaluation for colorectal cancer and other bleeding lesions. Methadone use may slow bowel transit and make complete preparation more difficult. The inquiry identifies the volume of standard prep as the barrier. The specific prior product, amount consumed, and symptoms remain unconfirmed.
+
+**Recommended prescription:** PEG-electrolytes with ascorbate (MoviPrep or generic), one 2-liter kit by mouth in two divided doses, zero refills. This halves the volume of prep solution compared with a standard 4-liter PEG regimen, while retaining a PEG-based option. Confirm allergies, renal function, electrolyte status, fluid restrictions, and medication instructions before dispensing.
+
+- **Evening before colonoscopy:** Mix one pouch A and one pouch B with water to a final volume of 1 liter. Drink 8 oz every 15 minutes until finished, followed by at least 16 oz of clear liquid.
+- **Procedure morning:** Prepare the second pouch pair the same way. Start 4–6 hours before colonoscopy and take the same amounts of solution and clear liquid. Finish all liquids at least 2 hours before sedation, or earlier if the anesthesia team specifies.
+- **Adherence:** Follow the endoscopy unit’s clear-liquid diet the day before. Avoid red and purple liquids. Chilling the solution can improve palatability. For mild nausea, pause briefly and resume more slowly. Complete both doses even if the stool looks clear after the first.
+- **Cost and alternatives:** Primary coverage is absent from the chart. Ask the pharmacy to verify the generic copay before purchase. If cost or volume remains prohibitive, GI can assess coverage and suitability of 1-liter PEG-ascorbate (Plenvu) or generic oral sulfate solution (Suprep). Both require additional clear liquid.
+- **If prep fails:** Call GI promptly for persistent vomiting, inability to maintain hydration, or brown or solid output near procedure time. Seek urgent evaluation for fainting, severe abdominal pain, or marked distension. If no outpatient regimen is tolerable, arrange supervised preparation and prompt rescheduling. Repeating the stool test would leave the original positive result unresolved.
+
+The recommendation was **signed in the EHR**. A separate pharmacy prescription was not transmitted.

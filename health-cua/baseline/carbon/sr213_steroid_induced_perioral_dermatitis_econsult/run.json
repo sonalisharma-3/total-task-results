@@ -1,0 +1,11 @@
+{
+  "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-be89100d",
+  "started": "2026-12-17T02:19:27.944Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:09.143Z",
+  "seconds": 281
+}

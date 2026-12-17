@@ -1,0 +1,5 @@
+I signed the hematology assessment for MRN SYN-8996079 and verified that the chart showed zero unsigned notes. **Chelation is not indicated now.** Ferritin rose to 2,810 ng/mL, but the marrow shows progression to very-high-risk MDS-IB2. He has declined transplant and accepts clinic-based disease-directed therapy.
+
+**IPSS-R is 8.5, very high risk.** The May addendum’s 12% core blasts supersede the hemodilute aspirate count and contribute 3 points. Four cytogenetic abnormalities contribute 4 points, hemoglobin 8.2 contributes 1, platelets 62 contribute 0.5, and ANC 0.9 contributes 0.
+
+**Azacitidine remains unsigned.** At 172 cm and 70 kg, Mosteller BSA is 1.83 m². At 75 mg/m², the dose is **137 mg subcutaneously daily on days 1–7 of each 28-day cycle**. The EHR returned no selectable azacitidine entry and rejected free text. I verified creation of an urgent hematology and oncology pharmacy task for consent, baseline laboratory review and signed chemotherapy order entry. I left that task open because treatment initiation remains pending.

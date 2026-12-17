@@ -1,0 +1,37 @@
+{
+  "task": "ECG-19",
+  "source": "mimic",
+  "family": "ECG-SUMMARY",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"ecg_count\"",
+      "expected": "2",
+      "observed": 2,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_ecg_date\"",
+      "expected": "2140-03-22",
+      "observed": "2140-03-22",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_ecg_date\"",
+      "expected": "2140-03-25",
+      "observed": "2140-03-25",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sonnet-ecg-19-ccf7c1"
+}

@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"last_date":null,"error":"The website stayed on the sign-in screen after repeated pharmacist sign-in attempts. The MAR could not be verified."}

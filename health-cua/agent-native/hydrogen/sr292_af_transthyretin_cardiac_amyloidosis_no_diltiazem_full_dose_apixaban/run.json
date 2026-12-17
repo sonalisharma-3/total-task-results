@@ -1,0 +1,10 @@
+{
+  "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-6a031586",
+  "started": "2026-12-16T22:02:23.161Z",
+  "exit": 0,
+  "seconds": 114
+}

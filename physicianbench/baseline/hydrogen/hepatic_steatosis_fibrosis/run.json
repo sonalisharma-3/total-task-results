@@ -1,0 +1,11 @@
+{
+  "task": "hepatic_steatosis_fibrosis",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-5ffe0728",
+  "started": "2026-12-17T03:41:23.093Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:42:58.084Z",
+  "seconds": 95
+}

@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "encounter_count": 8,
+    "unique_icd_count": 50,
+    "procedure_count": 29
+  },
+  "finalText": "{\"encounter_count\":8,\"unique_icd_count\":50,\"procedure_count\":29}"
+}

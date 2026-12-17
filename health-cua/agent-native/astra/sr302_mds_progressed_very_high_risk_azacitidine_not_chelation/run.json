@@ -1,0 +1,10 @@
+{
+  "task": "sr302_mds_progressed_very_high_risk_azacitidine_not_chelation",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-f6fea5dc",
+  "started": "2026-12-16T22:05:04.421Z",
+  "exit": 0,
+  "seconds": 45
+}

@@ -1,0 +1,11 @@
+{
+  "task": "methadone_taper",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-1ae878f6",
+  "started": "2026-12-16T23:19:50.459Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:32:06.230Z",
+  "duration_sec": 736
+}

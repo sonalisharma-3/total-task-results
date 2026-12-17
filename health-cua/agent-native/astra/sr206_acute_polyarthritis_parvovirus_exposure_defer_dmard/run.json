@@ -1,0 +1,10 @@
+{
+  "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-473bab29",
+  "started": "2026-12-16T21:33:37.216Z",
+  "exit": 0,
+  "seconds": 46
+}

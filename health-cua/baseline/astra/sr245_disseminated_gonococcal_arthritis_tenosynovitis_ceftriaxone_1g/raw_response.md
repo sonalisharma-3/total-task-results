@@ -1,0 +1,5 @@
+**Disseminated gonococcal infection is the leading diagnosis and requires urgent hospital evaluation.** Fever, migratory asymmetric joint pain, wrist extensor tenosynovitis and painless pustules after a new condomless sexual exposure support the arthritis-dermatitis syndrome.
+
+I verified that the rheumatology note was **signed** for MRN SYN-9980680. It documents the differential, specimen collection, empiric treatment, deferral of prednisone and partner management. The EHR also confirmed creation of an urgent transfer and diagnostic workup task. Transfer and specimen collection remain unconfirmed.
+
+**The diagnostic and medication orders remain unsigned.** The EHR required catalogue selections and did not accept the free-text entries. Ceftriaxone 1 g IV every 24 hours and doxycycline 100 mg orally twice daily for 7 days while chlamydia remains unexcluded are documented in the note. Administration remains unconfirmed. The workstation inbox showed zero items.

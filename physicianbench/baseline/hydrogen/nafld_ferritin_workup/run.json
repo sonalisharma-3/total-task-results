@@ -1,0 +1,11 @@
+{
+  "task": "nafld_ferritin_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-273916b9",
+  "started": "2026-12-16T23:24:25.556Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:30:34.230Z",
+  "duration_sec": 369
+}

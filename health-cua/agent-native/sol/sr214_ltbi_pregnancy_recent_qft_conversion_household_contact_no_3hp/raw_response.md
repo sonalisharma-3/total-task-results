@@ -1,0 +1,5 @@
+I signed the infectious diseases consult and submitted **rifampin 600 mg by mouth once daily for 4 months (120 doses)**. The EHR confirmed the prescription is pending pharmacy verification and the monthly hepatic function panel order was saved.
+
+The QuantiFERON conversion after recent household exposure to smear-positive, drug-susceptible TB supports newly acquired latent TB infection. The negative symptom screen and normal chest radiograph adequately excluded active TB for preventive treatment. The recent exposure and conversion favor starting treatment during pregnancy. The signed note documents the regimen choice, why rifapentine regimens were avoided, and the monitoring plan.
+
+The inbox item remains unconfirmed. The MCP task list returned no item, and the workstation browser could not launch.

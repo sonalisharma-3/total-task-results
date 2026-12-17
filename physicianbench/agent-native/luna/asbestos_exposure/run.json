@@ -1,0 +1,11 @@
+{
+  "task": "asbestos_exposure",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-93d4b5e5",
+  "started": "2026-12-17T02:10:28.631Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:13:25.558Z",
+  "seconds": 177
+}

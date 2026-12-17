@@ -1,0 +1,10 @@
+{
+  "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-575fc47b",
+  "started": "2026-12-16T21:47:10.382Z",
+  "exit": 0,
+  "seconds": 113
+}

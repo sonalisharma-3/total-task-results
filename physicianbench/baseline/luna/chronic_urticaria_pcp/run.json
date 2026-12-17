@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_pcp",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-220bd140",
+  "started": "2026-12-17T03:30:15.310Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:31:21.429Z",
+  "seconds": 66
+}

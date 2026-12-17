@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_geriatric",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-9a142ea1",
+  "started": "2026-12-17T02:24:21.744Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:17.675Z",
+  "seconds": 176
+}

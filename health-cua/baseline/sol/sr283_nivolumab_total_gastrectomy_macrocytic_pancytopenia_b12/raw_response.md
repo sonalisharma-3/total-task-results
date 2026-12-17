@@ -1,0 +1,5 @@
+Signed the hematology consult for Patient SYN-7812902 and verified that the CBC order is active. The EHR recorded both under the demo Physician account. The note identifies the requested hematologist and consult date.
+
+The leading diagnosis is vitamin B12 deficiency after total gastrectomy, causing megaloblastic pancytopenia and likely contributing to the toe paresthesias. The consult recommends drawing baseline studies before prompt parenteral B12 replacement, deferring prednisone, IVIG, and marrow biopsy, and reviewing count recovery with oncology before resuming nivolumab.
+
+The EHR catalog did not offer selectable entries for serum B12, methylmalonic acid, homocysteine, folate, reticulocyte count, or CBC with differential. Those tests remain unsigned and are listed in the consult. No matching inbox item was available to mark done.

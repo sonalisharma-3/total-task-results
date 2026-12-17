@@ -1,0 +1,3 @@
+The signed assessment is in the chart and includes the hormone results, active medications, cardiovascular review, dosing rationale, and counseling. The hormone results do not suggest a need for further endocrine workup. The inbox showed no items to mark done.
+
+I could not place the medication order: the EHR rejected sildenafil as free text and required a formulary selection, but the picker showed no selectable sildenafil entry. I documented the proposed regimen—sildenafil 25 mg by mouth as needed, no more than once every 48 hours while taking ritonavir—and recorded that the order was not transmitted. **No medication order was signed.**

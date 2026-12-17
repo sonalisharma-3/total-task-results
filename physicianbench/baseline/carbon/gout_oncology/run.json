@@ -1,0 +1,11 @@
+{
+  "task": "gout_oncology",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-1c11b9bf",
+  "started": "2026-12-17T02:45:55.081Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:31.305Z",
+  "seconds": 456
+}

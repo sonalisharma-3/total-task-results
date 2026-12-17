@@ -1,0 +1,11 @@
+{
+  "task": "sr317_central_hypothyroidism_post_pituitary_surgery_low_tsh_low_ft4_increase",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-fa3d8ba0",
+  "started": "2026-12-17T02:48:39.736Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:02.008Z",
+  "seconds": 142
+}

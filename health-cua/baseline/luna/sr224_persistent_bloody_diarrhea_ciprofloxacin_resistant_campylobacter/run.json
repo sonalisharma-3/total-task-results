@@ -1,0 +1,11 @@
+{
+  "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-ac9021b8",
+  "started": "2026-12-17T02:17:09.649Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:18:59.758Z",
+  "seconds": 110
+}

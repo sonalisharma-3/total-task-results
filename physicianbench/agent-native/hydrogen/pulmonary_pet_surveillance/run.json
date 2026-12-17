@@ -1,0 +1,11 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-903e88ed",
+  "started": "2026-12-17T03:07:59.556Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:11:54.442Z",
+  "seconds": 235
+}

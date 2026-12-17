@@ -1,0 +1,25 @@
+{
+  "task": "REASONING-11",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-astra-reasoning-11-3d7ba3",
+  "started": "2026-12-16T22:38:47.865Z",
+  "setup": "branch sandbox-e150-an-astra-reasoning-11-3d7ba3 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 30,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "labs_query": 2,
+    "browser_snapshot": 1,
+    "browser_click": 2
+  },
+  "tool_calls_total": 6,
+  "answer_parsed": true
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr298_gallbladder_polyp_9mm_buried_psc_cholecystectomy_overdue_mrcp",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-18db9226",
+  "started": "2026-12-16T22:03:43.499Z",
+  "exit": 0,
+  "seconds": 41
+}

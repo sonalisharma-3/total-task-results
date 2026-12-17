@@ -1,0 +1,10 @@
+{
+  "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-9934dfa1",
+  "started": "2026-12-16T22:10:19.998Z",
+  "exit": 0,
+  "seconds": 91
+}

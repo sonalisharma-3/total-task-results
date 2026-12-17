@@ -1,0 +1,1 @@
+The Administrations view is also slow to load. Waiting.

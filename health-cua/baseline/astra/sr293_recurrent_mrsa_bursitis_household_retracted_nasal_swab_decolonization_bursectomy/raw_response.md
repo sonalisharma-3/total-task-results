@@ -1,0 +1,5 @@
+I signed the ID e-consult for MRN SYN-1323491. The three left olecranon infections grew MRSA. The April negative nasal PCR was retracted because the specimen belonged to another patient. The May 8 repeat culture confirmed MRSA carriage. Household MRSA infections, shared towels and razors, repeated elbow pressure at work, and a fibrotic bursa all contribute to recurrence.
+
+The note recommends five days of intranasal mupirocin and chlorhexidine washes, coordinated household decolonization, hygiene measures, elbow padding, and orthopedic evaluation for elective bursectomy. I advised against a cortisone injection because of the risk of reinfection.
+
+**Order entry was incomplete.** The EHR confirmed creation of care-coordination tasks for orthopedic referral and decolonization, including pharmacy dispensing. Neither medication was placed as a signed prescription. The formulary returned no selectable match, and the prescription form rejected free text. I did not mark an inbox item done.

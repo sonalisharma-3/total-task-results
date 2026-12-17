@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_fibrosis_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-383d45da",
+  "started": "2026-12-17T03:46:33.483Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:48:17.533Z",
+  "seconds": 104
+}

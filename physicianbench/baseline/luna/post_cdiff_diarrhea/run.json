@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-e08b6e2d",
+  "started": "2026-12-17T04:01:18.907Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:02:11.494Z",
+  "seconds": 53
+}

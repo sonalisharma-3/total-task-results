@@ -1,0 +1,11 @@
+{
+  "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-fe21b3c5",
+  "started": "2026-12-17T02:26:53.183Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:29:59.542Z",
+  "seconds": 186
+}

@@ -1,0 +1,11 @@
+{
+  "task": "microscopic_hematuria_htn",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-69ce027b",
+  "started": "2026-12-16T23:23:11.705Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:37:11.638Z",
+  "duration_sec": 840
+}

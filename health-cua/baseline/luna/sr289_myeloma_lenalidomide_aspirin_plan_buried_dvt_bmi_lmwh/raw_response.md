@@ -1,0 +1,3 @@
+The signed note is saved in the chart and includes the scanned DVT history, IMPEDE-VTE score of 12, prophylaxis assessment, and monitoring plan.
+
+I could not complete the medication order: the EHR rejected the apixaban entry because it required a selection from the formulary list. No prophylaxis order was signed, and I could not verify that the aspirin order was stopped. The inbox showed 0 items, so there was no inbox item to mark done.

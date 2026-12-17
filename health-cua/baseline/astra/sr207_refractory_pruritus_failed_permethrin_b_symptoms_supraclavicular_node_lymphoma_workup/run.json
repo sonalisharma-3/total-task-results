@@ -1,0 +1,10 @@
+{
+  "task": "sr207_refractory_pruritus_failed_permethrin_b_symptoms_supraclavicular_node_lymphoma_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-gui-astra-f9ccf4d8",
+  "started": "2026-12-16T22:24:36.527Z",
+  "exit": 0,
+  "seconds": 182
+}

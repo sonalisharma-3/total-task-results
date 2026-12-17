@@ -1,0 +1,11 @@
+{
+  "task": "afib_tachy_brady_elderly",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-8a5fb3ab",
+  "started": "2026-12-17T00:03:48.640Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:16:42.610Z",
+  "duration_sec": 774
+}

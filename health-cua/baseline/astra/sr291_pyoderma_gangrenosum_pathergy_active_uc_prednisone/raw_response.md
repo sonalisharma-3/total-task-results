@@ -1,0 +1,5 @@
+I signed the dermatology e-consult for **Patient/sr-291, MRN SYN-7490769**. The most likely diagnosis is **ulcerative pyoderma gangrenosum associated with a likely active ulcerative colitis flare**. Enlargement after debridement and a second ulcer at a venipuncture site support pathergy. The final pathology superseded the preliminary impression of infection. Tissue stains and cultures were negative, and two antibiotic courses failed.
+
+I verified the order for **prednisone 50 mg by mouth once daily**, pending pharmacy verification. At 68 kg, 0.75 mg/kg gives 51 mg, rounded to 50 mg. The signed note recommends avoiding further sharp debridement, grafting, and empiric antibiotics, with reassessment in 48–72 hours.
+
+I verified an **urgent gastroenterology referral task** in the inbox. It requests same-day assessment of bleeding and flare severity, stool *C. difficile* testing, and fecal calprotectin. The stool tests were included in the referral task but were not separately signed as lab orders. The GI task remains open for action. There was no separate incoming dermatology consult item to mark done.

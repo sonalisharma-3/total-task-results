@@ -1,0 +1,11 @@
+{
+  "task": "leukopenia_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-dc7f3284",
+  "started": "2026-12-16T23:11:11.932Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:18:12.993Z",
+  "duration_sec": 421
+}

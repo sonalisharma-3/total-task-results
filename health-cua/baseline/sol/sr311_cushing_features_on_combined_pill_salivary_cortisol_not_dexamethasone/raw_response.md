@@ -1,0 +1,3 @@
+Signed and verified the endocrinology e-consult for MRN SYN-6198936. The note prioritizes evaluation for endogenous Cushing syndrome before treating presumed PCOS. It recommends two late-night salivary cortisol samples on separate nights because oral estrogen can cause a false-positive serum dexamethasone suppression test. No new medication was started.
+
+The EHR order form did not accept the salivary cortisol entry, so testing remains unordered. I found no matching inbox item to mark done.

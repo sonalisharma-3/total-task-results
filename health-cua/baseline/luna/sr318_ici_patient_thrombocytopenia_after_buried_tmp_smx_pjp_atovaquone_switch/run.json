@@ -1,0 +1,11 @@
+{
+  "task": "sr318_ici_patient_thrombocytopenia_after_buried_tmp_smx_pjp_atovaquone_switch",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-9c0335ab",
+  "started": "2026-12-17T02:48:43.484Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:11.822Z",
+  "seconds": 208
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-gui-luna-58246340",
+  "started": "2026-12-17T00:57:33.859Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:58:00.776Z",
+  "seconds": 27
+}

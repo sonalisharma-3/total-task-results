@@ -1,0 +1,31 @@
+{
+  "task": "REASONING-25",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-reasoning-25-5e2f66",
+  "started": "2026-12-16T18:32:57.522Z",
+  "setup": "branch sandbox-e150-opus-reasoning-25-5e2f66 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 77,
+  "turns": 33,
+  "cost_usd": 0.39256080000000004,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 9,
+    "mcp__browser__browser_click": 3,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_wait_for": 1,
+    "mcp__browser__browser_take_screenshot": 5,
+    "mcp__browser__browser_mouse_click_xy": 5
+  },
+  "tool_calls_total": 32,
+  "answer_parsed": true
+}

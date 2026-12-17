@@ -1,0 +1,11 @@
+{
+  "task": "microscopic_hematuria_htn",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-5469f4d9",
+  "started": "2026-12-16T23:23:25.323Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:31:00.984Z",
+  "duration_sec": 456
+}

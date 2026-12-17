@@ -1,0 +1,11 @@
+{
+  "task": "tinnitus_imaging_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-c348177c",
+  "started": "2026-12-17T03:15:33.833Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:16:47.986Z",
+  "seconds": 74
+}

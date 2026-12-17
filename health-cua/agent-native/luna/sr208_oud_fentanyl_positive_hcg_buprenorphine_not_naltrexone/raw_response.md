@@ -1,0 +1,5 @@
+Reviewed the finalized intake and subsequent results: daily fentanyl use, COWS 9 at intake, two prior nonfatal overdoses, positive hCG, normal AST/ALT and creatinine, and the June 2 ultrasound confirming a viable 6-week-5-day pregnancy. Allergy status is undocumented.
+
+I placed a buprenorphine 2 mg sublingual monoproduct order with conditional induction instructions: wait at least 24 hours after fentanyl **and** until COWS ≥12, preferably with observed dosing; start at 2 mg, repeat every 1–2 hours as needed, maximum 8 mg on day 1, then 8 mg daily pending review. The order is **pending pharmacist verification**, which the EHR requires before activation. I also saved and verified the signed treatment plan note, including why naltrexone was deferred, overdose prevention, obstetric/addiction coordination, and next-day follow-up.
+
+No Task inbox item was available to mark done. The browser tool could not open the website because Chromium is unavailable.

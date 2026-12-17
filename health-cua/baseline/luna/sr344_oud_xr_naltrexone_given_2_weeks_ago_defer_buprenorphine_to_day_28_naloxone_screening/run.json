@@ -1,0 +1,11 @@
+{
+  "task": "sr344_oud_xr_naltrexone_given_2_weeks_ago_defer_buprenorphine_to_day_28_naloxone_screening",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-acd0285f",
+  "started": "2026-12-17T02:56:00.970Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:57:42.082Z",
+  "seconds": 101
+}

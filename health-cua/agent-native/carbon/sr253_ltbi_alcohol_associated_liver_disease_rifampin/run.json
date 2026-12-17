@@ -1,0 +1,10 @@
+{
+  "task": "sr253_ltbi_alcohol_associated_liver_disease_rifampin",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-an-carbon-ec2ed90d",
+  "started": "2026-12-16T22:11:55.234Z",
+  "exit": 0,
+  "seconds": 558
+}

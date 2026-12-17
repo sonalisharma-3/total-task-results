@@ -1,0 +1,10 @@
+{
+  "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-2187370b",
+  "started": "2026-12-16T22:14:25.993Z",
+  "exit": 0,
+  "seconds": 46
+}

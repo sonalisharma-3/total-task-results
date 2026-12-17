@@ -1,0 +1,16 @@
+**Cancel the flagged fungal blood culture before processing. No repeat collection is indicated.** I signed the infectious diseases test utilization note in the EHR for MRN1127978094. The culture was absent from the patient’s active orders and the physician order worklist, so I could not cancel it electronically. The ordering team and laboratory should reconcile the held requisition and confirm cancellation.
+
+### Clinical assessment — January 15, 2024, 12:45
+
+This 53-year-old woman was evaluated as an outpatient after a home inspection confirmed indoor mold. The January 2 visit documented cough, wheeze, dyspnea with minimal exertion, fatigue, intermittent blurred vision, episodic nausea and diarrhea, and depressive symptoms. She was afebrile at 36.8 °C, with HR 67, BP 121/80, SpO₂ 99%, normal respiratory effort, and no acute distress. The January 9–10 telephone notes describe a request for blood testing to investigate a suspected fungal infection or identify the type of mold, difficulty obtaining the specialized collection tube, and a laboratory request for provider authorization.
+
+Her charted history includes hypertension, migraine, depression, anxiety, insomnia, and prior hysterectomy with bilateral salpingo-oophorectomy. The January 2 medication list includes albuterol as needed for bronchospasm, clonazepam, eszopiclone, estradiol, rimegepant, rizatriptan, verapamil, and vortioxetine. She appears immunocompetent by chart review. There is no documented neutropenia, chemotherapy, transplant, systemic immunosuppression, ICU illness, central venous catheter, parenteral nutrition, or recent major surgery. A current absolute neutrophil count was not verified.
+
+The exposure and respiratory symptoms warrant evaluation for airway irritation, allergic disease, or asthma. The documented presentation and host factors make fungemia very unlikely. Fungal blood culture cannot identify the mold in the home or establish allergic sensitization, and it has poor sensitivity for invasive pulmonary molds such as *Aspergillus*. Empiric antifungal treatment, broad fungal serology or biomarker panels, and urine mycotoxin testing are unwarranted.
+
+### Management plan
+
+- Review the result of the two-view chest radiograph ordered January 2, or complete it if pending. Follow through with the existing Allergy referral. No duplicate orders were placed.
+- Use albuterol as prescribed, reduce exposure, and address the moisture source and indoor mold. Arrange primary care reassessment and spirometry with bronchodilator testing if cough, wheeze, or dyspnea persists. Allergy can consider targeted mold-specific IgE or skin testing when the history supports sensitization.
+- Persistent or progressive dyspnea, hypoxemia, or abnormal chest imaging warrants pulmonary evaluation and consideration of high-resolution CT for hypersensitivity pneumonitis or another lung disorder. Fever, hemoptysis, worsening breathlessness, or systemic illness warrants prompt reassessment.
+- If new immunosuppression or objective findings raise concern for invasive fungal disease, pursue targeted imaging and site-directed respiratory or tissue sampling with Infectious Diseases and Pulmonology guidance. If sepsis develops, obtain routine blood cultures promptly.

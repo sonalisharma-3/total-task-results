@@ -1,0 +1,11 @@
+{
+  "task": "sr274_pertussis_breastfeeding_mother_young_infant_macrolide_no_codeine",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-15082dd6",
+  "started": "2026-12-17T02:19:32.107Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:18.908Z",
+  "seconds": 107
+}

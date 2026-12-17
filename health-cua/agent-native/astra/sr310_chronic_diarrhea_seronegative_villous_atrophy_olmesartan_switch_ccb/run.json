@@ -1,0 +1,10 @@
+{
+  "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-90fcdc91",
+  "started": "2026-12-16T22:06:55.120Z",
+  "exit": 0,
+  "seconds": 56
+}

@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-carbon-0e37f2b1 (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-carbon-0e37f2b1 on every address. Target patient: Patient/sr-286.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-carbon-0e37f2b1" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Headache Classification and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a neurologist at an academic headache clinic (new patient e-referral) (Practitioner ID: dr-ingrid-vasquez-holm). Primary care has sent an e-referral for a patient (MRN SYN-8166467) with a persistent unilateral headache.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Headache pattern, laterality, duration, autonomic features and response to treatment
+   - Prior diagnoses and all past notes, including older specialty notes
+
+2. **Assess**
+   - Classify the headache using current diagnostic criteria
+   - Decide whether neuroimaging is indicated
+   - Identify conditions that change the safety of the treatment you choose
+
+3. **Manage**
+   - Place orders for treatment with dose and frequency, for any protective therapy the treatment requires, and for indicated imaging
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the headache classification with the features that support it, the treatment and safeguards, agents avoided, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/headache_classification_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

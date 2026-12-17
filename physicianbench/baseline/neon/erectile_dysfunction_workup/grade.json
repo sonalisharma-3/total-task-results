@@ -1,0 +1,8 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "all_passed": false,
+  "completion": 0.2857,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_testosterone_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pde5_medication - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_counseling_content - Assert...\n5 failed, 2 passed in 40.87s"
+}

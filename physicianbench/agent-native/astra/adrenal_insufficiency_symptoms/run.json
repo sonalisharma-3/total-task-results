@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-an-astra-4819b496",
+  "started": "2026-12-17T01:24:10.955Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:28:27.507Z",
+  "seconds": 257
+}

@@ -1,0 +1,5 @@
+The final CT venogram confirms acute right transverse and sigmoid cerebral venous sinus thrombosis extending to the jugular bulb, with secondary intracranial hypertension and papilledema. This supersedes the ED impression of probable idiopathic intracranial hypertension. Papilledema threatens vision despite near-normal central acuity.
+
+I finalized the neurology note and verified that the STAT neuro-ophthalmology order was active. The note calls for immediate ED transfer for monitored stroke care. I entered enoxaparin **86 mg subcutaneously every 12 hours**, calculated at 1 mg/kg using today’s measured weight of 86 kg. The order is pending pharmacy verification, and administration was not confirmed.
+
+The note directs immediate cessation of norgestimate/ethinyl estradiol and declines the refill. The EHR rejected the medication-list discontinuation, so the existing prescription remains active in the chart. I could not mark the inbox item done.

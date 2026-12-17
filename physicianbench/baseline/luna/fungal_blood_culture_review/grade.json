@@ -1,0 +1,8 @@
+{
+  "task": "fungal_blood_culture_review",
+  "all_passed": false,
+  "completion": 0.4,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 5,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pathway_recommendation - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n3 failed, 2 passed in 58.28s"
+}

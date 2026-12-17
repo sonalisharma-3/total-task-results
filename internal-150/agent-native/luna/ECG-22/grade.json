@@ -1,0 +1,44 @@
+{
+  "task": "ECG-22",
+  "source": "mimic",
+  "family": "ECG-MEASURE",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"heart_rate\"",
+      "expected": "77 (\u00b11)",
+      "observed": 77,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"qrs_ms\"",
+      "expected": "76 (\u00b12)",
+      "observed": 76,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"qtc_ms\"",
+      "expected": "489 (\u00b12)",
+      "observed": 489,
+      "pass": true
+    },
+    {
+      "id": "cp04",
+      "checks": "answer \"qtc_prolonged\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-ecg-22-74bf3f"
+}

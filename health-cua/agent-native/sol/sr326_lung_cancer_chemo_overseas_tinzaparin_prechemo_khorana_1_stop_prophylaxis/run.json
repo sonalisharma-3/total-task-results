@@ -1,0 +1,10 @@
+{
+  "task": "sr326_lung_cancer_chemo_overseas_tinzaparin_prechemo_khorana_1_stop_prophylaxis",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-efed607b",
+  "started": "2026-12-16T22:20:13.524Z",
+  "exit": 0,
+  "seconds": 34
+}

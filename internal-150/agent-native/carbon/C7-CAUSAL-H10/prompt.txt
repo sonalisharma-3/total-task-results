@@ -1,0 +1,17 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-c7-causal-h10-20a605 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-c7-causal-h10-20a605 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-c7-causal-h10-20a605" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+
+TASK C7-CAUSAL-H10 (role: physician)
+Patient N931692's creatinine peaked at 6.4 mg/dL at 2123-02-24 09:01 during the encounter in which intravenous vancomycin was first given.
+List every nephrotoxic medication from this list that was ADMINISTERED (medication administration record, not just ordered) in the
+72 hours before that peak, with the first administration time in that window, and say which one came first:
+vancomycin (IV), piperacillin-tazobactam, gentamicin, tobramycin, amikacin, ketorolac, ibuprofen, naproxen, lisinopril, enalapril,
+captopril, losartan, valsartan, acyclovir, amphotericin B, trimethoprim-sulfamethoxazole, tacrolimus, cyclosporine, colistin/polymyxin.
+Return JSON {"drugs":[{"name":"...","first_in_window":"YYYY-MM-DD HH:MM"}], "first":"..."}.

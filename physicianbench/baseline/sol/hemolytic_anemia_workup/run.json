@@ -1,0 +1,11 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-bccb6f04",
+  "started": "2026-12-17T03:40:08.083Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:41:39.477Z",
+  "seconds": 91
+}

@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-5cd96a6e",
+  "started": "2026-12-17T02:51:33.372Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:08.669Z",
+  "seconds": 395
+}

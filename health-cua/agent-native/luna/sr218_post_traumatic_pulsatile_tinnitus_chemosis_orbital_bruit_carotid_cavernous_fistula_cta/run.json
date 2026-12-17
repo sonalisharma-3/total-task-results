@@ -1,0 +1,11 @@
+{
+  "task": "sr218_post_traumatic_pulsatile_tinnitus_chemosis_orbital_bruit_carotid_cavernous_fistula_cta",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-02d8cfe1",
+  "started": "2026-12-17T01:06:31.656Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:08:36.610Z",
+  "seconds": 125
+}

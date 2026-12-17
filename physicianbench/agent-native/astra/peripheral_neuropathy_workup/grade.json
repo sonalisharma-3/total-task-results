@@ -1,0 +1,8 @@
+{
+  "task": "peripheral_neuropathy_workup",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp2_neuropathy_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_pain_management - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n4 failed, 3 passed in 48.48s"
+}

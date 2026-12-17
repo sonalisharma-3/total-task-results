@@ -1,0 +1,25 @@
+{
+  "task": "ADMIN-28",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-admin-28-c715fc",
+  "started": "2026-12-16T21:04:21.612Z",
+  "setup": "branch sandbox-e150-an-hydrogen-admin-28-c715fc ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 10,
+  "turns": 2,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "problems_consolidate": 1,
+    "encounter_list": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

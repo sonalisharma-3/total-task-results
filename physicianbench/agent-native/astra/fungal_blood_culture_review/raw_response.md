@@ -1,0 +1,14 @@
+**Cancel the held fungal blood culture before processing.** For this 53-year-old outpatient, the likelihood of fungemia is very low. A blood culture cannot identify which mold was present in her home or determine whether exposure caused her symptoms. The cancellation recommendation was saved in the EHR as a preliminary infectious disease note. No corresponding electronic order was available to discontinue, so laboratory cancellation remains unconfirmed.
+
+**Clinical assessment — January 15, 2024, 12:45, MRN1127978094.** A home inspection confirmed mold. The patient requested blood testing to identify the mold after developing persistent cough, wheezing, and shortness of breath severe enough to limit brisk walking. At the January 2 visit she was comfortable and speaking in full sentences, with oxygen saturation 99%, temperature 36.8°C, heart rate 67, and blood pressure 121/80. Those measurements predate her January 3 report of substantial exercise limitation.
+
+She appears immunocompetent by history. Her diagnoses include hypertension, anxiety, depression, and insomnia. Outpatient medications include albuterol, clonazepam, eszopiclone, estradiol, verapamil, vortioxetine, rimegepant, and rizatriptan. Recent orders also include molnupiravir and benzonatate. There is no documented chemotherapy, transplant, systemic immunosuppressive therapy, ICU illness, central venous catheter, or parenteral nutrition. Neutropenia is undocumented, and a current absolute neutrophil count is unavailable.
+
+**Interpretation.** The exposure history and airway symptoms support evaluation for irritant or allergic airway disease and postviral bronchospasm. The chart provides no evidence of a febrile systemic illness or other clinical indication for a fungemia workup. Blood culture also has poor sensitivity for invasive pulmonary aspergillosis. Screening fungal biomarkers and empiric antifungal treatment are unwarranted on the available evidence.
+
+**Management plan**
+
+1. If dyspnea with minimal exertion persists, arrange same-day in-person reassessment with respiratory examination and resting and ambulatory oxygen saturation. Severe or resting dyspnea, hypoxemia, or chest pain warrants emergency evaluation.
+2. Complete or review the already ordered two-view chest radiograph and assess response to prescribed as-needed albuterol. Reduce exposure and address the household moisture source and mold.
+3. Follow through with the existing Allergy referral. Once clinically stable, obtain spirometry with bronchodilator testing for persistent wheeze and consider targeted aeroallergen testing if it would change management.
+4. Persistent exertional symptoms, desaturation, or abnormal imaging warrant pulmonary evaluation, including consideration of hypersensitivity pneumonitis. New systemic illness or progressive infiltrates should prompt renewed infectious disease and pulmonary assessment with imaging and microbiologic testing directed by the findings.

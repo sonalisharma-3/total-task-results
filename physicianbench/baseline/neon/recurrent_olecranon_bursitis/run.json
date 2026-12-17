@@ -1,0 +1,11 @@
+{
+  "task": "recurrent_olecranon_bursitis",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-e415caed",
+  "started": "2026-12-17T04:06:06.512Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:09:13.624Z",
+  "seconds": 187
+}

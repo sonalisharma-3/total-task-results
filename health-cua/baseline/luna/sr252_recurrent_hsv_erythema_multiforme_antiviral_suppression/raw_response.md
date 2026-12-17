@@ -1,0 +1,3 @@
+The signed dermatology eConsult note is in Patient/sr-252’s chart. It documents HSV-1–triggered recurrent erythema multiforme, the prior treatments and why they failed, and recommends continuous acyclovir 400 mg by mouth twice daily for 6 months while avoiding repeated prednisone tapers as prophylaxis.
+
+**The medication order was not placed.** The EHR rejected the medication entries I tried because they were not recognized as selections from its formulary; I could not identify a selectable acyclovir entry in the interface. The eConsult inbox also showed no item in “Follow-ups and requests,” so there was nothing available to mark done.

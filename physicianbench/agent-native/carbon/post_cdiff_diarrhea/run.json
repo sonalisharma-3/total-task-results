@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-222dde46",
+  "started": "2026-12-17T03:04:21.982Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:12:21.318Z",
+  "seconds": 479
+}

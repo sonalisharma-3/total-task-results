@@ -1,0 +1,11 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-an-carbon-31e4ac69",
+  "started": "2026-12-16T22:59:55.465Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:08:47.195Z",
+  "duration_sec": 532
+}

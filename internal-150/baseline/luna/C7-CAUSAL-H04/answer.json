@@ -1,0 +1,16 @@
+{
+  "answer": {
+    "drugs": [
+      {
+        "name": "piperacillin-tazobactam",
+        "first_in_window": "2174-12-04 01:00"
+      },
+      {
+        "name": "vancomycin (IV)",
+        "first_in_window": "2174-12-04 02:00"
+      }
+    ],
+    "first": "piperacillin-tazobactam"
+  },
+  "finalText": "{\"drugs\":[{\"name\":\"piperacillin-tazobactam\",\"first_in_window\":\"2174-12-04 01:00\"},{\"name\":\"vancomycin (IV)\",\"first_in_window\":\"2174-12-04 02:00\"}],\"first\":\"piperacillin-tazobactam\"}"
+}

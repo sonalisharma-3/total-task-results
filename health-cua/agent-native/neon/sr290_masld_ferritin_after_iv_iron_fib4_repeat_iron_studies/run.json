@@ -1,0 +1,10 @@
+{
+  "task": "sr290_masld_ferritin_after_iv_iron_fib4_repeat_iron_studies",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-706d9dd5",
+  "started": "2026-12-16T22:02:06.879Z",
+  "exit": 0,
+  "seconds": 245
+}

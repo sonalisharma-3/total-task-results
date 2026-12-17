@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-8966a20d",
+  "started": "2026-12-17T03:52:32.904Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:53:42.413Z",
+  "seconds": 70
+}

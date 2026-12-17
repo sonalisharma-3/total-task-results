@@ -1,0 +1,45 @@
+{
+  "task": "C7-CAUSAL-H04",
+  "source": "heldout",
+  "family": "C7-CAUSAL",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "drug listed: piperacillin/tazobactam",
+      "expected": "listed",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "drug listed: vancomycin",
+      "expected": "listed",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "no drug listed outside the key",
+      "expected": "none",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "first drug in the window",
+      "expected": "vancomycin",
+      "observed": "vancomycin (IV)",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sol-c7-causal-h04-98fb73"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr282_bilateral_tinnitus_high_dose_aspirin_salicylate_level_no_mri",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-a38f6455",
+  "started": "2026-12-17T02:25:07.890Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:47.873Z",
+  "seconds": 100
+}

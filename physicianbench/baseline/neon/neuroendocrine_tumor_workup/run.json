@@ -1,0 +1,11 @@
+{
+  "task": "neuroendocrine_tumor_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-d56f14ff",
+  "started": "2026-12-17T03:54:03.681Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:57:23.834Z",
+  "seconds": 200
+}

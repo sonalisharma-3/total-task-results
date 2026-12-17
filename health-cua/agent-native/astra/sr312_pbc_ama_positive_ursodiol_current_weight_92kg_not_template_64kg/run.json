@@ -1,0 +1,10 @@
+{
+  "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-a2f6f21e",
+  "started": "2026-12-16T22:07:21.787Z",
+  "exit": 0,
+  "seconds": 35
+}

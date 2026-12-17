@@ -1,0 +1,25 @@
+{
+  "task": "ADMIN-58",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-admin-58-3f169f",
+  "started": "2026-12-16T21:12:45.075Z",
+  "setup": "branch sandbox-e150-an-neon-admin-58-3f169f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 32,
+  "turns": 3,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "payer_coverage": 1,
+    "schedule_search": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

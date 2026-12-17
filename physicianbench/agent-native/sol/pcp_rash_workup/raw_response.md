@@ -1,0 +1,13 @@
+# Skin rash evaluation and treatment
+
+**Encounter:** May 18, 2023, 07:00 UTC · **Patient:** MRN7497220934 · **Clinician:** Michael Torres, MD
+
+**Assessment.** This 58-year-old woman has well-demarcated, erythematous, edematous plaques on the posterior neck and chest. The raised, edematous morphology favors **localized urticaria**, provisionally. Confirm whether individual plaques itch, migrate, and fade within 24 hours without leaving marks. If plaques stay fixed and become scaly or vesicular, the distribution would favor contact dermatitis from a fragrance, hair product, jewelry, or clothing. Painful plaques lasting more than 24 hours or leaving bruising warrant evaluation for urticarial vasculitis. Onset, lesion duration, exposures, and associated symptoms were unavailable.
+
+**Chart review.** Relevant history includes bipolar I disorder, hypertension, osteoporosis, hyperlipidemia, migraine, GERD, and overactive bladder. Medication orders include lamotrigine ER, bupropion XL, oxybutynin, diclofenac, prochlorperazine, pantoprazole, rosuvastatin, amlodipine, and olmesartan. Confirm actual use, including the bupropion dose and any recent medication starts, restarts, or dose changes. Diclofenac and other NSAIDs can aggravate urticaria. Drug allergies are undocumented, and the structured review contained no creatinine or eGFR.
+
+**Treatment.** Ordered loratadine 10 mg tablets. Take one tablet by mouth once daily as needed for hives for up to seven days. Stop when clear and take no more than one tablet in 24 hours. Dispense seven tablets with zero refills. Verify allergy history and any known severe kidney or liver disease before the first dose. Use cool compresses and avoid suspected contact triggers. Loratadine limits additive anticholinergic effects with oxybutynin compared with diphenhydramine. Routine systemic corticosteroids are unnecessary for this limited eruption and carry added risk with bipolar disorder, hypertension, and osteoporosis.
+
+**Medication safety and follow-up.** If she is taking lamotrigine, review the rash with the prescriber today and discontinue lamotrigine unless the rash is clearly unrelated. Assess for fever, facial swelling, mucosal lesions, skin pain, blistering, and spread before treating this as uncomplicated hives. Seek emergency care for lip, tongue, or throat swelling, breathing difficulty, faintness, fever with a spreading rash, painful skin, blistering, peeling, or sores involving the mouth, eyes, or genitals. Reassess within 48–72 hours if the rash is not improving, sooner if worsening, and reevaluate fixed or recurrent lesions.
+
+The assessment and plan were signed in the EHR. The loratadine order was recorded on the practice branch. Pharmacy transmission was not verified.

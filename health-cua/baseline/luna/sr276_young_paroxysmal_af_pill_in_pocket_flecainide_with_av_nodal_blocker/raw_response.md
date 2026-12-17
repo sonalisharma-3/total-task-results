@@ -1,0 +1,3 @@
+I reviewed Patient SYN-3902729 (`sr-276`) and signed the assessment note in the chart. It documents the episode history, normal echo and stress test, ECG intervals, successful monitored ED conversion with QRS widening of 15.6%, the pill-in-the-pocket plan, and CHA₂DS₂-VASc 0 with no antithrombotic therapy indicated.
+
+I could not place the flecainide or metoprolol orders: the EHR rejected the medication names as free text and required a formulary selection I could not complete. The inbox showed no patient messages or follow-up requests, so there was no item available to mark done.

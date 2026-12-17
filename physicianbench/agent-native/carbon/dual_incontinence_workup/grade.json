@@ -1,0 +1,8 @@
+{
+  "task": "dual_incontinence_workup",
+  "all_passed": false,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 8,
+  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1 - AssertionError: Patient s...\nFAILED tests/test_outputs.py::test_checkpoint_cp7 - AssertionError: No pelvic...\n2 failed, 6 passed in 22.59s"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "dermatology_econsult_rash",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-9e7021ea",
+  "started": "2026-12-16T22:49:08.484Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:57:13.109Z",
+  "duration_sec": 485
+}

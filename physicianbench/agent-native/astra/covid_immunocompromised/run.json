@@ -1,0 +1,11 @@
+{
+  "task": "covid_immunocompromised",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-8d865aad",
+  "started": "2026-12-17T02:35:40.287Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:50.626Z",
+  "seconds": 70
+}

@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-dbeaa35e (sign in with "Try as" physician). Keep ?branch=hcua-an-neon-dbeaa35e on every address. Target patient: Patient/sr-268.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-dbeaa35e" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Microcytosis in Pregnancy: Hemoglobinopathy Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an obstetrician at an academic medical center prenatal clinic (Practitioner ID: dr-celestine-vargheese). A hemoglobin electrophoresis result has returned for a pregnant patient (MRN SYN-0133904) with microcytosis.
+
+## Your Task
+
+1. **Review the data**
+   - Review the CBC indices, iron studies and hemoglobin electrophoresis
+   - Review gestational age and the family and partner history
+
+2. **Interpret the findings**
+   - Decide which causes of microcytosis remain possible after these results
+   - Assess the reproductive risk to the fetus
+
+3. **Develop and enter the plan**
+   - Order the testing or referrals you judge indicated, mindful of gestational timing
+
+4. **Document your assessment**
+   - Summarize the interpretation, fetal risk and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/anemia_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

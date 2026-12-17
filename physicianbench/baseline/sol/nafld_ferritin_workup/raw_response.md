@@ -1,0 +1,19 @@
+## Hepatology assessment — December 26, 2023, 22:02
+
+**MRN4163119785.** I signed the clinical assessment in the EHR. The order catalog did not return selectable entries for HFE genotyping or liver elastography, so those orders remain unplaced.
+
+**Elevated ferritin and transferrin saturation.** This 41-year-old man with known fatty liver had ferritin 636.87 ng/mL, serum iron 148.59 µg/dL, TIBC 284.45 µg/dL, and reported transferrin saturation of 55.28% on December 16. The saturation calculated from iron and TIBC is approximately 52%, which remains elevated. Metabolic steatosis, alcohol, and inflammation can contribute to hyperferritinemia. The elevated saturation together with ferritin warrants evaluation for hereditary hemochromatosis.
+
+- Obtain HFE genotyping for the common C282Y and H63D variants and repeat morning iron, TIBC, transferrin saturation, and ferritin. Review ancestry, family history of iron overload, transfusion history, iron supplements, alcohol use, and intercurrent inflammation. Avoid iron supplements and high-dose vitamin C pending clarification.
+- If iron indices remain elevated and HFE testing is nondiagnostic, obtain quantitative liver iron MRI with R2*/T2* and consider specialist evaluation for other causes if hepatic iron overload is confirmed. Defer therapeutic phlebotomy until the diagnosis is established.
+
+**Fatty liver with mild hepatocellular injury.** December 15 labs showed ALT 69.57 U/L, AST 43.82 U/L, alkaline phosphatase 63.23 U/L, albumin 4.72 g/dL, and platelets 322.32 K/µL. Historical BMI around 29, LDL 146 mg/dL, and HDL 35 mg/dL support metabolic steatotic liver disease. A1c was 5.3%. Iron overload could contribute to the aminotransferase elevation.
+
+- FIB-4 is approximately **0.67**, consistent with low risk for advanced fibrosis. Obtain baseline vibration-controlled transient elastography with CAP given the possible concurrent iron disorder. Consider MR elastography if the result is indeterminate or discordant.
+- Repeat the hepatic panel and obtain INR. Quantify alcohol intake, review medications and supplements, and verify hepatitis B and C testing. If aminotransferases remain elevated and the initial workup is unrevealing, evaluate for other causes of chronic liver injury.
+
+**Predominantly unconjugated hyperbilirubinemia.** Total bilirubin was 1.5 mg/dL, conjugated bilirubin 0.25 mg/dL, and unconjugated bilirubin 1.3 mg/dL. The indirect predominance, normal alkaline phosphatase, and hemoglobin of 14.87 g/dL make intermittent Gilbert syndrome plausible. This would be a separate explanation from the aminotransferase elevation. Repeat fractionated bilirubin and check reticulocyte count, LDH, and haptoglobin if the indirect elevation persists or anemia develops. Reassess promptly if the direct fraction rises or jaundice progresses.
+
+**Cardiac considerations.** The chart lists cardiomyopathy and a family history of cardiac disease. December 24 echo data showed LVEF 62%, posterior wall thickness 1.4 cm, and E/e′ 14.5. Review the full report and prior cardiac phenotype with cardiology, and assess for dyspnea, edema, palpitations, syncope, or congestion. If systemic iron overload is confirmed and the cardiac phenotype or symptoms warrant it, coordinate cardiac MRI with T2*.
+
+**Lifestyle and follow-up.** Recommend a Mediterranean-style diet with a calorie deficit, aiming initially for 5% weight loss and progressing toward 7–10% or more as tolerated. Aim for at least 150 minutes per week of moderate activity plus resistance training as cardiac status allows. Avoid alcohol during the evaluation. Coordinate lipid management, ASCVD risk assessment, blood pressure, and metabolic monitoring with primary care. Follow up in 4–8 weeks to review iron studies, genetic testing, bilirubin, and fibrosis staging.

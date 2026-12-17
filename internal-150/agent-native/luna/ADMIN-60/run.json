@@ -1,0 +1,24 @@
+{
+  "task": "ADMIN-60",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "gpt-6-luna",
+  "model_key": "luna",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-luna-admin-60-fe8358",
+  "started": "2026-12-16T21:14:23.184Z",
+  "setup": "branch sandbox-e150-an-luna-admin-60-fe8358 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 31,
+  "quota_hit": false,
+  "tool_calls": {
+    "schedule_search": 1,
+    "patient_resolve": 1,
+    "payer_coverage": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

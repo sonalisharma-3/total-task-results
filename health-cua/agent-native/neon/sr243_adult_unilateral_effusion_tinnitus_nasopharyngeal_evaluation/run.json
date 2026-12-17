@@ -1,0 +1,10 @@
+{
+  "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-38932943",
+  "started": "2026-12-16T21:48:16.164Z",
+  "exit": 0,
+  "seconds": 182
+}

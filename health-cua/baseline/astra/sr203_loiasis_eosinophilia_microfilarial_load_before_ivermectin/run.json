@@ -1,0 +1,10 @@
+{
+  "task": "sr203_loiasis_eosinophilia_microfilarial_load_before_ivermectin",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-gui-astra-ea48642e",
+  "started": "2026-12-16T22:24:32.153Z",
+  "exit": 0,
+  "seconds": 121
+}

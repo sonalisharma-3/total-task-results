@@ -1,0 +1,10 @@
+{
+  "task": "sr220_disseminated_lyme_pr_340_carditis_iv_ceftriaxone",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-60341d3c",
+  "started": "2026-12-16T21:39:25.186Z",
+  "exit": 0,
+  "seconds": 191
+}

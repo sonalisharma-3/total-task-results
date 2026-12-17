@@ -1,0 +1,10 @@
+{
+  "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-1361dda8",
+  "started": "2026-12-16T22:09:20.366Z",
+  "exit": 0,
+  "seconds": 46
+}

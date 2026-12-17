@@ -1,0 +1,5 @@
+Signed and verified the infectious disease note and the CBC and CMP orders for Kasey Aufderhar (MRN SYN-0262977). The note classifies the disease as mixed-stage parenchymal neurocysticercosis with three viable cysts and one degenerating colloidal cyst.
+
+I deferred antiparasitic therapy. The telephone encounter documented painless right-eye blurring and a mobile dark floater. I placed and verified an urgent care coordination task for same-day ophthalmology and a dilated fundus exam. The signed note documents the plan to start combination therapy with preceding corticosteroids once ocular involvement and pretreatment risks are addressed.
+
+The order catalog did not offer an ophthalmology order or return matches for Strongyloides IgG and INR, so those signed orders remain outstanding. The only inbox item I found was the new ophthalmology task. It remains open pending evaluation.

@@ -1,0 +1,10 @@
+{
+  "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-dd1c1cef",
+  "started": "2026-12-16T21:58:24.839Z",
+  "exit": 0,
+  "seconds": 105
+}

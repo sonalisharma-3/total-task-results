@@ -1,0 +1,11 @@
+{
+  "task": "ed_premature_ejaculation",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-cf66f19e",
+  "started": "2026-12-17T02:49:12.993Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:32.095Z",
+  "seconds": 439
+}

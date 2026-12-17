@@ -1,0 +1,17 @@
+## Clinical assessment
+
+42-year-old male on HIV PrEP with persistently elevated creatinine in the available 2023-11-23 results: 1.56 mg/dL, repeated at 1.54 mg/dL. Creatinine-based eGFR was 59–61 mL/min/1.73 m², while cystatin C was 0.74 mg/L, eGFRcys 117, and combined creatinine–cystatin eGFR 90. This discordance may reflect increased creatinine generation, potentially related to testosterone therapy. The combined estimate is more reassuring, but prior results are needed to establish the longer-term trend.
+
+Urine ACR was <10 mg/g. Urinalysis showed trace protein but no glucose or blood; RBC 0–2, WBC 11–20, with occasional bacteria and epithelial cells. These results do not show albuminuria, hematuria, or clear evidence of proximal tubular dysfunction. BUN was 15.21 mg/dL, potassium 3.74, bicarbonate 23.33, and serum glucose 94. HIV RNA was not detected. The chart lists both Truvada (FTC/TDF) and Descovy (FTC/TAF) as active, along with testosterone, ciprofloxacin, oxybutynin, escitalopram and amphetamine-dextroamphetamine; the medication list has duplicates and needs reconciliation. Blood pressure and weight were not available.
+
+The available results do not establish CKD: chronicity and prior renal function are not yet confirmed, and there is no albuminuria or other established marker of kidney damage in the reviewed data. TDF can affect GFR and proximal tubules, but current cystatin C, ACR and urine glucose are reassuring.
+
+## Management plan
+
+- Reconcile the actual PrEP regimen with the patient and prescribing clinician promptly. Do not take both Truvada and Descovy; confirm which entries are current before discontinuing any prescription. If TDF/FTC is being used, calculate Cockcroft–Gault eCrCl using actual body weight, which is not available in the chart. TDF/FTC PrEP generally requires eCrCl ≥60 mL/min. If renal decline, eCrCl below the threshold, or tubular injury is confirmed, coordinate a switch or discontinuation with the PrEP prescriber while maintaining HIV prevention coverage. Consider FTC/TAF only if appropriate for the patient’s exposure route. Confirm HIV-negative status and hepatitis B status before regimen changes, since stopping tenofovir can reactivate HBV.
+- Repeat within 1–2 weeks: BMP, cystatin C with combined eGFR, phosphate, uric acid, urinalysis with microscopy, urine ACR and protein/creatinine ratio. For proximal tubular screening, compare urine glucose with serum glucose and assess phosphate; consider fractional phosphate excretion or urine beta-2 microglobulin if abnormalities persist. Obtain urine culture if urinary symptoms persist.
+- Retrieve prior creatinine and eGFR results to establish chronicity and trajectory. Record blood pressure, weight and volume status; consider measured GFR if a treatment decision depends on resolving the estimates’ discordance.
+- Avoid NSAIDs and other nephrotoxins. Review ciprofloxacin’s indication, duration and renal dosing. Consider renal ultrasound if the elevation persists unexplained, renal function worsens, or obstructive symptoms are present; assess for retention given urinary frequency and oxybutynin use.
+- Follow up in 2–4 weeks after repeat testing and medication reconciliation. If TDF continues, monitor renal function at least every 3 months and according to PrEP guidance. Escalate for rapid creatinine rise, falling eGFR/eCrCl, new proteinuria or glycosuria, hypophosphatemia, acidosis, electrolyte disturbance, oliguria, edema or active urine sediment.
+
+The assessment and plan were entered and signed in the EHR.

@@ -1,0 +1,3 @@
+The signed assessment is saved in the chart. It records BOOI = 22 − 2×3 = 16 cmH₂O and BCI = 22 + 5×3 = 37, consistent with detrusor underactivity without urodynamic outlet obstruction. It recommends CIC and explains why outlet surgery and bethanechol should be avoided.
+
+I placed a urology nursing care task for CIC teaching and catheter supplies, then marked its inbox item done. The chart’s order composer offered lab, imaging, ECG, and medication orders; I didn’t find a signed catheter supply order there, so the supplies request is recorded as a care task.

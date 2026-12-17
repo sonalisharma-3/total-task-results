@@ -1,0 +1,11 @@
+{
+  "task": "ed_premature_ejaculation",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-7cf4fe32",
+  "started": "2026-12-17T02:48:10.399Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:44.642Z",
+  "seconds": 94
+}

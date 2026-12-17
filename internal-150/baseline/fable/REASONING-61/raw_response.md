@@ -1,0 +1,1 @@
+The Medications tab has been stuck loading for ~5 minutes; I'm re-triggering it rather than waiting further.

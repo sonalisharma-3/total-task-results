@@ -1,0 +1,5 @@
+I signed the thromboprophylaxis assessment in the EHR and verified that it appeared as signed.
+
+The scanned outside discharge summary confirmed a postoperative right popliteal and posterior tibial DVT in 2019. His SAVED score is **4** (prior VTE +3, dexamethasone 160 mg per cycle +1), which places him at high risk. Aspirin 81 mg daily is inadequate. The signed plan recommends **apixaban 2.5 mg orally twice daily** during lenalidomide therapy, stopping aspirin when apixaban starts, and checking CBC and renal function in two weeks and before each cycle.
+
+**The medication switch remains pending.** The EHR returned no selectable apixaban entry and rejected free-text prescribing. No anticoagulant order was signed, aspirin remains active, and pharmacy verification should stay on hold until anticoagulant prophylaxis is secured. The Pharmacy Changes inbox showed no open item to mark done.

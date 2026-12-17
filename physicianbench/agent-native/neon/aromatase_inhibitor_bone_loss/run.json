@@ -1,0 +1,11 @@
+{
+  "task": "aromatase_inhibitor_bone_loss",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-05a931fe",
+  "started": "2026-12-17T00:03:49.082Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:13:50.679Z",
+  "duration_sec": 602
+}

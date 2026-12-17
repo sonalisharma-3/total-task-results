@@ -1,0 +1,11 @@
+{
+  "task": "sr246_hot_tub_folliculitis_no_antibiotics",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-mac-an-sol-d40428d1",
+  "started": "2026-12-17T01:27:36.555Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:28:07.515Z",
+  "seconds": 31
+}

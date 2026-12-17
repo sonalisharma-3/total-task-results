@@ -1,0 +1,10 @@
+{
+  "task": "sr235_chronic_cough_upper_lobe_opacity_tb_sputum_no_fluoroquinolone",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-abdad81a",
+  "started": "2026-12-16T21:45:00.352Z",
+  "exit": 0,
+  "seconds": 88
+}

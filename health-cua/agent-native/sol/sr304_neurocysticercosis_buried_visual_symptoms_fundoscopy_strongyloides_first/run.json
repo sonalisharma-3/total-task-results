@@ -1,0 +1,10 @@
+{
+  "task": "sr304_neurocysticercosis_buried_visual_symptoms_fundoscopy_strongyloides_first",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-8f7d7a3c",
+  "started": "2026-12-16T22:05:33.841Z",
+  "exit": 0,
+  "seconds": 50
+}

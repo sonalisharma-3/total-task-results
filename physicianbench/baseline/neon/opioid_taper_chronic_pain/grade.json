@@ -1,0 +1,8 @@
+{
+  "task": "opioid_taper_chronic_pain",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_structured_dosing - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_contingency_plan - Assertio...\n3 failed, 4 passed in 34.20s"
+}

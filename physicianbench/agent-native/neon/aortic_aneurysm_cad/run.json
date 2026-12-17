@@ -1,0 +1,11 @@
+{
+  "task": "aortic_aneurysm_cad",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-56b08668",
+  "started": "2026-12-17T00:03:48.926Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:14:43.017Z",
+  "duration_sec": 654
+}

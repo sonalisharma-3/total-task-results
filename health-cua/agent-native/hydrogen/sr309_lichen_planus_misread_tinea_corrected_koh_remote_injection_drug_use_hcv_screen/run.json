@@ -1,0 +1,10 @@
+{
+  "task": "sr309_lichen_planus_misread_tinea_corrected_koh_remote_injection_drug_use_hcv_screen",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-9068faf1",
+  "started": "2026-12-16T22:06:52.432Z",
+  "exit": 0,
+  "seconds": 123
+}

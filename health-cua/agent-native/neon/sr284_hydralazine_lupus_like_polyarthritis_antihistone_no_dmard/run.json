@@ -1,0 +1,10 @@
+{
+  "task": "sr284_hydralazine_lupus_like_polyarthritis_antihistone_no_dmard",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-f3926700",
+  "started": "2026-12-16T22:01:47.525Z",
+  "exit": 0,
+  "seconds": 207
+}

@@ -1,0 +1,3 @@
+I signed and verified the GI e-consult for MRN SYN-2858391. The leading diagnosis is **olmesartan-associated sprue-like enteropathy**. I stopped olmesartan in the EHR and documented the decision to decline the refill. I also placed and verified an active comprehensive metabolic panel order to reassess potassium and renal function.
+
+The note documents amlodipine 5 mg orally once daily as the proposed replacement, conditional on blood pressure and volume status. It also documents HLA-DQ2/DQ8 testing and follow-up duodenal biopsies after olmesartan withdrawal. The EHR returned no selectable entries for those orders, so they remain unsigned. The patient-message and refill folders were empty, so there was no inbox item to close.

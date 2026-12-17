@@ -1,0 +1,11 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-c436cde3",
+  "started": "2026-12-16T23:41:21.353Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:53:31.102Z",
+  "duration_sec": 730
+}

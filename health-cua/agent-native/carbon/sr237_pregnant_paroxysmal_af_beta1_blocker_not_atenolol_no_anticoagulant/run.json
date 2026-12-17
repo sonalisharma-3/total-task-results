@@ -1,0 +1,10 @@
+{
+  "task": "sr237_pregnant_paroxysmal_af_beta1_blocker_not_atenolol_no_anticoagulant",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "branch": "hcua-mac-an-carbon-6971e3ae",
+  "started": "2026-12-17T01:22:14.079Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:30:02.460Z",
+  "seconds": 468
+}

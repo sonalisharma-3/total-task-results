@@ -1,0 +1,5 @@
+The second opinion favors **suspected left superior semicircular canal dehiscence syndrome**. The low-frequency air–bone gap with supranormal bone-conduction thresholds and preserved acoustic reflexes, together with autophony and brief sound- and strain-triggered vertigo, favors a third-window mechanism over stapes fixation.
+
+I placed and verified two active EHR orders: dedicated high-resolution CT of both temporal bones without contrast, with Pöschl and Stenvers reformats, and bilateral cervical and ocular VEMP testing. I signed the assessment and verified its final status in the chart.
+
+The note recommends postponing the June 24 left stapedotomy pending review of the CT and VEMP results. The outside booking was not changed. I could not mark the inbox item done because the workstation browser was unavailable and the EHR task query returned no matching item.

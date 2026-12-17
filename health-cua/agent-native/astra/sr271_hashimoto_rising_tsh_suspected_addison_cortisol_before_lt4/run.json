@@ -1,0 +1,10 @@
+{
+  "task": "sr271_hashimoto_rising_tsh_suspected_addison_cortisol_before_lt4",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-6059ee90",
+  "started": "2026-12-16T22:14:58.604Z",
+  "exit": 0,
+  "seconds": 43
+}

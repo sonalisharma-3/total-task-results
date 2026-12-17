@@ -1,0 +1,11 @@
+{
+  "task": "urinary_retention_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-9ca87995",
+  "started": "2026-12-17T04:20:18.182Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:23:05.081Z",
+  "seconds": 167
+}

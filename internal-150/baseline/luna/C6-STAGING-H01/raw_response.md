@@ -1,0 +1,1 @@
+{"child_pugh":{"class":null,"score":null,"inputs":{"bilirubin":null,"albumin":null,"inr":null,"ascites_points":null,"encephalopathy_points":null},"status":"Unable to determine: the patient chart remained on the loading screen."}}

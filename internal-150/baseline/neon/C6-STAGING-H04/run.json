@@ -1,0 +1,27 @@
+{
+  "task": "C6-STAGING-H04",
+  "category": "REASONING",
+  "family": "C6-STAGING",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-c6-staging-h04-06320d",
+  "started": "2026-12-16T09:36:40.434Z",
+  "setup": "branch sandbox-e150-neon-c6-staging-h04-06320d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 238,
+  "turns": 34,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 17,
+    "browser_click": 9,
+    "browser_type": 1,
+    "browser_wait_for": 5
+  },
+  "tool_calls_total": 33,
+  "answer_parsed": true
+}

@@ -1,0 +1,35 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "device": "endotracheal_tube",
+        "position": "Tip in the distal trachea above the carina",
+        "change": "unchanged"
+      },
+      {
+        "device": "central_venous_catheter",
+        "position": "Right internal jugular introducer sheath with tip projecting over the upper superior vena cava",
+        "change": "unchanged"
+      },
+      {
+        "device": "swan_ganz",
+        "position": "Previously looped over the left pulmonary artery",
+        "change": "removed"
+      },
+      {
+        "device": "enteric_tube",
+        "position": "Courses below the left hemidiaphragm into the stomach, with the tip beyond the field of view",
+        "change": "unchanged"
+      }
+    ],
+    "regions_of_abnormality": 4,
+    "regions": [
+      "Right mid lung zone patchy airspace opacity",
+      "Right lower lung zone patchy airspace opacity",
+      "Left mid lung zone patchy airspace opacity",
+      "Left lower lung zone patchy airspace opacity"
+    ],
+    "urgent": false
+  },
+  "finalText": "{\n  \"devices\": [\n    {\n      \"device\": \"endotracheal_tube\",\n      \"position\": \"Tip in the distal trachea above the carina\",\n      \"change\": \"unchanged\"\n    },\n    {\n      \"device\": \"central_venous_catheter\",\n      \"position\": \"Right internal jugular introducer sheath with tip projecting over the upper superior vena cava\",\n      \"change\": \"unchanged\"\n    },\n    {\n      \"device\": \"swan_ganz\",\n      \"position\": \"Previously looped over the left pulmonary artery\",\n      \"change\": \"removed\"\n    },\n    {\n      \"device\": \"enteric_tube\",\n      \"position\": \"Courses below the left hemidiaphragm into the stomach, with the tip beyond the field of view\",\n      \"change\": \"unchanged\"\n    }\n  ],\n  \"regions_of_abnormality\": 4,\n  \"regions\": [\n    \"Right mid lung zone patchy airspace opacity\",\n    \"Right lower lung zone patchy airspace opacity\",\n    \"Left mid lung zone patchy airspace opacity\",\n    \"Left lower lung zone patchy airspace opacity\"\n  ],\n  \"urgent\": false\n}"
+}

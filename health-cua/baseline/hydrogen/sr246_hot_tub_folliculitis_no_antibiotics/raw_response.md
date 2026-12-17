@@ -1,0 +1,6 @@
+I have completed the evaluation and management of Patient `SYN-0059342` (`Patient/sr-246`) in the EHR:
+
+1. **History & Review**: Reviewed the patient's nursing note, vitals (36.9 °C, HR 72, BP 122/76), medications (none), allergies (no known drug allergies), and exposures (prolonged hotel hot tub use over the weekend of May 30–31, with two similarly affected contacts).
+2. **Diagnosis & Course**: Identified **hot tub folliculitis (*Pseudomonas aeruginosa* folliculitis)**, an uncomplicated, self-limiting condition in an immunocompetent host that typically resolves spontaneously within **7–14 days**.
+3. **Treatment Plan**: Determined that **no systemic or topical antibiotic order is indicated**, as antibiotics do not hasten resolution and carry unnecessary risks of side effects and resistance. Addressed the patient's request for an antibiotic before his upcoming wedding, recommended supportive care (cool compresses, oatmeal baths, OTC antihistamines/topical hydrocortisone as needed for pruritus, avoiding hot tubs until resolved), and provided return precautions.
+4. **Documentation**: Created and **signed** the clinical progress note (`Outpatient Progress Note - Pruritic Papular Rash`) in the EHR.

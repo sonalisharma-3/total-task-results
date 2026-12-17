@@ -1,0 +1,3 @@
+Completed the hepatology assessment for Patient SYN-7136694 and signed the note. It documents the clinical history, lab trends, HFE result, MRI findings, TSAT of 53.0%, calculated LIC of 1.37 mg/g dry weight, and FIB-4 of 1.62.
+
+Signed CBC and CMP orders. The note recommends FibroScan with CAP and repeat iron studies and liver tests; those additional studies are documented in the plan but were not entered as orders. No inbox items were present to mark done. The inbox and chart showed the saved work when checked.

@@ -1,0 +1,13 @@
+## Dermatology assessment and plan
+
+**Patient:** 69-year-old woman with type 2 diabetes, hypertension, and hypothyroidism. The chart lists empagliflozin/metformin, glimepiride, sitagliptin, atorvastatin, valsartan, and glucose test strips. Allergy status is not recorded and should be verified before prescribing.
+
+**Findings:** The PCP documented a single pruritic, intermittently painful lesion on the upper right back, present for about a year. It is a 3–4 cm round erythematous patch with peripheral scale that appears to face inward, central erythema without clearing, and no vesicles, purulence, or satellite lesions. There are no similar lesions or infectious symptoms. Several weeks of topical ketoconazole did not help; OTC hydrocortisone gave minimal relief.
+
+**Assessment:** The inward-facing, trailing scale most suggests erythema annulare centrifugum. Localized eczematous or nummular dermatitis is also possible. Tinea corporis is less likely given the absent central clearing and lack of response to ketoconazole, but remains in the differential; consider KOH scraping or fungal culture if scale persists or the diagnosis remains uncertain. Granuloma annulare is less likely because the lesion is scaly. Given the chronic, solitary lesion, porokeratosis or an atypical neoplasm such as SCC in situ should be reconsidered if it persists or evolves. The documentation shows no signs of bacterial infection or zoster.
+
+**Plan:** A short trial of triamcinolone 0.1% cream was recommended: apply a thin layer to the patch twice daily for up to 14 days; avoid the face, skin folds, and broken skin. Use a bland emollient and avoid friction or irritants. The EHR medication composer rejected the entered medication because it requires an exact formulary selection; I could not verify and place the topical order, so the prescription remains outstanding. Verify the allergy status and exact formulary item before ordering.
+
+Arrange PCP or dermatology review in 2–4 weeks. Seek earlier review for worsening pain, rapid enlargement, bleeding, ulceration, drainage, fever, or new lesions. If the lesion is not clearly improving after two weeks or persists at follow-up, stop empiric steroid and arrange KOH/fungal culture and in-person dermatology assessment, with dermoscopy and possible punch biopsy. Avoid prolonged empiric steroid use or repeated antifungal treatment without diagnostic reassessment.
+
+The assessment and plan were saved and signed in the EHR note.

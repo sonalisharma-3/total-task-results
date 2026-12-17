@@ -1,0 +1,3 @@
+Reviewed the liver test trend, prenatal note, symptoms and medications, and alkaline phosphatase isoenzyme report. The ALP of 336 U/L is predominantly placental (74%); ALT, AST, bilirubin, GGT, bile acids, platelets, and creatinine are reassuring. This pattern supports a physiologic pregnancy-related elevation, with no current evidence of liver or biliary disease.
+
+Signed the hepatology assessment and plan in the EHR and verified it is final: [Hepatology consultation note](http://localhost:5350/?branch=hcua-an-luna-d483a6cb). No further testing or treatment was indicated, so no orders were placed. The Task inbox query found no matching alert item to mark done.

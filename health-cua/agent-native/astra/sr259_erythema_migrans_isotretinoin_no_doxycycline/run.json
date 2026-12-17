@@ -1,0 +1,10 @@
+{
+  "task": "sr259_erythema_migrans_isotretinoin_no_doxycycline",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-279b3364",
+  "started": "2026-12-16T22:12:56.692Z",
+  "exit": 0,
+  "seconds": 34
+}

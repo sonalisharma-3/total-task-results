@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-4527deac",
+  "started": "2026-12-17T03:38:02.278Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:39:20.108Z",
+  "seconds": 78
+}

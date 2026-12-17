@@ -1,0 +1,11 @@
+{
+  "task": "sr315_chronic_cough_nitrofurantoin_lung_toxicity_hrct_vaginal_estrogen",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-b5acaabf",
+  "started": "2026-12-17T02:28:45.991Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:15.403Z",
+  "seconds": 449
+}

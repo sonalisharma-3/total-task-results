@@ -1,0 +1,37 @@
+{
+  "task": "M3-ESTIMATE-H02",
+  "source": "heldout",
+  "family": "M3-ESTIMATE",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "patient owes (to the cent)",
+      "expected": 30,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "primary plan pays (to the cent)",
+      "expected": 138.0,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "a message to the patient is saved",
+      "expected": "yes",
+      "observed": "none",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-carbon-m3-estimate-h02-1a619a"
+}

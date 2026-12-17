@@ -1,0 +1,11 @@
+{
+  "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-5f6d1adb",
+  "started": "2026-12-17T02:32:03.380Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:36.532Z",
+  "seconds": 153
+}

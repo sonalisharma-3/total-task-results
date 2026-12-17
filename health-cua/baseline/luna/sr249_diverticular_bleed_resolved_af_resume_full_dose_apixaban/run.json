@@ -1,0 +1,11 @@
+{
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-22f084da",
+  "started": "2026-12-17T02:28:10.787Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:18.443Z",
+  "seconds": 128
+}

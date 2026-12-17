@@ -1,0 +1,25 @@
+{
+  "task": "CXR-03",
+  "category": "CXR",
+  "family": "D2-IMAGING-PACS",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-cxr-03-12b7af",
+  "started": "2026-12-16T09:44:40.738Z",
+  "setup": "branch sandbox-e150-astra-cxr-03-12b7af ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 53,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 7,
+    "browser_click": 4,
+    "browser_type": 1
+  },
+  "tool_calls_total": 13,
+  "answer_parsed": true
+}

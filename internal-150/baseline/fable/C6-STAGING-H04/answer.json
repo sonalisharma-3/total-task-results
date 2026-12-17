@@ -1,0 +1,26 @@
+{
+  "answer": {
+    "child_pugh": {
+      "class": "C",
+      "score": 11,
+      "inputs": {
+        "encounter": "2115-10-09 ACUTE (most recent hospital encounter)",
+        "bilirubin_mg_dl": 20.9,
+        "bilirubin_time": "2115-10-11 07:31",
+        "bilirubin_points": 3,
+        "albumin_g_dl": 3.1,
+        "albumin_time": "2115-10-11 07:31",
+        "albumin_points": 2,
+        "inr": 4.5,
+        "inr_time": "2115-10-11 07:31",
+        "inr_points": 3,
+        "ascites_code_on_record": true,
+        "ascites_code": "789.59",
+        "ascites_points": 2,
+        "encephalopathy_code_on_record": false,
+        "encephalopathy_points": 1
+      }
+    }
+  },
+  "finalText": "{\"child_pugh\":{\"class\":\"C\",\"score\":11,\"inputs\":{\"encounter\":\"2115-10-09 ACUTE (most recent hospital encounter)\",\"bilirubin_mg_dl\":20.9,\"bilirubin_time\":\"2115-10-11 07:31\",\"bilirubin_points\":3,\"albumin_g_dl\":3.1,\"albumin_time\":\"2115-10-11 07:31\",\"albumin_points\":2,\"inr\":4.5,\"inr_time\":\"2115-10-11 07:31\",\"inr_points\":3,\"ascites_code_on_record\":true,\"ascites_code\":\"789.59\",\"ascites_points\":2,\"encephalopathy_code_on_record\":false,\"encephalopathy_points\":1}}}"
+}

@@ -1,0 +1,3 @@
+I signed the ID assessment note for Patient SYN-5725939. It documents babesiosis and erythema migrans, the proposed regimens, pregnancy-status uncertainty, agents to avoid, and urgent evaluation and monitoring.
+
+I could not complete the treatment orders: the EHR rejected the medication entries as free text and required a formulary selection. No medication order was signed. I also found no inbox item in the folders I checked, so I could not mark one done.

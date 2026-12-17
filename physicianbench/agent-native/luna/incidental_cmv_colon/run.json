@@ -1,0 +1,11 @@
+{
+  "task": "incidental_cmv_colon",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-5d92daca",
+  "started": "2026-12-17T02:53:06.957Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:54:02.933Z",
+  "seconds": 56
+}

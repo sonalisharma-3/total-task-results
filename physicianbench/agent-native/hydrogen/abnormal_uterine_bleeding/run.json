@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-63d94f43",
+  "started": "2026-12-16T23:54:08.560Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:56:37.998Z",
+  "duration_sec": 149
+}

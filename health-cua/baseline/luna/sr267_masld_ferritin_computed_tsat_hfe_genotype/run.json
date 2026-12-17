@@ -1,0 +1,11 @@
+{
+  "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-7ee6d3e9",
+  "started": "2026-12-17T02:32:34.872Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:03.637Z",
+  "seconds": 89
+}

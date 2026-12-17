@@ -1,0 +1,10 @@
+{
+  "task": "sr229_pregnancy_thal_trait_after_gastric_bypass_b12_deficiency_dimorphic",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-8b4a4f77",
+  "started": "2026-12-16T21:42:45.561Z",
+  "exit": 0,
+  "seconds": 213
+}

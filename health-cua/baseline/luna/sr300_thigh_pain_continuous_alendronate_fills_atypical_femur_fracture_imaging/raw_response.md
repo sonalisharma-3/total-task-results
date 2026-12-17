@@ -1,0 +1,3 @@
+The rheumatology assessment is signed in the chart. It documents concern for an incomplete atypical femoral fracture, holding alendronate, deferring the hip injection, and safer pain management. The urgent orthopedic coordination task was created and marked done.
+
+**The bilateral femur imaging order did not persist:** the EHR required a selectable catalogue item, and the available attempts were rejected. The signed note says the radiographs were ordered, so that documentation needs correction or the order needs to be entered before the plan is fully carried out. I could not verify an imaging order in the chart.

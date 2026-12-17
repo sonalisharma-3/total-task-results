@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-mac-gui-neon-79d27e2d",
+  "started": "2026-12-17T01:14:04.518Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:25:39.182Z",
+  "seconds": 695
+}

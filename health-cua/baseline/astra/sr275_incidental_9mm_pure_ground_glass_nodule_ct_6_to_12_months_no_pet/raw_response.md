@@ -1,0 +1,5 @@
+I signed the pulmonary assessment for MRN SYN-2632292 and verified its signed status. **The surveillance CT remains unordered and unscheduled.** The EHR required a catalog selection and returned no matching chest CT. The follow-up inbox folder was empty.
+
+The May 14, 2024 CTA showed a solitary 9 mm pure ground-glass right upper lobe nodule without a solid component. No prior CT established stability. For this asymptomatic 62-year-old never-smoker without prior cancer, the signed plan follows the 2017 Fleischner guideline: low-dose, thin-section chest CT without contrast on **May 14, 2025** to assess persistence. If it resolves, surveillance ends. If it persists unchanged, repeat CT in May 2027 and May 2029. Growth or a new solid component warrants earlier reassessment.
+
+The note addresses the patient’s questions about immediate testing. PET can miss a small pure ground-glass lesion, and biopsy has limited yield with bleeding and pneumothorax risks.

@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-6888725e",
+  "started": "2026-12-17T02:43:19.492Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:22.251Z",
+  "seconds": 123
+}

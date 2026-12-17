@@ -1,0 +1,8 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "all_passed": true,
+  "completion": 1.0,
+  "checkpoints_passed": 7,
+  "checkpoints_total": 7,
+  "pytest_summary": ".......                                                                  [100%]\n7 passed in 62.93s (0:01:02)"
+}

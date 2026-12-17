@@ -1,0 +1,11 @@
+{
+  "task": "sr319_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_6_days_molnupiravir",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-f2bc7148",
+  "started": "2026-12-17T02:29:44.225Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:32.208Z",
+  "seconds": 108
+}

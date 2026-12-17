@@ -1,0 +1,33 @@
+# Urine drug screen evaluation and management plan
+
+**MRN6025656705 · March 26, 2023, 07:00 UTC · Thomas Robinson, MD**
+
+The screen showed unexpected presumptive positives for PCP and amphetamine. The negative generic opiates result is discordant with the hydrocodone prescription, but the patient reports being out of medication for several days and the assay may have limited sensitivity for hydrocodone. Confirm the discordant results before using them to make a long-term prescribing decision. The assessment was saved and verified in the EHR as a preliminary note. The order catalog did not return a definitive toxicology test, so confirmation remains pending laboratory coordination.
+
+## Clinical context
+
+63-year-old woman on long-term hydrocodone–acetaminophen for chronic midline low back pain without sciatica and chronic right heel pain. Relevant history includes epilepsy treated with levetiracetam, restless legs syndrome treated with ropinirole, hypertension, and recent dyspnea and wheezing. Allergy status is undocumented. Recent Norco 10/325 mg prescriptions are dated February 13, March 9, and March 25. The telehealth note documents a short bridge of one tablet orally every six hours as needed, 50 tablets with zero refills, up to 40 morphine milligram equivalents per day at the prescribed maximum. Dispensing was unverified.
+
+At telehealth follow-up she reported regular use before running out several days before collection. She acknowledged cannabis from an informal source and denied PCP and amphetamine use. She appeared alert and well, without visible respiratory distress. The attending documented a plan to end routine opioid prescribing under the controlled-substance agreement, refer to pain management, and obtain a chemical dependency e-consult for possible buprenorphine/naloxone transition.
+
+## Screen interpretation
+
+Urine panel recorded March 25 at 04:54 UTC. The visit notes refer to labs completed locally on March 24.
+
+| Result | Clinical interpretation |
+|---|---|
+| **THC positive** | Consistent with reported cannabis use. Ask about frequency, impairment, and co-use with opioids. The result cannot establish timing, impairment, or whether the product contained another substance. |
+| **PCP positive** | Unexpected and denied. Presumptive result may reflect exposure or assay cross-reactivity. Confirm with definitive testing. Confirmed exposure warrants assessment for neuropsychiatric and cardiovascular toxicity, particularly given the seizure history. |
+| **Amphetamine positive** | Unexpected and denied. Review prescribed and OTC medications, including decongestants, and consult the lab about assay interference. Definitive testing should distinguish amphetamine from methamphetamine. If confirmed, assess stimulant use, blood pressure, and cardiovascular and neurologic symptoms. |
+| **Opiates negative** | The generic screen may miss hydrocodone depending on the assay, cutoff, and urine concentration. Several days without dosing or intermittent use could also explain the result. The screen alone cannot establish nonadherence or diversion. |
+| **Benzodiazepines, barbiturates, cocaine metabolites, methadone, and fentanyl negative** | No unexpected findings for these targets identified from the recent prescriptions reviewed. Negative results apply within assay coverage, cutoffs, and detection windows. |
+
+The visit note mentions another listed medication absent from testing without identifying it. The panel provides no basis to assign that finding to a specific drug. Reconcile the medication and assay before drawing an adherence conclusion.
+
+## Management and follow-up
+
+1. **Contact the patient today or the next business day.** Review results in neutral language. Clarify last hydrocodone dose, actual daily use, reason for running out, refill access, withdrawal symptoms, pain relief, and functional goals. Review the prescription monitoring program and pharmacy fill history, outside prescriptions, substances, supplements, and OTC medications. Assess current sedation, respiratory symptoms, and signs of stimulant or PCP toxicity.
+2. **Coordinate definitive testing with the laboratory.** Ask the lab to retain the original specimen and confirm the method, cutoffs, and specimen validity. Request LC-MS/MS or GC-MS for PCP, amphetamine and methamphetamine, and hydrocodone with norhydrocodone and hydromorphone. Confirm the THC metabolite if disputed or if it would change management. If the original specimen is unavailable, obtain a prompt new urine with specimen validity testing and document the interval since last dose. A new sample reflects a different exposure window.
+3. **Review within one week and before the bridge ends.** Verify whether the bridge was filled and reassess current tolerance before any further dosing. Avoid escalation and automatic refills. If definitive testing or the medication history explains the discrepancy, reassess functional benefit and risk before any continuation, using one prescriber and pharmacy with closer monitoring if opioids continue. If repeat definitive results and history establish that she has already stopped taking hydrocodone, discontinue the prescription without a taper. If she is taking it regularly and risks outweigh benefits, agree on a gradual taper or supervised transition and monitor for withdrawal. Continue clinical follow-up and pain care.
+4. **Address confirmed unexpected exposure and reduce overdose risk.** Assess the substance, source, pattern of use, and consequences. Counsel about avoiding alcohol, nonprescribed sedatives, and unregulated substances, and avoiding driving while impaired. Offer naloxone and train the patient and household in its use. Call emergency services for unresponsiveness, slowed breathing, severe agitation, chest pain, or seizures.
+5. **Assess for opioid use disorder and follow the existing specialty referrals.** The chart label of opioid dependence and the urine screen do not establish DSM-5 opioid use disorder. Assess loss of control, craving, hazardous use, and continued use despite harm. Exclude tolerance and withdrawal attributable solely to medically supervised use. If criteria are met, offer buprenorphine/naloxone with an induction plan based on recent opioid exposure and withdrawal, or discuss methadone through an opioid treatment program. Expedite addiction medicine input for recurrent overdose, high-risk polysubstance use, or complex induction. Follow the existing pain referral for persistent functional limitation or a complex opioid transition. Continue graded activity or physical therapy, heel off-loading and supportive footwear, and appropriate topical analgesia. Account for the acetaminophen in Norco when reviewing total daily intake.

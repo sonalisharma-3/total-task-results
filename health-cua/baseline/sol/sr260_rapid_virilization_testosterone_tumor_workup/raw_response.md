@@ -1,0 +1,5 @@
+Signed and verified the gynecology assessment for Coralee Sanford (MRN SYN-4415087). Total testosterone of 214 ng/dL with rapidly progressive virilization warrants urgent evaluation for an androgen-secreting ovarian or adrenal lesion. I sent a portal message explaining the result and why starting or escalating hormonal therapy and starting spironolactone should wait until the diagnostic evaluation.
+
+The EHR catalog did not offer the targeted labs or pelvic ultrasound, so **no diagnostic orders were signed**. I created and verified an urgent gynecology care task to arrange repeat total testosterone by LC-MS/MS, SHBG with calculated free testosterone, DHEA-S, early-morning 17-hydroxyprogesterone, and transvaginal pelvic ultrasound with Doppler.
+
+The treatment request was documented in a telephone note. I found no corresponding inbox item to mark done. The care task remains open for order placement.

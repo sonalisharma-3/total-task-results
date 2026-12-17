@@ -1,0 +1,11 @@
+{
+  "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-adc76abd",
+  "started": "2026-12-17T02:26:22.322Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:05.718Z",
+  "seconds": 103
+}

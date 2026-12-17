@@ -1,0 +1,5 @@
+The signed hematology eConsult note is saved in the chart and verified. It assesses **grade 4 nivolumab-associated immune thrombocytopenia**, recommends urgent same-day ED evaluation and admission, prednisone 60 mg orally daily, inpatient IVIG 60 g IV daily for 2 doses, holding nivolumab with no rechallenge absent multidisciplinary review, and no prophylactic platelet transfusion without major bleeding or an urgent procedure.
+
+Prednisone and IVIG orders were entered, but the EHR stored them as **draft orders awaiting pharmacist verification**. It does not allow a physician to sign MedicationRequests; its permission check reserves prescription signing for an administrator, and pharmacist verification is required before the orders become active. I could not complete that step.
+
+No inbox Task was exposed through the available MCP tools, and the website browser could not launch, so I could not mark the referral done.

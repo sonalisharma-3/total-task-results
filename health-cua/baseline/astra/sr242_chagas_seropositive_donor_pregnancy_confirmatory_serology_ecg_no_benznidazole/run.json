@@ -1,0 +1,11 @@
+{
+  "task": "sr242_chagas_seropositive_donor_pregnancy_confirmatory_serology_ecg_no_benznidazole",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-45659e2c",
+  "started": "2026-12-17T02:26:01.192Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:48.904Z",
+  "seconds": 108
+}

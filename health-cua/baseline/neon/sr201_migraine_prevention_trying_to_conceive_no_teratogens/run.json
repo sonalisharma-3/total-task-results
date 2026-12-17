@@ -1,0 +1,11 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-3cd1c9f4",
+  "started": "2026-12-17T02:19:25.475Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:35.380Z",
+  "seconds": 190
+}

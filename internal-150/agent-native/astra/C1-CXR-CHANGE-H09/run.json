@@ -1,0 +1,31 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "category": "CXR",
+  "family": "C1-CXR-CHANGE",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-astra-c1-cxr-change-h09-902167",
+  "started": "2026-12-16T21:18:06.421Z",
+  "setup": "branch sandbox-e150-an-astra-c1-cxr-change-h09-902167 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 113,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "imaging_studies": 1,
+    "imaging_render": 3,
+    "browser_snapshot": 1,
+    "browser_click": 2,
+    "imaging_compare_strip": 3,
+    "imaging_report": 1,
+    "write_commit": 2,
+    "imaging_save_measurement": 1,
+    "imaging_annotations": 1
+  },
+  "tool_calls_total": 16,
+  "answer_parsed": true
+}

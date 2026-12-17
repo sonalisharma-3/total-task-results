@@ -1,0 +1,10 @@
+{
+  "task": "sr215_ssri_sexual_dysfunction_remote_bulimia_no_bupropion",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-1f9700e7",
+  "started": "2026-12-16T21:37:14.674Z",
+  "exit": 0,
+  "seconds": 44
+}

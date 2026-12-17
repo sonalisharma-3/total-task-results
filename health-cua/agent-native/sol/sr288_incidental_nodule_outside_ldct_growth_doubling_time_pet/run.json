@@ -1,0 +1,10 @@
+{
+  "task": "sr288_incidental_nodule_outside_ldct_growth_doubling_time_pet",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-aaec79bf",
+  "started": "2026-12-16T22:16:22.802Z",
+  "exit": 0,
+  "seconds": 48
+}

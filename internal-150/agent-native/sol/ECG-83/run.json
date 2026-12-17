@@ -1,0 +1,22 @@
+{
+  "task": "ECG-83",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-ecg-83-1763ac",
+  "started": "2026-12-16T21:49:33.634Z",
+  "setup": "branch sandbox-e150-an-sol-ecg-83-1763ac ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 28,
+  "quota_hit": false,
+  "tool_calls": {
+    "ecg_list_and_triage": 2
+  },
+  "tool_calls_total": 2,
+  "answer_parsed": true
+}

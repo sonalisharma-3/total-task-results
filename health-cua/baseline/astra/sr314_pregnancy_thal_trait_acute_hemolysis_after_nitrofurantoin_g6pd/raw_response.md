@@ -1,0 +1,5 @@
+I signed the maternal-fetal medicine note and verified that the EHR recorded the CBC order. **The cephalexin prescription and remaining laboratory orders were not placed.** The EHR required catalog selections and rejected free text. No selectable match appeared for cephalexin, G6PD activity, reticulocytes, or urine culture. The inbox showed zero items.
+
+The fall in hemoglobin from 10.6 to 7.8 g/dL, with dark urine, icterus, indirect hyperbilirubinemia, and elevated LDH after three days of nitrofurantoin, strongly suggests **acute oxidant hemolysis**. Beta thalassemia trait explains her baseline microcytosis. Her Sardinian ancestry raises suspicion for G6PD deficiency, which remains unconfirmed.
+
+The signed note calls for same-day obstetric assessment, avoidance of further nitrofurantoin, and a hemolysis evaluation including quantitative G6PD activity. It documents **cephalexin 500 mg orally four times daily for seven days** for incompletely treated, cephalexin-susceptible *E. coli* bacteriuria, with repeat urine culture 1–2 weeks after treatment. **Antibiotic treatment remains outstanding.**

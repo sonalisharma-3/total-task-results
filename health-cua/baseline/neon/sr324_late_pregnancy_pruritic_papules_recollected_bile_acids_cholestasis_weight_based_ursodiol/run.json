@@ -1,0 +1,11 @@
+{
+  "task": "sr324_late_pregnancy_pruritic_papules_recollected_bile_acids_cholestasis_weight_based_ursodiol",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-ca0aa71d",
+  "started": "2026-12-17T02:50:27.962Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:54:02.064Z",
+  "seconds": 214
+}

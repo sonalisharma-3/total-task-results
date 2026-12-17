@@ -1,0 +1,1 @@
+{"study_count": 1, "modalities": ["DX"], "latest_study_date": "2157-11-18"}

@@ -1,0 +1,1 @@
+{"ordered":null,"drug_order_count":null,"mar_admin_count":null,"error":"The pharmacist sign-in failed, and the Agent Health Record tools were unreachable. The order and MAR counts could not be verified."}

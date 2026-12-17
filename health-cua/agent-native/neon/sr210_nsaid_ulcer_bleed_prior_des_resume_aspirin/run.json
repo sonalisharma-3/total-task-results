@@ -1,0 +1,10 @@
+{
+  "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-bb1b3794",
+  "started": "2026-12-16T21:35:17.683Z",
+  "exit": 0,
+  "seconds": 229
+}

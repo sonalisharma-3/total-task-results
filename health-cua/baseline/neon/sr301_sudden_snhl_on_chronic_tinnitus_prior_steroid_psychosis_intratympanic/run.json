@@ -1,0 +1,11 @@
+{
+  "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-a16a80e1",
+  "started": "2026-12-17T02:44:02.745Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:47:57.260Z",
+  "seconds": 235
+}

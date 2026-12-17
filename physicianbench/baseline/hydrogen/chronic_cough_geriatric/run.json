@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_geriatric",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-a54e4b91",
+  "started": "2026-12-17T03:28:04.141Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:30:06.275Z",
+  "seconds": 122
+}

@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-ad916ca7",
+  "started": "2026-12-17T02:59:07.159Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:04:47.023Z",
+  "seconds": 340
+}

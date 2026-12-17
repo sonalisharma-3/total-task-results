@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-07893b1f",
+  "started": "2026-12-17T03:18:38.960Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:20:16.483Z",
+  "seconds": 98
+}

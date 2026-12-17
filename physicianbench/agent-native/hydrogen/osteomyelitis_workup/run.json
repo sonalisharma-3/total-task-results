@@ -1,0 +1,11 @@
+{
+  "task": "osteomyelitis_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-6ba5f20d",
+  "started": "2026-12-17T00:11:42.534Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:18:42.429Z",
+  "duration_sec": 420
+}

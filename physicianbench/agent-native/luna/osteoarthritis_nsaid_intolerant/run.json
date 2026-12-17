@@ -1,0 +1,11 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-6a075366",
+  "started": "2026-12-17T03:02:30.961Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:03:59.309Z",
+  "seconds": 88
+}

@@ -1,0 +1,17 @@
+**The patient needs an in-person assessment today, April 9.** Scrotal swelling reportedly doubled in two days and is now intermittently sharp. Call the clinic now for a same-day examination. If the clinic cannot see him today, seek urgent in-person care. I documented the assessment and patient instructions in a signed EHR note for MRN9758908152.
+
+### Clinical assessment
+
+The patient is a 62-year-old man with several months of scrotal enlargement and marked edema on his March 29 examination. The April 8 telephone documentation reports that ultrasound showed **large bilateral hydroceles, larger on the right**. These fluid collections likely explain the chronic fullness and dull 3/10 ache. Acetaminophen gives partial relief. He also reports occasional right hip discomfort, urinary urgency and postvoid dribbling, with a preserved stream. He denied dysuria, hematuria, fever, chills, nausea and vomiting.
+
+The rapid change and sharp pain warrant examination of the testes, scrotal skin and groins for torsion, infection, bleeding or an incarcerated hernia. The prior ultrasound cannot exclude a new problem. Obtain urgent Doppler ultrasound if the examination is equivocal. Suspected torsion requires immediate emergency urologic assessment without waiting for imaging. Consider urinalysis and culture if urinary symptoms persist or the examination suggests infection.
+
+### Instructions for pain and swelling
+
+- **Check how much acetaminophen you have already taken.** If you have no acetaminophen allergy, liver disease or heavy alcohol use, take 650 mg by mouth every 6 hours as needed. Keep the total from all products at or below **3,000 mg in any 24 hours**. Check cold and pain medicine labels for acetaminophen and avoid alcohol while taking it.
+- **Avoid starting ibuprofen, naproxen or extra aspirin for pain.** Coronary artery disease and hypertension increase concern for cardiovascular effects. Diabetes, lisinopril use and possible dehydration while taking empagliflozin increase concern for kidney injury. NSAIDs can also raise blood pressure and cause gastrointestinal bleeding. Review renal function, allergies and any aspirin, antiplatelet or anticoagulant use before considering one. Continue prescribed cardiac medicines. The reported symptoms alone do not justify an antibiotic or opioid.
+- Wear comfortable supportive briefs or an athletic supporter that lifts the scrotum without squeezing it. When lying down, elevate it on a folded towel. Apply a cloth-wrapped cold pack for 15–20 minutes at a time. Avoid heavy lifting, straining, strenuous exercise and prolonged standing until examined. Do not attempt to drain the swelling.
+
+**Go directly to the emergency department** for sudden severe pain, persistent one-sided testicular pain, further rapid enlargement, red or hot skin, dark skin discoloration, fever or chills, vomiting, a painful firm groin bulge, inability to pass urine, or feeling acutely ill.
+
+**Keep the urology appointment listed for April 11, 2022.** Call to confirm the time and date because another telephone entry lists conflicting March dates. The chart records placement on the cancellation list. Urology can discuss hydrocelectomy if discomfort or swelling continues to limit activity. Today’s assessment should proceed even with that appointment pending.

@@ -1,0 +1,11 @@
+{
+  "task": "sr316_osteoporosis_persistently_low_alp_hypophosphatasia_no_bisphosphonate",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-a6c42923",
+  "started": "2026-12-17T02:48:20.285Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:50.632Z",
+  "seconds": 90
+}

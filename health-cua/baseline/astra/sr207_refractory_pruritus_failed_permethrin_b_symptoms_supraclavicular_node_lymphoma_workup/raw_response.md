@@ -1,0 +1,5 @@
+I signed the assessment and plan for MRN SYN-4250778. The 11.3% unintentional weight loss, drenching night sweats, and firm left supraclavicular node with alcohol-associated pain raise urgent concern for **Hodgkin lymphoma**. Tissue diagnosis is needed. Active scabies is unlikely after two correctly applied treatment courses, negative scrapings, and no symptoms in close contacts. I prescribed no further scabicide or systemic corticosteroid. Steroids could compromise the biopsy.
+
+I verified orders for a **CBC, comprehensive metabolic panel, and two-view chest radiograph**. I entered urgent care tasks for excisional node biopsy, hematology/oncology evaluation, LDH and differential with smear, and same-day patient contact. Those tasks still require follow-through. The biopsy, referral, and additional labs were not placed as standalone signed orders.
+
+I verified that the note was final. The patient-message inbox was empty, so there was no item to mark done.

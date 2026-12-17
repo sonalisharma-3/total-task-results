@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-2388389b",
+  "started": "2026-12-17T03:18:19.488Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:27:12.499Z",
+  "seconds": 533
+}

@@ -1,0 +1,1 @@
+{"ckd":{"stage":"G1A1","egfr_ckd_epi_2021":91,"gfr_category":"G1","albuminuria_category":"A1","creatinine_mg_dl":0.8,"creatinine_date":"2111-07-25","acr_mg_g":9.1,"acr_date":"2111-07-25","age_at_creatinine":47,"sex":"female"}}

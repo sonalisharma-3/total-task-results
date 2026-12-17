@@ -1,0 +1,10 @@
+{
+  "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "branch": "hcua-mac-an-neon-8d4a17c8",
+  "started": "2026-12-17T01:32:05.860Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:36:22.004Z",
+  "seconds": 256
+}

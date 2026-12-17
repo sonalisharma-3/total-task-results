@@ -1,0 +1,3 @@
+The chart review and assessment are documented in a signed e-consult note. I also placed a CBC order.
+
+I did **not** complete the required treatment, confirmatory lab, or MRI orders. The medication form rejected free-text cyanocobalamin because it required a formulary selection, and I did not finish the other orders. The note remains the only persisted assessment of the proposed plan; I did not verify an inbox item to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-59860fb6",
+  "started": "2026-12-17T02:19:29.362Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:23:27.258Z",
+  "seconds": 238
+}

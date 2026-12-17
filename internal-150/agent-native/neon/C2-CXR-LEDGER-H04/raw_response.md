@@ -1,0 +1,1 @@
+{"devices":[{"type":"surgical_clips","position":"mediastinum (posterior mediastinum/esophageal bed, hilar/subcarinal, and anterior mediastinum)","status":"unchanged"}],"regions_of_abnormality":1,"regions":["right upper zone (right apical pleural thickening, right upper lobe post-resection volume loss, and apical bullous changes)"],"urgent":false}

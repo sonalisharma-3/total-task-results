@@ -1,0 +1,24 @@
+# Chronic urticaria management plan
+
+**MRN2752561474 · December 20, 2022, 08:00 UTC**
+
+I reviewed the chart and laboratory results and signed the follow-up note in the EHR. The existing cetirizine prescription and Allergy referrals cover the immediate plan. Counseling is documented for the callback. Direct patient contact was not verified.
+
+### Assessment and interpretation
+
+This 31-year-old man has **chronic urticaria, likely chronic spontaneous urticaria with intermittent histaminergic angioedema**. Pruritic wheals began September 13 and have recurred for about 14 weeks, exceeding the six-week threshold. They occur predominantly at night, 5–7 nights per week, both at home and elsewhere, without a confirmed trigger. Prior photographs were consistent with urticaria. He reported occasional isolated lip swelling and denied tongue or throat swelling, dyspnea, presyncope, nausea, and vomiting at the December 19 visit. The chart documents no other chronic illness or prior surgery. The visit note records no known drug allergies.
+
+Diphenhydramine relieved itching but caused sedation that impaired daytime function. He used loratadine during the day, with unclear benefit. Cetirizine 10 mg twice daily for 14 days was just prescribed, so effectiveness is pending. Hydrocortisone 2.5% cream was prescribed for focal itch and has little role in controlling transient wheals.
+
+The December 20 CBC with differential is reassuring. WBC was 8.05 K/µL, absolute neutrophils 5.32 K/µL, lymphocytes 2.26 K/µL, and eosinophils 0.12 K/µL (1.4%). Hemoglobin was 16.01 g/dL and platelets 278.43 K/µL. There is no eosinophilia or cytopenia. Creatinine was 0.87 mg/dL, AST 22.23 U/L, and ALT 31.28 U/L. A1c was 5.2%, and hepatitis B surface antigen and hepatitis C antibody were negative. Direct LDL was 148 mg/dL and warrants separate preventive follow-up.
+
+The December 19 exam showed no active wheals and noted nonspecific pigmentation and erythema on the forearms and neck. On callback, clarify how long **each individual lesion** lasts and whether the pigmentation follows wheals in the same locations. Ask about lesions fixed for more than 24 hours, pain or burning, purpura or bruising, residual pigmentation, fever, joint pain, abdominal symptoms, and hematuria. If these features are present, arrange prompt in-person evaluation for urticarial vasculitis, with ESR or CRP, urinalysis, renal function, and complement testing as indicated, and Dermatology referral for biopsy of an active lesion. Broad allergy panels and empiric elimination diets are low yield without a reproducible exposure history.
+
+### Management and counseling
+
+1. **Continue cetirizine 10 mg by mouth twice daily for the existing 14-day trial**, including symptom-free days. A scheduled second-generation H1 antihistamine is first-line prophylaxis. This dose exceeds the labeled daily dose. Review adherence, daytime drowsiness, sleep disruption, wheal frequency, and lip swelling in 1–2 weeks.
+2. **Avoid routine diphenhydramine and other first-generation antihistamines** because of sedation, impaired driving and work performance, and anticholinergic effects. Avoid driving if drowsy and avoid combining sedating medications with alcohol. If cetirizine causes troublesome sedation, consider switching to fexofenadine 180 mg once daily.
+3. **Track symptoms and reproducible triggers.** Photograph wheals, record when each lesion appears and clears, and log swelling and possible exposures. Avoid NSAIDs such as aspirin or ibuprofen, alcohol, heat or hot showers, and pressure from tight clothing when they reliably worsen symptoms. Cool compresses can help with itching.
+4. **Escalate if symptoms persist despite scheduled treatment.** After confirming adherence and tolerability, titrate one second-generation agent under clinician guidance up to four times its standard daily dose if needed, such as cetirizine up to 40 mg/day off label. Step down to the lowest effective dose after sustained control. Avoid routine systemic corticosteroids.
+5. **Follow the existing Allergy e-consult and keep the March 14, 2023 appointment.** Expedite Allergy review for persistent symptoms despite optimized antihistamine dosing, recurrent or progressive angioedema, substantial sleep or work impairment, or diagnostic uncertainty. Allergy can consider omalizumab for refractory disease and specialist-supervised cyclosporine if symptoms remain uncontrolled.
+6. **Seek same-day advice for worsening isolated lip swelling.** Call emergency services immediately for tongue or throat swelling, voice changes, difficulty breathing or swallowing, faintness, or rapidly progressing symptoms involving more than one organ system.

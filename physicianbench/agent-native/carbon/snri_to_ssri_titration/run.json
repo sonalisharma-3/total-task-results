@@ -1,0 +1,11 @@
+{
+  "task": "snri_to_ssri_titration",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-02fe9c3a",
+  "started": "2026-12-17T03:10:47.123Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:32.251Z",
+  "seconds": 405
+}

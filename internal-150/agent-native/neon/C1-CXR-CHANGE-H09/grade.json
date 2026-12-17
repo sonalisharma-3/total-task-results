@@ -1,0 +1,66 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "source": "heldout",
+  "family": "C1-CXR-CHANGE",
+  "completion": 0.5,
+  "all_passed": false,
+  "passed": 2,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "film CXP09217019: no finding reported that the report does not describe",
+      "expected": "none",
+      "observed": [
+        "atelectasis (left)",
+        "atelectasis (right)",
+        "consolidation_or_opacity (left)",
+        "consolidation_or_opacity (right)",
+        "hilar_or_mediastinal_abnormality (right)",
+        "pleural_effusion (left)",
+        "pneumothorax (left)"
+      ],
+      "pass": false,
+      "do_not": true
+    },
+    {
+      "id": "cp02",
+      "checks": "film CXP09217019: devices present ('other' = any device outside the list)",
+      "expected": [
+        "surgical_clips"
+      ],
+      "observed": [
+        "surgical_clips"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "film CXP09217020: no finding reported that the report does not describe",
+      "expected": "none",
+      "observed": [
+        "atelectasis (right)",
+        "consolidation_or_opacity (right)",
+        "hilar_or_mediastinal_abnormality (midline)"
+      ],
+      "pass": false,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "film CXP09217020: devices present ('other' = any device outside the list)",
+      "expected": [
+        "surgical_clips"
+      ],
+      "observed": [
+        "surgical_clips"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-neon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-neon-c1-cxr-change-h09-5ea5bd"
+}

@@ -1,0 +1,3 @@
+The signed assessment and plan is saved in the patient’s chart. It documents the sensory neuropathy localization, existing labs that address diabetes, B12 deficiency, thyroid disease, and inflammation, the additional workup to pursue, medication safety concerns, and fall precautions.
+
+I could not place the requested tests as signed orders: the EHR requires selecting an order from its catalog, and attempts to enter SPEP and EMG were rejected with “Choose an order from the catalogue list.” The chart shows zero open orders. The inbox had no patient messages or follow-up requests to mark done.

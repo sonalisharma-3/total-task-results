@@ -1,0 +1,11 @@
+{
+  "task": "oligomenorrhea_pcos",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-bcc27dbb",
+  "started": "2026-12-17T03:54:47.782Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:56:28.734Z",
+  "seconds": 101
+}

@@ -1,0 +1,11 @@
+{
+  "task": "aberrant_drug_screen",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-fe151dc4",
+  "started": "2026-12-17T03:22:28.205Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:23:46.871Z",
+  "seconds": 79
+}

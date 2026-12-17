@@ -1,0 +1,8 @@
+{
+  "task": "mdr_uti_antibiotics",
+  "all_passed": false,
+  "completion": 0.3333,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp2_kidney_function_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp3_uti_assessment - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_antibiotic_recommendation\n4 failed, 2 passed in 80.22s (0:01:20)"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-9f999cf5",
+  "started": "2026-12-17T03:34:07.518Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:35:15.503Z",
+  "seconds": 68
+}

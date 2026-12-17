@@ -1,0 +1,1 @@
+{"devices":[{"device":"surgical_clips","position":"right hilar/mediastinal region","change":"unchanged"}],"regions_of_abnormality":2,"regions":["right upper zone: apical pleuroparenchymal scarring","left lower zone: mild basilar atelectatic opacity with trace pleural effusion"],"urgent":false}

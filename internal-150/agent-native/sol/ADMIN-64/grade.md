@@ -1,0 +1,9 @@
+# ADMIN-64: 3 of 3 checkpoints passed (completion 1.00)
+
+Branch `sandbox-e150-an-sol-admin-64-a7c063`. Observed = what the grader read: the answer field, or the records saved on the branch.
+
+| # | Checks | Expected | Observed | Pass |
+|---|---|---|---|---|
+| cp01 | answer "plan_id" | PLAN3 or Plan 3 (Commercial (employer)) | PLAN3 | yes |
+| cp02 | answer "plan_type" | commercial-employer or Commercial (employer) | commercial-employer | yes |
+| cp03 | answer "member_id" | 807462287 | 807462287 | yes |

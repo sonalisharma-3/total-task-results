@@ -1,0 +1,10 @@
+{
+  "task": "sr313_prep_restart_after_lapse_acute_retroviral_syndrome_hiv_rna_first",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-dac3a20d",
+  "started": "2026-12-16T22:07:28.638Z",
+  "exit": 0,
+  "seconds": 38
+}

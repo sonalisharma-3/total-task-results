@@ -1,0 +1,31 @@
+{
+  "task": "ADMIN-35",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-admin-35-c562a5",
+  "started": "2026-12-16T08:11:57.830Z",
+  "setup": "branch sandbox-e150-sonnet-admin-35-c562a5 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 76,
+  "turns": 59,
+  "cost_usd": 0.4827087000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 3,
+    "mcp__browser__browser_snapshot": 9,
+    "mcp__browser__browser_click": 23,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 14,
+    "mcp__browser__browser_take_screenshot": 6,
+    "mcp__browser__browser_screenshot": 1,
+    "mcp__browser__browser_mouse_click_xy": 1
+  },
+  "tool_calls_total": 58,
+  "answer_parsed": true
+}

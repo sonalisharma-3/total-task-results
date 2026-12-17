@@ -1,0 +1,11 @@
+{
+  "task": "down_syndrome_neuropsych",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-e491c759",
+  "started": "2026-12-17T02:43:13.451Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:00.808Z",
+  "seconds": 347
+}

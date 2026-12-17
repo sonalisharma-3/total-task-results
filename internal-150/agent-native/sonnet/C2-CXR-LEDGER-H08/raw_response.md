@@ -1,0 +1,1 @@
+{"devices":[{"device":"central_venous_catheter","tip":"right chest wall tunneled catheter; tip at the distal SVC / cavoatrial junction","status":"unchanged"}],"regions_of_abnormality":0,"regions":[],"urgent":false}

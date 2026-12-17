@@ -1,0 +1,3 @@
+```json
+{"devices": null, "regions_of_abnormality": null, "regions": null, "urgent": null, "error": "Not completed. PACS (signed in as radiologist) lists both unreported films for N931765, CXP35524017 (2019-06-22 10:00) and CXP35524018 (2019-07-01 11:00, the newest). But neither study would open. Open, double-click, Enter and a direct study link all reached the Study page but stayed blank for over 60 seconds, and selecting a row never showed the request or report. Switching worklists did not update the list either. The EHR also stayed on 'Loading…'. These failures held across several page reloads and a separate PACS tab, so I could not view the newest film or the one before it. I am not reporting devices, regions or urgency because I could not see the images."}
+```

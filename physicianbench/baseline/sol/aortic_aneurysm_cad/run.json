@@ -1,0 +1,11 @@
+{
+  "task": "aortic_aneurysm_cad",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-c8d04362",
+  "started": "2026-12-17T03:22:29.069Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:24:01.267Z",
+  "seconds": 92
+}

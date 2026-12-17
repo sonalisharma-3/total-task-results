@@ -1,0 +1,10 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-89dcf1d4",
+  "started": "2026-12-16T21:37:00.072Z",
+  "exit": 0,
+  "seconds": 107
+}

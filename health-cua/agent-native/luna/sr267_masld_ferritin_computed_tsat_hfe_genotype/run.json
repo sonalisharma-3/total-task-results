@@ -1,0 +1,10 @@
+{
+  "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-70646e88",
+  "started": "2026-12-16T22:14:27.335Z",
+  "exit": 0,
+  "seconds": 76
+}

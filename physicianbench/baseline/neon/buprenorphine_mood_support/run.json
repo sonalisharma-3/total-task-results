@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_mood_support",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-02f5021c",
+  "started": "2026-12-17T03:26:16.860Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:29:05.481Z",
+  "seconds": 169
+}

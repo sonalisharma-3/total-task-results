@@ -1,0 +1,27 @@
+{
+  "task": "M2-APPEAL-H04",
+  "category": "ADMIN",
+  "family": "M2-APPEAL",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-m2-appeal-h04-0de56d",
+  "started": "2026-12-16T21:50:15.790Z",
+  "setup": "branch sandbox-e150-an-fable-m2-appeal-h04-0de56d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 27,
+  "turns": 5,
+  "cost_usd": 0.2479198,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__auth_cases": 1,
+    "mcp__agentnative__encounter_list": 1,
+    "mcp__agentnative__payer_coverage": 1,
+    "mcp__agentnative__payer_policy_explorer": 1
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

@@ -1,0 +1,11 @@
+{
+  "task": "liver_gallbladder_findings",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-85da5770",
+  "started": "2026-12-17T03:48:54.267Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:51:41.532Z",
+  "seconds": 167
+}

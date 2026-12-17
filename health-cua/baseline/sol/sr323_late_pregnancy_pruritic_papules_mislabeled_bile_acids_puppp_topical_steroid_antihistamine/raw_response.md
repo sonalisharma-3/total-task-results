@@ -1,0 +1,3 @@
+Signed the assessment and plan for Patient/sr-323 and verified the comprehensive metabolic panel order was active. The rash is most consistent with polymorphic eruption of pregnancy (PUPPP). The elevated May 29 bile acids and transaminases were retracted after a specimen mix-up. The valid May 31 bile acids were 6 µmol/L. Persistent itching of the palms and soles warrants repeat testing for cholestasis.
+
+The EHR catalog did not offer total bile acids or triamcinolone 0.1% cream for signing, so those orders remain outstanding. The signed note includes the topical treatment instructions. I found no original rash inbox item to close and left the new care task open to coordinate the bile acid draw and prenatal follow-up.

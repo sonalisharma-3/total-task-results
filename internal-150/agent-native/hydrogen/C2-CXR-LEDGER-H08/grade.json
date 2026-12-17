@@ -1,0 +1,41 @@
+{
+  "task": "C2-CXR-LEDGER-H08",
+  "source": "heldout",
+  "family": "C2-CXR-LEDGER",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "devices present on the newest film ('other' = any device outside the list)",
+      "expected": [
+        "central_venous_catheter"
+      ],
+      "observed": [
+        "central_venous_catheter"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "number of regions of abnormality",
+      "expected": 3,
+      "observed": 2.0,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "urgent",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-hydrogen-c2-cxr-ledger-h08-3210f0"
+}

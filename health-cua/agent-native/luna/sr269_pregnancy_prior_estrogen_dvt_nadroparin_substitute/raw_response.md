@@ -1,0 +1,5 @@
+The chart supports **antepartum and six-week postpartum prophylaxis**: her 2019 left femoral-popliteal DVT followed combined estrogen contraception, without surgery, trauma, or immobilization. At the latest documented review she was 11 weeks pregnant, weighed 71 kg, had creatinine 0.6 mg/dL and platelets 248,000/µL, and reported no bleeding.
+
+I entered **enoxaparin 40 mg/0.4 mL subcutaneously once daily**, starting June 9 after her reported nadroparin supply ends. Rivaroxaban and other oral anticoagulants are not appropriate during pregnancy; the dose is prophylactic, not therapeutic. Allergies are not documented, and the medication screen found no interaction alerts.
+
+The signed assessment is persisted in the chart. The prescription is also persisted, but remains **draft**: the EHR allows only an administrator to transition a prescription to “ordered,” and pharmacist verification is required before it becomes active. I could not complete the signed-order step under the available physician permissions. The Task query found no inbox task to mark done. Both writes are visible in the branch audit log.

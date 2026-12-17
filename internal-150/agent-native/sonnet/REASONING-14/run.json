@@ -1,0 +1,24 @@
+{
+  "task": "REASONING-14",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-reasoning-14-21e0ad",
+  "started": "2026-12-16T21:59:53.278Z",
+  "setup": "branch sandbox-e150-an-sonnet-reasoning-14-21e0ad ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 29,
+  "turns": 3,
+  "cost_usd": 0.0917542,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__labs_query": 2
+  },
+  "tool_calls_total": 2,
+  "answer_parsed": true
+}

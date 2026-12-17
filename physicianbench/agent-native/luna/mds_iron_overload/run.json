@@ -1,0 +1,11 @@
+{
+  "task": "mds_iron_overload",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-81df5292",
+  "started": "2026-12-17T02:57:16.133Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:34.594Z",
+  "seconds": 138
+}

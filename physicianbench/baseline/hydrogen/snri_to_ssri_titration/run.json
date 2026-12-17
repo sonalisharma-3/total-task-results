@@ -1,0 +1,11 @@
+{
+  "task": "snri_to_ssri_titration",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-c19ebe27",
+  "started": "2026-12-17T04:08:14.960Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:09:44.500Z",
+  "seconds": 90
+}

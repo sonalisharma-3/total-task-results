@@ -1,0 +1,11 @@
+{
+  "task": "sr349_collagenous_colitis_lansoprazole_hypokalemia_budesonide_celiac_scheduled_bmp",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-f27b686e",
+  "started": "2026-12-17T02:57:29.421Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:59:22.278Z",
+  "seconds": 113
+}

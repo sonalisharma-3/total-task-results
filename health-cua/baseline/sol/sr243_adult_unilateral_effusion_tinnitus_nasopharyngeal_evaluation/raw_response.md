@@ -1,0 +1,5 @@
+The audiogram confirms mild **left conductive hearing loss** from a persistent middle-ear effusion. The effusion has lasted at least 12 weeks. Blood-streaked nasal mucus, a firm 1.8 cm left level II node, and birth in Guangdong raise concern for nasopharyngeal carcinoma.
+
+The plan calls for **urgent head and neck ENT evaluation within one week** for nasopharyngoscopy, contrast-enhanced CT of the neck, and coordination of fine-needle aspiration of the cervical node. No additional medication is indicated for the effusion. The plan recommends stopping fluticasone because it has been ineffective and the patient reports nasal bleeding.
+
+**The EHR work remains incomplete.** The order catalog did not offer the requested orders, and the EHR returned errors when saving the note and care task. I saved the assessment and plan in the [workspace note](/tmp/hcua-cwd-sol-AaAP6b/tinnitus_ear_effusion_note.txt) because the requested output directory was unavailable. No signed orders or signed note persisted. The Signed Reports inbox had no item to mark done.

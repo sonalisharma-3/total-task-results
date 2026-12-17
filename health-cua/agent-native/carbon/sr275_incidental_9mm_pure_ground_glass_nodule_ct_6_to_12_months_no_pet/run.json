@@ -1,0 +1,11 @@
+{
+  "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-84268db6",
+  "started": "2026-12-17T02:21:01.894Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:30.850Z",
+  "seconds": 329
+}

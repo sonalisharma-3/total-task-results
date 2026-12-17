@@ -1,0 +1,8 @@
+{
+  "task": "aromatase_inhibitor_bone_loss",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp6_antiresorptive_order - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_followup_dxa_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n4 failed, 4 passed in 46.81s"
+}

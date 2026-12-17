@@ -1,0 +1,11 @@
+{
+  "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-6fc9bf90",
+  "started": "2026-12-17T01:37:55.154Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:39:46.004Z",
+  "seconds": 111
+}

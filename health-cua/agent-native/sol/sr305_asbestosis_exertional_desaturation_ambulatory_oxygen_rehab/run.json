@@ -1,0 +1,10 @@
+{
+  "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-d0f1c89b",
+  "started": "2026-12-16T22:05:48.796Z",
+  "exit": 0,
+  "seconds": 59
+}

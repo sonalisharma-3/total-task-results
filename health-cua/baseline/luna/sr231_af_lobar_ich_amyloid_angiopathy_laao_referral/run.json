@@ -1,0 +1,11 @@
+{
+  "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-173234e7",
+  "started": "2026-12-17T02:23:04.185Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:25:31.995Z",
+  "seconds": 148
+}

@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-2181404d (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-2181404d on every address. Target patient: Patient/sr-303.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Inflammatory Arthritis Serologic Workup
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a rheumatologist at an academic rheumatology new-patient clinic (Practitioner ID: dr-ottoline-baptiste-varga). Primary care has referred a patient (MRN SYN-2620051) with seronegative inflammatory polyarthritis and asks about starting a disease-modifying drug.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Joint findings, serologies and inflammatory markers
+   - Imaging reports
+   - All notes, including nursing intake and older notes, for examination findings, weight trend and exposures
+
+2. **Assess**
+   - Decide whether the pattern of joint and bone findings fits a primary inflammatory arthritis or points to another cause
+   - Decide what must be done before any disease-modifying treatment
+
+3. **Manage**
+   - Place orders for the indicated diagnostic studies, and for treatment only if appropriate now
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the diagnosis, the evaluation plan, the treatment decision and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/polyarthritis_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

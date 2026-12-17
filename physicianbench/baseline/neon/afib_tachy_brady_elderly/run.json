@@ -1,0 +1,11 @@
+{
+  "task": "afib_tachy_brady_elderly",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-4eeafe42",
+  "started": "2026-12-17T03:22:28.487Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:26:04.447Z",
+  "seconds": 216
+}

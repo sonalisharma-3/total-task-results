@@ -1,0 +1,5 @@
+I entered the duloxetine delayed-release order for **30 mg by mouth once daily** and verified that it persisted in the EHR. The order is pending pharmacy verification before activation. I finalized the assessment and plan and verified that the portal reply was sent.
+
+I deferred the cortisone injection because the July 8 knee replacement falls within the three-month window when an injection can increase prosthetic joint infection risk. The note documents why oral NSAIDs should be avoided given the prior transfusion-requiring ulcer bleed and stage 3a CKD. It also calls for a one-week review of pain, walking ability, blood pressure, and side effects before considering a dose increase.
+
+Inbox completion remains unverified. The chart tools returned no matching inbox item, and the browser could not start.

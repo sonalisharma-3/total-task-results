@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-86313ed8",
+  "started": "2026-12-17T00:03:48.275Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:13:23.555Z",
+  "duration_sec": 575
+}

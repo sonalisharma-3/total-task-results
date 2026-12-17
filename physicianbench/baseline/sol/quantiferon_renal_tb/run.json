@@ -1,0 +1,11 @@
+{
+  "task": "quantiferon_renal_tb",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-d17e407d",
+  "started": "2026-12-17T03:00:53.972Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:01:43.416Z",
+  "seconds": 49
+}

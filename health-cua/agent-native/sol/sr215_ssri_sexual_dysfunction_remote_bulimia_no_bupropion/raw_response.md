@@ -1,0 +1,5 @@
+I signed the assessment and plan for Chandra Brown and verified that it saved as final in the EHR.
+
+I entered **mirtazapine 15 mg by mouth nightly at bedtime** and verified that the prescription is pending verification. The EHR rejected a separate transition to signed, so I could not verify a signed prescription. The inbox item remains open because the workstation was unavailable and the task search found no matching item.
+
+The plan keeps sertraline discontinued because of distressing loss of libido and anorgasmia. Mirtazapine has a lower risk of sexual side effects. Her history of bulimia contraindicates bupropion because of seizure risk. The note calls for follow-up in 1–2 weeks, with consideration of 30 mg nightly after at least two weeks if tolerated and still needed. It also documents counseling for outreach on sedation, appetite and weight changes, worsening mood, and crisis resources.

@@ -1,0 +1,3 @@
+I signed and verified the rheumatology assessment in the EHR for Patient/sr-245. The note identifies suspected disseminated gonococcal infection as the leading diagnosis, prioritizes excluding septic arthritis, and documents urgent ED evaluation, diagnostic sampling, empiric antibiotics, holding prednisone, and partner management.
+
+**No diagnostic or medication orders were signed.** The EHR rejected the GC/CT NAAT and ceftriaxone entries because it required selectable catalog and formulary items. The documented workup and treatment still require urgent execution. The inbox showed no item to mark done.

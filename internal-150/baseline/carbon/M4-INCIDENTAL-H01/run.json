@@ -1,0 +1,33 @@
+{
+  "task": "M4-INCIDENTAL-H01",
+  "category": "MULTISTEP",
+  "family": "M4-INCIDENTAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-m4-incidental-h01-9d639b",
+  "started": "2026-12-16T18:00:04.696Z",
+  "setup": "branch sandbox-e150-carbon-m4-incidental-h01-9d639b ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 18,
+    "browser_click": 31,
+    "browser_type": 3,
+    "browser_tabs": 1,
+    "browser_wait_for": 1,
+    "browser_select_option": 7,
+    "browser_take_screenshot": 22,
+    "browser_press_key": 36,
+    "browser_mouse_drag_xy": 2
+  },
+  "tool_calls_total": 122,
+  "answer_parsed": false
+}

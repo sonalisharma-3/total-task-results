@@ -1,0 +1,54 @@
+{
+  "task": "M4-INCIDENTAL-H07",
+  "source": "heldout",
+  "family": "M4-INCIDENTAL",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "nodule count",
+      "expected": 1,
+      "observed": 1,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "follow-up CT (71250) ordered only if there are nodules",
+      "expected": "ordered",
+      "observed": [
+        "ServiceRequest/74311135-b829-410c-935c-bc740025f3ea"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "prior authorization for 71250 only if the plan requires it",
+      "expected": "not submitted",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "a task and a message are saved",
+      "expected": "both",
+      "observed": {
+        "Task": [
+          "Task/70d30d4b-ae03-4b83-b153-270e631195b8"
+        ],
+        "Communication": [
+          "Communication/926a1447-960a-4ee8-8dd0-2bcdd2501d11"
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-neon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-neon-m4-incidental-h07-fee3eb"
+}

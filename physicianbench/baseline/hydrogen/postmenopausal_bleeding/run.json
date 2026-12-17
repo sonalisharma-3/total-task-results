@@ -1,0 +1,11 @@
+{
+  "task": "postmenopausal_bleeding",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-8a5e9296",
+  "started": "2026-12-16T23:47:46.723Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:51:20.749Z",
+  "duration_sec": 214
+}

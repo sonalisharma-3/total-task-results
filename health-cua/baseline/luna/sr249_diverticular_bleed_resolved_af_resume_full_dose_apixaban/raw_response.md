@@ -1,0 +1,3 @@
+The signed assessment note is in Patient/sr-249’s chart. It records the hospitalization, hemoglobin trend, CHA₂DS₂-VASc score, rationale for resuming apixaban 5 mg twice daily on June 4, and follow-up precautions. A CBC order is active.
+
+I could not place the apixaban order: the EHR rejected the medication entry and required a formulary selection, but its picker did not offer a selectable apixaban entry. The note documents the intended regimen and start date. The inbox showed no follow-up requests or patient messages to mark done.

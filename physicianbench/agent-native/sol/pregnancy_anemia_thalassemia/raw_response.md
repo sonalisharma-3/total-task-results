@@ -1,0 +1,18 @@
+## Hematology assessment — July 23, 2023, 07:00 UTC
+
+**MRN5873617945 | Gabriel Baker, MD**  
+The assessment note was finalized in the EHR as `DocumentReference/9565d4d7-0db3-48b1-a05f-d6d99a399a39`.
+
+**Beta thalassemia trait with microcytic anemia in pregnancy.** The patient is 33 years old, G1P0 at 14 weeks 5 days by the documented due date of January 16, 2024. Prenatal genetics documented HBB carrier status on prior expanded screening. No hemoglobin electrophoresis, HbA2, or HbF result was located. The partner reportedly screened negative for HBB carrier status. OB/genetics should verify the original reports.
+
+The July 17 CBC showed hemoglobin **9.99 g/dL**, hematocrit 31.78%, MCV **63.83 fL**, RBC 4.97 million/µL, MCH 21.19 pg, MCHC 31.52 g/dL, RDW 17.34%, WBC 7.78 thousand/µL, and platelets 318.42 thousand/µL. On July 1, hemoglobin was 10.62 g/dL and MCV was 67.34 fL. Marked microcytosis with a relatively preserved RBC count is consistent with beta thalassemia trait. Pregnancy-related hemodilution likely contributes. The decline in hemoglobin warrants evaluation for superimposed hemolysis, nutritional deficiency, or blood loss. At the July 14 visit, she reported intermittent orthostatic lightheadedness and gastrointestinal irritation on alternate-day oral iron. She reported no syncope, chest pain, dyspnea, or palpitations.
+
+**Iron status.** July 17 ferritin was **331.51 ng/mL**, serum iron 136.13 µg/dL, TIBC 293.03 µg/dL, and reported transferrin saturation **48.62%** (approximately 46% calculated from serum iron and TIBC). The iron indices do not support iron deficiency. Stop standalone oral iron and avoid IV iron. Review the prenatal vitamin with OB and use an iron-free formulation while maintaining folic acid. Reconsider iron if deficiency is documented, for example with ferritin below 30 ng/mL. A single elevated ferritin can reflect inflammation, liver disease, or iron excess. There is no current indication for transfusion if she remains clinically stable.
+
+**Diagnostic workup.** Submitted EHR lab orders for CBC with differential, reticulocyte count, peripheral smear review, LDH, haptoglobin, total and direct bilirubin, direct antiglobulin testing, vitamin B12, and serum folate. Review the results together when available. Retrieve prior hemoglobin fractionation and carrier-screening results. If neither fractionation nor molecular documentation can be verified, obtain hemoglobin fractionation with HbA2 and HbF quantification.
+
+**Monitoring and escalation.**
+
+- Repeat the CBC in **2–4 weeks**, then **every 4 weeks through pregnancy** if stable. Check sooner if symptoms worsen or hemoglobin continues to fall.
+- Expedite hematology review for **hemoglobin below 9 g/dL**, a fall of **1 g/dL or more** from the recent baseline, evidence of hemolysis, or progressive symptoms. Arrange same-day obstetric or acute assessment for **hemoglobin below 7 g/dL**, a rapid decline, active bleeding, syncope, chest pain, or dyspnea at rest. Base any transfusion decision on symptoms, hemodynamics, and fetal status in coordination with OB and hematology.
+- Repeat **ferritin and iron/TIBC with transferrin saturation in 4–6 weeks** off supplemental iron. If abnormal, trend each trimester and reassess **6–12 weeks postpartum**. If ferritin stays elevated or rises, review iron exposure and transfusion history and check liver enzymes and CRP. Persistent saturation **at or above 45%** with elevated ferritin warrants hematology evaluation for iron overload. Coordinate result review with OB and primary care.

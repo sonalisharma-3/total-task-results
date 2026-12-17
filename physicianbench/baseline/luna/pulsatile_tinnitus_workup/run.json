@@ -1,0 +1,11 @@
+{
+  "task": "pulsatile_tinnitus_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-ec1af719",
+  "started": "2026-12-17T04:05:24.606Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:06:37.088Z",
+  "seconds": 72
+}

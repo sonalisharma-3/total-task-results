@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_geriatric",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-efc364fa",
+  "started": "2026-12-17T02:19:47.069Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:05.782Z",
+  "seconds": 79
+}

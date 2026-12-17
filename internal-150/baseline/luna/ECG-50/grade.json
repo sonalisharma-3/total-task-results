@@ -1,0 +1,44 @@
+{
+  "task": "ECG-50",
+  "source": "mimic",
+  "family": "ECG-MEASURE",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"heart_rate\"",
+      "expected": "79 (\u00b11)",
+      "observed": 79,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"qrs_ms\"",
+      "expected": "98 (\u00b12)",
+      "observed": 98,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"qtc_ms\"",
+      "expected": "487 (\u00b12)",
+      "observed": 487,
+      "pass": true
+    },
+    {
+      "id": "cp04",
+      "checks": "answer \"qtc_prolonged\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-ecg-50-934c16"
+}

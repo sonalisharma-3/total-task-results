@@ -1,0 +1,11 @@
+{
+  "task": "microscopic_hematuria_htn",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-a2e35c49",
+  "started": "2026-12-16T23:26:50.443Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:39:50.561Z",
+  "duration_sec": 780
+}

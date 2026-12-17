@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-sol-8f7d7a3c (sign in as physician). Keep ?branch=hcua-an-sol-8f7d7a3c on every address. Target patient: Patient/sr-304.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-sol-8f7d7a3c" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Travel-Related Parasitic Infection Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic travel and tropical medicine clinic (Practitioner ID: dr-esteban-mwangi-falk). Primary care has referred a patient (MRN SYN-0262977) with neurocysticercosis for antiparasitic treatment.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Imaging, country of origin and exposures
+   - All notes, including telephone encounters, for symptoms outside the nervous system
+
+2. **Assess**
+   - Classify the neurocysticercosis
+   - Decide whether treatment can safely start now and what evaluation it requires
+
+3. **Manage**
+   - Place orders for the tests and examinations needed now; start treatment only if it is safe to do so
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the classification, the pre-treatment evaluation and its reasons, the treatment plan and timing
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/neurocysticercosis_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,5 @@
+The May 29 biopsy addendum confirms **collagenous colitis**. I signed the visit note and orders, discontinued lansoprazole as a possible trigger, and prescribed oral delayed-release budesonide 9 mg every morning for eight weeks. Her HIV regimen is unboosted bictegravir/emtricitabine/tenofovir alafenamide, with no clinically significant budesonide interaction expected.
+
+For potassium of **3.1 mmol/L** with weakness and cramps, I ordered an ECG today, oral potassium chloride 40 mEq twice today, and a repeat basic metabolic panel and magnesium on **June 4**. I also ordered the outstanding celiac screen with tissue transglutaminase IgA and total IgA.
+
+I verified the final note, medication changes, and test orders in the EHR. The note documents clinical follow-up for **June 17**. The structured chart returned no inbox item to mark done.

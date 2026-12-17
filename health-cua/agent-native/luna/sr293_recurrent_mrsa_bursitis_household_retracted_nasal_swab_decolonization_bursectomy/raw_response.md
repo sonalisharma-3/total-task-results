@@ -1,0 +1,5 @@
+The e-consult is signed in the chart as [DocumentReference/579928b6-791e-4e25-a18e-a22059700348] (final, version 2). It reviews all three episodes, including the corrected positive MRSA nasal culture, household exposures, repeated elbow pressure, and the resolved infection with residual swelling. It advises against the requested cortisone injection and documents hygiene, decolonization, and elbow protection measures.
+
+I placed mupirocin and chlorhexidine prescriptions. Both are in **pending pharmacist verification**; the physician role cannot complete that verification, so they are not yet active.
+
+I could not place the orthopedic referral: the EHR permits referral creation only for administrators. The note recommends orthopedic evaluation and asks the primary team to route it. The chart has no matching Task or Communication to mark done, and the website could not be opened because its browser executable is unavailable.

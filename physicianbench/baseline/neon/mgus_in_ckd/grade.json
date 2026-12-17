@@ -1,0 +1,8 @@
+{
+  "task": "mgus_in_ckd",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_flc_ratio_interpretation - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_crab_assessment - Assertion...\n3 failed, 3 passed in 9.82s"
+}

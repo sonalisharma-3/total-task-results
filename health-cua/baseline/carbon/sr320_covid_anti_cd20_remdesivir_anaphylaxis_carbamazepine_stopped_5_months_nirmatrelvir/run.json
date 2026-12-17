@@ -1,0 +1,11 @@
+{
+  "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-923a6e16",
+  "started": "2026-12-17T02:49:28.973Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:02.407Z",
+  "seconds": 213
+}

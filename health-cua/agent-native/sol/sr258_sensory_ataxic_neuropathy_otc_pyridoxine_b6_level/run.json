@@ -1,0 +1,10 @@
+{
+  "task": "sr258_sensory_ataxic_neuropathy_otc_pyridoxine_b6_level",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-d51fc3ef",
+  "started": "2026-12-16T22:12:49.881Z",
+  "exit": 0,
+  "seconds": 52
+}

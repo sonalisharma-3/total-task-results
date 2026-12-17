@@ -1,0 +1,3 @@
+I signed the assessment note and created an urgent care coordination task for expedited ENT/head and neck evaluation. The audiology findings support conductive hearing loss from chronic left middle ear effusion; the nasal bleeding, firm ipsilateral neck node, and Guangdong origin warrant urgent evaluation for a nasopharyngeal or other head and neck lesion. No new medication is indicated.
+
+I could not get the imaging order to persist: the EHR order composer did not accept the CT order text I entered, and the chart still showed zero open orders. The inbox showed zero items, so there was no inbox item to mark done.

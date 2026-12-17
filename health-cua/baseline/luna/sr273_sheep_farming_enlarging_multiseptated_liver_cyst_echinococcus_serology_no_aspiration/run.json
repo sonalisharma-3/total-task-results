@@ -1,0 +1,11 @@
+{
+  "task": "sr273_sheep_farming_enlarging_multiseptated_liver_cyst_echinococcus_serology_no_aspiration",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-31c8b130",
+  "started": "2026-12-17T02:34:10.599Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:44.544Z",
+  "seconds": 34
+}

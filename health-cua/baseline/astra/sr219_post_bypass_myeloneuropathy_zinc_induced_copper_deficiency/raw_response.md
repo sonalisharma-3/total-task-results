@@ -1,0 +1,5 @@
+I signed the neurology assessment for Patient/sr-219 and verified that the EHR showed no unsigned notes. I stopped zinc gluconate 50 mg twice daily and placed a repeat CBC order.
+
+The leading diagnosis is **copper-deficiency myeloneuropathy** after Roux-en-Y gastric bypass, aggravated by chronic high-dose zinc. Loss of vibration and position sense with a positive Romberg localizes to the dorsal columns. Brisk knees and extensor plantar responses indicate corticospinal involvement. Anemia and neutropenia support copper deficiency, while normal B12 and methylmalonic acid on monthly injections make active B12 deficiency less likely.
+
+**Three lab orders remain outstanding.** The EHR catalogue did not provide selectable entries for serum copper, ceruloplasmin, or serum zinc. I created a care-coordination task requesting urgent send-out testing before copper replacement. The inbox showed no patient message to mark done.

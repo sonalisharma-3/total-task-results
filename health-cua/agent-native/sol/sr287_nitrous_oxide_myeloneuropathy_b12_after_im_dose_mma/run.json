@@ -1,0 +1,10 @@
+{
+  "task": "sr287_nitrous_oxide_myeloneuropathy_b12_after_im_dose_mma",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-15deff2a",
+  "started": "2026-12-16T22:16:15.041Z",
+  "exit": 0,
+  "seconds": 47
+}

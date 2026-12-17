@@ -1,0 +1,5 @@
+The most likely cause is **pyridoxine toxicity** from approximately 600 mg of supplemental vitamin B6 daily for over two years. Loss of vibration and position sense, absent ankle reflexes, a positive Romberg sign, and preserved strength localize the gait impairment to a predominantly large-fiber sensory neuropathy with sensory ataxia.
+
+I signed and verified active orders for **plasma pyridoxal-5-phosphate** and **EMG with nerve conduction studies of the upper and lower extremities**. The signed attending note directs immediate cessation of both pyridoxine and the B-complex supplement without waiting for results. It documents fall precautions and neuromuscular reassessment in 6–8 weeks, sooner for falls, weakness, or worsening gait.
+
+I verified the note’s final status. No inbox task or message thread was available to mark done.

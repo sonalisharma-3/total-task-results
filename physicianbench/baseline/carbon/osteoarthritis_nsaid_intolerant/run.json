@@ -1,0 +1,11 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-ee7e3d1c",
+  "started": "2026-12-17T03:57:08.004Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:01:04.910Z",
+  "seconds": 237
+}

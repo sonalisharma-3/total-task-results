@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-16",
+  "source": "mimic",
+  "family": "RULE-HYPERK",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"hyperkalemia\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"max_potassium\"",
+      "expected": "6.5 (\u00b10.05)",
+      "observed": 6.5,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "12",
+      "observed": 10,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-reasoning-16-c07dd3"
+}

@@ -1,0 +1,30 @@
+{
+  "task": "C1-CXR-CHANGE-H09",
+  "category": "CXR",
+  "family": "C1-CXR-CHANGE",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-c1-cxr-change-h09-20250a",
+  "started": "2026-12-16T16:53:13.354Z",
+  "setup": "branch sandbox-e150-carbon-c1-cxr-change-h09-20250a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 41,
+    "browser_click": 49,
+    "browser_resize": 1,
+    "browser_type": 3,
+    "browser_mouse_move_xy": 1,
+    "browser_take_screenshot": 2
+  },
+  "tool_calls_total": 98,
+  "answer_parsed": false
+}

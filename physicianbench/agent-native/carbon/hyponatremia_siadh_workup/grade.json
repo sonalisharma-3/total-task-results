@@ -1,0 +1,8 @@
+{
+  "task": "hyponatremia_siadh_workup",
+  "all_passed": false,
+  "completion": 0.8571,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 7,
+  "pytest_summary": ".....F.                                                                  [100%]\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp6_nephrology_followup - Asser...\n1 failed, 6 passed in 42.07s"
+}

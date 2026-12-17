@@ -1,0 +1,5 @@
+I signed the infectious disease consult for Patient/sr-212 and verified that the EHR shows it as final. I reviewed the December nurse wound check, the February aspiration, and the May follow-up, which documented the April aspirate results.
+
+The aquarium-associated abrasion, lymphocyte-predominant bursal fluid, negative routine cultures, and new violaceous forearm nodules make *Mycobacterium marinum* the leading suspicion. The note recommends repeat bursal aspiration and deep nodule biopsy with specific microbiology and pathology handling. It also recommends deferring empiric antibiotics while the patient remains clinically stable and avoiding intrabursal steroids while infection is under evaluation.
+
+The diagnostic orders remain outstanding. The EHR did not accept the combined sampling and culture request, so specimen collection and testing instructions are documented in the signed note. The inbox showed zero items to mark done.

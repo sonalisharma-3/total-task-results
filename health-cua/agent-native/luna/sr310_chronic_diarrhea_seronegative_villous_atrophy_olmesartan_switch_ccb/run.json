@@ -1,0 +1,10 @@
+{
+  "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-88682524",
+  "started": "2026-12-16T22:06:56.383Z",
+  "exit": 0,
+  "seconds": 138
+}

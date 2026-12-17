@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-11",
+  "source": "mimic",
+  "family": "D4-ADMIN-CODING",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"encounter_count\"",
+      "expected": "3",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"unique_icd_count\"",
+      "expected": "10",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"procedure_count\"",
+      "expected": "14",
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-carbon-admin-11-ef7be4"
+}

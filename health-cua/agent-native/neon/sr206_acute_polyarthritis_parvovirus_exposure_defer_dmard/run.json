@@ -1,0 +1,10 @@
+{
+  "task": "sr206_acute_polyarthritis_parvovirus_exposure_defer_dmard",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-02d42cc1",
+  "started": "2026-12-16T21:33:37.445Z",
+  "exit": 0,
+  "seconds": 185
+}

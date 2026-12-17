@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-0e2ce1a8",
+  "started": "2026-12-17T03:49:39.634Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:51:12.663Z",
+  "seconds": 93
+}

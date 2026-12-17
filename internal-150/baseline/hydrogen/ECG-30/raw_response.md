@@ -1,0 +1,1 @@
+Unable to complete task ECG-30 because the hospital software (`http://localhost:5200/?branch=sandbox-e150-hydrogen-ecg-30-13b623`) is unresponsive and stuck on "Loading…" across EHR views (Dashboard, Patients, Inbox) while the Monitoring app renders blank, preventing access to Patient N931634's ECG recorded at 2153-09-18 07:32 (UTC).

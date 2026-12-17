@@ -1,0 +1,11 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-bd838e6d",
+  "started": "2026-12-17T03:56:41.177Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:58:41.315Z",
+  "seconds": 120
+}

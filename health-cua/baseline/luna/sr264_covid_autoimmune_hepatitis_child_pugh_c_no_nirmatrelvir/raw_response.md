@@ -1,0 +1,3 @@
+The signed assessment is saved in the patient chart. It documents mild to moderate COVID-19 without hypoxemia, treatment eligibility, the remdesivir regimen and rationale, why Paxlovid was not chosen, and monitoring advice. I also placed a CMP order and marked the infusion coordination task done.
+
+I could not place the antiviral medication order: the EHR rejected both “remdesivir” and “Veklury 100 MG Injection,” requiring a formulary selection that was unavailable. The recommended regimen is documented and the infusion center task is recorded, but the medication itself is **not** a signed order.

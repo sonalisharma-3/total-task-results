@@ -1,0 +1,1 @@
+Medications tab showed only orders, not doses. I'm opening the MAR tab to look at administrations.

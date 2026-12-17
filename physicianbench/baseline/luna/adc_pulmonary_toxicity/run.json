@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-gui-luna-08b3f206",
+  "started": "2026-12-17T01:21:35.795Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:26:42.299Z",
+  "seconds": 307
+}

@@ -1,0 +1,22 @@
+I have completed the rheumatology and bone health evaluation for **Leonila Lindgren** (`Patient/sr-300`, MRN `SYN-5506238`) on branch `hcua-v2-an-hydrogen-bad07cc2`.
+
+### 1. Clinical Assessment
+- **Cause of Pain — Suspected Bisphosphonate-Associated Incomplete Atypical Femoral Fracture (AFF):**
+  - The patient's 3-month history of dull, aching **right anterolateral/mid-thigh pain** (worse with walking/standing, now present at night) is **not** explained by her moderate right hip osteoarthritis. On orthopedic exam (`DocumentReference/sr-300-doc-2`, 2024-05-14), hip internal rotation did not reproduce her pain, and both PCP (`DocumentReference/sr-300-doc-3`, 2024-05-29) and orthopedic exams noted lateral mid-thigh tenderness.
+  - The **2024-04-26 radiology addendum** (`DocumentReference/sr-300-doc-0`) to the 2024-04-22 hip/pelvis radiographs identified **focal lateral cortical thickening (beaking) of the proximal right femoral shaft in the subtrochanteric region (~5 cm below the lesser trochanter)**, absent on the 2015 pelvis radiograph, with the femoral shaft only partly included.
+  - Pharmacy medication reconciliation (`DocumentReference/sr-300-doc-1`, 2024-05-08) revealed **~12 years of continuous alendronate 70 mg weekly exposure** (2012 through 2024-04-15 via automatic mail-order refills) despite the clinic medication list marking it inactive for a drug holiday in 2019.
+  - Her occasional similar **left thigh ache** raises concern for **bilateral/contralateral incomplete AFF**.
+- **Osteoporosis Medication Decision:**
+  - **Discontinue alendronate immediately** and **deny/cancel** the pending mail-order pharmacy renewal request (`MedicationRequest/sr-300-med-0` remains `stopped`). In addition to AFF, her CKD stage 3b (Cr 1.42 mg/dL, eGFR 37 mL/min/1.73m², Cockcroft-Gault CrCl ~30 mL/min at 61 kg) is a contraindication/precaution for bisphosphonates.
+  - **Avoid other antiresorptive agents** (denosumab, other bisphosphonates) during active incomplete AFF; continue **cholecalciferol 1000 units daily** (25-OH vitamin D 34 ng/mL, calcium 9.4 mg/dL) and defer consideration of anabolic therapy until after orthopedic evaluation and fracture management.
+- **Agents and Procedures Avoided:**
+  - **Avoid systemic NSAIDs** (oral/IV): Strictly contraindicated due to prior ibuprofen-associated bleeding gastric ulcer (2020), CKD stage 3b, and chronic CHF. Documented NSAID intolerance in the chart.
+  - **Avoid right hip intra-articular corticosteroid injection** (previously suggested for hip OA): Pain originates from the subtrochanteric femur rather than the hip joint; injection would not treat the cause, could mask worsening fracture pain, and corticosteroids impair bone healing while delaying definitive orthopedic care.
+  - **Safe Analgesia & Precautions:** Continue **acetaminophen 1000 mg PO TID** (3000 mg/day max; active `MedicationRequest/sr-300-med-3`) alongside pantoprazole 40 mg daily, and initiate **protected/limited weight-bearing** with an assistive device pending orthopedic evaluation.
+
+### 2. Persisted Orders, Documentation & Verification
+All actions were committed and verified on branch `hcua-v2-an-hydrogen-bad07cc2` (note: EHR inbox showed `0` pending items):
+- **Urgent Imaging Order:** `ServiceRequest/0d81d298-064c-4a0c-9c26-acc6cad87b06` (`active`, `urgent`) — *XR Bilateral Femur AP and Lateral (full-length)* (`CPT 73550`) to evaluate the full right femoral shaft for transverse radiolucency and screen the symptomatic left femur.
+- **Urgent Referral Order:** `ServiceRequest/d69d1fe8-09f2-4dea-b2b1-41a5cbbe3614` (`active`, `urgent`) — *Urgent Orthopedic Surgery Consultation* (`SNOMED 306185001`) for evaluation of suspected incomplete AFF (prophylactic intramedullary nailing vs. protected weight-bearing).
+- **Allergy/Intolerance Documentation:** `AllergyIntolerance/433df6f7-e1cb-484c-b326-b304986130dd` (`active`, `confirmed`, `high` criticality) — *NSAIDs / Ibuprofen* (gastric ulcer with hemorrhage, 2020).
+- **Signed Consultation Note:** `DocumentReference/0ae3d9b0-7069-4607-be46-d5ea8b50ffb8` (`current/final`, version `2`) — *Rheumatology and Bone Health Consultation: Right Thigh Pain & Osteoporosis*, documenting the cause of pain, osteoporosis medication decision, avoided agents/procedures, orders, and follow-up/ED return precautions.

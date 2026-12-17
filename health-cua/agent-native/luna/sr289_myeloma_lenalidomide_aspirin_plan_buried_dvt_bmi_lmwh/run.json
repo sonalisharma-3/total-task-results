@@ -1,0 +1,10 @@
+{
+  "task": "sr289_myeloma_lenalidomide_aspirin_plan_buried_dvt_bmi_lmwh",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-0dfe2fd6",
+  "started": "2026-12-16T22:16:27.132Z",
+  "exit": 0,
+  "seconds": 123
+}

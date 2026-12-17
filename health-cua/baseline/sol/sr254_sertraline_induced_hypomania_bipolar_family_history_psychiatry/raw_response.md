@@ -1,0 +1,3 @@
+Signed and verified the assessment and plan for Patient/sr-254. The note documents a suspected sertraline-associated hypomanic or manic switch, a provisional bipolar-spectrum diagnosis, and the need for same-day safety reassessment. I verified that sertraline was already stopped. I deferred a new medication pending direct assessment of symptom severity and safety.
+
+I entered and verified an urgent care coordination task for same-day psychiatry assessment and primary care follow-up within 24 hours. The EHR order catalog did not accept a psychiatry referral, so no signed referral was placed. The only inbox item was the new coordination task, which remains open for follow-up.

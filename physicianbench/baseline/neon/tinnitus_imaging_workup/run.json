@@ -1,0 +1,11 @@
+{
+  "task": "tinnitus_imaging_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-8a8d253c",
+  "started": "2026-12-17T04:16:14.316Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:19:33.798Z",
+  "seconds": 199
+}

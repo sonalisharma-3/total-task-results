@@ -1,0 +1,11 @@
+{
+  "task": "headache_classification",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-76a329d0",
+  "started": "2026-12-16T23:03:37.332Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:14:43.764Z",
+  "duration_sec": 666
+}

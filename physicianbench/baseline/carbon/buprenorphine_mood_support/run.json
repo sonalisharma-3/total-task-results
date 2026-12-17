@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_mood_support",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-7b4cbe6c",
+  "started": "2026-12-17T03:26:33.640Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:30:59.195Z",
+  "seconds": 266
+}

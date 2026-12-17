@@ -1,0 +1,26 @@
+**Nephrology assessment · 25 November 2023 · MRN4095476665**
+
+Creatinine has been mildly elevated since 2020. The combined creatinine–cystatin C eGFR is **90 mL/min/1.73 m²**, and urine albumin excretion is normal. These findings favor preserved filtration despite the lower creatinine-based estimate. The available data do not establish stage 3 CKD or overt tenofovir-associated proximal tubulopathy. I documented the assessment as a preliminary EHR note and placed six follow-up laboratory orders for December 9–23.
+
+### Renal findings and interpretation
+
+The patient is a 38-year-old transgender man taking weekly IM testosterone and daily emtricitabine/tenofovir disoproxil fumarate (FTC/TDF) for HIV PrEP. He paused PrEP for one week before the latest blood draw. He has impaired glucose tolerance, dyslipidemia, and hyperhidrosis treated with oxybutynin. BP was 106/70 mmHg and BMI was 32.2.
+
+| Date | Serum creatinine, mg/dL | Creatinine-based eGFR, mL/min/1.73 m² |
+|---|---:|---:|
+| 2020–2022, outside results | 1.26–1.39 | Unavailable |
+| July 12, 2023 | 1.57 | 61 |
+| September 22 | 1.41 | 68 |
+| October 13 | 1.37 | 67 |
+| November 23 | 1.54–1.56 | 59–61 |
+
+November cystatin C was **0.74 mg/L**, with eGFRcys **117**. Testosterone-associated lean mass and creatinine generation may account for the discrepancy. The choice of sex coefficient also affects the estimate. The November creatinine is close to the July value, without a sustained fall in eGFR below 60. Intermittent volume depletion from sweating may contribute. The brief TDF interruption does not resolve whether TDF contributes.
+
+Urine ACR was **<10 mg/g (A1)**. Urinalysis showed trace protein, negative glucose and blood, and 0–2 RBCs per high-power field. Serum glucose was 94 mg/dL, bicarbonate 23 mmol/L, potassium 3.74 mmol/L, and BUN 15 mg/dL. There is no euglycemic glycosuria, acidosis, or hypokalemia to suggest overt Fanconi syndrome. Early tubular injury remains possible because dipstick protein and ACR can miss low-molecular-weight proteins, and phosphate handling has not been assessed. The urine also contained 11–20 WBCs per high-power field and 1+ leukocyte esterase.
+
+### Management and follow-up
+
+1. **Reassess filtration and tubular function in 2–4 weeks.** Orders were placed for a renal function panel including phosphorus, cystatin C, serum urate, urinalysis with microscopy, urine protein/creatinine ratio, and urine albumin/creatinine ratio. Obtain blood when normally hydrated and collect a first-morning clean-catch urine. Recalculate combined eGFR. If total urine protein is elevated out of proportion to albumin, glycosuria appears, or phosphorus is low, check urine β₂-microglobulin or retinol-binding protein and paired serum/urine phosphate and creatinine for fractional phosphate excretion. Culture urine if symptomatic and reassess persistent pyuria. Obtain renal/bladder ultrasound for unexplained deterioration, persistent urinary abnormalities, or retention symptoms on oxybutynin. Consider measured GFR if uncertainty would change treatment.
+2. **Coordinate PrEP management promptly.** November HIV antigen/antibody testing was negative and HIV-1 RNA was undetectable. Use Cockcroft–Gault estimated creatinine clearance in **mL/min** for oral PrEP eligibility. At 88.7 kg and creatinine 1.56, actual-weight estimates are about 81 mL/min and 68 mL/min with the 0.85 coefficient. Body composition, weight selection, and coefficient choice matter near the prescribing threshold. Confirm clearance before restarting FTC/TDF. It is reasonable if clearance is confirmed above 60 mL/min and follow-up shows no tubular injury. For clearance below threshold, progressive decline, or tubular toxicity, coordinate a switch. Injectable cabotegravir is an option for sexual exposure. FTC/TAF is an option at clearance ≥30 mL/min when protection for receptive vaginal exposure is not required.
+3. **Address the interruption and medication risks.** Assess HIV exposures during the pause, evaluate urgently for PEP if an exposure occurred within 72 hours, and use barrier protection until PrEP protection is re-established. Check hepatitis B surface antigen, surface antibody, and core antibody. Arrange HBV treatment or monitoring if indicated because tenofovir withdrawal can precipitate a flare. Reconcile TDF start date, NSAIDs, creatine supplements, exercise, hydration, and the indication and duration of listed ciprofloxacin. Avoid high-dose NSAIDs and dehydration. Verify testosterone dose and injection-to-draw timing with the prescriber given the reported level above 1500.
+4. **Review results in 2–4 weeks.** Monitor renal function and urine findings every three months initially, extending renal checks to every six months if stable on oral PrEP. Continue HIV testing every three months on oral PrEP. Expedite nephrology review for a sustained GFR decline over 20%, new proteinuria or hematuria, euglycemic glycosuria, or phosphate wasting. An abrupt creatinine rise, oliguria, severe electrolyte disturbance, or symptomatic volume depletion warrants same-day evaluation.

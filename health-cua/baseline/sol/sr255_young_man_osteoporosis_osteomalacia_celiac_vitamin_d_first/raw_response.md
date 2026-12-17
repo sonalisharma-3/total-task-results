@@ -1,0 +1,5 @@
+I signed and verified the endocrinology consult note in the EHR for Patient/sr-255. I also placed and verified two signed orders, a comprehensive metabolic panel and a complete blood count. The inbox showed zero items, and the Follow-ups and requests folder was empty.
+
+The consult documents probable vitamin D deficiency osteomalacia with secondary hyperparathyroidism. Celiac-related malabsorption is the leading suspected cause given the chronic bulky stools, weight loss, and iron deficiency. The plan prioritizes vitamin D and calcium repletion and defers osteoporosis medication until hypocalcemia and impaired mineralization are corrected.
+
+**Order entry remains incomplete.** The EHR required catalog selections and returned no matching entries in the searches for celiac testing, phosphate, vitamin D replacement, or calcium. The signed note records the proposed celiac workup, GI evaluation, vitamin D, calcium and iron dosing, and follow-up monitoring. Those items remain unsigned.

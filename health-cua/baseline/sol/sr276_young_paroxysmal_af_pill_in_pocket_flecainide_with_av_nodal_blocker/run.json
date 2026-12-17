@@ -1,0 +1,11 @@
+{
+  "task": "sr276_young_paroxysmal_af_pill_in_pocket_flecainide_with_av_nodal_blocker",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-32d0845d",
+  "started": "2026-12-17T02:35:03.320Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:36:26.709Z",
+  "seconds": 83
+}

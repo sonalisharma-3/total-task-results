@@ -1,0 +1,11 @@
+{
+  "task": "iron_deficiency_anemia",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-5471e45a",
+  "started": "2026-12-17T03:45:07.041Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:46:19.569Z",
+  "seconds": 73
+}

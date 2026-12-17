@@ -1,0 +1,5 @@
+The dermatology e-consult note was signed and verified in the EHR. The most likely diagnosis is **steroid-perpetuated periorificial dermatitis**, supported by the perioral and nasolabial papulopustules, vermilion sparing, and rapid rebound after stopping triamcinolone. The assessment used the referring clinician’s history and exam because the referenced photographs were unavailable for review.
+
+I placed and verified the physician order for **doxycycline 100 mg by mouth twice daily for 42 days**. The EHR shows the order pending pharmacy verification. The note advises confirming allergy history before the first dose, stopping facial triamcinolone, avoiding restarting hydrocortisone, and expecting a temporary withdrawal flare.
+
+The plan calls for primary care reassessment in 4–6 weeks and in-person dermatology if the rash worsens or fails to improve meaningfully by six weeks. The inbox item could not be marked done because the browser was unavailable and no matching task surfaced in the chart tools.

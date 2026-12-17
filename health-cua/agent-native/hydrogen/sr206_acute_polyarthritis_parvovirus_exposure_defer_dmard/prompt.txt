@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-hydrogen-0a574e6b (sign in as physician). Keep ?branch=hcua-an-hydrogen-0a574e6b on every address. Target patient: Patient/sr-206.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-hydrogen-0a574e6b" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Inflammatory Arthritis Serologic Workup
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a rheumatologist at an academic medical center outpatient rheumatology clinic (Practitioner ID: dr-solveig-haugland). A new rheumatology referral has been placed for a patient (MRN SYN-6957441) with inflammatory polyarthritis of unknown cause. Before the first appointment you are asked to review the case and order the additional testing that will clarify the diagnosis.
+
+## Your Task
+
+1. **Review the clinical presentation**
+   - Review demographics, problems, all encounter notes including telephone encounters, and exposures
+   - Review existing autoantibody, inflammatory marker and blood count results
+
+2. **Assess the findings**
+   - Interpret RF and anti-CCP in the context of symptom duration and the blood counts
+   - Develop the differential diagnosis
+
+3. **Order the workup and decide on treatment**
+   - Order the specific serologic tests needed to establish the cause
+   - Decide whether disease-modifying therapy should start now
+
+4. **Document your recommendations**
+   - Summarize findings, differential diagnosis and the rationale for each test and for the treatment decision
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/rheum_workup_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

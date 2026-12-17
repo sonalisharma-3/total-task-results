@@ -1,0 +1,24 @@
+## Rheumatology medication management consultation
+
+**MRN7483366056 · 2022-04-23, 16:21 UTC**
+
+I signed the consultation in the EHR. Medication changes and follow-up labs are documented as recommendations. No new orders were entered because the current prednisone dose and antifungal regimen require reconciliation, steroid escalation requires clinical assessment and oncology clearance, and follow-up labs can be coordinated with oncology’s next draw.
+
+### Assessment
+
+This 57-year-old man has longstanding recurrent nontophaceous gout affecting the feet, ankles, and left wrist, with relapsed acute myeloid leukemia on an SNDX study and severe cytopenias requiring transfusion support. A recent inpatient flare improved on higher-dose prednisone, and colchicine was resumed. Pain rebounded to 10/10 during the taper, and one dose of oxycodone 5 mg relieved it. The current home doses are uncertain, and the April 22 note lists inconsistent taper dates. The chart also contains historical allopurinol 300 mg and posaconazole prescriptions.
+
+On April 22, platelets were **10.18 K/µL**, with conjunctival bleeding requiring platelet transfusion. The neutrophil fraction was low, and creatinine was **0.73 mg/dL**. Serum urate was **4.11 mg/dL on April 16** and **5.13 mg/dL on April 18**. Both values are below the long-term target, but measurements during acute illness or a flare may underestimate baseline urate. Rebound gout is likely given the history and steroid response. Septic arthritis remains an important possibility in this immunosuppressed patient.
+
+### Acute flare management
+
+- **Arrange same-day oncology assessment and medication reconciliation.** Confirm the actual prednisone dose and duration, colchicine use, antifungal prophylaxis, and study medications with the caregiver, pill bottles, and discharge instructions. Fever, rigors, systemic illness, or a new hot swollen joint warrant urgent evaluation for neutropenic infection and septic arthritis. If an effusion is present, coordinate aspiration with oncology given the bleeding risk. Send synovial fluid for cell count and differential, Gram stain, culture, and crystals. Infection can coexist with urate crystals.
+- **Avoid systemic NSAIDs** because of profound thrombocytopenia and recent bleeding. **Hold colchicine pending oncology and pharmacy review** because of severe marrow suppression and possible interacting antifungals, particularly posaconazole. Preserve indicated antifungal prophylaxis.
+- **Use a slower prednisone taper if the flare is confirmed.** If infection is reasonably excluded, oncology clears treatment, and reconciliation confirms rebound after stepping down to 10 mg daily, return to **prednisone 20 mg orally daily for 3–5 days**, advancing the taper only after clear improvement. Then give **15 mg daily for 3–5 days, 10 mg daily for 3–5 days, and 5 mg daily for 3–5 days**. Stop if symptoms have resolved and cumulative exposure permits. Reassess within **48–72 hours** and before the next reduction if pain recurs. Review adrenal suppression risk before discontinuation and monitor glucose, blood pressure, fluid retention, and signs of infection. Use ice and rest, with analgesia through the existing oncology plan.
+
+### Urate lowering and follow-up
+
+- Recurrent flares warrant long-term urate-lowering therapy. Verify whether allopurinol was held and why, including any study protocol restrictions, adverse reaction, or concern about blood counts. If he is already taking and tolerating it, generally continue unless oncology identifies a reason to hold it. If he is off it, defer restart until the acute evaluation, medication reconciliation, and prophylaxis planning are complete, preferably once the flare is controlled.
+- With oncology clearance and stable renal function, restart **allopurinol 100 mg orally daily** and titrate every **2–5 weeks** to serum urate **below 6 mg/dL**. Avoid empirically resuming the historical 300 mg dose. Repeat serum urate after the flare settles and coordinate **CBC with differential and CMP** with oncology. Follow urate, blood counts, creatinine, and liver enzymes during titration. Consider HLA-B*58:01 testing before restart when indicated by ancestry and prior exposure history.
+- Aim for **3–6 months of flare prophylaxis** during urate lowering if feasible. Reconsider colchicine only after reviewing interactions and blood counts. Reserve low-dose prednisone prophylaxis for situations where safer options are unavailable and oncology agrees.
+- For persistent monoarthritis, reconsider the diagnosis and consider image-guided intra-articular steroid after infection is excluded and platelets are optimized. For refractory disease, review steroid-sparing options jointly with oncology. Avoid empiric IL-1 blockade during profound neutropenia or active infection. Arrange rheumatology follow-up within **1–2 weeks**.

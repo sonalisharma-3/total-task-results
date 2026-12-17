@@ -1,0 +1,11 @@
+{
+  "task": "refractory_gerd",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-c64c2175",
+  "started": "2026-12-17T03:10:15.392Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:21.101Z",
+  "seconds": 426
+}

@@ -1,0 +1,11 @@
+{
+  "task": "tick_borne_coinfection",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-20aac0bf",
+  "started": "2026-12-17T04:15:14.458Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:19:08.151Z",
+  "seconds": 234
+}

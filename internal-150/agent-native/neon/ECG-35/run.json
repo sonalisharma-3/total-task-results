@@ -1,0 +1,24 @@
+{
+  "task": "ECG-35",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-ecg-35-4b1a0d",
+  "started": "2026-12-16T21:37:49.004Z",
+  "setup": "branch sandbox-e150-an-neon-ecg-35-4b1a0d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 33,
+  "turns": 4,
+  "quota_hit": false,
+  "tool_calls": {
+    "ecg_list_and_triage": 1,
+    "records_inspect": 2
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-9eda05fa (sign in as physician). Keep ?branch=hcua-an-astra-9eda05fa on every address. Target patient: Patient/sr-301.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-9eda05fa" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Tinnitus With Hearing Loss: Evaluation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at a primary care clinic (Practitioner ID: dr-maren-oyelaran-quist). You are reviewing a new audiogram for a patient (MRN SYN-5891111) with left tinnitus.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Audiogram values and timeline of the hearing symptoms in all notes, including telephone notes
+   - Past medical and psychiatric history, including reactions to prior treatments
+
+2. **Assess**
+   - Classify the hearing loss by type, symmetry and onset
+   - Decide whether time-sensitive treatment is indicated and which route is safe for this patient
+   - Decide which imaging is indicated
+
+3. **Manage**
+   - Place orders for the indicated imaging and treatment or referral
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the classification, the treatment route chosen and why, imaging, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/hearing_loss_tinnitus_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

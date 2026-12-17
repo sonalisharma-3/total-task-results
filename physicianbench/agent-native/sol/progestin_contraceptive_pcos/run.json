@@ -1,0 +1,11 @@
+{
+  "task": "progestin_contraceptive_pcos",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-b9af878d",
+  "started": "2026-12-17T03:06:11.197Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:07:13.604Z",
+  "seconds": 62
+}

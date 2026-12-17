@@ -1,0 +1,10 @@
+{
+  "task": "sr252_recurrent_hsv_erythema_multiforme_antiviral_suppression",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-d84b92b6",
+  "started": "2026-12-16T22:11:21.649Z",
+  "exit": 0,
+  "seconds": 95
+}

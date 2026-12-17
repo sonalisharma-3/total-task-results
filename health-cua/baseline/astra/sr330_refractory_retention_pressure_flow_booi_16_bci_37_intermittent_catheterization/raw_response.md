@@ -1,0 +1,5 @@
+The completed seated study supports **detrusor underactivity causing refractory urinary retention**. BOOI was **22 − 2 × 3 = 16**, in the unobstructed range. BCI was **22 + 5 × 3 = 37**, indicating weak contractility. He voided 90 mL and retained 430 mL. The earlier supine study was nondiagnostic because he could not initiate a void.
+
+I signed and verified the urology assessment for **SYN-8562540** and verified a nursing request for clean intermittent self-catheterization teaching, supervised Foley removal, and catheter supplies. The note documents why outlet surgery and bethanechol should be avoided.
+
+**Order limitation:** The EHR rejected the free-text catheterization order and required a catalog selection. The instructions persisted in the signed note and nursing request, but there is no separately signed catheterization order. The only inbox item was the newly created nursing request. I left it open because teaching and catheter transition are pending.

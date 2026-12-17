@@ -1,0 +1,3 @@
+Signed and verified the assessment and plan for Patient/sr-254. I documented a suspected sertraline-associated manic switch and revised the working diagnosis to suspected bipolar spectrum disorder. The plan keeps sertraline stopped, avoids antidepressant monotherapy, and calls for same-day psychiatric assessment, emergency precautions, and a primary care safety check within 24 hours.
+
+I recorded the suspected sertraline intolerance and verified that the urgent psychiatry referral persisted as an active physician order. The EHR rejected a separate signing transition for this order, so I could verify its active status only. I deferred new medication pending direct assessment of current symptoms and safety. There was no inbox item available to mark done.

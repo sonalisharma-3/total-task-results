@@ -1,0 +1,3 @@
+The chart review supports increasing levothyroxine from 100 to 112 mcg daily and following free T4 in six weeks (around 2024-07-15). Because this is central hypothyroidism after pituitary surgery, dose titration should use free T4, not TSH.
+
+I saved the assessment as an unsigned draft note in the EHR. I did not complete or sign the medication and free T4 orders, and I could not mark an inbox item done; the EHR inbox showed zero items.

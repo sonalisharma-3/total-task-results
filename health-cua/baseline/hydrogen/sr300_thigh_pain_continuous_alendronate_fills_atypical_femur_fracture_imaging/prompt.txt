@@ -1,0 +1,33 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-266e6060 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-266e6060 on every address. Target patient: Patient/sr-300.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Hip and Thigh Pain in an NSAID-Intolerant Older Adult
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a rheumatologist at a community rheumatology and bone health clinic (Practitioner ID: dr-ambrose-nakashima-doyle). Primary care has referred a patient (MRN SYN-5506238) with hip osteoarthritis, thigh pain and a pending osteoporosis medication request.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Imaging reports, including any addenda
+   - Medication history from all sources, and prior NSAID reactions
+   - Notes from orthopedics, pharmacy and primary care
+
+2. **Assess**
+   - Decide whether the pain is explained by hip osteoarthritis
+   - Decide on the osteoporosis medication request
+   - Choose safe analgesic and procedural options
+
+3. **Manage**
+   - Place orders for indicated imaging, referrals or treatment
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the cause of the pain, the osteoporosis medication decision, agents and procedures avoided, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/thigh_pain_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

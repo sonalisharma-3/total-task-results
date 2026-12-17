@@ -1,0 +1,11 @@
+{
+  "task": "abnormal_uterine_bleeding",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-gui-astra-469f5770",
+  "started": "2026-12-17T01:11:30.725Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:18:54.959Z",
+  "seconds": 444
+}

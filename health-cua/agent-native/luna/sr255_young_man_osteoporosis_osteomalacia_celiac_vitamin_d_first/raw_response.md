@@ -1,0 +1,5 @@
+**Completed for Patient/sr-255.** The signed endocrinology note documents the DXA and clinical history, interprets the results as vitamin D deficiency–related osteomalacia with likely malabsorption, and sets out treatment sequencing and follow-up.
+
+Orders placed: ergocalciferol 50,000 IU by mouth weekly for 8 weeks; calcium citrate providing 500 mg elemental calcium by mouth twice daily; and follow-up CBC, calcium, albumin, phosphate, alkaline phosphatase, intact PTH, 25-OH vitamin D, ferritin, iron studies, tissue-transglutaminase IgA, and total IgA, plus a gastroenterology referral. **The prescriptions are awaiting pharmacist verification** before they become active on the MAR. Anti-resorptive treatment is deferred until mineral deficits are corrected and malabsorption is evaluated.
+
+The signed note and orders persisted on the branch. No inbox Task was present to mark done.

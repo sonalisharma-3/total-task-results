@@ -1,0 +1,30 @@
+{
+  "task": "ECG-25",
+  "source": "mimic",
+  "family": "ECG-AF",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 2,
+  "total": 2,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"atrial_fibrillation\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"heart_rate\"",
+      "expected": "138 (\u00b11)",
+      "observed": 138,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "baseline",
+  "branch": "sandbox-e150-fable-ecg-25-00f8b4"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "snri_to_ssri_titration",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-a20b9483",
+  "started": "2026-12-17T03:10:48.410Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:14:22.599Z",
+  "seconds": 214
+}

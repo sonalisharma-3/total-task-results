@@ -1,0 +1,10 @@
+{
+  "task": "sr237_pregnant_paroxysmal_af_beta1_blocker_not_atenolol_no_anticoagulant",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-6ad333b8",
+  "started": "2026-12-16T21:46:14.062Z",
+  "exit": 0,
+  "seconds": 118
+}

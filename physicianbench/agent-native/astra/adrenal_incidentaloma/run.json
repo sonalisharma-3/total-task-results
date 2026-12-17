@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_incidentaloma",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-an-astra-17d5fc35",
+  "started": "2026-12-17T01:19:28.707Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:29:54.372Z",
+  "seconds": 626
+}

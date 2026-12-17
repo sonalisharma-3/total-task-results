@@ -1,0 +1,10 @@
+{
+  "task": "sr247_oud_with_alcohol_use_disorder_buprenorphine_plus_acamprosate_no_naltrexone",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-e37c401f",
+  "started": "2026-12-16T21:49:45.376Z",
+  "exit": 0,
+  "seconds": 92
+}

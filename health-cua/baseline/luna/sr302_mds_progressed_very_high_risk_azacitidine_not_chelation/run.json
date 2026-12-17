@@ -1,0 +1,11 @@
+{
+  "task": "sr302_mds_progressed_very_high_risk_azacitidine_not_chelation",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-c74ce850",
+  "started": "2026-12-17T02:44:20.266Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:28.411Z",
+  "seconds": 68
+}

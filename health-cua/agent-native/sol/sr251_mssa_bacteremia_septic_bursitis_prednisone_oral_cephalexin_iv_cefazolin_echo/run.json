@@ -1,0 +1,10 @@
+{
+  "task": "sr251_mssa_bacteremia_septic_bursitis_prednisone_oral_cephalexin_iv_cefazolin_echo",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-aa6b76a5",
+  "started": "2026-12-16T22:10:35.681Z",
+  "exit": 0,
+  "seconds": 42
+}

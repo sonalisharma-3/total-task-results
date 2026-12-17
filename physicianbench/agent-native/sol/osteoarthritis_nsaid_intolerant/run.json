@@ -1,0 +1,11 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-491749dc",
+  "started": "2026-12-17T03:02:29.176Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:03:39.798Z",
+  "seconds": 71
+}

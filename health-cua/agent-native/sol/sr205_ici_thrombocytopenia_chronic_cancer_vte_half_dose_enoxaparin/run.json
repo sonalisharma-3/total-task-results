@@ -1,0 +1,10 @@
+{
+  "task": "sr205_ici_thrombocytopenia_chronic_cancer_vte_half_dose_enoxaparin",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-757cce12",
+  "started": "2026-12-16T21:33:36.600Z",
+  "exit": 0,
+  "seconds": 39
+}

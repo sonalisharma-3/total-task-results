@@ -1,0 +1,10 @@
+{
+  "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-c8e184fe",
+  "started": "2026-12-16T21:48:12.776Z",
+  "exit": 0,
+  "seconds": 36
+}

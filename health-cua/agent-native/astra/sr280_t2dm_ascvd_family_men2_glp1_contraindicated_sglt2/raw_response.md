@@ -1,0 +1,5 @@
+Ordered **empagliflozin 10 mg by mouth every morning** and continued metformin 1,000 mg twice daily. A1c rose from 7.6% to 8.7% despite adherence. Empagliflozin offers cardiovascular benefit after his NSTEMI, and his eGFR of 74 supports its use. His brother’s medullary thyroid carcinoma and RET-positive MEN2A contraindicate GLP-1–based agents carrying the medullary thyroid carcinoma warning.
+
+Verified the active **repeat A1c order for September 3, 2024** and the signed assessment and plan, including follow-up in 2–4 weeks to assess tolerance, blood pressure, and volume status.
+
+The prescription reached **pending verification**. The EHR still displayed it as draft, so I could not confirm final signed status. I could not mark the inbox item done because the chart search returned no matching task and the workstation browser was unavailable.

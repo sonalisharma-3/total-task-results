@@ -1,0 +1,11 @@
+{
+  "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-cf2f38f7",
+  "started": "2026-12-17T02:41:33.860Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:20.835Z",
+  "seconds": 227
+}

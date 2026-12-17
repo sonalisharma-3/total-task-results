@@ -1,0 +1,11 @@
+{
+  "task": "sr247_oud_with_alcohol_use_disorder_buprenorphine_plus_acamprosate_no_naltrexone",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-e1666d65",
+  "started": "2026-12-17T02:19:27.625Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:35.438Z",
+  "seconds": 428
+}

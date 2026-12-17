@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_initiation",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-an-astra-1d9ad0d8",
+  "started": "2026-12-17T01:51:36.019Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:53:53.154Z",
+  "seconds": 137
+}

@@ -1,0 +1,11 @@
+{
+  "task": "refractory_gerd",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-e95ed04d",
+  "started": "2026-12-17T03:10:23.241Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:20:54.907Z",
+  "seconds": 632
+}

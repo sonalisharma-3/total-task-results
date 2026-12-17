@@ -1,0 +1,11 @@
+{
+  "task": "sr308_high_dose_fentanyl_recent_nstemi_low_dose_buprenorphine_induction",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-160d070f",
+  "started": "2026-12-17T02:46:09.607Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:48:33.620Z",
+  "seconds": 144
+}

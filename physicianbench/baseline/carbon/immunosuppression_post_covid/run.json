@@ -1,0 +1,11 @@
+{
+  "task": "immunosuppression_post_covid",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-4ed231c6",
+  "started": "2026-12-17T02:47:53.111Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:53.274Z",
+  "seconds": 360
+}

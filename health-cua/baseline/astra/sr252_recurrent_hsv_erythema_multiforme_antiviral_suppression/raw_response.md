@@ -1,0 +1,3 @@
+I signed the dermatology eConsult for MRN SYN-1073683 and verified its signed status. The assessment is **recurrent HSV-1–associated erythema multiforme minor**. Each flare followed a cold sore by 7–10 days. Prednisone tapers did not prevent HSV reactivation, and one-day valacyclovir did not prevent the subsequent eruption.
+
+I documented **acyclovir 400 mg by mouth twice daily continuously for at least 6 months**, with reassessment at 6 months. **The prescription remains unsigned.** The EHR returned no selectable acyclovir formulary entry and rejected free text. The workstation showed an inbox count of zero.

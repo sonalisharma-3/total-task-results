@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-dcb8ab31",
+  "started": "2026-12-17T03:27:39.292Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:28:54.648Z",
+  "seconds": 75
+}

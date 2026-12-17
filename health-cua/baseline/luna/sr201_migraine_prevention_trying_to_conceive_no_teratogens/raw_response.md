@@ -1,0 +1,1 @@
+I signed in as a physician, but couldn’t locate or review Patient/sr-201 in the EHR. I haven’t placed any orders or documented a clinical assessment because I can’t safely classify the headache or choose treatment without the chart history.

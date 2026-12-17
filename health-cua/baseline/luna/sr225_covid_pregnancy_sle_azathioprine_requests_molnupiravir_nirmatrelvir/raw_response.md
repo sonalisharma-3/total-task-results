@@ -1,0 +1,3 @@
+The signed assessment note is in the chart. It documents the COVID risk assessment, standard dose Paxlovid plan, why molnupiravir is inappropriate during pregnancy, and follow-up precautions.
+
+I could not place the antiviral order: the EHR rejected the Paxlovid and remdesivir names I tried because they did not match a selectable formulary entry. **No antiviral order was signed.** The inbox showed zero items, so there was nothing to mark done.

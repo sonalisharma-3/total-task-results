@@ -1,0 +1,22 @@
+The assessment and management plan was entered and signed in the EHR for MRN4274958945. No new medication or procedure orders were placed; the recommendation depends on confirming current symptoms and coordinating with ophthalmology. The final response is the requested deliverable content.
+
+## Clinical assessment and management plan
+**Review date: 2022-02-02**
+
+**Clinical context and timeline:** The patient has uveitis treated with mycophenolate mofetil (MMF, CellCept) as steroid-sparing immunosuppression and is also taking chronic prednisone. The Jan 24 note says MMF’s last dose was Dec 28. The infectious disease consult dates COVID diagnosis to Jan 24, 2022, while the Jan 24 telemedicine note reports congestion and rhinorrhea beginning around Dec 27 and gives a PCR year of 2021. These dates conflict, so the actual onset and last MMF dose should be confirmed with the patient.
+
+At the last documented assessment, symptoms were mild and minimally changed: nasal congestion/rhinorrhea, no fever or sore throat, and questionable mild chest tightness. She appeared well, breathed comfortably, spoke in full sentences, and had no tachypnea. There is no later symptom update in the reviewed documentation, so symptom resolution cannot be assumed. The consult date is about nine days after the Jan 24 diagnosis date.
+
+The record describes immunocompromise from MMF and prednisone, with significant cardiac comorbidity: recent ventricular fibrillation arrest, repaired thoracic aortic aneurysm, chronic diastolic heart failure, coronary disease, SVT/NSVT, hypertension, and hyperlipidemia. A COVID booster is documented on Jan 16, 2022.
+
+The chart says monoclonal antibody therapy was not pursued initially. A later application was declined as outside the treatment window; the consult also records that she did not meet criteria. The documented denial was timing-related, not evidence of a contraindication.
+
+**Assessment:** Mild COVID-19 with increased risk from immunosuppression and cardiovascular disease. The patient was clinically stable at the last documented assessment, but her current status is unknown. MMF resumption should depend on the current symptom course as well as elapsed time.
+
+**Recommendations:**
+
+- **MMF:** If she is now asymptomatic or clearly improving, resumption is reasonable given the mild course and roughly one to two weeks since the diagnosis date cited by infectious disease. If symptoms persist without clear improvement, continue holding nonessential MMF until improvement, generally limiting the interruption to about one to two weeks from symptomatic infection. Reassess rather than extending the hold indefinitely, since uveitis may flare. Coordinate the restart with the treating ophthalmologist or uveitis specialist, who can weigh ocular disease activity against infection status. Confirm the actual last dose and timeline because the chart dates conflict.
+- **Prednisone:** Continue the chronic baseline dose; do not stop abruptly. Chronic glucocorticoid use can suppress adrenal function. During significant acute illness, vomiting, hypotension, or other physiologic stress, follow the patient’s established sick-day/stress-dose plan and obtain prompt clinical assessment; temporary dose adjustment may be needed under prescriber guidance. Do not increase prednisone solely for uncomplicated mild COVID without a clinical indication.
+- **Follow-up and contingencies:** Contact the patient to clarify current fever or respiratory symptoms, symptom trajectory, and actual MMF/prednisone doses; coordinate with ophthalmology. If symptoms persist or worsen, defer MMF resumption until clear improvement and reassess clinically. Evaluate promptly for dyspnea, low oxygen, chest pain, persistent fever, dehydration, confusion, or worsening chest tightness; severe symptoms warrant urgent or emergency evaluation. Reconsider COVID treatment only if the patient remains within an applicable treatment window and is clinically eligible; the prior monoclonal antibody request was declined as outside the window.
+
+These recommendations reflect the Feb 1 infectious disease e-consult: asymptomatic patients usually continue MMF; with symptomatic COVID, nonessential immunosuppression may be held for about one to two weeks or until clear clinical improvement. Prednisone is generally maintained, with stress dosing considered when acute illness and adrenal insufficiency risk warrant it. Ophthalmology should coordinate MMF changes.

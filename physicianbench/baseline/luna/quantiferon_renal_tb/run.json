@@ -1,0 +1,11 @@
+{
+  "task": "quantiferon_renal_tb",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-a16d1661",
+  "started": "2026-12-17T04:05:37.513Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:07:07.496Z",
+  "seconds": 90
+}

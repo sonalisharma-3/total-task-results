@@ -1,0 +1,11 @@
+{
+  "task": "sr344_oud_xr_naltrexone_given_2_weeks_ago_defer_buprenorphine_to_day_28_naloxone_screening",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-297009eb",
+  "started": "2026-12-17T02:36:49.048Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:26.014Z",
+  "seconds": 37
+}

@@ -1,0 +1,3 @@
+I signed the dermatology e-consult note in the chart. It documents suspected bullous pemphigoid, differential and confirmatory tests, the concern about sitagliptin, treatment considerations given diabetes and osteoporosis, and a follow-up plan.
+
+I did **not** complete the requested signed orders, discontinue sitagliptin, or schedule the follow-up visit. The doxycycline prescription did not pass the formulary selection step, and the BP180 entry was not confirmed as a placed order. The inbox showed no item to mark done.

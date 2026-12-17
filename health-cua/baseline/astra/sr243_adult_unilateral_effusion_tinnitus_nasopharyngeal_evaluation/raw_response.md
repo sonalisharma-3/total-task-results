@@ -1,0 +1,5 @@
+I signed and verified the assessment for Patient/sr-243. Audiology confirms mild left conductive hearing loss from a persistent middle ear effusion. The blood-streaked nasal mucus and firm ipsilateral neck node raise concern for an obstructing nasopharyngeal malignancy. No new medication was ordered.
+
+**The signed-order deliverable remains incomplete.** I verified an urgent care-coordination request for ENT evaluation within one week, nasopharyngoscopy with directed biopsy, ultrasound-guided node sampling, and contrast CT of the neck and nasopharynx. The order composer required a catalog selection and did not accept the CT request as a signed order. The ENT referral and diagnostic procedures are recorded as requested care, without separate signed orders.
+
+There was no audiology inbox item to mark done. The urgent follow-up request remains open.

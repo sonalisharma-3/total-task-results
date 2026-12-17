@@ -1,0 +1,11 @@
+{
+  "task": "aberrant_drug_screen",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-mac-an-sol-953f90a4",
+  "started": "2026-12-17T01:10:00.389Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:13:48.640Z",
+  "seconds": 228
+}

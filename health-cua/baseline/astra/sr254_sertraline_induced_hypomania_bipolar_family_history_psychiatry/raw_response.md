@@ -1,0 +1,3 @@
+I signed and verified the note for MRN SYN-6103668. It documents a probable sertraline-associated hypomanic switch and suspected bipolar spectrum illness. The plan keeps sertraline discontinued, avoids antidepressant monotherapy, and calls for same-day psychiatric assessment, emergency evaluation if safety deteriorates, and PCP follow-up within 24 hours.
+
+I created and verified an urgent psychiatry coordination task. The EHR did not accept psychiatry as a signed referral order, so the formal referral remains outstanding. I left the task open pending handoff. No new medication was prescribed.

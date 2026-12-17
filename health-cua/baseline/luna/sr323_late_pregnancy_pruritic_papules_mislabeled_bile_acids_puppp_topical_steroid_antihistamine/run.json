@@ -1,0 +1,11 @@
+{
+  "task": "sr323_late_pregnancy_pruritic_papules_mislabeled_bile_acids_puppp_topical_steroid_antihistamine",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-087c482e",
+  "started": "2026-12-17T02:50:08.141Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:52:32.799Z",
+  "seconds": 145
+}

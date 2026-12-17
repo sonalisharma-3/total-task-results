@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "code_present": false,
+    "earliest_encounter_date": "2175-04-05",
+    "latest_encounter_date": "2177-11-03"
+  },
+  "finalText": "{\"code_present\": false, \"earliest_encounter_date\": \"2175-04-05\", \"latest_encounter_date\": \"2177-11-03\"}"
+}

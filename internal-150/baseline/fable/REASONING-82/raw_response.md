@@ -1,0 +1,1 @@
+The EHR page itself now renders, but the server's data requests are still hanging — I'm continuing to wait and retry for the MAR data.

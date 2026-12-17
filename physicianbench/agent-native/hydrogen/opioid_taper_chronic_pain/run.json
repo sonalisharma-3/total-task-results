@@ -1,0 +1,11 @@
+{
+  "task": "opioid_taper_chronic_pain",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-338d4956",
+  "started": "2026-12-16T23:35:41.799Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:45:45.327Z",
+  "duration_sec": 604
+}

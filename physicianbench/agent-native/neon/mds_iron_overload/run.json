@@ -1,0 +1,11 @@
+{
+  "task": "mds_iron_overload",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-7846c9fa",
+  "started": "2026-12-17T02:57:23.125Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:04:33.081Z",
+  "seconds": 430
+}

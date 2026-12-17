@@ -1,0 +1,11 @@
+{
+  "task": "sr347_bullous_pemphigoid_sitagliptin_wife_applies_creams_superpotent_topical_biopsy",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-0cb16abd",
+  "started": "2026-12-17T02:56:44.982Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:03.229Z",
+  "seconds": 78
+}

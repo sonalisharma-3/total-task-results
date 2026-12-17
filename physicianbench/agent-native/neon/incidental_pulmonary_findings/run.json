@@ -1,0 +1,11 @@
+{
+  "task": "incidental_pulmonary_findings",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-b686b2c0",
+  "started": "2026-12-16T23:10:02.230Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:19:30.153Z",
+  "duration_sec": 568
+}

@@ -1,0 +1,5 @@
+Reviewed the 2019 steroid reaction, prior tinnitus note, telephone note, and 2024 audiogram. The audiogram shows sudden, markedly asymmetric left sensorineural loss: 50–65 dB HL on the left versus 15–25 dB HL on the right, with word recognition 60% versus 100%.
+
+The urgent MR Brain order is active and persisted as [ServiceRequest/32d96b39-55f6-45f7-a4f5-703c260ad7ea](/tmp/hcua-luna-3P6Rth/output/hearing_loss_tinnitus_note.txt). Its reason specifies MRI brain/IAC with and without gadolinium. The order check found no duplicate or safety alert; it noted there was no open encounter to link.
+
+The assessment and plan are in [hearing_loss_tinnitus_note.txt](/tmp/hcua-luna-3P6Rth/output/hearing_loss_tinnitus_note.txt). It recommends urgent ENT evaluation for intratympanic steroids because prior prednisone caused psychosis with manic features, and documents MRI rationale and follow-up. **The ENT referral remains outstanding:** no ENT/otolaryngology referral item was available in the order catalogue. No Task records were found to mark done; the website could not be opened because its browser runtime was unavailable.

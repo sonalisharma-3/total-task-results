@@ -1,0 +1,10 @@
+{
+  "task": "sr278_tinea_versicolor_oral_ketoconazole_request",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-bfa69b04",
+  "started": "2026-12-16T22:15:43.438Z",
+  "exit": 0,
+  "seconds": 99
+}

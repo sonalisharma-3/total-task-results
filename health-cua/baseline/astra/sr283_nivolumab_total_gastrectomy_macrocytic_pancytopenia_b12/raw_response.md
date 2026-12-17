@@ -1,0 +1,3 @@
+I signed and verified the hematology consult for Patient/sr-283. Post-gastrectomy vitamin B12 deficiency best explains the macrocytic pancytopenia, hypersegmented neutrophils, low reticulocyte response and toe paresthesias. I recommended parenteral B12 immediately after blood sampling and deferring prednisone and marrow biopsy pending the response.
+
+**The diagnostic orders are partially complete.** I verified the CBC order. The EHR catalog did not return selectable entries for vitamin B12, methylmalonic acid, homocysteine, folate or reticulocytes. I entered those studies and the differential in an oncology care-coordination task, but could not verify them as signed laboratory orders. The inbox showed zero items.

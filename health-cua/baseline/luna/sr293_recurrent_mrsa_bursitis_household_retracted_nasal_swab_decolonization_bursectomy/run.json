@@ -1,0 +1,11 @@
+{
+  "task": "sr293_recurrent_mrsa_bursitis_household_retracted_nasal_swab_decolonization_bursectomy",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-b0010b08",
+  "started": "2026-12-17T02:41:39.624Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:03.860Z",
+  "seconds": 204
+}

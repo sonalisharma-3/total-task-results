@@ -1,0 +1,11 @@
+{
+  "task": "adc_pulmonary_toxicity",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-mac-an-sol-6721256e",
+  "started": "2026-12-17T01:13:48.564Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:27:05.877Z",
+  "seconds": 797
+}

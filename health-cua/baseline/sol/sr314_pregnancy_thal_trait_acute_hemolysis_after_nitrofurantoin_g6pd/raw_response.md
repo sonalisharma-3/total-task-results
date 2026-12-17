@@ -1,0 +1,5 @@
+I signed the MFM assessment and verified that the CBC and CMP orders persisted for Patient SYN-2974234. The EHR recorded the signer as **Physician** under the demo login.
+
+The note documents likely nitrofurantoin-triggered oxidative hemolysis with suspected G6PD deficiency. Beta-thalassemia trait explains her baseline microcytosis. The note calls for same-day obstetric triage reassessment given symptomatic hemoglobin of 7.8 g/dL.
+
+The E. coli asymptomatic bacteriuria remains incompletely treated. The note specifies cephalexin 500 mg orally twice daily for 7 days after confirming beta-lactam allergy history, with a repeat culture 1–2 weeks after treatment. The formulary returned no selectable cephalexin entry, so the prescription remains unsigned. The additional hemolysis tests, quantitative G6PD assay, and urine cultures also remain unordered because the catalog returned no selectable entries. No order alert was displayed for the signed CBC or CMP. The inbox count was zero.

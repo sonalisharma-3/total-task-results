@@ -1,0 +1,24 @@
+{
+  "task": "ADMIN-44",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-admin-44-6ec6cb",
+  "started": "2026-12-16T21:08:35.973Z",
+  "setup": "branch sandbox-e150-an-sonnet-admin-44-6ec6cb ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 19,
+  "turns": 2,
+  "cost_usd": 0.021328,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__payer_coverage": 1
+  },
+  "tool_calls_total": 1,
+  "answer_parsed": true
+}

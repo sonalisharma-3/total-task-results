@@ -1,0 +1,11 @@
+{
+  "task": "gout_oncology",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-052bdc2d",
+  "started": "2026-12-17T02:51:07.831Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:39.201Z",
+  "seconds": 151
+}

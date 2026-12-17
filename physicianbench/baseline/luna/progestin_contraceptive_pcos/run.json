@@ -1,0 +1,11 @@
+{
+  "task": "progestin_contraceptive_pcos",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-4db24dd9",
+  "started": "2026-12-17T04:03:25.490Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:04:28.694Z",
+  "seconds": 63
+}

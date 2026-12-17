@@ -1,0 +1,11 @@
+{
+  "task": "sr298_gallbladder_polyp_9mm_buried_psc_cholecystectomy_overdue_mrcp",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-71ec00a5",
+  "started": "2026-12-17T02:43:12.088Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:51.024Z",
+  "seconds": 99
+}

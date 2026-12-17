@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_incidentaloma",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-mac-gui-luna-bfad77bd",
+  "started": "2026-12-17T01:28:09.313Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:30:58.135Z",
+  "seconds": 169
+}

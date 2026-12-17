@@ -1,0 +1,11 @@
+{
+  "task": "sr340_pulsatile_tinnitus_retrotympanic_mass_temporal_bone_metanephrines_no_beta_blocker",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-a14851fd",
+  "started": "2026-12-17T02:54:48.632Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:18.625Z",
+  "seconds": 90
+}

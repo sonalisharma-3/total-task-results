@@ -1,0 +1,25 @@
+{
+  "task": "CXR-03",
+  "category": "CXR",
+  "family": "D2-IMAGING-PACS",
+  "role": "radiologist",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-cxr-03-5c49fe",
+  "started": "2026-12-16T21:25:43.857Z",
+  "setup": "branch sandbox-e150-an-fable-cxr-03-5c49fe ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 17,
+  "turns": 5,
+  "cost_usd": 0.1566044,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__imaging_studies": 1,
+    "mcp__agentnative__workspace_read": 3
+  },
+  "tool_calls_total": 4,
+  "answer_parsed": true
+}

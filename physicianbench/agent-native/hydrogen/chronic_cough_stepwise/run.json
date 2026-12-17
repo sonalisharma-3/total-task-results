@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_stepwise",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-7164fa99",
+  "started": "2026-12-16T22:39:54.469Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:50:32.580Z",
+  "duration_sec": 638
+}

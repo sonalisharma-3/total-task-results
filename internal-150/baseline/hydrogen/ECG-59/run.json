@@ -1,0 +1,28 @@
+{
+  "task": "ECG-59",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-ecg-59-4aa96e",
+  "started": "2026-12-16T17:41:47.192Z",
+  "setup": "branch sandbox-e150-hydrogen-ecg-59-4aa96e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 242,
+  "turns": 55,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 24,
+    "browser_click": 16,
+    "browser_type": 3,
+    "browser_wait_for": 8,
+    "browser_take_screenshot": 1
+  },
+  "tool_calls_total": 54,
+  "answer_parsed": true
+}

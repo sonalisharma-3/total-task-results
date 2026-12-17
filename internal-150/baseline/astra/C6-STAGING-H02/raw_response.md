@@ -1,0 +1,1 @@
+{"ckd":{"patient_id":"N931699","stage":null,"inputs_used":null,"reason":"The physician EHR remained on the loading screen after repeated patient searches. I could not verify the urine ACR, paired serum creatinine, age, or sex needed for staging."}}

@@ -1,0 +1,32 @@
+{
+  "task": "REASONING-05",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-reasoning-05-ff49c2",
+  "started": "2026-12-16T18:03:23.710Z",
+  "setup": "branch sandbox-e150-opus-reasoning-05-ff49c2 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 206,
+  "turns": 48,
+  "cost_usd": 0.3690586,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 9,
+    "mcp__browser__browser_click": 19,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 10,
+    "mcp__browser__browser_wait_for": 3,
+    "mcp__browser__browser_take_screenshot": 2,
+    "mcp__browser__browser_mouse_click_xy": 1,
+    "mcp__browser__browser_navigate_back": 1
+  },
+  "tool_calls_total": 47,
+  "answer_parsed": true
+}

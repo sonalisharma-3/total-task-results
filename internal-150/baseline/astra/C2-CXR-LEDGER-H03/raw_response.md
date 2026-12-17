@@ -1,0 +1,1 @@
+{"devices":null,"regions_of_abnormality":null,"regions":null,"urgent":null,"error":"PACS did not display either radiograph. Device changes, abnormal regions, and the need for urgent communication could not be assessed."}

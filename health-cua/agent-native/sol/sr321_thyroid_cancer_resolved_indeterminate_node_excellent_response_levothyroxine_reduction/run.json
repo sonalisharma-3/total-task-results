@@ -1,0 +1,11 @@
+{
+  "task": "sr321_thyroid_cancer_resolved_indeterminate_node_excellent_response_levothyroxine_reduction",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-67b643c7",
+  "started": "2026-12-17T02:30:20.970Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:23.578Z",
+  "seconds": 63
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr258_sensory_ataxic_neuropathy_otc_pyridoxine_b6_level",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-a02c9822",
+  "started": "2026-12-17T02:30:24.344Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:51.564Z",
+  "seconds": 207
+}

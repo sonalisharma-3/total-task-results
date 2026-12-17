@@ -1,0 +1,11 @@
+{
+  "task": "trd_refill_review",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-3ebf86bb",
+  "started": "2026-12-17T04:18:45.462Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:20:22.632Z",
+  "seconds": 97
+}

@@ -1,0 +1,5 @@
+Reviewed the 2021 CT, 2024 ultrasound, available liver tests and blood counts, symptoms, and exposure history. The lesion enlarged from 5.1 cm to 7.6 × 6.9 cm and now has a multivesicular, honeycomb appearance. Cystic echinococcosis is the leading concern given the imaging, sheep and herding-dog exposure in Kyrgyzstan, and eosinophilia.
+
+I deferred the requested aspiration and alcohol sclerotherapy because puncturing a possible hydatid cyst risks spillage and anaphylaxis. I placed active orders for urgent liver-protocol MRI, serum *Echinococcus* IgG, and Infectious Diseases/Tropical Medicine and hepatobiliary surgery consultations. The signed assessment and plan is in the EHR. The write log confirms all four orders and the signed note persisted.
+
+No Task/inbox item was present to mark done.

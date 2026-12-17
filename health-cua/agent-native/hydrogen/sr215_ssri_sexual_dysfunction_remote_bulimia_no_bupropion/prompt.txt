@@ -1,0 +1,28 @@
+Hospital website: http://localhost:5360/?branch=hcua-mac-an-hydrogen-7cc92419 (sign in with "Try as" physician). Keep ?branch=hcua-mac-an-hydrogen-7cc92419 on every address. Target patient: Patient/sr-215.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-mac-an-hydrogen-7cc92419" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Antidepressant Intolerance: Updated Medication Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at a primary care clinic (Practitioner ID: dr-ambrose-kettering). A nurse triage note has been entered for a patient (MRN SYN-7991192) who stopped her antidepressant because of an adverse effect and is requesting guidance.
+
+## Your Task
+
+1. **Review the history and current status**
+   - Assess the adverse effect, its timeline and the current depressive symptoms
+   - Review current medications, allergies, comorbidities and consultation notes in the chart
+
+2. **Choose an alternative**
+   - Select an antidepressant suited to this patient's adverse effect and history
+   - Choose a conservative starting dose and titration plan
+
+3. **Enter the order and document**
+   - Place the medication order with dose and frequency
+   - Document the reasoning, safety counseling and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/medication_plan_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

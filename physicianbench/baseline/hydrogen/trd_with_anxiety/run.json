@@ -1,0 +1,11 @@
+{
+  "task": "trd_with_anxiety",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-11e1cdb7",
+  "started": "2026-12-17T04:19:57.495Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:21:34.775Z",
+  "seconds": 97
+}

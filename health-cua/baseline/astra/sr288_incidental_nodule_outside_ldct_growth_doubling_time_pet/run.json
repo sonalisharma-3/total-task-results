@@ -1,0 +1,11 @@
+{
+  "task": "sr288_incidental_nodule_outside_ldct_growth_doubling_time_pet",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-88068e06",
+  "started": "2026-12-17T02:39:47.734Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:47.260Z",
+  "seconds": 120
+}

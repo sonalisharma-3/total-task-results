@@ -1,0 +1,24 @@
+{
+  "task": "A3-REPORT-TRIAGE-H07",
+  "category": "CXR",
+  "family": "A3-REPORT-TRIAGE",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-a3-report-triage-h07-6cb55a",
+  "started": "2026-12-16T07:25:43.831Z",
+  "setup": "branch sandbox-e150-astra-a3-report-triage-h07-6cb55a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 90,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 67,
+    "browser_click": 42
+  },
+  "tool_calls_total": 110,
+  "answer_parsed": true
+}

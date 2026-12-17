@@ -1,0 +1,10 @@
+{
+  "task": "sr261_knee_oa_arthroplasty_in_5_weeks_no_intraarticular_steroid",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-0c55c6a6",
+  "started": "2026-12-16T22:13:25.665Z",
+  "exit": 0,
+  "seconds": 41
+}

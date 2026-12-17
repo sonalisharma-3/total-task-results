@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"last_date":null,"error":"Try as Pharmacist returned to the sign-in screen on each attempt, so the MAR could not be verified."}

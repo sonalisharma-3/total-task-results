@@ -1,0 +1,8 @@
+# C6-STAGING-H02: 1 of 2 checkpoints passed (completion 0.50)
+
+Branch `sandbox-e150-an-luna-c6-staging-h02-cc99f0`. Observed = what the grader read: the answer field, or the records saved on the branch.
+
+| # | Checks | Expected | Observed | Pass |
+|---|---|---|---|---|
+| cp01 | CKD stage N931699 (G and A category) | G1 A1 | GG1 AA1 | yes |
+| cp02 | eGFR N931699 (±2) | 91.2 | null | **no** |

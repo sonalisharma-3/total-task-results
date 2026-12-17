@@ -1,0 +1,10 @@
+{
+  "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-dc42e500",
+  "started": "2026-12-16T22:17:39.090Z",
+  "exit": 0,
+  "seconds": 53
+}

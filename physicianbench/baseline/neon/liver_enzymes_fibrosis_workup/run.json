@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_fibrosis_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-36d9d308",
+  "started": "2026-12-17T03:46:51.290Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:50:40.296Z",
+  "seconds": 229
+}

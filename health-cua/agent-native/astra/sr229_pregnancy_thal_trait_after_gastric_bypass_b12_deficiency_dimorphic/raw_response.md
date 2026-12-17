@@ -1,0 +1,5 @@
+The signed hematology eConsult documents **symptomatic vitamin B12 deficiency superimposed on beta-thalassemia trait**. Hemoglobin fell from 11.2 to 9.1 g/dL while MCV rose from 68 to 83 fL. The smear explains the apparently normal MCV: thalassemic microcytes coexist with B12-related macro-ovalocytes. B12 of 128 pg/mL, hypersegmented neutrophils and reduced vibration sense support prompt treatment after Roux-en-Y gastric bypass.
+
+I submitted **cyanocobalamin 1,000 mcg IM daily for 7 days, then weekly for 4 doses, then monthly lifelong**. The prescription is pending pharmacy verification. IV iron is unnecessary with ferritin 64 ng/mL. Transfusion is unnecessary given clinical stability at this hemoglobin.
+
+I verified the final note and active orders for a CBC and reticulocyte count on June 10 and a repeat CBC on July 1. The note also requests neurologic reassessment and addresses pregnancy, postpartum replacement and partner carrier screening. The EHR task list returned no inbox item to close.

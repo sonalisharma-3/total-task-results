@@ -1,0 +1,5 @@
+**Assessment:** Tinea versicolor, supported by the fine scale and KOH findings, with about 12% truncal involvement. The patient’s request for oral treatment was addressed with fluconazole 300 mg by mouth once weekly for two doses (four 150 mg tablets, no refills). Oral ketoconazole was avoided because of its serious liver injury and adrenal suppression risks.
+
+The assessment and plan are saved as a **signed note** in the chart. The fluconazole prescription was saved with the physician as requester and an **ordered** lifecycle, but the EHR still shows MedicationRequest status **draft**, pending downstream verification. The permission check does not allow a physician to sign the prescription, so I could not move it to signed status.
+
+I found no Task or message thread to mark done. I could not open the website inbox because its browser was unavailable.

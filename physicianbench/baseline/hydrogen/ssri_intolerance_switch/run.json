@@ -1,0 +1,11 @@
+{
+  "task": "ssri_intolerance_switch",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-8fe44d32",
+  "started": "2026-12-17T04:09:13.769Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:10:20.335Z",
+  "seconds": 67
+}

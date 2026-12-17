@@ -1,0 +1,10 @@
+{
+  "task": "sr274_pertussis_breastfeeding_mother_young_infant_macrolide_no_codeine",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-99136581",
+  "started": "2026-12-16T22:15:23.595Z",
+  "exit": 0,
+  "seconds": 43
+}

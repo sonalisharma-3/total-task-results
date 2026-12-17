@@ -1,0 +1,11 @@
+{
+  "task": "sr293_recurrent_mrsa_bursitis_household_retracted_nasal_swab_decolonization_bursectomy",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-3df00347",
+  "started": "2026-12-17T02:41:35.278Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:43:34.451Z",
+  "seconds": 119
+}

@@ -1,0 +1,1 @@
+{"devices":[],"regions_of_abnormality":3,"regions":["left mid zone – chronic cystic/reticular opacity with architectural distortion, unchanged","left lower zone – chronic cystic/reticular opacity, unchanged","right lower zone (medial right base) – parenchymal opacity, unchanged"],"urgent":false}

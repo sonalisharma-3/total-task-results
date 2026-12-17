@@ -1,0 +1,1 @@
+Chart is still loading slowly; I'm continuing to wait and retry until the Orders and MAR tabs open.

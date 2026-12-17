@@ -1,0 +1,10 @@
+{
+  "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-453cf4aa",
+  "started": "2026-12-16T22:17:28.518Z",
+  "exit": 0,
+  "seconds": 41
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr336_covid_rituximab_amiodarone_active_no_ritonavir_simvastatin_cap_hypogammaglobulinemia_giop",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-a06d39ea",
+  "started": "2026-12-17T02:53:32.873Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:47.819Z",
+  "seconds": 135
+}

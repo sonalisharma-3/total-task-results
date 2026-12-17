@@ -1,0 +1,11 @@
+{
+  "task": "hepatic_steatosis_fibrosis",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-ad4263bf",
+  "started": "2026-12-17T02:47:08.702Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:40.799Z",
+  "seconds": 392
+}

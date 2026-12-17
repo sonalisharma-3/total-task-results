@@ -1,0 +1,19 @@
+## Clinical assessment and bowel management plan
+
+**Patient:** MRN6649827836, 59-year-old woman  
+**Assessment date:** 2023-10-21 22:30  
+**Practitioner:** Dr. Natalie Lawrence, Gastroenterology
+
+Persistent LLQ pain with chronic constipation is most consistent with constipation-related pain or a functional bowel disorder. A prior CT abdomen/pelvis (2022-05-02) showed a large stool burden and no acute intra-abdominal process; it also noted bilateral nonobstructing renal calculi. The July 2023 colonoscopy found a tortuous colon and perianal hemorrhoids, with no polyps or other structural lesion reported. However, bowel preparation was fair/suboptimal (BBPS 4: right 1, transverse 1, left 2), limiting mucosal assessment. Empiric antibiotics have not provided durable relief, which makes ongoing uncomplicated diverticulitis less likely, but the chart contains no CT or exam from the September episode. IBS-C is possible if the pain is related to defecation and changes in stool frequency or form; confirm those features.
+
+Relevant history includes iron-deficiency anemia, gastric ulcer/gastritis on the EGD problem list, prior pulmonary embolism with apixaban listed, nephrolithiasis, and high-tone pelvic floor dysfunction. Methylcellulose powder, omeprazole 20 mg, and apixaban appear in prior medication reconciliation; confirm current use and whether she takes iron, which can worsen constipation. Allergy status is not documented. The available chart does not include a current exam, weight, September imaging, or September laboratory results.
+
+**Bowel plan:** Start OTC polyethylene glycol 3350 (MiraLAX) 17 g dissolved in 4–8 oz of water once daily. Adjust every 3–4 days toward one soft, easy bowel movement daily; increase to 17 g twice daily if needed, and reduce or hold for loose stools. Encourage fluids unless restricted, gradually increase dietary fiber toward 20–30 g/day, regular activity, and unhurried toilet time after meals. Continue methylcellulose only if tolerated and taken with sufficient water; avoid adding bulk fiber if impaction is suspected or bloating worsens.
+
+A prescription laxative is not indicated before an adequate PEG trial and review of stool pattern, adherence, hydration, and medication contributors. If there is no adequate response after 1–2 weeks of titrated PEG, reassess with GI or primary care, including an abdominal exam. If constipation persists after 2–4 weeks of optimized OTC treatment, consider linaclotide 145 mcg each morning for chronic idiopathic constipation, or 290 mcg daily if IBS-C is established, after discussing diarrhea risk and contraindications. Consider pelvic-floor evaluation or biofeedback if outlet symptoms or straining persist.
+
+Keep the endoscopist’s recommendation to repeat colonoscopy in 3 years with an intensified split-dose prep; consider an earlier repeat for persistent symptoms, worsening iron deficiency, bleeding, weight loss, or other alarm features. Review current CBC, iron indices, CMP, pathology, and any outside September imaging or labs. Avoid further empiric antibiotics or repeat imaging for stable chronic pain alone; obtain prompt reassessment and consider CT abdomen/pelvis if pain worsens or localizes, fever or leukocytosis develops, or there are peritoneal findings. Continue prescribed PPI and avoid NSAIDs given the gastric ulcer/gastritis history. Do not interrupt apixaban without the prescribing clinician’s guidance.
+
+Seek urgent evaluation for severe or rapidly worsening pain, fever, persistent vomiting, abdominal distension with inability to pass stool or gas, GI bleeding or melena, syncope, or inability to maintain hydration. GI follow-up in 2–4 weeks to review response and outside workup.
+
+The assessment note is saved and finalized in the EHR as [DocumentReference/b60b59ab-2b90-456d-b6f3-db269351cf5a](http://localhost:5350/?branch=pb-v2-an-luna-ed6c7bc9).

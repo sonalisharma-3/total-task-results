@@ -1,0 +1,11 @@
+{
+  "task": "urinary_retention_workup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-2da0376f",
+  "started": "2026-12-17T03:17:27.748Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:19:09.836Z",
+  "seconds": 102
+}

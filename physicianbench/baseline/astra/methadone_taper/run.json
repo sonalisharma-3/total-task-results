@@ -1,0 +1,11 @@
+{
+  "task": "methadone_taper",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-bb7f327c",
+  "started": "2026-12-17T03:51:29.229Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:52:37.686Z",
+  "seconds": 68
+}

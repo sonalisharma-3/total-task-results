@@ -1,0 +1,10 @@
+{
+  "task": "sr202_older_t2dm_a1c_drop_nocturnal_hypoglycemia_glargine_reduction",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-027c8f5c",
+  "started": "2026-12-16T21:33:35.009Z",
+  "exit": 0,
+  "seconds": 112
+}

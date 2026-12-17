@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_immunotherapy",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-e531384e",
+  "started": "2026-12-17T04:11:11.884Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:15:22.624Z",
+  "seconds": 251
+}

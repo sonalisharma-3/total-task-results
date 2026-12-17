@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-53",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "56 (\u00b11)",
+      "observed": 56,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2187-02-11",
+      "observed": "2187-02-11",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"last_date\"",
+      "expected": "2187-02-17",
+      "observed": "2187-02-17",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-carbon-reasoning-53-5765c8"
+}

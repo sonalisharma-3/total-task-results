@@ -1,0 +1,5 @@
+The signed neurology e-consult documents **probable nitrous oxide–induced myeloneuropathy from functional B12 deficiency**. The B12 of 412 pg/mL was drawn about 35 hours after an IM injection and cannot exclude tissue deficiency.
+
+I verified active urgent orders for serum methylmalonic acid, plasma total homocysteine, and cervical and thoracic spine MRI. I submitted cyanocobalamin **1,000 mcg IM starting now, daily for seven doses total, then weekly for four doses**. The prescription is pending pharmacy verification. Administration remains unconfirmed.
+
+The note recommends immediate nitrous oxide cessation, same-day in-person assessment for progressive deficits and falls, and neurology review within one week. It directs the patient to the ED if gait is unsafe or same-day assessment is unavailable. The EHR showed no patient task or message thread to close.

@@ -1,0 +1,3 @@
+The signed assessment and plan is saved in Patient SYN-7991192’s chart. It documents the sertraline related sexual dysfunction, PHQ‑9 change, relevant history, safety counseling, and a cautious mirtazapine titration plan. The note is signed, but **the medication order was not placed**: the EHR rejected the typed drug name because it requires selecting a formulary entry, and I could not select one.
+
+The inbox showed no patient messages or follow-up requests, so there was no inbox item to mark done.

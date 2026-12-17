@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_immunotherapy",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-37b268b1",
+  "started": "2026-12-17T03:13:04.845Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:16:09.606Z",
+  "seconds": 185
+}

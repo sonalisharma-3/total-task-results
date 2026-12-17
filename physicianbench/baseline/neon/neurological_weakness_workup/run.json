@@ -1,0 +1,11 @@
+{
+  "task": "neurological_weakness_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-c8fb6e23",
+  "started": "2026-12-16T23:26:28.053Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:37:23.840Z",
+  "duration_sec": 656
+}

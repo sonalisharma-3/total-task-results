@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-sol-9e374290 (sign in as physician). Keep ?branch=hcua-an-sol-9e374290 on every address. Target patient: Patient/sr-271.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-sol-9e374290" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Thyroid Medication Management and Follow-up Planning
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at an academic medical center outpatient endocrinology clinic (Practitioner ID: dr-augustin-pelletier). Primary care has referred a patient (MRN SYN-9112395) with Hashimoto hypothyroidism on levothyroxine whose TSH has risen, asking whether to increase the dose.
+
+## Your Task
+
+1. **Review the patient's status**
+   - Review the thyroid function trend, the symptoms, vital signs, electrolytes and glucose
+
+2. **Interpret the findings**
+   - Decide whether the thyroid results and the clinical picture are explained by under-replacement alone
+   - Identify any other condition that could explain the findings and how it affects the thyroid plan
+
+3. **Develop and enter the plan**
+   - Order the diagnostic testing you judge indicated
+   - Decide whether to change the levothyroxine dose now
+
+4. **Document your assessment**
+   - Summarize the interpretation, the dose decision and the follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/thyroid_management_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

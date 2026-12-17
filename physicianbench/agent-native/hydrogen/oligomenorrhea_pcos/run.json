@@ -1,0 +1,11 @@
+{
+  "task": "oligomenorrhea_pcos",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-4087b5c2",
+  "started": "2026-12-16T23:34:29.291Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:47:55.171Z",
+  "duration_sec": 806
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr257_pulsatile_tinnitus_horner_after_neck_manipulation_no_triptan",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-5ce4da5f",
+  "started": "2026-12-17T02:30:18.838Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:34:10.197Z",
+  "seconds": 231
+}

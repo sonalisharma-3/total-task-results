@@ -1,0 +1,8 @@
+{
+  "task": "cardiac_valve_mass",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_ie_workup_decision - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_management_decision - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n6 failed in 50.91s"
+}

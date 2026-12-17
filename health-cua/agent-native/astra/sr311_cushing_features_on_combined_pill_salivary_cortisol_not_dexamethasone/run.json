@@ -1,0 +1,10 @@
+{
+  "task": "sr311_cushing_features_on_combined_pill_salivary_cortisol_not_dexamethasone",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-2fd8b9ba",
+  "started": "2026-12-16T22:07:02.811Z",
+  "exit": 0,
+  "seconds": 56
+}

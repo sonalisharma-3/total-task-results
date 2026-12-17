@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-14",
+  "source": "mimic",
+  "family": "D4-ADMIN-CODING",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"code_present\"",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"earliest_encounter_date\"",
+      "expected": "2125-02-27",
+      "observed": "2125-02-27",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_encounter_date\"",
+      "expected": "2125-03-19",
+      "observed": "2125-03-19",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-neon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-neon-admin-14-2a57e4"
+}

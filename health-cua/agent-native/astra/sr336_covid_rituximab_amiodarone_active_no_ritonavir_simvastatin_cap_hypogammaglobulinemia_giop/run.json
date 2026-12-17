@@ -1,0 +1,10 @@
+{
+  "task": "sr336_covid_rituximab_amiodarone_active_no_ritonavir_simvastatin_cap_hypogammaglobulinemia_giop",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-fcf273b8",
+  "started": "2026-12-16T22:23:01.507Z",
+  "exit": 0,
+  "seconds": 76
+}

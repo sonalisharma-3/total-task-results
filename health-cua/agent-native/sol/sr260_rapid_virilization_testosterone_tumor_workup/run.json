@@ -1,0 +1,10 @@
+{
+  "task": "sr260_rapid_virilization_testosterone_tumor_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-940396dc",
+  "started": "2026-12-16T22:13:01.834Z",
+  "exit": 0,
+  "seconds": 50
+}

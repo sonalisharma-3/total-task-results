@@ -1,0 +1,11 @@
+{
+  "task": "sr266_refractory_urticaria_label_hereditary_angioedema_estrogen_c4_c1inh",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-cfc29f7a",
+  "started": "2026-12-17T02:37:41.749Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:39:34.608Z",
+  "seconds": 113
+}

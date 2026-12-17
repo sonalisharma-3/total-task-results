@@ -1,0 +1,10 @@
+{
+  "task": "sr322_thyroid_cancer_fna_proven_nodal_persistence_keep_tsh_suppressed_no_change",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-de99b6c3",
+  "started": "2026-12-16T22:18:42.133Z",
+  "exit": 0,
+  "seconds": 42
+}

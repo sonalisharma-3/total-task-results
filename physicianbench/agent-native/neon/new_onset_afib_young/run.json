@@ -1,0 +1,11 @@
+{
+  "task": "new_onset_afib_young",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-193d8f49",
+  "started": "2026-12-17T03:00:35.187Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:06:14.887Z",
+  "seconds": 340
+}

@@ -1,0 +1,5 @@
+Signed the June 3 visit note for Jorge Luis Brito and ordered three days of outpatient IV remdesivir for June 3–5. Pharmacy fills, the patient interview and electrophysiology follow-up confirmed ongoing amiodarone use, which contraindicates nirmatrelvir/ritonavir.
+
+Held methotrexate for acute infection and new neutropenia. Ordered a repeat CBC with differential for **June 10, 2024**, quantitative immunoglobulins and immunology and rheumatology follow-up. Reduced simvastatin to 20 mg nightly because of amiodarone and ordered osteoporosis treatment for the T12 compression fracture in the setting of chronic prednisone use.
+
+Verified the final note and active laboratory and referral orders. All five new medication orders were released to pharmacy and reached **pending verification**. Infusion administration was not confirmed. No patient inbox task was returned.

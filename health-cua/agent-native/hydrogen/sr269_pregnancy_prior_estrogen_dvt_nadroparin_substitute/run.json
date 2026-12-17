@@ -1,0 +1,10 @@
+{
+  "task": "sr269_pregnancy_prior_estrogen_dvt_nadroparin_substitute",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-efab322c",
+  "started": "2026-12-16T22:14:49.463Z",
+  "exit": 0,
+  "seconds": 132
+}

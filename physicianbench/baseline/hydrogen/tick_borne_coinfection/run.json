@@ -1,0 +1,11 @@
+{
+  "task": "tick_borne_coinfection",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-d823b8ef",
+  "started": "2026-12-17T04:15:28.330Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:16:47.296Z",
+  "seconds": 79
+}

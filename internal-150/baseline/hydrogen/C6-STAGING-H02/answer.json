@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "ckd": {
+      "patient_mrn": "N931699",
+      "sex": "female",
+      "dob": "2064-04-11",
+      "age_at_creatinine": 47,
+      "acr_mg_g": 9.1,
+      "acr_collected_at": "2111-07-25T12:00:00Z",
+      "creatinine_mg_dl": 0.8,
+      "creatinine_collected_at": "2111-07-25T12:00:00Z",
+      "egfr_ckd_epi_2021": 91.4,
+      "g_stage": "G1",
+      "a_stage": "A1",
+      "stage": "G1A1"
+    }
+  },
+  "finalText": "{\"ckd\":{\"patient_mrn\":\"N931699\",\"sex\":\"female\",\"dob\":\"2064-04-11\",\"age_at_creatinine\":47,\"acr_mg_g\":9.1,\"acr_collected_at\":\"2111-07-25T12:00:00Z\",\"creatinine_mg_dl\":0.8,\"creatinine_collected_at\":\"2111-07-25T12:00:00Z\",\"egfr_ckd_epi_2021\":91.4,\"g_stage\":\"G1\",\"a_stage\":\"A1\",\"stage\":\"G1A1\"}}"
+}

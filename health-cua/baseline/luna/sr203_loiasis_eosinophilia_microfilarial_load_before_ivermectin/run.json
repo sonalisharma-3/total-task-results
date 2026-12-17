@@ -1,0 +1,10 @@
+{
+  "task": "sr203_loiasis_eosinophilia_microfilarial_load_before_ivermectin",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-gui-luna-4a3517c7",
+  "started": "2026-12-16T22:24:32.400Z",
+  "exit": 0,
+  "seconds": 77
+}

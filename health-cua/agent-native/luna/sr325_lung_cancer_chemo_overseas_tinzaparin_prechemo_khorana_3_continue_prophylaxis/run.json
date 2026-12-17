@@ -1,0 +1,11 @@
+{
+  "task": "sr325_lung_cancer_chemo_overseas_tinzaparin_prechemo_khorana_3_continue_prophylaxis",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-be5f809d",
+  "started": "2026-12-17T02:31:24.674Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:01.134Z",
+  "seconds": 96
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr261_knee_oa_arthroplasty_in_5_weeks_no_intraarticular_steroid",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-0853bd0d",
+  "started": "2026-12-17T02:31:33.751Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:44.783Z",
+  "seconds": 131
+}

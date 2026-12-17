@@ -1,0 +1,3 @@
+The signed MFM note is saved in the chart, and a CBC order is active. The note documents the hemoglobin trend, suspected nitrofurantoin associated hemolysis with possible G6PD deficiency, drugs to avoid, urgent evaluation, and the recommended cephalexin regimen and follow-up.
+
+I could not complete the remaining laboratory or antibiotic orders: the EHR required selecting items from its catalog, and my attempts to enter them as free text were rejected. The inbox showed **0** items, so there was nothing to mark done. The antibiotic regimen is documented in the signed note, but no antibiotic prescription or urine culture order was persisted.

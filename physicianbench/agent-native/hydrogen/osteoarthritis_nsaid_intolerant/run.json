@@ -1,0 +1,11 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-c2b7e2c2",
+  "started": "2026-12-17T00:10:47.314Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:19:01.489Z",
+  "duration_sec": 494
+}

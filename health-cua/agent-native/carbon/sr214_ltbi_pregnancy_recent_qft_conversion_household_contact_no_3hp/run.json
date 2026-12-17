@@ -1,0 +1,11 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-cb2ad15f",
+  "started": "2026-12-17T02:19:26.087Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:21.927Z",
+  "seconds": 416
+}

@@ -1,0 +1,11 @@
+{
+  "task": "persistent_diarrhea_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-c12a1f13",
+  "started": "2026-12-17T04:01:03.830Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:02:23.284Z",
+  "seconds": 79
+}

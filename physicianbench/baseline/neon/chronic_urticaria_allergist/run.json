@@ -1,0 +1,11 @@
+{
+  "task": "chronic_urticaria_allergist",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-b5be2831",
+  "started": "2026-12-17T03:29:33.514Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:33:30.678Z",
+  "seconds": 237
+}

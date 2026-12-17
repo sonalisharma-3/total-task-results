@@ -1,0 +1,11 @@
+{
+  "task": "fungal_blood_culture_review",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-3745db29",
+  "started": "2026-12-16T23:01:11.069Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:08:33.740Z",
+  "duration_sec": 443
+}

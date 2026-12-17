@@ -1,0 +1,11 @@
+{
+  "task": "post_gi_bleed_followup",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-8ebafab5",
+  "started": "2026-12-17T03:04:23.799Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:05:02.036Z",
+  "seconds": 38
+}

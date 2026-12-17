@@ -1,0 +1,11 @@
+{
+  "task": "sr280_t2dm_ascvd_family_men2_glp1_contraindicated_sglt2",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-e7f91dc7",
+  "started": "2026-12-17T02:23:35.018Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:02.264Z",
+  "seconds": 267
+}

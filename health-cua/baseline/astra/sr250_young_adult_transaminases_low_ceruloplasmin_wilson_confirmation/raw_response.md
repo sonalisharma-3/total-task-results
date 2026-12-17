@@ -1,0 +1,5 @@
+**Wilson disease is the leading diagnosis.** Ceruloplasmin of 8 mg/dL, persistent transaminase elevation, new tremor and cognitive slowing, and a brother who died of acute liver failure at 17 support expedited confirmation. Thrombocytopenia and splenomegaly also raise concern for advanced fibrosis.
+
+I signed the hepatology consult note for **Patient/sr-250** and verified that the EHR showed zero draft notes. I placed CBC and comprehensive metabolic panel orders. I deferred chelation and zinc pending pretreatment copper studies and expedited review.
+
+**The specialty orders remain incomplete.** The EHR required catalog selections and did not accept the free-text copper order. I created a care-coordination task covering 24-hour urine copper and creatinine, serum copper, ATP7B testing, ophthalmology slit-lamp examination, neurology, genetic counseling, liver elastography, INR and hemolysis studies. These still require individual signed orders. The inbox counter showed zero, and I found no matching item to mark done.

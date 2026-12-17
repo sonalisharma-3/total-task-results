@@ -1,0 +1,31 @@
+{
+  "task": "A3-REPORT-TRIAGE-H07",
+  "category": "CXR",
+  "family": "A3-REPORT-TRIAGE",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-a3-report-triage-h07-f3eaa5",
+  "started": "2026-12-16T07:35:54.250Z",
+  "setup": "branch sandbox-e150-sonnet-a3-report-triage-h07-f3eaa5 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 157,
+  "turns": 99,
+  "cost_usd": 0.7472236,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 8,
+    "mcp__browser__browser_click": 44,
+    "mcp__browser__browser_type": 3,
+    "mcp__browser__browser_find": 34,
+    "mcp__browser__browser_run_code": 1,
+    "mcp__browser__browser_take_screenshot": 5,
+    "mcp__browser__browser_mouse_click_xy": 1
+  },
+  "tool_calls_total": 98,
+  "answer_parsed": true
+}

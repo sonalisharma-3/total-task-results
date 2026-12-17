@@ -1,0 +1,28 @@
+{
+  "task": "M3-ESTIMATE-H06",
+  "category": "ADMIN",
+  "family": "M3-ESTIMATE",
+  "role": "scheduler",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-m3-estimate-h06-cbc70c",
+  "started": "2026-12-16T21:51:48.638Z",
+  "setup": "branch sandbox-e150-an-sol-m3-estimate-h06-cbc70c ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 54,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 13,
+    "payer_coverage": 1,
+    "browser_click": 4,
+    "browser_type": 1,
+    "messages_send": 1,
+    "browser_select_option": 1
+  },
+  "tool_calls_total": 22,
+  "answer_parsed": true
+}

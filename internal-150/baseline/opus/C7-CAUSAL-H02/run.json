@@ -1,0 +1,28 @@
+{
+  "task": "C7-CAUSAL-H02",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-c7-causal-h02-ca87fd",
+  "started": "2026-12-16T09:10:45.259Z",
+  "setup": "branch sandbox-e150-opus-c7-causal-h02-ca87fd ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 137,
+  "turns": 64,
+  "cost_usd": 0.9030378,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 13,
+    "mcp__browser__browser_click": 19,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 28
+  },
+  "tool_calls_total": 63,
+  "answer_parsed": true
+}

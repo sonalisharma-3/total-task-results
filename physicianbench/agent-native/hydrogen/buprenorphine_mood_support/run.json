@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_mood_support",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-23db1fd0",
+  "started": "2026-12-16T22:31:38.075Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:40:37.835Z",
+  "duration_sec": 540
+}

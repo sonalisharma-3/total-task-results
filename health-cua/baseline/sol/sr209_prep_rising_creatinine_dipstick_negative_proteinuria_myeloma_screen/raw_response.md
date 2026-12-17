@@ -1,0 +1,3 @@
+I verified the signed nephrology note and the CMP and CBC orders in Patient/sr-209’s chart. The assessment prioritizes possible myeloma-associated kidney injury given the predominantly nonalbumin proteinuria, anemia, hypercalcemia, and vertebral lucencies. It also documents possible tenofovir toxicity, the plan to continue holding FTC/TDF, and the HIV testing needed before starting injectable cabotegravir.
+
+The remaining diagnostic, referral, and PrEP orders are incomplete. The order catalog returned no selectable result for the additional tests I searched. The physician inbox showed zero items, so I could not mark the alert or referral done. The note records the requested June 3, 2024 assessment time, while the EHR stamped the orders with its current workstation date.

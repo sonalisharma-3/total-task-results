@@ -1,0 +1,11 @@
+{
+  "task": "immunosuppression_post_covid",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-810b0d0c",
+  "started": "2026-12-17T02:53:05.762Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:58.993Z",
+  "seconds": 353
+}

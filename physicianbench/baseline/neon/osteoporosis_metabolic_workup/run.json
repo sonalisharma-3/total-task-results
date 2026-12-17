@@ -1,0 +1,11 @@
+{
+  "task": "osteoporosis_metabolic_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-73ea2e8d",
+  "started": "2026-12-17T03:58:00.986Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:02:11.722Z",
+  "seconds": 251
+}

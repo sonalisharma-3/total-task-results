@@ -1,0 +1,11 @@
+{
+  "task": "sr330_refractory_retention_pressure_flow_booi_16_bci_37_intermittent_catheterization",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-1eee689a",
+  "started": "2026-12-17T02:52:07.120Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:55:48.660Z",
+  "seconds": 222
+}

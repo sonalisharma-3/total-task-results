@@ -1,0 +1,37 @@
+{
+  "task": "ADMIN-08",
+  "source": "mimic",
+  "family": "D4-ADMIN-CODING",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"code_present\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"earliest_encounter_date\"",
+      "expected": "2157-07-01",
+      "observed": "2157-07-01",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_encounter_date\"",
+      "expected": "2157-07-01",
+      "observed": "2157-07-01",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-sol",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sol-admin-08-d67035"
+}

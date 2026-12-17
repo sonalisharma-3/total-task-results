@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-3526036f",
+  "started": "2026-12-17T02:58:47.335Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:04:07.546Z",
+  "seconds": 320
+}

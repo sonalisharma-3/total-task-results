@@ -1,0 +1,11 @@
+{
+  "task": "methadone_taper",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-4462b025",
+  "started": "2026-12-17T03:51:56.971Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:53:17.985Z",
+  "seconds": 81
+}

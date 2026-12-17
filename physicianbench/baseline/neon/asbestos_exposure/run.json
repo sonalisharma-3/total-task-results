@@ -1,0 +1,11 @@
+{
+  "task": "asbestos_exposure",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-0bed04cf",
+  "started": "2026-12-17T02:19:44.787Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:42.114Z",
+  "seconds": 537
+}

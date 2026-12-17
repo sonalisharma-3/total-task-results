@@ -1,0 +1,8 @@
+{
+  "task": "erectile_dysfunction_workup",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_counseling_content - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_sex_therapy_recommendation\nFAILED tests/test_outputs.py::test_checkpoint_cp7_management_plan_documentation\n7 failed in 71.43s (0:01:11)"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "osteoporosis_metabolic_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-3957730f",
+  "started": "2026-12-17T03:02:53.212Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:04:09.362Z",
+  "seconds": 76
+}

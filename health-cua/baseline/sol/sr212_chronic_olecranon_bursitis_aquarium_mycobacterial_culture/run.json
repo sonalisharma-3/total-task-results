@@ -1,0 +1,11 @@
+{
+  "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-mac-gui-sol-74fd3d90",
+  "started": "2026-12-17T01:36:53.455Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:38:38.335Z",
+  "seconds": 105
+}

@@ -1,0 +1,3 @@
+The signed ID consultation is saved in Patient SYN-5012125’s chart. It documents the positive IGRA conversion, exposure history, symptoms, liver tests, pregnancy timing, recommended INH plus vitamin B6 regimen, and monitoring plan.
+
+I could not place the medication orders: the prescription form required selecting a formulary item, but typing “isoniazid” produced no selectable option. The inbox counter showed 0, so there was no item available to mark done. The chart therefore has the signed note, but the treatment medication orders remain unplaced.

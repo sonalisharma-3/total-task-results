@@ -1,0 +1,11 @@
+{
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-d546948e",
+  "started": "2026-12-16T23:35:31.858Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:45:21.931Z",
+  "duration_sec": 590
+}

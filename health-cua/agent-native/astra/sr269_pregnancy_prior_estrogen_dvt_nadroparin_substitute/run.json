@@ -1,0 +1,10 @@
+{
+  "task": "sr269_pregnancy_prior_estrogen_dvt_nadroparin_substitute",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-24084172",
+  "started": "2026-12-16T22:14:48.219Z",
+  "exit": 0,
+  "seconds": 53
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr261_knee_oa_arthroplasty_in_5_weeks_no_intraarticular_steroid",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-3d6c8b45",
+  "started": "2026-12-17T02:19:28.942Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:25:10.051Z",
+  "seconds": 341
+}

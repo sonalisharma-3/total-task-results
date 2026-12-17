@@ -1,0 +1,5 @@
+I signed the assessment for **Patient/sr-301** and created an urgent care coordination task for same-day ENT evaluation. **The formal ENT referral and MRI orders remain unsigned.** The EHR required catalog selections and returned no matching entries. I found no audiogram item in the signed-reports inbox to mark done.
+
+The May 30 telephone note dates the abrupt left hearing loss to May 29, months after the tinnitus began. The May 31 audiogram supports **sudden asymmetric left sensorineural hearing loss**, with left thresholds 35–40 dB worse than the right across four consecutive frequencies and word recognition of 60% left versus 100% right.
+
+At day five, treatment is time-sensitive. The signed plan calls for **primary intratympanic corticosteroid treatment** because prior prednisone caused mania and psychosis requiring hospitalization. It also calls for MRI of the brain and internal auditory canals with and without contrast to evaluate for retrocochlear disease, without delaying ENT treatment, and repeat audiometry at treatment completion and within six months.

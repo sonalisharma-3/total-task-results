@@ -1,0 +1,11 @@
+{
+  "task": "iron_deficiency_anemia",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-18cb47f7",
+  "started": "2026-12-17T03:44:27.603Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:47:23.531Z",
+  "seconds": 176
+}

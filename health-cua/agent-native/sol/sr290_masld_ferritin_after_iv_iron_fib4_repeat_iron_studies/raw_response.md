@@ -1,0 +1,5 @@
+Signed and verified the hepatology e-consult note for Nanette Larkin. Transferrin saturation was **78.0%** two weeks after IV ferric carboxymaltose. Recent iron repletion is the most likely explanation for the elevated iron indices. **FIB-4 was 1.79**, an intermediate result that warrants elastography. The predominantly indirect bilirubin elevation and history of fasting-associated scleral icterus favor Gilbert syndrome.
+
+The EHR confirmed six active orders after preflight checks returned no alerts. FibroScan was ordered for the next available appointment and phosphorus for June 3. Repeat ferritin, iron/TIBC with transferrin saturation, CBC, and hepatic panel with fractionated bilirubin were ordered for **July 29, 2024**, 12 weeks after the final infusion.
+
+The inbox item remains unverified. The MCP task list was empty, and the browser could not open the workstation because Chromium was missing.

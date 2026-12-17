@@ -1,0 +1,11 @@
+{
+  "task": "sr240_trigeminal_neuralgia_han_chinese_hla_b1502_before_carbamazepine",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-d9268a8c",
+  "started": "2026-12-17T02:25:32.421Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:09.336Z",
+  "seconds": 97
+}

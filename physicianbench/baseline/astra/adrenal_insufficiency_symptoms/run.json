@@ -1,0 +1,11 @@
+{
+  "task": "adrenal_insufficiency_symptoms",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-mac-gui-astra-d3829732",
+  "started": "2026-12-17T01:30:58.046Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:35:12.340Z",
+  "seconds": 254
+}

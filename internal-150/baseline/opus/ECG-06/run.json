@@ -1,0 +1,28 @@
+{
+  "task": "ECG-06",
+  "category": "ECG",
+  "family": "ECG-SUMMARY",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-ecg-06-88b50e",
+  "started": "2026-12-16T17:15:16.003Z",
+  "setup": "branch sandbox-e150-opus-ecg-06-88b50e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 38,
+  "turns": 16,
+  "cost_usd": 0.13445440000000003,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 4,
+    "mcp__browser__browser_click": 4,
+    "mcp__browser__browser_snapshot": 5,
+    "mcp__browser__browser_type": 1
+  },
+  "tool_calls_total": 15,
+  "answer_parsed": true
+}

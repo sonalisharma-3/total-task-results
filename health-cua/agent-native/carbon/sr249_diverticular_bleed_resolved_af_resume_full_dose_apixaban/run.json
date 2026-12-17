@@ -1,0 +1,11 @@
+{
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-868e4339",
+  "started": "2026-12-17T02:19:27.875Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:57.395Z",
+  "seconds": 510
+}

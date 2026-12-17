@@ -1,0 +1,5 @@
+Tad Moen’s current **IPSS-R is 8.5, very high risk**. The May 21 marrow addendum establishes MDS-IB2 with 12% core blasts and very poor cytogenetics. The score uses the May 28 pretransfusion counts.
+
+I deferred iron chelation despite ferritin of 2,810 ng/mL and transferrin saturation of 88%. Deferasirox is contraindicated in high-risk MDS, and the expected benefit of chelation is limited given his disease progression and transplant ineligibility.
+
+I signed the hematology note and verified that it persisted as final. I entered **azacitidine 137.2 mg subcutaneously daily on days 1–7 of a 28-day cycle**, calculated from 75 mg/m² and a body surface area of 1.829 m². The order persisted **pending pharmacy verification**. The order specifies consent and pretreatment hematology review before release. Inbox completion was not verified.

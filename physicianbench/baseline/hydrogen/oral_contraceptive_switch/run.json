@@ -1,0 +1,11 @@
+{
+  "task": "oral_contraceptive_switch",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-7ab45600",
+  "started": "2026-12-16T23:34:10.998Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:45:53.034Z",
+  "duration_sec": 702
+}

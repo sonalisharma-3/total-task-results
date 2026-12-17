@@ -1,0 +1,11 @@
+{
+  "task": "chronic_abdominal_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-1bbaf6b2",
+  "started": "2026-12-17T03:27:41.911Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:29:23.863Z",
+  "seconds": 102
+}

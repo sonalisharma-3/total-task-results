@@ -1,0 +1,10 @@
+{
+  "answer": {
+    "devices": null,
+    "regions_of_abnormality": null,
+    "regions": null,
+    "urgent": null,
+    "error": "PACS remained blank and the EHR stayed on Loading. Neither radiograph could be reviewed, so device changes, abnormal regions, and urgency are undetermined."
+  },
+  "finalText": "{\n  \"devices\": null,\n  \"regions_of_abnormality\": null,\n  \"regions\": null,\n  \"urgent\": null,\n  \"error\": \"PACS remained blank and the EHR stayed on Loading. Neither radiograph could be reviewed, so device changes, abnormal regions, and urgency are undetermined.\"\n}"
+}

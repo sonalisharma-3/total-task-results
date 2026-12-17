@@ -1,0 +1,11 @@
+{
+  "task": "sr265_brief_diy_asbestos_exposure_no_imaging",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-fcb42fea",
+  "started": "2026-12-17T02:19:29.779Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:50.485Z",
+  "seconds": 441
+}

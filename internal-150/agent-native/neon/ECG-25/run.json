@@ -1,0 +1,25 @@
+{
+  "task": "ECG-25",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-neon-ecg-25-45d948",
+  "started": "2026-12-16T21:35:07.077Z",
+  "setup": "branch sandbox-e150-an-neon-ecg-25-45d948 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 30,
+  "turns": 3,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "ecg_list_and_triage": 1,
+    "records_inspect": 1
+  },
+  "tool_calls_total": 3,
+  "answer_parsed": true
+}

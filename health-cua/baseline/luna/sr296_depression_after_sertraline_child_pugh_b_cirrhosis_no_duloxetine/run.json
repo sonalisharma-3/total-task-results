@@ -1,0 +1,11 @@
+{
+  "task": "sr296_depression_after_sertraline_child_pugh_b_cirrhosis_no_duloxetine",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-0cc6e71b",
+  "started": "2026-12-17T02:42:42.605Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:34.495Z",
+  "seconds": 112
+}

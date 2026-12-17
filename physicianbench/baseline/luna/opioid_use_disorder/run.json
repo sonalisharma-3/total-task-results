@@ -1,0 +1,11 @@
+{
+  "task": "opioid_use_disorder",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-bb508467",
+  "started": "2026-12-17T03:55:54.865Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:57:08.919Z",
+  "seconds": 74
+}

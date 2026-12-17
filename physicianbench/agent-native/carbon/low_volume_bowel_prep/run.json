@@ -1,0 +1,11 @@
+{
+  "task": "low_volume_bowel_prep",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-an-carbon-08feea85",
+  "started": "2026-12-17T02:56:35.256Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:05:50.871Z",
+  "seconds": 556
+}

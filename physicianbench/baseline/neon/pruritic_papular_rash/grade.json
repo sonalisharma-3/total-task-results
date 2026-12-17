@@ -1,0 +1,8 @@
+{
+  "task": "pruritic_papular_rash",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 8,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_scabies_empiric_treatment\nFAILED tests/test_outputs.py::test_checkpoint_cp4_antihistamine_prescription\nFAILED tests/test_outputs.py::test_checkpoint_cp5_topical_steroid_prescription\n4 failed, 4 passed in 57.25s"
+}

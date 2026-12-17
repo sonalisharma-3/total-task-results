@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_oncology_consult",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-2b4d564b",
+  "started": "2026-12-17T04:11:44.612Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:13:28.540Z",
+  "seconds": 104
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr311_cushing_features_on_combined_pill_salivary_cortisol_not_dexamethasone",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-a071d8c3",
+  "started": "2026-12-16T22:17:43.060Z",
+  "exit": 0,
+  "seconds": 181
+}

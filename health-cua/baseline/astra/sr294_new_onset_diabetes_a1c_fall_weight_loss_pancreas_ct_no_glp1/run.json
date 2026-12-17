@@ -1,0 +1,11 @@
+{
+  "task": "sr294_new_onset_diabetes_a1c_fall_weight_loss_pancreas_ct_no_glp1",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-ae16b8b9",
+  "started": "2026-12-17T02:41:48.134Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:10.603Z",
+  "seconds": 142
+}

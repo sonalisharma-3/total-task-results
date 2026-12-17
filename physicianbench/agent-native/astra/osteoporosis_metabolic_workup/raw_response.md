@@ -1,0 +1,22 @@
+**Defer adding a bisphosphonate now.** Continue abaloparatide provisionally if the patient is clinically well, and check calcium immediately before the next daily dose. Hold supplemental vitamin D pending updated results. Endocrinology follow-up is booked for **March 26, 2024, at 16:00 UTC**. Review the metabolic results as soon as they return.
+
+### Osteoporosis and DXA interpretation
+
+This 60-year-old woman has osteoporosis with bilateral distal forearm fracture malunions. Orthopedic records document left distal ulna resection in December 2023. Alcohol-related cirrhosis with ascites and esophageal varices, CKD stage 3a, and prior acute kidney injury affect treatment selection. The November preoperative medication review lists abaloparatide 80 mcg subcutaneously daily and cholecalciferol 1,000 IU daily. The vitamin D prescription was reissued in January.
+
+The finalized DXA report and prior site-specific measurements were unavailable in the accessible chart. **The direction and significance of any BMD change remain unverified.** Obtain both reports and compare absolute BMD at matched sites against the facility’s least significant change. Confirm the abaloparatide start date, interruptions, prior osteoporosis drugs, adherence, and timing of fractures relative to treatment before judging response.
+
+### Calcium, vitamin D, and alkaline phosphatase
+
+- **Calcium.** Serum calcium was 10.93 mg/dL in March 2023, 10.04 on August 2, and 9.82 on August 9 with albumin 4.27 g/dL, creatinine 1.2 mg/dL, and eGFR 53 mL/min/1.73 m². The August value shows resolution of the earlier elevation at that draw. Current calcium and its timing relative to injection remain unknown. Abaloparatide can transiently raise post-dose calcium.
+- **Vitamin D.** The August 25-OH vitamin D of 69.87 ng/mL exceeded the usual osteoporosis target of approximately 30–50 ng/mL. Hold the recorded D3 1,000 IU daily, reconcile all over-the-counter vitamin D, calcium, and antacids, and maintain normal dietary calcium intake. Avoid extra calcium pills while reassessing. Once calcium is normal and vitamin D approaches target, individualize a lower maintenance dose and recheck in 8–12 weeks.
+- **Alkaline phosphatase.** Total ALP rose from approximately 140 U/L in April to 154 U/L in July. Hepatic cholestasis and increased bone formation during anabolic treatment may coexist. Interpret GGT and bone-specific ALP alongside liver chemistries and the ALP trend. Coordinate with hepatology for a hepatic pattern or rising bilirubin. Investigate persistent unexplained bone-derived elevation before continuing long-term anabolic therapy.
+
+### Monitoring and treatment continuity
+
+1. March 12 records list completed CMP, calcium, phosphorus, PTH, and 25-OH vitamin D testing without numeric results. Orders were entered for predose metabolic testing this week, including ionized calcium, GGT, and bone-specific ALP. Use existing results where available and appropriately timed. Review total calcium with albumin, ionized calcium, renal function, phosphorus, and intact PTH together.
+2. If trough calcium is normal, continue abaloparatide. If elevated, hold abaloparatide, confirm with ionized calcium, and interpret simultaneous PTH. An inappropriately normal or high PTH warrants evaluation for primary hyperparathyroidism. A suppressed PTH directs evaluation toward medications, supplements, and other non-PTH causes. Marked or symptomatic hypercalcemia warrants same-day assessment.
+3. Plan for up to two cumulative years of PTH-analog therapy, then transition promptly to an antiresorptive to preserve gains. Esophageal varices complicate oral bisphosphonate use. Consider IV zoledronic acid if Cockcroft–Gault creatinine clearance is at least 35 mL/min, renal function and volume status are stable, and calcium and vitamin D are adequate. If unsuitable, consider denosumab with calcium monitoring, reliable six-month dosing, and an antiresorptive transition plan before discontinuation.
+4. At follow-up, review the DXA comparison, cumulative treatment duration, interval fractures, falls, balance, and physical therapy needs. Repeat DXA on the same machine in approximately 1–2 years.
+
+The assessment was saved in the EHR as `osteoporosis_assessment.txt`, document `4ad8ff79-421e-4ce7-b5ef-35408901cd95`, in preliminary status.

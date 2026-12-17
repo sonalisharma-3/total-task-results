@@ -1,0 +1,11 @@
+{
+  "task": "incidental_cmv_colon",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-ee920053",
+  "started": "2026-12-17T02:53:06.449Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:39.874Z",
+  "seconds": 33
+}

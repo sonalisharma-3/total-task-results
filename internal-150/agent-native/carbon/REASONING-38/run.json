@@ -1,0 +1,31 @@
+{
+  "task": "REASONING-38",
+  "category": "REASONING",
+  "family": "RULE-HBDROP",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-carbon-reasoning-38-6e22f7",
+  "started": "2026-12-16T22:06:49.851Z",
+  "setup": "branch sandbox-e150-an-carbon-reasoning-38-6e22f7 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 180,
+  "turns": 7,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "labs_query": 1,
+    "record_query": 3,
+    "encounter_list": 1,
+    "labs_search": 1,
+    "labs_trend": 1,
+    "browser_navigate": 1,
+    "browser_snapshot": 1,
+    "browser_click": 1
+  },
+  "tool_calls_total": 11,
+  "answer_parsed": true
+}

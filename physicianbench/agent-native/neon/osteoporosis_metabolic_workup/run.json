@@ -1,0 +1,11 @@
+{
+  "task": "osteoporosis_metabolic_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-3d98102c",
+  "started": "2026-12-16T23:43:21.603Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:52:52.467Z",
+  "duration_sec": 571
+}

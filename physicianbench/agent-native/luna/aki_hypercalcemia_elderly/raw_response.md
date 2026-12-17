@@ -1,0 +1,24 @@
+## Nephrology assessment
+
+The **nephrology assessment is documented and signed in the EHR** for July 3, 2023. A routine comprehensive metabolic panel was ordered on the requested branch. The full assessment is included below as the requested `/workspace/output/nephrology_assessment.txt` deliverable.
+
+**Patient:** 88-year-old woman with documented CKD stage 3a, hypertension, hyperparathyroidism and hypercalcemia, permanent atrial fibrillation with pacemaker, hypothyroidism, and MGUS. Allergy status is not documented.
+
+**Renal trend:** Serum creatinine was 1.34 mg/dL on March 6, 2.01 on June 23, and 1.98 on June 29. The June 29 reported eGFR was 23 mL/min/1.73 m² and BUN 51.03 mg/dL. This is a significant decline from March, with a near plateau over six days. The available dates do not establish KDIGO timing criteria for AKI, so this is best described as acute or subacute renal decline on CKD pending repeat testing. One renal-profile calculation appears to have treated urine creatinine as serum creatinine; I relied on the explicitly labeled serum results and reported eGFR instead.
+
+**Calcium/PTH:** Total calcium was 10.73 mg/dL on June 23 and 10.51 on June 29; ionized calcium was 1.40 mmol/L and PTH 212.09 pg/mL on June 29. This fits persistent, likely PTH-associated hypercalcemia in the setting of known hyperparathyroidism. Albumin and phosphorus were unavailable in the reviewed recent results, limiting corrected-calcium and CKD-mineral interpretation.
+
+**Likely contributors:** Hemodynamic or prerenal physiology is plausible given the BUN/creatinine ratio of about 26 and a recorded BP of 103/39 on June 23, though neither proves volume depletion. Hypercalcemia may impair renal concentrating ability and contribute to volume loss. Medication reconciliation lists losartan/HCTZ 100/12.5 mg daily, amlodipine 2.5 mg twice daily, and vitamin D3 50 mcg daily; separate losartan orders are also present. Actual use is uncertain, and the chart has no medication-administration capture. Losartan may worsen hemodynamic AKI during low BP or volume depletion; HCTZ may worsen hypercalcemia; vitamin D may contribute to calcium elevation. No NSAID use is documented.
+
+**Goals of care:** A June 30 family discussion records a 2019 POLST as DNR/comfort-focused, a preference for minimal intervention and avoiding invasive testing, and likely refusal of burdensome treatment. PET/CT for MGUS progression was deferred. The patient prioritizes quality of life; her daughter is the preferred surrogate if needed.
+
+## Management plan
+
+- Reconcile actual medication use promptly with the patient, caregiver, or pharmacy. Temporarily **hold losartan and any losartan/HCTZ** while BP is low or AKI/volume depletion is suspected; avoid duplicate losartan. Reassess BP, volume status, creatinine, and potassium before considering restart. If repeat BP remains low or she is symptomatic, reassess amlodipine with primary care.
+- Hold cholecalciferol and avoid calcium supplements, calcium-containing antacids, and thiazides while hypercalcemia is evaluated. Do not start a bisphosphonate or calcimimetic empirically; discuss likely benefit and burden with endocrinology and the patient/family.
+- Maintain oral hydration if safe and tolerated, considering cardiac status and signs of congestion; do not force fluids. Assess intake, urine output, orthostasis, edema, dyspnea, and dehydration. Inability to drink, symptomatic hypotension, oliguria, confusion, or worsening symptoms warrants urgent clinical assessment, guided by the patient’s goals.
+- Avoid NSAIDs, dehydration, and nonessential iodinated contrast. Review OTC products and renally dose medications.
+- **CMP ordered** to recheck creatinine, BUN, potassium, bicarbonate, calcium, albumin, and other electrolytes. Obtain within 24–48 hours if feasible and consistent with the patient’s preferences; arrange clinician review and repeat BP/volume assessment. Rising creatinine, unsafe potassium or bicarbonate, or symptoms warrant same-day clinician review.
+- If the patient and family agree, consider limited repeat calcium, phosphorus, albumin, intact PTH, and urinalysis if results are likely to change care. Avoid broad serologies, imaging, biopsy, or myeloma workup at this time given documented preferences.
+- Coordinate medication reconciliation, BP follow-up, and lab review with primary care. Endocrinology consultation is appropriate for conservative hyperparathyroidism and hypercalcemia options. Offer nephrology follow-up within 1–2 weeks after repeat labs, preferably by telehealth; sooner for progressive decline or symptoms if consistent with goals.
+- Reconfirm the POLST, decision-making capacity, and escalation plan with the patient, involving her daughter as the patient wishes.

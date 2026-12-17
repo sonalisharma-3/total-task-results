@@ -1,0 +1,1 @@
+Still waiting on the slow chart load; trying again.

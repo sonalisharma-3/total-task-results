@@ -1,0 +1,11 @@
+{
+  "task": "sr283_nivolumab_total_gastrectomy_macrocytic_pancytopenia_b12",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-b3309563",
+  "started": "2026-12-17T02:37:47.881Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:39:26.086Z",
+  "seconds": 98
+}

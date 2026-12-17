@@ -1,0 +1,11 @@
+{
+  "task": "sr314_pregnancy_thal_trait_acute_hemolysis_after_nitrofurantoin_g6pd",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-4d266d43",
+  "started": "2026-12-17T02:28:12.316Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:49.664Z",
+  "seconds": 157
+}

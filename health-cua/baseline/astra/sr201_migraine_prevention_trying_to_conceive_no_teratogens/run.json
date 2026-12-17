@@ -1,0 +1,11 @@
+{
+  "task": "sr201_migraine_prevention_trying_to_conceive_no_teratogens",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-mac-gui-astra-a9f633ba",
+  "started": "2026-12-17T00:57:33.784Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:00:56.167Z",
+  "seconds": 202
+}

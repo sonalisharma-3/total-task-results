@@ -1,0 +1,29 @@
+{
+  "task": "ADMIN-44",
+  "category": "ADMIN",
+  "family": "D5-INSURANCE-PAYER",
+  "role": "billing",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "subscription",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-admin-44-9c34be",
+  "started": "2026-12-16T08:23:35.989Z",
+  "setup": "branch sandbox-e150-opus-admin-44-9c34be ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 20,
+  "turns": 15,
+  "cost_usd": 0.20223419999999998,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 5,
+    "mcp__browser__browser_click": 4,
+    "mcp__browser__browser_find": 2,
+    "mcp__browser__browser_select_option": 1,
+    "mcp__browser__browser_take_screenshot": 1
+  },
+  "tool_calls_total": 14,
+  "answer_parsed": true
+}

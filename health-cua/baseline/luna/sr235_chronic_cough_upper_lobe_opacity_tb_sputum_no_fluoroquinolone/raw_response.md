@@ -1,0 +1,3 @@
+The assessment and management plan is saved as a signed note in the chart. It documents the concern for active pulmonary TB, the differential, recommended sputum AFB smears and cultures with MTB NAAT and HIV testing, airborne precautions, and why levofloxacin was deferred.
+
+I could not persist a signed diagnostic order: the EHR’s order field did not accept the test text, and the order was not added to Active orders. The inbox showed zero items, so there was nothing to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-1f96fdee",
+  "started": "2026-12-17T03:40:26.526Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:42:05.453Z",
+  "seconds": 99
+}

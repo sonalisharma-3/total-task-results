@@ -1,0 +1,11 @@
+{
+  "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-708937d3",
+  "started": "2026-12-17T03:42:30.784Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:44:12.187Z",
+  "seconds": 101
+}

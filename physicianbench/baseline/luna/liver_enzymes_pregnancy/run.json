@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_pregnancy",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-ebbff185",
+  "started": "2026-12-17T03:47:22.804Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:48:31.238Z",
+  "seconds": 68
+}

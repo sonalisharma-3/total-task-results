@@ -1,0 +1,23 @@
+## Cough follow-up | July 24, 2022
+
+**Patient MRN4404414916 · Ivan Lawrence, MD**
+
+The assessment and plan were finalized in the EHR. Fluticasone nasal spray was entered as an order. The chart confirms that two-view chest radiographs were performed July 22–23, but the signed interpretation was unavailable. Obtain that report promptly and use its findings to guide further evaluation.
+
+### Assessment
+
+This 62-year-old woman who has never smoked or vaped reports approximately four weeks of predominantly dry cough after a household respiratory illness and an episode of sinusitis. The cough is worse at night and has caused two weeks of throat soreness, fatigue, and one episode of post-tussive vomiting. She reports no fever, dyspnea, wheezing, chest pain, heartburn, or regurgitation. Home COVID antigen testing was negative. At this visit, BP was 116/65, pulse 65, and SpO₂ 98%, with clear lungs. The chart lists chronic cough (R05.3). By the reported duration, the current episode is subacute.
+
+- **Postinfectious cough with possible upper airway cough syndrome** is most likely. Earlier congestion, maxillary discomfort, and drainage associated with dry cough support an upper airway contribution. She currently denies drainage and sinus pain. Allergic rhinitis remains possible, although she reports no seasonal allergy history.
+- **Cough-variant asthma** remains possible given the nocturnal pattern. She has no known asthma, and the benefit of prior as-needed albuterol is unclear. A clear lung exam can occur with cough-variant asthma.
+- **Reflux-related cough** is less likely given the absence of heartburn or regurgitation. Ask about a relationship to meals or lying down if symptoms persist.
+- **Ongoing bacterial infection** is less likely. Amoxicillin-clavulanate June 30–July 7 and doxycycline July 8–15, per the visit history, did not resolve the cough. The current exam and symptom pattern do not support another empiric antibiotic course. The narrative chart records rash and itching with erythromycin. Reconcile this with the structured allergy list. Reconsider pertussis if paroxysms, repeated post-tussive vomiting, a whoop, or a relevant exposure emerges, and check the appropriate testing window. Clarify the chart’s unspecified history of malignancy, which may affect the threshold for further imaging.
+
+### Stepwise management
+
+1. **Treat the upper airway first.** Start fluticasone propionate 50 mcg per spray, two sprays in each nostril once daily for 14 days. Aim the spray outward, away from the nasal septum. Use saline irrigation before the spray if helpful, with distilled, sterile, or previously boiled and cooled water. Review the prior nasal spray and how it was used. Reserve nasal ipratropium for prominent watery rhinorrhea. If sneezing, itching, or watery drainage suggests allergy, consider cetirizine 10 mg daily. Mucinex DM and lozenges did not help. Avoid routine codeine-guaifenesin given additive sedation with trazodone and alcohol. Track daytime cough and nighttime awakenings.
+2. **Reassess in two weeks.** If there is no meaningful improvement despite consistent use and correct technique, review the radiology report, repeat the focused exam, review exposures and medications, and obtain spirometry before and after bronchodilator. No ACE inhibitor was listed. Review actual albuterol use and response. If spirometry is nondiagnostic and asthma remains plausible, consider FeNO or methacholine testing and a time-limited inhaled corticosteroid trial for two to four weeks after baseline testing. Stop the empiric inhaled treatment if it provides no clear benefit.
+3. **Address reflux if symptoms support it.** For meal-related or positional symptoms, avoid late meals and elevate the head of the bed. If typical heartburn or regurgitation develops, consider an eight-week once-daily PPI trial before breakfast and reassess. For isolated cough with persistent suspicion of reflux, consider objective reflux evaluation before acid suppression.
+4. **Escalate based on trajectory and findings.** Refer to pulmonology if cough persists beyond eight weeks despite directed evaluation and treatment, or earlier if the radiograph is abnormal, symptoms progress, or the malignancy history raises concern. Consider chest CT for an abnormal radiograph or unexplained refractory cough after the initial workup. Refer to ENT if sinonasal symptoms, hoarseness, or throat symptoms persist despite directed treatment.
+
+Seek prompt evaluation for new fever, blood in the sputum, unexplained weight loss, or worsening symptoms. Seek emergency care for severe shortness of breath, significant bleeding, or chest pain.

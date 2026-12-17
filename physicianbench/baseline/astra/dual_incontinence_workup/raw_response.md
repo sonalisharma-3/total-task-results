@@ -1,0 +1,16 @@
+**GI e-consult · December 28, 2023 · MRN9963334018**
+
+The patient has **progressive fecal urgency and incontinence with intermittent urinary urge incontinence**. Over approximately one year, bowel accidents have progressed from rare events to more frequent episodes with little warning, numerous near misses, and an accident during a car ride. Five days before the PCP visit, the patient awoke with stool leakage without having felt an urge. Stools are often loose. Urinary leakage is infrequent, usually small-volume, and occasionally moderate. Night shifts make bathroom access and scheduled toileting inconsistent. The patient reported no rectal bleeding, current abdominal pain, or recent trauma. The PCP documented a soft, nontender abdomen and a grossly intact neurologic examination.
+
+Loose stool likely contributes to urgency. The passive nocturnal episode and involvement of both bowel and bladder also warrant assessment of anorectal sensation, sphincter function, and the pelvic floor. The cause remains undetermined.
+
+| Workup | Assessment and plan |
+|---|---|
+| Existing PCP workup | The December 27 note documents a celiac screen, CBC with differential, CMP, urinalysis with microscopy, GI e-consult, and screening colonoscopy. The active-order view did not display the laboratory or procedure orders. Verify collection and scheduling without duplicating them. Confirm the celiac screen includes tissue transglutaminase IgA and total IgA while the patient is eating gluten. |
+| Inflammation and malabsorption | Obtain fecal calprotectin, fecal fat, and fecal pancreatic elastase. Collect elastase from a formed specimen when possible because watery stool can produce a falsely low result. Inform the endoscopist about the chronic diarrhea and request right- and left-colon biopsies for microscopic colitis even if the mucosa appears normal. |
+| Small bowel evaluation | If diarrhea persists and the initial evaluation is unrevealing, consider glucose hydrogen/methane breath testing for small intestinal bacterial overgrowth. |
+| Pelvic floor and bladder | Refer for pelvic floor or colorectal physiology evaluation. Assess perineal sensation and resting and squeeze tone on examination. Consider anorectal manometry and pelvic floor physical therapy with biofeedback. Review the urinalysis with primary care and coordinate urologic evaluation if urinary leakage persists. |
+
+**Conservative management and follow-up.** Gradually introduce soluble fiber such as psyllium with water to improve stool consistency. Keep a food, stool, and bladder diary to identify triggers. Trial lactose reduction and limit greasy foods, caffeine, and sugar alcohols if associated with symptoms. Schedule toileting after meals and before night shifts, along with timed voiding. Review results, stool consistency, and accident frequency in 4–6 weeks. Seek earlier assessment for bleeding, dehydration, or unintentional weight loss. New urinary retention, saddle numbness, or leg weakness warrants emergency evaluation.
+
+**EHR status.** I saved and signed the consultation note. The order composer required a catalog selection and returned no matching entries in the searches performed. The additional stool tests and pelvic floor referral are documented recommendations and still require placement.

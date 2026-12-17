@@ -1,0 +1,1 @@
+{"encounter_count":8,"unique_icd_count":49,"procedure_count":null}

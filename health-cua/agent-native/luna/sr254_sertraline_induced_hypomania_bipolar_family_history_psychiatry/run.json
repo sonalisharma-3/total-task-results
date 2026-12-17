@@ -1,0 +1,11 @@
+{
+  "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-mac-an-luna-638e6246",
+  "started": "2026-12-17T01:47:36.970Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:48:57.064Z",
+  "seconds": 80
+}

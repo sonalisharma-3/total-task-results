@@ -1,0 +1,28 @@
+{
+  "task": "ADMIN-06",
+  "category": "ADMIN",
+  "family": "D4-ADMIN-CODING",
+  "role": "coder",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-admin-06-9707ff",
+  "started": "2026-12-16T07:33:11.748Z",
+  "setup": "branch sandbox-e150-fable-admin-06-9707ff ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 28,
+  "turns": 19,
+  "cost_usd": 0.5836870000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_click": 6,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 3
+  },
+  "tool_calls_total": 18,
+  "answer_parsed": true
+}

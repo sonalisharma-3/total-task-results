@@ -1,0 +1,5 @@
+Reviewed the chart: acute retention drained 1,100 mL; creatinine was 1.0 mg/dL. Chronic weak stream and prostate enlargement suggest BPH contributes, but the hard left-lobe nodule and PSA of 31 ng/mL before catheterization make BPH alone an inadequate explanation. Prostate cancer is a significant concern.
+
+Placed active physician orders on the branch for urgent prostate MRI, MRI-targeted plus systematic biopsy planning, urinalysis, and urine culture. Continued tamsulosin 0.4 mg daily; no additional medication started. The assessment and plan are documented in a signed urology note, currently marked amended. It includes catheter care, a supervised voiding trial within about a week, follow-up, and return precautions.
+
+No inbox Task was present for this patient. Verified the orders and note persisted on the requested branch.

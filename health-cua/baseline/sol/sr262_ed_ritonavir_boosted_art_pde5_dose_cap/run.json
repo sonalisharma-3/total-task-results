@@ -1,0 +1,11 @@
+{
+  "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-5e81bb4c",
+  "started": "2026-12-17T02:31:36.357Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:03.150Z",
+  "seconds": 87
+}

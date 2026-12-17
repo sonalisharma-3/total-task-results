@@ -1,0 +1,11 @@
+{
+  "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-7b60231b",
+  "started": "2026-12-17T02:16:24.102Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:18:02.005Z",
+  "seconds": 98
+}

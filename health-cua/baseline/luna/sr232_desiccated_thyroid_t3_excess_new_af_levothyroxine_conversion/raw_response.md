@@ -1,0 +1,3 @@
+The signed assessment is saved in the patient chart. It documents the suppressed TSH and elevated free T3, prior Armour and levothyroxine doses, AF findings, and the plan for levothyroxine 50 mcg daily with TSH and free T4 in 6–8 weeks.
+
+I could not complete the medication or lab orders: the EHR rejected free-text medication entries and required a formulary selection, and it did not accept the lab search text without a catalogue selection. I did not verify any signed orders. The inbox folders I checked showed no referral item to mark done.

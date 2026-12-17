@@ -1,0 +1,1 @@
+{"hb_drop_met":true,"lowest_hemoglobin":8.5,"result_count":9}

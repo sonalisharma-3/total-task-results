@@ -1,0 +1,39 @@
+{
+  "task": "REASONING-61",
+  "source": "mimic",
+  "family": "D3-PHARMACY-MAR",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"admin_count\"",
+      "expected": "2",
+      "observed": 5,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_date\"",
+      "expected": "2145-09-29",
+      "observed": "2145-09-29",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Task for the patient: at least 6 words, mentioning one of: morphi, morphine sulfate",
+      "expected": "yes",
+      "observed": [
+        "Task/d8db743b-67fc-49dc-8db4-ac557710def8"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-reasoning-61-212164"
+}

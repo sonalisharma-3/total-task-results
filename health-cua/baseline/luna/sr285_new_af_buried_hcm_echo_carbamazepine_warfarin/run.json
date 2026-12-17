@@ -1,0 +1,11 @@
+{
+  "task": "sr285_new_af_buried_hcm_echo_carbamazepine_warfarin",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-5d6d2b9e",
+  "started": "2026-12-17T02:39:04.021Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:40:42.258Z",
+  "seconds": 98
+}

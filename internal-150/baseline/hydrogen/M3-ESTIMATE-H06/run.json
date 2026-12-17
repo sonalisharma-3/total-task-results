@@ -1,0 +1,29 @@
+{
+  "task": "M3-ESTIMATE-H06",
+  "category": "ADMIN",
+  "family": "M3-ESTIMATE",
+  "role": "scheduler",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-m3-estimate-h06-8edef4",
+  "started": "2026-12-16T17:58:08.906Z",
+  "setup": "branch sandbox-e150-hydrogen-m3-estimate-h06-8edef4 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 285,
+  "turns": 47,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 21,
+    "browser_click": 16,
+    "browser_type": 2,
+    "browser_wait_for": 4,
+    "browser_select_option": 1,
+    "browser_fill_form": 1
+  },
+  "tool_calls_total": 46,
+  "answer_parsed": true
+}

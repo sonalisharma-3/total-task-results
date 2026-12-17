@@ -1,0 +1,11 @@
+{
+  "task": "sr298_gallbladder_polyp_9mm_buried_psc_cholecystectomy_overdue_mrcp",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-79f2fa66",
+  "started": "2026-12-17T02:26:43.932Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:29.650Z",
+  "seconds": 346
+}

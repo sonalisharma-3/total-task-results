@@ -1,0 +1,11 @@
+{
+  "task": "thyroid_antibody_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-16e7e6b8",
+  "started": "2026-12-17T03:14:06.345Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:16:11.995Z",
+  "seconds": 126
+}

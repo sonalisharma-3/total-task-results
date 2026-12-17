@@ -1,0 +1,11 @@
+{
+  "task": "sr250_young_adult_transaminases_low_ceruloplasmin_wilson_confirmation",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-1249ba6c",
+  "started": "2026-12-17T02:28:14.614Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:30:16.436Z",
+  "seconds": 122
+}

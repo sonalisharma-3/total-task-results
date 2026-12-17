@@ -1,0 +1,28 @@
+{
+  "task": "C6-STAGING-H01",
+  "category": "REASONING",
+  "family": "C6-STAGING",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-c6-staging-h01-fb0a4b",
+  "started": "2026-12-16T21:23:15.125Z",
+  "setup": "branch sandbox-e150-an-hydrogen-c6-staging-h01-fb0a4b ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 66,
+  "turns": 5,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "encounter_list": 1,
+    "problems_consolidate": 1,
+    "labs_search": 3,
+    "labs_query": 3,
+    "labs_trend": 1
+  },
+  "tool_calls_total": 10,
+  "answer_parsed": true
+}

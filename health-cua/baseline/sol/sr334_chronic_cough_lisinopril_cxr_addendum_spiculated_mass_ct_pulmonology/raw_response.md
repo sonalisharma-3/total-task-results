@@ -1,0 +1,5 @@
+I signed the June 3 visit note for Patient/sr-334 and verified that lisinopril was discontinued for suspected ACE inhibitor cough. The note documents the cough assessment, chronic disease plan, and follow-up dates.
+
+The final chest X-ray report identified a **2.4 cm spiculated right upper lobe opacity** suspicious for malignancy. I created an urgent EHR task to coordinate diagnostic chest CT and expedited pulmonary evaluation. The CT order itself remains unsigned because the EHR required a catalog selection that I could not complete.
+
+I placed a CMP order. The new prescriptions and dated follow-up lab orders remain incomplete. I recorded the intended prescriptions and lab dates in a care coordination task. The inbox had no original visit item to close, and the two new coordination tasks remain open.

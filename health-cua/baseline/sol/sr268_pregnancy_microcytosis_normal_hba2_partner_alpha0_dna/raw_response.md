@@ -1,0 +1,5 @@
+I signed and verified the prenatal assessment in the EHR for Patient/sr-268. I found no inbox item to mark done.
+
+At 11 weeks, the marked microcytosis, relatively high red cell count, normal ferritin, and normal hemoglobin fractions favor alpha-thalassemia trait. With the partner’s reported cis `--SEA` deletion, a maternal cis two-gene deletion would confer a 25% risk of Hb Bart hydrops fetalis. Other maternal alpha-globin genotypes could confer a risk of HbH disease.
+
+**The orders remain outstanding.** The EHR required a catalog selection and rejected the free-text maternal HBA1/HBA2 order. I found no usable ordering entry for prenatal genetics or maternal-fetal medicine. The signed note records the need for expedited maternal testing and referral while chorionic villus sampling remains an option.

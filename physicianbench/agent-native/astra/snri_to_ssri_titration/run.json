@@ -1,0 +1,11 @@
+{
+  "task": "snri_to_ssri_titration",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-084e4b02",
+  "started": "2026-12-17T03:10:34.926Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:11:28.391Z",
+  "seconds": 53
+}

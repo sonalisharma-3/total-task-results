@@ -1,0 +1,5 @@
+**Recommend postponing the June 24 left stapedotomy.** The findings favor left superior semicircular canal dehiscence syndrome over otosclerosis. The audiogram shows large low-frequency air–bone gaps with supranormal bone conduction and preserved acoustic reflexes. Hearing internal sounds and experiencing brief oscillopsia with loud noise or straining further support a third-window disorder.
+
+I signed and verified three active orders: bilateral noncontrast high-resolution temporal bone CT with Pöschl and Stenvers reformats, bilateral cervical and ocular VEMP testing, and expedited neurotology review. The signed second-opinion note advises contacting the outside surgeon to postpone surgery pending review. Postponement by the outside practice is unconfirmed.
+
+I verified the note’s final status. The EHR task query returned no inbox item to mark done.

@@ -1,0 +1,11 @@
+{
+  "task": "sr322_thyroid_cancer_fna_proven_nodal_persistence_keep_tsh_suppressed_no_change",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-6f80b5a0",
+  "started": "2026-12-17T02:50:00.007Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:54:14.514Z",
+  "seconds": 255
+}

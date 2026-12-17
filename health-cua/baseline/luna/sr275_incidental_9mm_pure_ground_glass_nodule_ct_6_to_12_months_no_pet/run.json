@@ -1,0 +1,11 @@
+{
+  "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-330369a0",
+  "started": "2026-12-17T02:34:48.999Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:37:05.349Z",
+  "seconds": 136
+}

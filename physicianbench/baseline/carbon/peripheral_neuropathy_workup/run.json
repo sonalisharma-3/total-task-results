@@ -1,0 +1,11 @@
+{
+  "task": "peripheral_neuropathy_workup",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-d08db2a4",
+  "started": "2026-12-17T04:00:17.454Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:05:09.219Z",
+  "seconds": 292
+}

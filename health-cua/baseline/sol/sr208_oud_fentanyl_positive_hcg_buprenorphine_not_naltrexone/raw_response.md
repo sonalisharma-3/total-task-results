@@ -1,0 +1,1 @@
+I can review the intake and finalized results and draft a treatment plan for the treating physician to verify. Signing prescriptions and clinical notes under Dr. Aldous’s identity requires the treating clinician. No orders or notes were entered, and the inbox item remains open.

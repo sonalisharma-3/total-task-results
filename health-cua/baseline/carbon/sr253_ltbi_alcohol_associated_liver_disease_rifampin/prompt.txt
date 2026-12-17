@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-carbon-3bd6adae (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-carbon-3bd6adae on every address. Target patient: Patient/sr-253.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Positive QuantiFERON Evaluation and Treatment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic medical center infectious diseases clinic (Practitioner ID: dr-leocadia-fontaine-obi). A primary care provider has requested consultation for a patient (MRN SYN-4343747) with a positive QuantiFERON result.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Review the IGRA result, chest imaging, symptoms, liver history and current medications
+
+2. **Assess the infection**
+   - Decide whether this is latent or active tuberculosis and whether treatment is indicated
+
+3. **Develop and enter the treatment plan**
+   - Choose the regimen that best fits this patient's comorbidities and place the medication order with dose, frequency and route
+   - Order any monitoring you judge indicated
+
+4. **Document your assessment**
+   - Document the diagnosis, the regimen choice and reasons, regimens avoided and the monitoring plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/positive_igra_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

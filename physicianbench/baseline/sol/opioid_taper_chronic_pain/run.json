@@ -1,0 +1,11 @@
+{
+  "task": "opioid_taper_chronic_pain",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-gui-sol-f8a88502",
+  "started": "2026-12-17T03:55:05.842Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:56:29.057Z",
+  "seconds": 83
+}

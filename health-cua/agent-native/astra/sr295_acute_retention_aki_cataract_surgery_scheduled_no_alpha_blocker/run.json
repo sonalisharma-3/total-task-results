@@ -1,0 +1,10 @@
+{
+  "task": "sr295_acute_retention_aki_cataract_surgery_scheduled_no_alpha_blocker",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-d2696c0a",
+  "started": "2026-12-16T22:16:57.059Z",
+  "exit": 0,
+  "seconds": 57
+}

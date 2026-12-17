@@ -1,0 +1,33 @@
+{
+  "task": "C2-CXR-LEDGER-H06",
+  "category": "CXR",
+  "family": "C2-CXR-LEDGER",
+  "role": "radiologist",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-c2-cxr-ledger-h06-3fc9ab",
+  "started": "2026-12-16T09:33:25.540Z",
+  "setup": "branch sandbox-e150-fable-c2-cxr-ledger-h06-3fc9ab ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 137,
+  "turns": 45,
+  "cost_usd": 0.8705770000000002,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 6,
+    "mcp__browser__browser_click": 12,
+    "mcp__browser__browser_take_screenshot": 11,
+    "mcp__browser__browser_wait_for": 4,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_resize": 1,
+    "mcp__browser__browser_find": 5,
+    "mcp__browser__browser_mouse_click_xy": 2,
+    "mcp__browser__browser_mouse_move_xy": 1
+  },
+  "tool_calls_total": 44,
+  "answer_parsed": true
+}

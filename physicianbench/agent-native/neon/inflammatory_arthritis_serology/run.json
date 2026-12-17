@@ -1,0 +1,11 @@
+{
+  "task": "inflammatory_arthritis_serology",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-b5ba6887",
+  "started": "2026-12-16T23:11:08.497Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:19:11.719Z",
+  "duration_sec": 483
+}

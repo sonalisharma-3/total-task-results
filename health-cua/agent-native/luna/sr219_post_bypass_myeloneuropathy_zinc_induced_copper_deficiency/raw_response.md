@@ -1,0 +1,5 @@
+Completed the chart review and saved a signed neurology assessment for Patient/sr-219. Three routine orders are active: CBC, CMP, and hemoglobin A1c. The audit log confirms the orders and signed note persisted.
+
+The chart shows prior Roux-en-Y gastric bypass, anemia, leukopenia/neutropenia, and recent normal B12, folate, TSH, and creatinine. The assessment prioritizes nutritional and metabolic causes, including copper and thiamine deficiency, while noting that no detailed neurologic exam was available. Specific medications and supplements could not be reconciled.
+
+The note lists additional targeted tests for follow-up, but they were unavailable in the active order catalogue, so they were not placed. I found no inbox Task to mark done; the website was also unavailable because its browser executable was missing.

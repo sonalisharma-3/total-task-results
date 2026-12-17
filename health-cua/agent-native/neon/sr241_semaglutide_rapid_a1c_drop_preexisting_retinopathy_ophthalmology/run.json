@@ -1,0 +1,10 @@
+{
+  "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-ac6bdd7f",
+  "started": "2026-12-16T21:47:28.814Z",
+  "exit": 0,
+  "seconds": 214
+}

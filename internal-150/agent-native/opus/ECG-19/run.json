@@ -1,0 +1,25 @@
+{
+  "task": "ECG-19",
+  "category": "ECG",
+  "family": "ECG-SUMMARY",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-opus-ecg-19-faeb80",
+  "started": "2026-12-16T21:30:57.267Z",
+  "setup": "branch sandbox-e150-an-opus-ecg-19-faeb80 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 20,
+  "turns": 3,
+  "cost_usd": 0.056459800000000004,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__ecg_list_and_triage": 1,
+    "mcp__agentnative__record_query": 1
+  },
+  "tool_calls_total": 2,
+  "answer_parsed": true
+}

@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-50",
+  "source": "mimic",
+  "family": "RULE-HYPONA",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"hyponatremia\"",
+      "expected": true,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"min_sodium\"",
+      "expected": "126 (\u00b10.05)",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "30",
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "opus",
+  "arm": "baseline",
+  "branch": "sandbox-e150-opus-reasoning-50-ee3ee9"
+}

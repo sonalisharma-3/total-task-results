@@ -1,0 +1,11 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-72b64028",
+  "started": "2026-12-17T04:04:56.718Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:08:41.433Z",
+  "seconds": 225
+}

@@ -1,0 +1,11 @@
+{
+  "task": "recurrent_olecranon_bursitis",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-fa009a3d",
+  "started": "2026-12-17T03:09:44.828Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:13:17.077Z",
+  "seconds": 212
+}

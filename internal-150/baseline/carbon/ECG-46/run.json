@@ -1,0 +1,31 @@
+{
+  "task": "ECG-46",
+  "category": "ECG",
+  "family": "ECG-DRAFT",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-ecg-46-faf0b6",
+  "started": "2026-12-16T17:32:00.242Z",
+  "setup": "branch sandbox-e150-carbon-ecg-46-faf0b6 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 420,
+  "turns": 63,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 23,
+    "browser_click": 20,
+    "browser_type": 3,
+    "browser_wait_for": 8,
+    "browser_take_screenshot": 4,
+    "browser_resize": 1,
+    "browser_mouse_move_xy": 2,
+    "browser_mouse_wheel": 2
+  },
+  "tool_calls_total": 64,
+  "answer_parsed": true
+}

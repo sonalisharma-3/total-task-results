@@ -1,0 +1,5 @@
+Signed and verified the treatment note for Patient/sr-208. The finalized ultrasound confirmed a live intrauterine pregnancy at 6 weeks 5 days. I selected sublingual buprenorphine monotherapy and deferred the requested monthly extended-release naltrexone because of limited data on starting it during pregnancy and the risks of the required opioid-free interval.
+
+The plan calls for supervised induction at least 24 hours after last fentanyl use and once objective withdrawal reaches COWS ≥13. Start with 2 mg sublingually, reassess every 60–90 minutes, and repeat 2 mg as needed and tolerated up to 8 mg on day 1. Follow-up is planned within 24 hours of induction, within one week, and weekly until stable.
+
+The buprenorphine and rescue naloxone orders persisted and are pending pharmacy verification. The urgent obstetrics referral persisted as active. Patient outreach and induction remain pending. I could not mark the inbox item done because the MCP task view returned no items and the browser could not launch.

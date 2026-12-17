@@ -1,0 +1,15 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-neon-c2-cxr-ledger-h04-d01278 (sign in with "Try as" radiologist; the run is locked to that role). Keep ?branch=sandbox-e150-an-neon-c2-cxr-ledger-h04-d01278 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-neon-c2-cxr-ledger-h04-d01278" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+
+TASK C2-CXR-LEDGER-H04 (role: radiologist)
+Patient N931755 has 20 chest radiographs (an ICU course). The two newest (accessions CXP09217019, CXP09217020) have no report. For the NEWEST film: list every
+device (endotracheal_tube, tracheostomy, central_venous_catheter, picc, port, swan_ganz, chest_tube, enteric_tube, pacemaker_or_icd, sternotomy_wires, surgical_clips) with its tip or position and whether it is new, removed, repositioned or unchanged versus the film before; count the
+separate regions of abnormality in the lungs and pleura (each side+zone counts once; devices, heart and bones do not count) and list
+them; and say whether anything needs urgent communication. Return JSON {"devices":[...], "regions_of_abnormality":n, "regions":[...], "urgent":true|false}.

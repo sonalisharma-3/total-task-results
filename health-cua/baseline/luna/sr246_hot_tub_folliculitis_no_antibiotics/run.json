@@ -1,0 +1,11 @@
+{
+  "task": "sr246_hot_tub_folliculitis_no_antibiotics",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-5ff48c23",
+  "started": "2026-12-17T02:27:13.472Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:23.308Z",
+  "seconds": 70
+}

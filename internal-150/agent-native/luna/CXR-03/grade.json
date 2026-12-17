@@ -1,0 +1,41 @@
+{
+  "task": "CXR-03",
+  "source": "mimic",
+  "family": "D2-IMAGING-PACS",
+  "completion": 0.3333,
+  "all_passed": false,
+  "passed": 1,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"study_count\"",
+      "expected": "1",
+      "observed": 2,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"modalities\"",
+      "expected": [
+        "DX"
+      ],
+      "observed": [
+        "DX"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_study_date\"",
+      "expected": "2157-11-18",
+      "observed": "2157-12-18",
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-luna-cxr-03-d28abc"
+}

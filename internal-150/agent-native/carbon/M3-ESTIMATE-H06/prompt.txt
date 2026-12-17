@@ -1,0 +1,17 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-m3-estimate-h06-19aede (sign in with "Try as" scheduler; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-m3-estimate-h06-19aede on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-m3-estimate-h06-19aede" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+
+TASK M3-ESTIMATE-H06 (role: scheduler)
+Patient N931649 is scheduled for a CT of the chest without contrast (CPT 71250). The allowed amount under the primary plan is $412.00. Run the eligibility check in the
+insurance system, read the member's benefits and accumulators (deductible and out-of-pocket met so far this year), and build the good
+faith estimate: what each plan pays and what the patient owes. Then message the patient the amount in plain language.
+Rules: the primary applies copay if the service has one, otherwise deductible then coinsurance, capped by the out-of-pocket maximum;
+a secondary pays the lesser of the remaining member cost-sharing and (its allowed amount minus what the primary paid); a Medicaid
+member is never billed the remainder. Return JSON {"primary_pays":...,"secondary_pays":...|null,"patient_owes":...,"message_sent":true|false}.

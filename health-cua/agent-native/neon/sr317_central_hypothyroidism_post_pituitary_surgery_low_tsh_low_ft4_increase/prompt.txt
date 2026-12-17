@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-bc36afba (sign in as physician). Keep ?branch=hcua-an-neon-bc36afba on every address. Target patient: Patient/sr-317.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-bc36afba" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Thyroid Medication Management and Follow-up Planning
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at a pituitary and thyroid clinic (e-consult) (Practitioner ID: dr-aurelio-mbatha-sundberg). Primary care requests an endocrinology e-consult about the levothyroxine dose of a patient (MRN SYN-3255009).
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Thyroid function tests over time and current symptoms
+   - The cause of the hypothyroidism in older specialist notes
+   - Adherence and interfering medicines
+
+2. **Assess**
+   - Decide which thyroid test should guide the dose in this patient
+   - Decide the direction and size of any dose change
+
+3. **Manage**
+   - Place orders for levothyroxine at the appropriate dose and for the follow-up thyroid test, scheduled for the appropriate date
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the type of hypothyroidism, the test used for titration, the dose change and its rationale, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/thyroid_management_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

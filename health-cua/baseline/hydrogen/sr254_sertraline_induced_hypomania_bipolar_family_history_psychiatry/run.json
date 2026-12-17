@@ -1,0 +1,10 @@
+{
+  "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-gui-hydrogen-ff7608d5",
+  "started": "2026-12-16T22:39:04.304Z",
+  "exit": 0,
+  "seconds": 306
+}

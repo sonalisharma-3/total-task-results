@@ -1,0 +1,5 @@
+I signed the hepatology assessment for **Patient/sr-228**. The leading diagnosis is **suspected porphyria cutanea tarda with iron overload**. The sun-triggered hand blisters, skin fragility, milia, facial hypertrichosis and reddish-brown urine support PCT. Transferrin saturation of 65% and ferritin of 1,060 ng/mL warrant evaluation for hereditary hemochromatosis. Metabolic steatosis and alcohol likely also contribute to the elevated liver enzymes.
+
+**Diagnostic orders remain incomplete.** The EHR required a catalog selection and rejected free-text order entry. No diagnostic orders were signed. The pending studies are light-protected urine fractionated porphyrins with creatinine, plasma porphyrins with fluorescence scanning, HFE genotyping, repeat iron studies, MRI liver iron quantification and liver elastography.
+
+I created a care task for expedited dermatology or porphyria review and hepatology follow-up in 2–4 weeks. The note documents deferring phlebotomy and hydroxychloroquine pending confirmation and avoiding empiric prednisone. The notes view showed zero unsigned notes. I could not verify an inbox item to mark done.

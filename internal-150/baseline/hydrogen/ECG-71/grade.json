@@ -1,0 +1,37 @@
+{
+  "task": "ECG-71",
+  "source": "mimic",
+  "family": "ECG-SUMMARY",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"ecg_count\"",
+      "expected": "25",
+      "observed": 25,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"first_ecg_date\"",
+      "expected": "2138-01-22",
+      "observed": "2138-01-22",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"latest_ecg_date\"",
+      "expected": "2147-07-05",
+      "observed": "2147-07-05",
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-hydrogen-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-hydrogen-ecg-71-6d5e46"
+}

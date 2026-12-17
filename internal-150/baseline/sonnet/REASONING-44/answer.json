@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "hyponatremia": false,
+    "min_sodium": 133,
+    "result_count": 7
+  },
+  "finalText": "```json\n{\"hyponatremia\": false, \"min_sodium\": 133, \"result_count\": 7}\n```"
+}

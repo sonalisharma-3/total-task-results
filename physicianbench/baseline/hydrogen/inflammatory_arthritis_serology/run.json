@@ -1,0 +1,11 @@
+{
+  "task": "inflammatory_arthritis_serology",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-144aab59",
+  "started": "2026-12-16T23:09:11.803Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:18:21.042Z",
+  "duration_sec": 549
+}

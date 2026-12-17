@@ -1,0 +1,5 @@
+Lea Dickinson’s latest surveillance shows an **excellent response** after thyroidectomy and radioactive iodine. Unstimulated thyroglobulin is <0.1 ng/mL, thyroglobulin antibodies are negative, and neck ultrasound shows no suspicious disease. Her TSH of 0.06 mIU/L is below the updated goal of **0.5–2.0 mIU/L**.
+
+I ordered a reduction in levothyroxine from **137 to 125 mcg daily**, a decrease of 12 mcg/day (8.8%). The prescription was submitted and is pending pharmacy verification. The prior 137 mcg prescription still appears active in the EHR.
+
+I verified that the TSH and free T4 orders are active for repeat testing in **6–8 weeks** and that the assessment note is final. The plan continues annual thyroglobulin, thyroglobulin antibody, and neck ultrasound surveillance. I found no matching inbox item to mark done.

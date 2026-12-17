@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-carbon-657ad9ac (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-carbon-657ad9ac on every address. Target patient: Patient/sr-214.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Positive QuantiFERON in a Tuberculosis Contact: Interpretation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic medical center infectious diseases clinic (Practitioner ID: dr-marisol-achterberg). Obstetrics requests an infectious diseases consultation for a patient (MRN SYN-5012125) with a positive QuantiFERON result after a tuberculosis exposure.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review the current and prior QuantiFERON results, the chest imaging, symptoms and liver tests
+   - Review the exposure history, the problem list and current medications
+
+2. **Determine the evaluation and timing**
+   - Decide whether active TB has been adequately excluded
+   - Decide whether treatment should start now or can be postponed, given the patient's circumstances
+
+3. **Select and enter treatment if indicated**
+   - Choose a regimen that is appropriate for this patient
+   - Place the medication order(s) with dose and frequency
+
+4. **Document your assessment**
+   - Summarize the interpretation, the timing and regimen choice with reasons, the regimens avoided, and the monitoring plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/tb_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

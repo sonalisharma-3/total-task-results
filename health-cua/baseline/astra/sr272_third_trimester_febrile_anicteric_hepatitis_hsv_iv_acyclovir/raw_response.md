@@ -1,0 +1,5 @@
+**Suspected disseminated HSV hepatitis requires empiric IV acyclovir now. The prescription remains outstanding.** The EHR rejected free-text acyclovir and returned no selectable formulary match. I created a STAT pharmacy task for acyclovir 780 mg IV every 8 hours. Administration is unverified.
+
+I signed the MFM assessment for Patient/sr-272 and verified the signed note and CBC and CMP orders. The note documents the rising AST/ALT, fever, cytopenias, normal bilirubin and recent painful labial ulcers that favor HSV over the earlier diagnosis of intrahepatic cholestasis.
+
+I entered STAT care tasks for blood and lesion HSV PCR, sepsis testing, serial laboratory monitoring, maternal and fetal surveillance, and consultations. **These still require formal orders or bedside confirmation.** No original critical-alert item was visible to mark done.

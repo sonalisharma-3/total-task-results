@@ -1,0 +1,11 @@
+{
+  "task": "urinary_retention_workup",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-522f65cb",
+  "started": "2026-12-17T03:17:29.087Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:22:44.796Z",
+  "seconds": 316
+}

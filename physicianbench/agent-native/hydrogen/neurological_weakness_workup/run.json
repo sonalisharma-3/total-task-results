@@ -1,0 +1,11 @@
+{
+  "task": "neurological_weakness_workup",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-758b5ca4",
+  "started": "2026-12-16T23:31:17.529Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:36:08.547Z",
+  "duration_sec": 291
+}

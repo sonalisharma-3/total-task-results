@@ -1,0 +1,11 @@
+{
+  "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-a397f51b",
+  "started": "2026-12-17T02:37:41.509Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:14.555Z",
+  "seconds": 273
+}

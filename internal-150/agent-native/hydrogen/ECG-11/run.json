@@ -1,0 +1,24 @@
+{
+  "task": "ECG-11",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-hydrogen-ecg-11-fb105e",
+  "started": "2026-12-16T21:28:05.900Z",
+  "setup": "branch sandbox-e150-an-hydrogen-ecg-11-fb105e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 28,
+  "turns": 2,
+  "quota_hit": false,
+  "tool_calls": {
+    "patient_resolve": 1,
+    "ecg_list_and_triage": 1
+  },
+  "tool_calls_total": 2,
+  "answer_parsed": true
+}

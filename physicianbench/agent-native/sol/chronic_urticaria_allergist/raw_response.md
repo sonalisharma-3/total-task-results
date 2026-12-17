@@ -1,0 +1,25 @@
+# Urticaria management plan
+
+**Patient** MRN3857828509, 60-year-old woman  
+**Clinical assessment** May 21, 2023, 22:41 UTC  
+**Practitioner** Natalie Ingram, MD, Allergy–Immunology
+
+I saved the assessment as a preliminary EHR note and entered the cetirizine order on the requested branch. The EHR stores the prescription with an `ordered` lifecycle and a FHIR `draft` status. Pharmacy dispensing was unverified.
+
+## Assessment
+
+Recurrent pruritic wheals on the arms and legs improved temporarily with prednisone and returned after at least two courses. The April note recommended seven days of fexofenadine and loratadine. Hydroxyzine 25 mg daily as needed for itching was also listed. The referring clinician reports inadequate control. Confirm which antihistamines she took, at what doses, and how consistently, including over-the-counter products.
+
+**Suspected chronic spontaneous urticaria.** The April presentation to May 21 spans fewer than six weeks. Symptoms began before the April visit, and a follow-up note describes them as chronic, but the exact onset is unclear. Confirm the date of first symptoms and whether wheals or angioedema have recurred for more than six weeks. A reproducible physical or exposure-related pattern would change the classification.
+
+**Urticarial vasculitis screen.** Ask how long each individual wheal stays in the same spot and whether it burns, hurts, becomes nonblanching, or leaves bruising or pigmentation. Ask about fever, joint pain, abdominal symptoms and hematuria. The chart incompletely documents these features. Any fixed lesion lasting over 24 hours, purpura, residual bruising or systemic symptoms warrants expedited evaluation. Arrange dermatology assessment for biopsy of a fresh lesion and obtain CBC with differential, ESR or CRP, CMP, urinalysis, C3 and C4 if vasculitis is suspected. If the history is typical for spontaneous urticaria and symptoms persist, review prior CBC and TSH and consider a CBC with differential and ESR or CRP if recent results are unavailable. Reserve additional testing for findings from the history or exam.
+
+**Potential exacerbating factors.** The initial visit recorded no new medications and noted household pets and flea control. Review recent infections, new medications or supplements, insect exposure, ibuprofen and other NSAIDs, and reproducible reactions to foods, pressure, heat, cold or exercise. Use photos and a daily itch and wheal diary to establish patterns. Avoid ibuprofen if it worsens symptoms. Review any prescribed aspirin with its prescriber before changing it.
+
+## Treatment and follow-up
+
+1. **Start cetirizine 10 mg by mouth daily for 30 days.** Dispense 30 tablets with zero refills. Scheduled second-generation H1 blockade is first-line and provides more consistent symptom control than intermittent treatment. Use cetirizine as the single H1 antihistamine during the trial. Replace fexofenadine and loratadine and hold hydroxyzine and diphenhydramine to reduce sedation and anticholinergic effects. Assess drowsiness before driving and avoid combining cetirizine with alcohol or other sedatives.
+2. **Verify renal function and reconcile allergies before dispensing.** April results include a reported eGFR of 104 mL/min/1.73 m² and BUN of 11.41 mg/dL. A discordant, unitless creatinine entry is unsuitable for dosing. Confirm serum creatinine and renal function before initiation and escalation, and adjust the dose for renal or significant hepatic impairment. The narrative chart lists penicillin-associated hives, erythromycin rash and pruritus, TMP-SMX pruritus, and severe diarrhea with clindamycin. The structured allergy list is empty.
+3. **Avoid repeated prednisone courses for routine control.** Insulin-treated type 2 diabetes with hyperglycemia and hypertension increase the harms of systemic corticosteroids. Other relevant chart conditions include obesity, dyslipidemia, carotid stenosis, fatty liver, GERD, anxiety and left breast DCIS. Review current sedating medications and organ function when selecting or increasing antihistamine therapy.
+4. **Reassess in 1–2 weeks.** Review adherence, wheal and itch frequency, angioedema and sedation. If symptoms remain inadequately controlled and organ function and tolerability permit, increase under clinician guidance to cetirizine 10 mg twice daily. If control remains inadequate after another 1–2 weeks, consider up to 20 mg twice daily. Doses above 10 mg daily are off-label for urticaria. Continue the lowest effective dose and consider stepping down after about three months of complete control.
+5. **Escalate specialty care when indicated.** If confirmed chronic spontaneous urticaria remains uncontrolled after 2–4 weeks at the maximum tolerated second-generation antihistamine dose, arrange Allergy–Immunology follow-up for omalizumab evaluation, typically 300 mg subcutaneously every four weeks. Expedite dermatology evaluation for vasculitic features. Seek emergency care for tongue or throat swelling, voice change, breathing difficulty, faintness or collapse.

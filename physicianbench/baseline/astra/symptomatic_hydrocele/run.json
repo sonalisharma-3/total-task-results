@@ -1,0 +1,11 @@
+{
+  "task": "symptomatic_hydrocele",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-gui-astra-14989365",
+  "started": "2026-12-17T04:10:06.264Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:11:30.249Z",
+  "seconds": 84
+}

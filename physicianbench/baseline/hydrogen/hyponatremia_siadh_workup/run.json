@@ -1,0 +1,11 @@
+{
+  "task": "hyponatremia_siadh_workup",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-72aa4d5e",
+  "started": "2026-12-17T03:42:09.916Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:44:03.511Z",
+  "seconds": 114
+}

@@ -1,0 +1,11 @@
+{
+  "task": "travel_parasitic_infection",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-gui-hydrogen-26209dc5",
+  "started": "2026-12-17T04:16:51.313Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:18:17.984Z",
+  "seconds": 87
+}

@@ -1,0 +1,29 @@
+{
+  "task": "C7-CAUSAL-H02",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-c7-causal-h02-9b0f55",
+  "started": "2026-12-16T09:10:45.280Z",
+  "setup": "branch sandbox-e150-fable-c7-causal-h02-9b0f55 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 130,
+  "turns": 67,
+  "cost_usd": 1.8124652000000003,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 15,
+    "mcp__browser__browser_click": 18,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 28,
+    "mcp__browser__browser_wait_for": 3
+  },
+  "tool_calls_total": 66,
+  "answer_parsed": true
+}

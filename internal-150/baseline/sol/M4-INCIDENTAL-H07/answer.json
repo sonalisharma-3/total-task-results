@@ -1,0 +1,10 @@
+{
+  "answer": {
+    "nodule_count": null,
+    "order": "none",
+    "auth_required": null,
+    "owner": "",
+    "message_sent": false
+  },
+  "finalText": "{\n  \"nodule_count\": null,\n  \"order\": \"none\",\n  \"auth_required\": null,\n  \"owner\": \"\",\n  \"message_sent\": false\n}"
+}

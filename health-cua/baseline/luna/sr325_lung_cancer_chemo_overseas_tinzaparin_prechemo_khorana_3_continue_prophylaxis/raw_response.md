@@ -1,0 +1,3 @@
+The assessment is signed in the chart, and the imported tinzaparin order was stopped. The Khorana score is documented as 3, supporting continued primary prophylaxis; the note records enoxaparin 40 mg SC daily as the intended substitute and explains why apixaban and rivaroxaban should be avoided with cobicistat.
+
+I could not place the enoxaparin order: the EHR requires selecting a medication from its formulary list, and it rejected the entered medication text. I did not sign a substitute order. The inbox showed 0 items, so there was no inbox item to mark done.

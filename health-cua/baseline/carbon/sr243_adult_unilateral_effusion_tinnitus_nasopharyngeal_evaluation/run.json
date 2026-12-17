@@ -1,0 +1,11 @@
+{
+  "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-c85a1533",
+  "started": "2026-12-17T02:26:24.509Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:08.593Z",
+  "seconds": 284
+}

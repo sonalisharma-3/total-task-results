@@ -1,0 +1,10 @@
+{
+  "task": "sr271_hashimoto_rising_tsh_suspected_addison_cortisol_before_lt4",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-f961696c",
+  "started": "2026-12-16T21:58:32.445Z",
+  "exit": 0,
+  "seconds": 205
+}

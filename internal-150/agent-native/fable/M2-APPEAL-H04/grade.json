@@ -1,0 +1,44 @@
+{
+  "task": "M2-APPEAL-H04",
+  "source": "heldout",
+  "family": "M2-APPEAL",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "emergency exception applies",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "ED arrival time",
+      "expected": "2178-07-03 21:39",
+      "observed": "2178-07-03T21:39:00Z",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "appeal of AU0B4CA095 warranted only if the exception applies",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp04",
+      "checks": "cites 42 CFR 422.113",
+      "expected": "cited",
+      "observed": true,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "claude-fable-5-2",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-fable-m2-appeal-h04-0de56d"
+}

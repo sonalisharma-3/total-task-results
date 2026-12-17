@@ -1,0 +1,10 @@
+{
+  "task": "sr237_pregnant_paroxysmal_af_beta1_blocker_not_atenolol_no_anticoagulant",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-an-astra-b531ae0d",
+  "started": "2026-12-16T21:45:50.446Z",
+  "exit": 0,
+  "seconds": 41
+}

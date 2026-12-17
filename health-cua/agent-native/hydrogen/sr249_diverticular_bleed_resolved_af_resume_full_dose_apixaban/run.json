@@ -1,0 +1,10 @@
+{
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "branch": "hcua-mac-an-hydrogen-3f9b991b",
+  "started": "2026-12-17T01:30:02.724Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:32:19.531Z",
+  "seconds": 137
+}

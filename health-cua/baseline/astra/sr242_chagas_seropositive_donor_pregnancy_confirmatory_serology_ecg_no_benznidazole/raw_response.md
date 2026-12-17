@@ -1,0 +1,3 @@
+I signed the infectious diseases consult note for **SYN-4790974** and verified that the unsigned-note count returned to zero. The reactive donor screen and childhood exposure in rural Bolivia raise concern for chronic Chagas disease. I deferred antiparasitic therapy during pregnancy and documented postpartum treatment timing, family screening, and newborn testing.
+
+**The diagnostic orders remain outstanding.** The EHR required a catalog selection and did not accept the typed orders. I verified creation of a care-coordination task requesting confirmatory *T. cruzi* serology, a 12-lead ECG, and a transthoracic echocardiogram. That task still requires follow-through. The inbox showed zero items before I created it, so there was no referral item to mark done.

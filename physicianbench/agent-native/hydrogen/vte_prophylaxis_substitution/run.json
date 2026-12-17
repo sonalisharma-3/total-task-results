@@ -1,0 +1,11 @@
+{
+  "task": "vte_prophylaxis_substitution",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-90210d76",
+  "started": "2026-12-17T03:18:24.349Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:20:54.704Z",
+  "seconds": 150
+}

@@ -1,0 +1,11 @@
+{
+  "task": "diabetes_a1c_improvement",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-an-hydrogen-09aa1b8e",
+  "started": "2026-12-16T22:51:00.485Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:04:56.897Z",
+  "duration_sec": 836
+}

@@ -1,0 +1,11 @@
+{
+  "task": "pretransplant_covid_clearance",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-e1af39ad",
+  "started": "2026-12-17T03:05:50.816Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:06:34.250Z",
+  "seconds": 43
+}

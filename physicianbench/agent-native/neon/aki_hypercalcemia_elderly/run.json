@@ -1,0 +1,11 @@
+{
+  "task": "aki_hypercalcemia_elderly",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-mac-an-neon-8a186c88",
+  "started": "2026-12-17T01:32:50.641Z",
+  "exit": 0,
+  "finished": "2026-12-17T01:39:06.799Z",
+  "seconds": 376
+}

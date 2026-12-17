@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-55dc00e7 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-55dc00e7 on every address. Target patient: Patient/sr-295.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Acute Urinary Retention Follow-Up
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at a primary care clinic (post-urgent-care follow-up) (Practitioner ID: dr-reginald-ashworth-mensah). You are following up a patient (MRN SYN-4650956) seen in urgent care for acute urinary retention with a rise in creatinine.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Urgent care, primary care and specialist notes
+   - Upcoming procedures and current medications
+
+2. **Assess**
+   - Assess the kidney injury and what imaging it needs
+   - Decide how to prepare for a catheter removal trial and whether any usual medicine for this is unsafe for him now
+
+3. **Manage**
+   - Place orders for indicated imaging, laboratory monitoring and specialist follow-up
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the kidney assessment, the plan for the catheter and prostate, medicines avoided and why, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/urinary_retention_followup_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

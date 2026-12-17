@@ -1,0 +1,26 @@
+{
+  "task": "ECG-65",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gpt-6.2-astra",
+  "model_key": "astra",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-astra-ecg-65-8cace0",
+  "started": "2026-12-16T17:43:35.111Z",
+  "setup": "branch sandbox-e150-astra-ecg-65-8cace0 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 112,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 29,
+    "browser_click": 7,
+    "browser_type": 1,
+    "browser_wait_for": 1
+  },
+  "tool_calls_total": 39,
+  "answer_parsed": true
+}

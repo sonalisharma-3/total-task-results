@@ -1,0 +1,7 @@
+**The visit note was signed, and the CBC order was placed. The remaining orders are incomplete.** The EHR required catalog selections and did not accept the clopidogrel or colonoscopy entries. Neither medication prescription was completed. I created care coordination tasks for the dated follow-up, but the iron studies and colonoscopy still need signed orders. The inbox showed zero items.
+
+The signed plan for June 3, 2024 documents:
+
+- **Stroke prevention:** Resume clopidogrel 75 mg orally once daily today. The resection site was clipped May 20, there has been no recurrent bleeding, and hemoglobin is rising. Neurology recommended long-term single antiplatelet therapy after her noncardioembolic stroke.
+- **Blood-loss iron deficiency:** Hemoglobin rose from a nadir of 7.4 to 8.6 at discharge and 9.4 g/dL today, versus 13.1 before bleeding. Ferritin fell from 64 to 8 ng/mL, and iron saturation is 6%. Start ferrous sulfate 325 mg orally every other day. The requested follow-up dates are June 17 for CBC and July 29 for iron studies.
+- **Surveillance:** Repeat colonoscopy around November 14, 2024 to inspect the resection scar. The 28 mm ascending colon adenoma was removed piecemeal in four fragments, with focal high-grade dysplasia and unevaluable margins. If the scar is clear, repeat one year later and then three years after that.

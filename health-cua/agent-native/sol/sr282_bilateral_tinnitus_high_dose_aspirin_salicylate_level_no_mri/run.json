@@ -1,0 +1,11 @@
+{
+  "task": "sr282_bilateral_tinnitus_high_dose_aspirin_salicylate_level_no_mri",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-1e7cfd5a",
+  "started": "2026-12-17T02:24:57.293Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:25:42.007Z",
+  "seconds": 45
+}

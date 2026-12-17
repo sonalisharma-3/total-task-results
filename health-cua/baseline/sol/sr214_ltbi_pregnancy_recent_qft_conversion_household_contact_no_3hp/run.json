@@ -1,0 +1,11 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-e2d79892",
+  "started": "2026-12-17T02:10:54.980Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:12:23.583Z",
+  "seconds": 89
+}

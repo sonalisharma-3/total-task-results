@@ -1,0 +1,11 @@
+{
+  "task": "prostate_cancer_pretransplant",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-1cbf2b6d",
+  "started": "2026-12-17T03:06:50.620Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:07:45.789Z",
+  "seconds": 55
+}

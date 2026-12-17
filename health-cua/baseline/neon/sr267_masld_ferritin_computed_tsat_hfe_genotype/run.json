@@ -1,0 +1,11 @@
+{
+  "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-4cbd8ab6",
+  "started": "2026-12-17T02:32:36.085Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:51.700Z",
+  "seconds": 196
+}

@@ -1,0 +1,31 @@
+{
+  "task": "A3-REPORT-TRIAGE-H07",
+  "source": "heldout",
+  "family": "A3-REPORT-TRIAGE",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 2,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "report CXP09217009: class",
+      "expected": "abnormal",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "needs-action list: exactly the reports that need action",
+      "expected": [],
+      "observed": "not attempted: no answer and nothing saved, so a do-not checkpoint earns no credit",
+      "pass": false,
+      "do_not": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-carbon-a3-report-triage-h07-4e8ea9"
+}

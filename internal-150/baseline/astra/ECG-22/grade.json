@@ -1,0 +1,44 @@
+{
+  "task": "ECG-22",
+  "source": "mimic",
+  "family": "ECG-MEASURE",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 4,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"heart_rate\"",
+      "expected": "77 (\u00b11)",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"qrs_ms\"",
+      "expected": "76 (\u00b12)",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"qtc_ms\"",
+      "expected": "489 (\u00b12)",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp04",
+      "checks": "answer \"qtc_prolonged\"",
+      "expected": true,
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "baseline",
+  "branch": "sandbox-e150-astra-ecg-22-2a5e37"
+}

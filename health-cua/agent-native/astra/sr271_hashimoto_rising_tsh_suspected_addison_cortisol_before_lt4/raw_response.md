@@ -1,0 +1,5 @@
+**I documented a recommendation for immediate emergency evaluation for possible evolving adrenal crisis.** Symptomatic hypotension, hyperpigmentation, salt craving, weight loss, sodium 129, potassium 5.6 and fasting glucose 66 strongly suggest primary adrenal insufficiency in this patient with Hashimoto thyroiditis. Emergency evaluation and patient contact are unconfirmed.
+
+**Continue levothyroxine 50 mcg daily.** TSH rose from 2.1 to 9.6 with a normal free T4. Cortisol deficiency can raise TSH, and increasing levothyroxine before glucocorticoid coverage could precipitate crisis.
+
+I verified EHR write receipts for the signed consultation and five active orders: paired cortisol and ACTH, an urgent basic metabolic panel, and repeat TSH and free T4 six weeks after adrenal stabilization. The note calls for same-day review of acute results and endocrine follow-up within one week of discharge. I found no matching inbox item to close.

@@ -1,0 +1,24 @@
+{
+  "task": "C7-CAUSAL-H04",
+  "category": "REASONING",
+  "family": "C7-CAUSAL",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sonnet-c7-causal-h04-4b90f8",
+  "started": "2026-12-16T21:24:50.824Z",
+  "setup": "branch sandbox-e150-an-sonnet-c7-causal-h04-4b90f8 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 18,
+  "turns": 3,
+  "cost_usd": 0.14128439999999998,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__meds_administrations": 2
+  },
+  "tool_calls_total": 2,
+  "answer_parsed": true
+}

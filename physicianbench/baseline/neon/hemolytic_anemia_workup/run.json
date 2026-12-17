@@ -1,0 +1,11 @@
+{
+  "task": "hemolytic_anemia_workup",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-95596fdb",
+  "started": "2026-12-17T03:40:16.318Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:45:15.746Z",
+  "seconds": 299
+}

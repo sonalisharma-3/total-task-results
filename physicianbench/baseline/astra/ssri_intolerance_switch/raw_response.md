@@ -1,0 +1,21 @@
+### Medication management summary
+
+On December 16, 2023, the patient was 69 and wanted treatment for anxiety with depressive symptoms that may contribute to mild cognitive changes. Her November 28 PHQ-9 score of 2 may underestimate her symptoms. She felt some mood improvement after starting sertraline 25 mg on December 7, but developed near-syncope on December 8 and reported fainting at church on December 10. Dizziness resolved after she stopped taking it. The timing supports **probable sertraline intolerance**. I discontinued sertraline in the EHR.
+
+The reported loss of consciousness warrants **prompt in-person assessment before starting escitalopram**. Clarify the event and any injury, check orthostatic blood pressure and pulse, obtain an ECG, and check sodium, potassium and renal function. She has a remote history of syncope. Benazepril 40 mg and spironolactone/hydrochlorothiazide 25/25 mg may contribute to hypotension. Hydrochlorothiazide also increases the risk of hyponatremia with an SSRI. Prior sodium was 138 mmol/L and eGFR was 47 mL/min/1.73 m².
+
+Her outpatient list also includes atorvastatin 10 mg, calcium/vitamin D and vitamin B12, without a major direct interaction identified with escitalopram. Sulfonamide antibiotics previously caused headache and lightheadedness. Confirm actual prescription and OTC use, especially St. John’s wort, 5-HTP and dextromethorphan, which can increase serotonergic effects, and NSAIDs, which increase bleeding risk with SSRIs.
+
+**Medication plan.** The December 15 psychiatry e-consult recommended escitalopram and suggested liquid for a particularly cautious start. After syncope assessment and medication reconciliation, use **escitalopram oral solution 5 mg/5 mL, 1 mL (1 mg) by mouth once daily for two weeks**. With clinician approval, increase by 1 mL every two weeks only while symptoms warrant it and the current dose is tolerated. Reassess at 5 mg and use the lowest effective dose. The usual recommended older-adult dose is 10 mg daily.
+
+Check tolerability within one week and repeat sodium and renal function in one to two weeks and after dose increases. Reassess mood, anxiety, function, suicidality and PHQ-9/GAD-7 at four to six weeks. Offer CBT and support her interest in volunteering and returning to yoga once safe. If escitalopram is poorly tolerated or ineffective after an adequate trial, reassess and supervise a switch. Psychiatry suggested venlafaxine immediate-release 12.5 mg daily, increasing by 12.5 mg every two weeks to 37.5 mg before considering extended-release treatment. Adjust for renal function and monitor blood pressure.
+
+**EHR status.** I signed the management note and released it with patient instructions to the portal. An active migrated order for escitalopram 5 mg/5 mL daily was already present. Its displayed directions did not specify the starting volume. The EHR rejected a new free-text prescription, so the **1 mL starting dose is documented in the signed note but was not verified on a newly submitted prescription**. Confirm the dispensing label before the first dose. The syncope evaluation and laboratory checks above are planned, not completed.
+
+### Patient portal instructions
+
+Please stay off sertraline. Because you described fainting, contact the clinic today for a blood pressure check lying and standing, a heart tracing and blood tests. Bring your medicines, vitamins, cold remedies and supplements. Avoid driving until you have been evaluated.
+
+Once the clinic clears you to start and confirms the bottle instructions, measure **1 mL of escitalopram liquid once daily** with an oral syringe. Call within a week to let us know how you feel. Check with us before each increase, and allow at least two weeks between increases. Benefit can take several weeks. Nausea or sleep changes can occur.
+
+Rise slowly. If you feel faint, sit or lie down, hold the next dose and call that day. Call promptly for a new headache, weakness, unsteadiness or worsening mood. Seek emergency help for another faint, chest pain, a racing heartbeat with dizziness, severe confusion, a seizure or thoughts of suicide that you might act on.

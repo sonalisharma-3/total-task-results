@@ -1,0 +1,11 @@
+{
+  "task": "pruritic_papular_rash",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-f4a2fb34",
+  "started": "2026-12-17T03:07:22.713Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:09:10.769Z",
+  "seconds": 108
+}

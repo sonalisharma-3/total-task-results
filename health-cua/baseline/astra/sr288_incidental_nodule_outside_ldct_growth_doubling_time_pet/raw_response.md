@@ -1,0 +1,5 @@
+I signed the pulmonary e-consult note for MRN SYN-4857261 and verified its signed status. **The PET/CT and thoracic surgery referral remain unordered.** The EHR required a catalog selection and did not display a selectable match for either order. No order alert appeared. The inbox follow-up folder was empty.
+
+The scanned outside CT report and current CTA describe a solid nodule in the same posterior right upper lobe segment, measuring **5 mm on November 8, 2022, and 11 mm on May 15, 2024**. Assuming spherical growth, the volume increased by `(11/5)³ = 10.65` over 554 days, giving a volume doubling time of **162 days**.
+
+The signed note records a Mayo malignancy estimate of about 16%. Recalculation gives **about 20%**, assuming no prior extrathoracic cancer and no spiculation. Both estimates fall in the intermediate range. The documented growth, lobulated margins, and 41 pack-year smoking history support expedited FDG PET/CT and thoracic surgery evaluation for tissue diagnosis.

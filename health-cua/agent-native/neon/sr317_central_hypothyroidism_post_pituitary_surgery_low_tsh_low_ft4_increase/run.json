@@ -1,0 +1,10 @@
+{
+  "task": "sr317_central_hypothyroidism_post_pituitary_surgery_low_tsh_low_ft4_increase",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-bc36afba",
+  "started": "2026-12-16T22:18:09.116Z",
+  "exit": 0,
+  "seconds": 155
+}

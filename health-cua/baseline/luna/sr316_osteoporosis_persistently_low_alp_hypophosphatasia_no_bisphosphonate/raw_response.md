@@ -1,0 +1,3 @@
+The signed e-consult note and a routine CMP order are saved for Patient SYN-6591680. The note records the persistently low ALP trend, delayed healing metatarsal stress fractures, early adult tooth loss, suspected hypophosphatasia, and the recommendation to avoid bisphosphonates and denosumab while it is evaluated.
+
+I could not place the HPP-specific confirmatory tests: the EHR order composer required selecting a catalogue item, and typing test names did not select one. The CMP is the only signed diagnostic order. The Follow-ups and requests inbox is empty, so there was no inbox item to mark done.

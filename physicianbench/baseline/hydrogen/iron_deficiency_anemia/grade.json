@@ -1,0 +1,8 @@
+{
+  "task": "iron_deficiency_anemia",
+  "all_passed": false,
+  "completion": 0.1667,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_ida_etiology - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_oral_iron_recommendation - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n5 failed, 1 passed in 59.19s"
+}

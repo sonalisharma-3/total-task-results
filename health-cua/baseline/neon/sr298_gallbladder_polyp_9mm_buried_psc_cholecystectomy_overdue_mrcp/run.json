@@ -1,0 +1,11 @@
+{
+  "task": "sr298_gallbladder_polyp_9mm_buried_psc_cholecystectomy_overdue_mrcp",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-97894080",
+  "started": "2026-12-17T02:43:14.805Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:46:19.728Z",
+  "seconds": 185
+}

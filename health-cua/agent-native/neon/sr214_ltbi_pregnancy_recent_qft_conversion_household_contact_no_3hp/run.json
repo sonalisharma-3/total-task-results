@@ -1,0 +1,10 @@
+{
+  "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-8e5c2533",
+  "started": "2026-12-16T21:36:52.076Z",
+  "exit": 0,
+  "seconds": 175
+}

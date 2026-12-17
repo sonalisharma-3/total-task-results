@@ -1,0 +1,5 @@
+Reviewed the patient’s CBC, ferritin, hemoglobin fractions, pregnancy dating, and partner history. The findings favor alpha-thalassemia trait: ferritin is 62 ng/mL, while MCV is 70 fL with RBC 5.3 × 10⁶/µL and normal RDW. HbA 97.2%, HbA2 2.4%, and HbF 0.4% make beta-thalassemia trait and common structural variants unlikely, but do not exclude alpha-thalassemia.
+
+Placed and signed two urgent active orders: maternal HBA1/HBA2 molecular testing and prenatal genetic counseling/MFM consultation. The signed note documents fetal risks conditional on the maternal result, partner genotype confirmation, and time-sensitive CVS counseling at approximately 11 weeks’ gestation: [assessment and plan](http://localhost:5350/?branch=hcua-v2-an-luna-0e58ef9c).
+
+Verified both orders are active and the note is final. The EHR inbox shows zero items, so there was nothing to mark done.

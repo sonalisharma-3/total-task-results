@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "hyperkalemia": false,
+    "max_potassium": 4,
+    "result_count": 4
+  },
+  "finalText": "{\"hyperkalemia\": false, \"max_potassium\": 4.0, \"result_count\": 4}"
+}

@@ -1,0 +1,3 @@
+The assessment and plan is signed in the chart, and an urgent care task was created for endoscopy scheduling. It requests expedited colonoscopy with ileoscopy and right and left colon biopsies.
+
+I could not place a signed procedure order: the EHR order catalog is limited to labs, imaging, and ECG, and rejected free text for colonoscopy. The inbox had no patient messages or follow-up requests to mark done. The signed note and care task persisted.

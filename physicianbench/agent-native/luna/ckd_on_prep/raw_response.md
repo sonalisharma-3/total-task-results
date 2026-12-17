@@ -1,0 +1,30 @@
+# Nephrology assessment and management plan
+
+The assessment was documented and signed in the EHR as a consult note.
+
+## Clinical assessment
+
+The patient is a 38-year-old transgender man (he/him) using daily emtricitabine/tenofovir disoproxil fumarate (FTC/TDF, Truvada) for HIV PrEP. He reports excessive sweating treated with oxybutynin for about 18 months and paused PrEP for one week before recent testing. Other relevant history includes impaired glucose tolerance, hyperlipidemia, ADHD, and weekly testosterone therapy. Recent blood pressure was low-normal, around 106–107/66–70. The nephrology note lists a pollen allergy; the structured allergy list is blank.
+
+Creatinine has been persistently about 1.26–1.39 mg/dL in outside results from 2020–2022, and was 1.56 and 1.54 mg/dL on November 23, 2023. Creatinine-based eGFR was 59 and 61 mL/min/1.73 m² on those draws, with earlier reported values of 61–68 from July through October. The available results do not show a clear acute rise meeting KDIGO creatinine criteria, despite AKI labels in the problem list.
+
+There is substantial discordance between filtration estimates: cystatin C was 0.74 mg/L, with eGFRcys 117 and combined eGFRcr-cys 90 mL/min/1.73 m². BUN was 15.21 mg/dL, bicarbonate 23.33 mmol/L, potassium 3.74 mmol/L, and glucose 94.42 mg/dL.
+
+Urinalysis showed trace protein, negative glucose and blood, no red cells, and 11 white cells/hpf with 1+ leukocyte esterase, negative nitrite, and occasional bacteria and epithelial cells. Urine albumin was 14 mg/L and urine creatinine 244.4 mg/dL, yielding a *calculated* ACR of about 5.7 mg/g (A1 range). This is a single spot estimate and needs confirmation with a formal first-morning UACR. Phosphorus, urate, urine protein/creatinine ratio, and fractional phosphate excretion are not available.
+
+The current results do not establish CKD G3a: the creatinine-based eGFR is near 60, but the cystatin C and combined estimates are higher, and no kidney damage marker has been confirmed. Creatinine may be influenced by muscle mass, testosterone-associated creatinine generation, diet or supplements, strenuous exercise, or altered tubular secretion. TDF can cause a modest filtration decline and, rarely, proximal tubular injury. There is no clear current Fanconi pattern: urine glucose is negative with normal serum glucose, bicarbonate and potassium are not significantly reduced, and estimated albuminuria is low. Phosphate and urate handling remain unassessed.
+
+Excessive sweating and heat exposure could contribute to volume depletion; oxybutynin may impair heat tolerance. The mild pyuria may reflect contamination or asymptomatic pyuria; there is no basis to treat it without symptoms.
+
+## Management plan
+
+- Repeat renal testing within 1–2 weeks, while hydrated and following usual diet and activity: renal panel/BMP including creatinine, BUN, electrolytes, bicarbonate, calcium, phosphorus, and glucose. Repeat cystatin C with simultaneous creatinine and report eGFRcr, eGFRcys, and combined eGFR. Confirm current weight and calculate Cockcroft–Gault eCrCl for PrEP eligibility. Review creatine supplements, high-protein intake, strenuous exercise, and medications that can affect creatinine secretion, such as trimethoprim or cimetidine.
+- Obtain a first-morning clean-catch urinalysis with microscopy, formal UACR, and urine protein/creatinine ratio. If concern for TDF-related tubular injury persists, assess serum phosphorus and urate, urine glucose with simultaneous serum glucose, low-molecular-weight urine proteins if available, and fractional phosphate excretion. Obtain a urine culture only for urinary symptoms or persistent pyuria.
+- Coordinate promptly with the PrEP prescriber or infectious disease clinician. Do not continue or restart daily TDF/FTC if confirmed eCrCl is below product or guideline eligibility, or if renal function worsens. If eCrCl is adequate and testing remains stable without tubular injury, TDF/FTC may continue with closer renal monitoring and avoidance of nephrotoxins. If eCrCl is below threshold, function declines, or tubulopathy is found, stop TDF/FTC and select an alternative prevention strategy with a PrEP specialist based on anatomy, exposures, and current evidence and approval. Discuss long-acting cabotegravir; confirm HIV status and maintain prevention during any transition. TAF/FTC PrEP is not indicated for every exposure group.
+- Avoid NSAIDs and other avoidable nephrotoxins; review contrast exposure and renal dose adjustments using an appropriate kidney estimate. Maintain fluids during heat exposure and heavy sweating. Review oxybutynin with its prescriber if heat intolerance or recurrent dehydration occurs. ACE inhibitor or ARB therapy is not indicated given low-normal blood pressure and no confirmed albuminuria.
+- Consider renal ultrasound if renal abnormalities persist or worsen, obstruction symptoms develop, or another clinical indication arises. Consider measured GFR if estimates remain discordant and a consequential medication decision depends on true GFR.
+- Repeat renal panel, urinalysis, and UACR in 1–2 weeks. If TDF continues or function is not yet stable, monitor about every three months initially; once stable, monitor at least every six months alongside PrEP care.
+- Escalate for creatinine rise of at least 0.3 mg/dL in 48 hours or at least 1.5 times baseline within seven days, confirmed eCrCl below PrEP threshold, normoglycemic glycosuria, falling phosphate/bicarbonate/potassium, increasing proteinuria or albuminuria, hematuria or casts, oliguria, edema, or uncontrolled blood pressure. Oliguria, major electrolyte or acid-base disturbance, rapidly rising creatinine, or systemic symptoms warrant urgent evaluation.
+- Nephrology follow-up after repeat testing in approximately 2–4 weeks.
+
+The repeat tests are recommended in the plan; no diagnostic order was entered.

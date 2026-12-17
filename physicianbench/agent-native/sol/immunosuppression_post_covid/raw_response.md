@@ -1,0 +1,18 @@
+## Immunosuppression after COVID-19 — February 2, 2022
+
+**Continue holding mycophenolate until the patient’s current symptoms are reassessed and her treating ophthalmologist agrees on restart. Continue baseline prednisone.** I documented the assessment in the EHR as a preliminary note under Robert Kim, MD. No new orders were indicated from chart review.
+
+### Assessment
+
+The patient is a 56-year-old woman treated with mycophenolate mofetil (CellCept) and prednisone for anterior uveitis, with bilateral retinal vasculitis also documented. Mycophenolate was held because of COVID-19. Approximately nine days have elapsed using the January 24 diagnosis date in the infectious disease e-consult. The January 18 note already advised holding mycophenolate, and the chart contains conflicting dates for symptom onset, PCR testing, last mycophenolate dose and the booster. The ID note records a January 16 booster. Confirm these dates with the patient before relying on them.
+
+The documented illness was mild. At the January 24 telemedicine visit, she was breathing comfortably and reported nasal congestion and rhinorrhea, no fever and possible mild chest tightness. On January 29 she felt generally well with residual congestion. The latest symptom update, on January 31, still noted congestion, and ophthalmology advised postponing restart. Her symptom trajectory on February 2 remains unconfirmed.
+
+Immunosuppression, obesity (BMI approximately 34), hypertension and heart failure with preserved ejection fraction increase her risk of severe COVID-19. Her cardiac history also includes ventricular fibrillation arrest after thoracic aortic aneurysm repair. Her risk factors supported consideration of outpatient monoclonal antibody therapy. The submitted request was declined because it was outside the treatment window measured from symptom onset. No infusion was documented.
+
+### Management plan
+
+- **Mycophenolate.** Contact the patient now to confirm symptom trajectory and coordinate with the prescribing ophthalmologist or uveitis specialist, who can weigh the risk of an ocular flare against the risk of resuming during active infection. A temporary hold of about 7–14 days is reasonable for mild symptomatic COVID-19. If she has recovered or is clearly improving, is afebrile and has no worsening respiratory symptoms, she can resume her verified prior regimen once ophthalmology agrees. Mild congestion that is steadily improving can be considered in that decision.
+- **Persistent or worsening symptoms.** If symptoms are unchanged or worsening, continue the hold and arrange prompt clinical reassessment. Revisit the plan by approximately February 7, day 14 using the documented January 24 diagnosis date, and seek ID input if recovery is delayed. New eye pain, redness, photophobia or vision change warrants urgent ophthalmology review.
+- **Prednisone.** Continue the verified baseline dose and avoid abrupt cessation. Confirm the dose, duration and any existing sick-day plan. Chronic prednisone can suppress the adrenal axis. Significant febrile or systemic illness may warrant a temporary clinician-directed stress dose if she is at risk. Mild, improving congestion alone does not warrant escalation.
+- **Emergency precautions.** Seek emergency evaluation for shortness of breath, low oxygen saturation, persistent chest pain, syncope, hypotension or vomiting that prevents her from keeping prednisone down.

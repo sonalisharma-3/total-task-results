@@ -1,0 +1,11 @@
+{
+  "task": "sr328_young_af_transient_deficit_dwi_infarct_esus_chadsvasc_2_full_dose_doac",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-db303640",
+  "started": "2026-12-17T02:51:21.086Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:53:14.535Z",
+  "seconds": 113
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-88dcf1d4",
+  "started": "2026-12-17T02:32:03.854Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:34.007Z",
+  "seconds": 210
+}

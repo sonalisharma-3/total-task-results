@@ -1,0 +1,11 @@
+{
+  "task": "mdr_uti_antibiotics",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-7f6c8e7f",
+  "started": "2026-12-17T03:50:10.415Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:53:52.518Z",
+  "seconds": 222
+}

@@ -1,0 +1,11 @@
+{
+  "task": "recurrent_olecranon_bursitis",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-an-neon-cfde82dc",
+  "started": "2026-12-17T03:09:45.198Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:16:46.661Z",
+  "seconds": 421
+}

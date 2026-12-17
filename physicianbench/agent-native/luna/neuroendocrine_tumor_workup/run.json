@@ -1,0 +1,11 @@
+{
+  "task": "neuroendocrine_tumor_workup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-98696110",
+  "started": "2026-12-17T03:00:01.724Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:01:36.456Z",
+  "seconds": 95
+}

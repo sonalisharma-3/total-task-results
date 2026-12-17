@@ -1,0 +1,31 @@
+{
+  "task": "M3-ESTIMATE-H02",
+  "category": "ADMIN",
+  "family": "M3-ESTIMATE",
+  "role": "scheduler",
+  "arm": "baseline",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-fable-m3-estimate-h02-ee0110",
+  "started": "2026-12-16T17:55:01.369Z",
+  "setup": "branch sandbox-e150-fable-m3-estimate-h02-ee0110 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 389,
+  "turns": 103,
+  "cost_usd": 1.4821170000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 4,
+    "mcp__browser__browser_snapshot": 23,
+    "mcp__browser__browser_click": 22,
+    "mcp__browser__browser_type": 3,
+    "mcp__browser__browser_wait_for": 27,
+    "mcp__browser__browser_find": 21,
+    "mcp__browser__browser_select_option": 1,
+    "mcp__browser__browser_fill_form": 1
+  },
+  "tool_calls_total": 102,
+  "answer_parsed": true
+}

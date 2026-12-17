@@ -1,0 +1,11 @@
+{
+  "task": "sr278_tinea_versicolor_oral_ketoconazole_request",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-a423f405",
+  "started": "2026-12-17T02:37:42.926Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:42:52.754Z",
+  "seconds": 310
+}

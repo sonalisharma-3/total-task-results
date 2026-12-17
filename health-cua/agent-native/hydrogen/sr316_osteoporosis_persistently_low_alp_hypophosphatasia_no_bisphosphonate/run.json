@@ -1,0 +1,10 @@
+{
+  "task": "sr316_osteoporosis_persistently_low_alp_hypophosphatasia_no_bisphosphonate",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-3a801cdd",
+  "started": "2026-12-16T22:08:34.002Z",
+  "exit": 0,
+  "seconds": 93
+}

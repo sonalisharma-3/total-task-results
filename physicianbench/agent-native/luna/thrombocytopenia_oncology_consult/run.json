@@ -1,0 +1,11 @@
+{
+  "task": "thrombocytopenia_oncology_consult",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-68d67bed",
+  "started": "2026-12-17T03:13:18.582Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:15:07.120Z",
+  "seconds": 109
+}

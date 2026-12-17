@@ -1,0 +1,28 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-hydrogen-57eb5312 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-hydrogen-57eb5312 on every address. Target patient: Patient/sr-246.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Pruritic Papular Rash Evaluation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a family physician at an outpatient family medicine clinic (Practitioner ID: dr-ambrose-kettering). A patient (MRN SYN-0059342) presents with a 2-day history of an itchy rash. On examination you observe scattered 3-6 mm follicular erythematous papules and pustules on the trunk, buttocks and proximal thighs, densest in the area covered by his swimsuit; no fluctuance, cellulitis or lymphadenopathy; temperature 36.9 C.
+
+## Your Task
+
+1. **Review the patient's history**
+   - Review exposures, contacts, symptoms, medications and allergies
+
+2. **Make a diagnosis**
+   - Identify the most likely cause of the rash and its expected course
+
+3. **Develop the treatment plan**
+   - Decide whether any medication order is indicated; if so, place it with dose, frequency and route
+
+4. **Document your assessment**
+   - Document the diagnosis, the treatment decision including the patient's request, and return precautions
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/pruritic_rash_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

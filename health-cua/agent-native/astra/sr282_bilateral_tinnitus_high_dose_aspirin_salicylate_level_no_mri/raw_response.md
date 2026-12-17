@@ -1,0 +1,5 @@
+The audiogram showed **symmetric mild sensorineural hearing loss**, 30–35 dB in both ears. The bilateral, nonpulsatile tinnitus and muffled hearing began after aspirin use reached approximately 3.9 g/day. **Salicylate ototoxicity is the most likely cause.** Imaging is not indicated given the symmetric findings and normal neurologic examination.
+
+I discontinued aspirin and verified active stat orders for a serum salicylate level, basic metabolic panel, and arterial blood gas. The signed note recommends **immediate emergency department evaluation and poison center consultation** for possible chronic salicylate toxicity, followed by hearing reassessment within 48–72 hours. Patient contact and transfer are unconfirmed.
+
+The assessment was verified as final. The chart contained no inbox task to close.

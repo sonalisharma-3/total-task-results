@@ -1,0 +1,15 @@
+## Clinical assessment
+
+The patient is a 32-year-old woman with heterozygous prothrombin (Factor II/G20210A) mutation and a prior DVT in 2006 after a knee injury. She reports six months of once-daily certoparin treatment with specialist follow-up. Since then, she has used certoparin 3,000 anti-Xa IU for long-haul flights and illness requiring bed rest of at least one day; she reports no recurrent VTE while using this approach. She travels frequently and has several upcoming long-distance flights.
+
+Her VTE risk during prolonged travel or immobility is increased by the prior DVT, inherited thrombophilia, and strong family history: both grandfathers reportedly had multiple DVTs, a cousin has the same mutation, and her grandmother may be a carrier. These family details are documented in the clinical history; there is no structured FamilyMemberHistory record. The available history supports prophylaxis during selected high-risk periods; it does not establish a need for continuous anticoagulation between those periods.
+
+No active bleeding or concurrent anticoagulant or antiplatelet is documented. The medication list includes levothyroxine, vitamins B12 and D, and magnesium; the ibuprofen order is remote. The clinical note reports no known drug allergies, but structured allergy status is undocumented, so it should be reconciled. Recent renal function and CBC/platelets are not available in the structured chart. A prior note records weight 68.7 kg and BMI 21.4. Confirm renal function, platelet count, bleeding/HIT history, pregnancy status, and recent neuraxial procedures before use; review dosing if CrCl is below 30 mL/min.
+
+## Medication and plan
+
+I ordered **enoxaparin 40 mg/0.4 mL prefilled syringe, inject 40 mg subcutaneously every 24 hours during selected high-risk periods**. For air travel, the order directs the first dose 2–4 hours before departure, then every 24 hours only while prolonged travel or immobility persists, stopping when fully mobile. Quantity is 10 syringes with no refills. This is standard adult **prophylactic** dosing, not treatment dosing. The order is in draft status pending pharmacist verification before activation.
+
+Counseling documented: use mobility, calf exercises, aisle walking when feasible, and hydration during travel; rotate injection sites, avoid rubbing them, and dispose of sharps safely. Avoid aspirin or NSAIDs unless specifically approved, and discuss enoxaparin before procedures, dental work, pregnancy, or spinal/epidural anesthesia. Seek urgent care for significant or persistent bleeding, black or bloody stools or urine, vomiting blood, severe headache, weakness, or a fall/head injury. New unilateral leg swelling or pain, sudden shortness of breath, chest pain, or hemoptysis warrants urgent evaluation.
+
+The assessment and counseling note was saved and signed in the EHR. The enoxaparin prescription was placed on the patient’s chart and remains pending pharmacist verification.

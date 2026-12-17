@@ -1,0 +1,10 @@
+{
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-feb94785",
+  "started": "2026-12-16T21:40:35.623Z",
+  "exit": 0,
+  "seconds": 107
+}

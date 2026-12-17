@@ -1,0 +1,11 @@
+{
+  "task": "sr281_fascioliasis_watercress_peru_triclabendazole_not_praziquantel",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-91413d75",
+  "started": "2026-12-17T02:37:45.122Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:39:16.385Z",
+  "seconds": 91
+}

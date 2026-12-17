@@ -1,0 +1,29 @@
+{
+  "task": "REASONING-27",
+  "category": "REASONING",
+  "family": "RULE-HBDROP",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "opus",
+  "model_key": "opus",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-opus-reasoning-27-34a27d",
+  "started": "2026-12-16T18:34:21.880Z",
+  "setup": "branch sandbox-e150-opus-reasoning-27-34a27d ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 106,
+  "turns": 30,
+  "cost_usd": 0.27062559999999997,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 10,
+    "mcp__browser__browser_click": 5,
+    "mcp__browser__browser_snapshot": 10,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_wait_for": 2
+  },
+  "tool_calls_total": 29,
+  "answer_parsed": true
+}

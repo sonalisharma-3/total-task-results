@@ -1,0 +1,11 @@
+{
+  "task": "sr331_masld_h63d_homozygote_r2star_liver_iron_overload_phlebotomy_elastography",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-c6c4705d",
+  "started": "2026-12-17T02:52:10.308Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:54:03.352Z",
+  "seconds": 113
+}

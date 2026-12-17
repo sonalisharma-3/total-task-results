@@ -1,0 +1,10 @@
+{
+  "task": "sr285_new_af_buried_hcm_echo_carbamazepine_warfarin",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-f35d7880",
+  "started": "2026-12-16T22:16:07.018Z",
+  "exit": 0,
+  "seconds": 50
+}

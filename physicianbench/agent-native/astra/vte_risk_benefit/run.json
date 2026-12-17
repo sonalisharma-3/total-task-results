@@ -1,0 +1,11 @@
+{
+  "task": "vte_risk_benefit",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v2-an-astra-48c9cf08",
+  "started": "2026-12-17T03:18:25.982Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:19:35.608Z",
+  "seconds": 70
+}

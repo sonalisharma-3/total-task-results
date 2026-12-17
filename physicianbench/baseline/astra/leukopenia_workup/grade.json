@@ -1,0 +1,8 @@
+{
+  "task": "leukopenia_workup",
+  "all_passed": false,
+  "completion": 0.1667,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_differential_interpretation\nFAILED tests/test_outputs.py::test_checkpoint_cp4_workup_completeness_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp5_monitoring_plan - Assertion...\n5 failed, 1 passed in 79.99s (0:01:19)"
+}

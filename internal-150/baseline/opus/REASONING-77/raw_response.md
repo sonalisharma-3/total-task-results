@@ -1,0 +1,1 @@
+Checking whether the EHR finally loaded after the server errors.

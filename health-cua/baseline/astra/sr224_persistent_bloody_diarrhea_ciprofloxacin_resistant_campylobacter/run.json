@@ -1,0 +1,11 @@
+{
+  "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-06bbca31",
+  "started": "2026-12-17T02:16:58.697Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:19:10.012Z",
+  "seconds": 131
+}

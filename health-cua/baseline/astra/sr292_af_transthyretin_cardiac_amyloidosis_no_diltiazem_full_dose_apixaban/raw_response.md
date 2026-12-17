@@ -1,0 +1,7 @@
+I signed the cardiology e-consult for **Patient/sr-292, MRN SYN-0049259**, and verified its signed status. **The apixaban prescription and specialty referrals remain unsigned.** The EHR rejected the prescription and referral entries because they did not match selectable catalog items. I created a primary-care coordination task for prompt follow-through. The inbox showed no patient message to mark done.
+
+The outside PYP scan showed grade 3 myocardial uptake. Serum and urine immunofixation were negative, and the free light-chain ratio was normal. Together with the echo findings, these establish **transthyretin cardiac amyloidosis**.
+
+I recommended **apixaban 5 mg orally twice daily** for persistent AF. At age 78, weight 79 kg, and creatinine 1.12 mg/dL, the patient meets none of the dose-reduction criteria. He reported no prior bleeding. Aspirin alone would provide inadequate stroke prevention.
+
+I recommended avoiding diltiazem and verapamil given amyloid physiology and BP 104/66, avoiding routine digoxin because of toxicity risk, and deferring beta blockade given an overnight rate of 41 bpm and a 2.9-second pause. The signed plan calls for prompt amyloidosis and electrophysiology review and clinical reassessment within 1–2 weeks.

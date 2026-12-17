@@ -1,0 +1,10 @@
+{
+  "task": "sr315_chronic_cough_nitrofurantoin_lung_toxicity_hrct_vaginal_estrogen",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-ca4fd587",
+  "started": "2026-12-16T22:08:01.971Z",
+  "exit": 0,
+  "seconds": 59
+}

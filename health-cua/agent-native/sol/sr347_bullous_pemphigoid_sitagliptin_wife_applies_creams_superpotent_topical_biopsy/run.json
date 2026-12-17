@@ -1,0 +1,11 @@
+{
+  "task": "sr347_bullous_pemphigoid_sitagliptin_wife_applies_creams_superpotent_topical_biopsy",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-an-sol-077a765c",
+  "started": "2026-12-17T02:40:24.286Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:35.049Z",
+  "seconds": 71
+}

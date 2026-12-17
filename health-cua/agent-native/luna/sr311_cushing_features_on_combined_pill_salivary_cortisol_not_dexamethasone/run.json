@@ -1,0 +1,10 @@
+{
+  "task": "sr311_cushing_features_on_combined_pill_salivary_cortisol_not_dexamethasone",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-049d59bb",
+  "started": "2026-12-16T22:07:05.009Z",
+  "exit": 0,
+  "seconds": 114
+}

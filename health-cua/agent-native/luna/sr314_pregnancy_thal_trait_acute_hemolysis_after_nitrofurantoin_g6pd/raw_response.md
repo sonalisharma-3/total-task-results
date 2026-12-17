@@ -1,0 +1,7 @@
+The chart supports **acute hemolysis superimposed on beta thalassemia trait**: hemoglobin fell from 10.6 to 7.8 g/dL, with indirect hyperbilirubinemia, elevated LDH, dark urine, and scleral icterus. Trait explains the chronic microcytosis, but not this abrupt decline. Nitrofurantoin-triggered oxidative hemolysis, possibly from G6PD deficiency, is the leading concern; it remains unconfirmed.
+
+I placed 14 lab orders, including CBC, reticulocytes, smear, haptoglobin, LDH, bilirubin, DAT, G6PD activity, CMP, urinalysis, urine culture, and type and screen, plus a future test-of-cure culture. The future culture triggered a duplicate-order alert because a repeat culture is already ordered for now. I reviewed the alert and proceeded with an override because the future culture is a distinct test after treatment.
+
+The cephalexin safety screen showed no allergy or interaction alerts, but allergies are undocumented. I entered cephalexin **500 mg by mouth four times daily for 7 days** for the susceptible E. coli. The prescription is recorded as ordered and **awaits pharmacist verification before it can become active on the MAR**.
+
+The MFM assessment is signed in the EHR. The note advises urgent same-day hospital/L&D evaluation, avoiding nitrofurantoin and other oxidant drugs pending G6PD evaluation, continuing folic acid, and follow-up CBC/hemolysis labs. The inbox showed no item to mark done.

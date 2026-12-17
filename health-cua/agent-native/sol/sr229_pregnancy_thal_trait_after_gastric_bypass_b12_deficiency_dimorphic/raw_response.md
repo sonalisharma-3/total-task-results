@@ -1,0 +1,5 @@
+I signed and verified the hematology eConsult for Ivy Wiegand. The hemoglobin drop to 9.1 g/dL reflects symptomatic vitamin B12 deficiency after Roux-en-Y gastric bypass, superimposed on beta-thalassemia trait. The mixed microcytes and macro-ovalocytes explain the rise in MCV from 68 to 83 fL. Ferritin was 64 ng/mL. IV iron and red-cell transfusion were not indicated.
+
+I entered cyanocobalamin 1,000 mcg IM daily for 7 days, then weekly for 4 weeks, then monthly lifelong. The EHR verified that the prescription is **pending verification**. I also verified active orders for a CBC with differential and reticulocyte count in one week and a repeat CBC in four weeks. The signed note covers neurologic follow-up, prenatal nutrition and fetal growth surveillance, and partner hemoglobinopathy screening.
+
+I found no patient-linked inbox item to mark done in the available EHR tools.

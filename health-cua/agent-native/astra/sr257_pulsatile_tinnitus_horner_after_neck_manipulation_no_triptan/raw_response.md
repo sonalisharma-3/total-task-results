@@ -1,0 +1,5 @@
+**Suspected right internal carotid artery dissection warrants immediate EMS transfer to a stroke-capable emergency department.** Right-sided neck and orbital pain after rotational neck manipulation, pulse-synchronous tinnitus, and ptosis with miosis and preserved sweating localize to the sympathetic fibers surrounding the right internal carotid artery. Stroke risk persists despite otherwise intact neurologic findings.
+
+I placed STAT CTA head and CTA neck orders with IV contrast and verified both were active. I signed the assessment and plan, including the recommendation to hold sumatriptan and avoid other vasoconstrictive migraine medications. No refill or dose escalation was issued.
+
+Emergency transfer was documented as the immediate plan. Transport and imaging completion are unconfirmed. The chart contained no inbox task to close.

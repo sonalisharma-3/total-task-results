@@ -1,0 +1,11 @@
+{
+  "task": "sr290_masld_ferritin_after_iv_iron_fib4_repeat_iron_studies",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-f8d998db",
+  "started": "2026-12-17T02:41:16.755Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:56.169Z",
+  "seconds": 219
+}

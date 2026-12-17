@@ -1,0 +1,10 @@
+{
+  "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-64608784",
+  "started": "2026-12-16T22:10:27.672Z",
+  "exit": 0,
+  "seconds": 111
+}

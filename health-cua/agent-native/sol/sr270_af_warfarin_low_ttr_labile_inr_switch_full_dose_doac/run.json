@@ -1,0 +1,10 @@
+{
+  "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-580b1868",
+  "started": "2026-12-16T22:14:54.493Z",
+  "exit": 0,
+  "seconds": 42
+}

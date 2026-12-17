@@ -1,0 +1,8 @@
+{
+  "task": "pregnancy_anemia_thalassemia",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_b12_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_monitoring_plan - TypeError...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - TypeError: ...\n7 failed in 0.11s"
+}

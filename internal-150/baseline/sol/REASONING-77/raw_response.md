@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"last_date":null,"error":"The website stayed on the sign-in screen after selecting Try as Pharmacist, so I could not verify the MAR."}

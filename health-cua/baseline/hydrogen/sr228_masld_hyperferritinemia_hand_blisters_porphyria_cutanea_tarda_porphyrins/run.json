@@ -1,0 +1,11 @@
+{
+  "task": "sr228_masld_hyperferritinemia_hand_blisters_porphyria_cutanea_tarda_porphyrins",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-ee1ded02",
+  "started": "2026-12-17T02:22:05.837Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:24:22.051Z",
+  "seconds": 136
+}

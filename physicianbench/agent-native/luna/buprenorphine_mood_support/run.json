@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_mood_support",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-748eabbe",
+  "started": "2026-12-17T02:10:29.392Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:11:57.138Z",
+  "seconds": 88
+}

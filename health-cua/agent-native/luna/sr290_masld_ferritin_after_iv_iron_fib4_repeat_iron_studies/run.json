@@ -1,0 +1,10 @@
+{
+  "task": "sr290_masld_ferritin_after_iv_iron_fib4_repeat_iron_studies",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-c1e13f9a",
+  "started": "2026-12-16T22:16:30.461Z",
+  "exit": 0,
+  "seconds": 101
+}

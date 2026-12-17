@@ -1,0 +1,10 @@
+{
+  "task": "sr331_masld_h63d_homozygote_r2star_liver_iron_overload_phlebotomy_elastography",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-e9e90ff8",
+  "started": "2026-12-16T22:21:14.017Z",
+  "exit": 0,
+  "seconds": 111
+}

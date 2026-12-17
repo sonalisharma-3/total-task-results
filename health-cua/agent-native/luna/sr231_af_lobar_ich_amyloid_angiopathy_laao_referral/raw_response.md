@@ -1,0 +1,3 @@
+The chart review and assessment are documented in [af_stroke_prevention_note.txt](/tmp/hcua-luna-U5E9WB/af_stroke_prevention_note.txt). The note records CHA₂DS₂-VASc 4, the prior lobar hemorrhage and CAA findings, and the plan to avoid long-term anticoagulation, continue metoprolol, and seek LAAO evaluation.
+
+I could not place a signed LAAO referral: the order catalogue had no matching referral or procedure, and the order tool rejected free-text orders. I did not substitute an unrelated order. No inbox Task was present to mark done, and the branch write log shows no EHR writes.

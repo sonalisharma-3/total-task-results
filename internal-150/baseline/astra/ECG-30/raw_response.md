@@ -1,0 +1,1 @@
+{"atrial_fibrillation":null,"heart_rate":null,"error":"The patient record did not load, so I could not verify the ECG interpretation or heart rate."}

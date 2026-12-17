@@ -1,0 +1,11 @@
+{
+  "task": "sr226_shipyard_asbestos_former_smoker_pack_year_ldct_eligible",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-8d3b8586",
+  "started": "2026-12-17T02:19:31.843Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:21:19.199Z",
+  "seconds": 107
+}

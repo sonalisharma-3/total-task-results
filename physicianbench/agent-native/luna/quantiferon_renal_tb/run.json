@@ -1,0 +1,11 @@
+{
+  "task": "quantiferon_renal_tb",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-an-luna-869881f3",
+  "started": "2026-12-17T03:08:41.057Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:12:13.790Z",
+  "seconds": 213
+}

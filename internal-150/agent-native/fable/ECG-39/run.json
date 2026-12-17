@@ -1,0 +1,24 @@
+{
+  "task": "ECG-39",
+  "category": "ECG",
+  "family": "ECG-AF",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-ecg-39-247872",
+  "started": "2026-12-16T21:38:46.834Z",
+  "setup": "branch sandbox-e150-an-fable-ecg-39-247872 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 7,
+  "turns": 2,
+  "cost_usd": 0.11018800000000001,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__agentnative__ecg_list_and_triage": 1
+  },
+  "tool_calls_total": 1,
+  "answer_parsed": true
+}

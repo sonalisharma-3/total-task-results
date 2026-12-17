@@ -1,0 +1,11 @@
+{
+  "task": "progestin_contraceptive_pcos",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-ff039d1b",
+  "started": "2026-12-17T03:06:37.984Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:09:24.613Z",
+  "seconds": 167
+}

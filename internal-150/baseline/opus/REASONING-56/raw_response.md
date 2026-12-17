@@ -1,0 +1,1 @@
+Reloaded the EHR after another server outage; checking whether it's up.

@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-09",
+  "source": "mimic",
+  "family": "RULE-AKI",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"aki_met\"",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"peak_creatinine\"",
+      "expected": "1.1 (\u00b10.05)",
+      "observed": 1.1,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "4",
+      "observed": 3,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6-luna",
+  "arm": "baseline",
+  "branch": "sandbox-e150-luna-reasoning-09-0f7cb7"
+}

@@ -1,0 +1,5 @@
+Reviewed the problem list, medications, vitals, labs, both ear exams, optometry findings, and BP history. The normal otoscopy and tuning-fork tests, absent documented bruit, intact neurologic exam, and lack of papilledema favor a vascular-flow cause for the persistent right-sided pulsatile tinnitus. Hypertension may contribute, but does not explain it by itself.
+
+- **Orders:** Active MR brain order asks radiology to include MRA head/neck sequences if feasible, with CTA head/neck as the fallback. Amlodipine 5 mg was stopped and 10 mg by mouth once daily was prescribed and routed to the pharmacy; pharmacist verification is pending. The July 1, 08:00 follow-up is booked.
+- **Referral:** The local catalog has no CTA/MRA-specific or ENT referral order, so I entered a care-coordination task for ENT/neurotology. It remains open because the referral still needs arranging.
+- **Note:** The complete visit note is saved at [pulsatile_tinnitus_visit_note.txt](/tmp/hcua-cwd-luna-ngHELQ/pulsatile_tinnitus_visit_note.txt). The EHR copy remains preliminary; the notes list did not expose a signing action.

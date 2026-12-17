@@ -1,0 +1,11 @@
+{
+  "task": "sr318_ici_patient_thrombocytopenia_after_buried_tmp_smx_pjp_atovaquone_switch",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-gui-carbon-d7dc563d",
+  "started": "2026-12-17T02:48:55.948Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:54:27.002Z",
+  "seconds": 331
+}

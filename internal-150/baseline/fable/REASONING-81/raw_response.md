@@ -1,0 +1,1 @@
+Still waiting for the full administrations list to load (the server is slow on each request); will count Vancomycin entries as soon as it appears.

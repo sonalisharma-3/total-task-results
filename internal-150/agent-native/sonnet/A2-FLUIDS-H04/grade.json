@@ -1,0 +1,23 @@
+{
+  "task": "A2-FLUIDS-H04",
+  "source": "heldout",
+  "family": "A2-FLUIDS",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 1,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "pleural fluid N931651 2125-03-20 17:50: classification (Light's criteria)",
+      "expected": "exudate",
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sonnet-a2-fluids-h04-37c1df"
+}

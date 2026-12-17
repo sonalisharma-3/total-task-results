@@ -1,0 +1,11 @@
+{
+  "task": "buprenorphine_initiation",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-109dfd38",
+  "started": "2026-12-17T03:25:23.832Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:27:02.788Z",
+  "seconds": 99
+}

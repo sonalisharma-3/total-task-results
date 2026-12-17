@@ -1,0 +1,5 @@
+I reviewed the chart and signed the assessment note. It documents CHA₂DS₂-VASc 2 (prior ischemic stroke 2; all other components 0), the low apparent bleeding risk with naproxen as a concern, creatinine 0.94 mg/dL, and the available monitor, stroke imaging, echo, and lab findings.
+
+**The treatment orders are incomplete:** I could not sign apixaban or the baseline ECG order. The EHR required selecting items from its catalog, and the options I entered were rejected as unselected; I left those orders unsigned. The note records the intended plan: apixaban 5 mg twice daily, stop aspirin when anticoagulation starts, avoid naproxen, and obtain a 12-lead ECG. No repeat echo, CBC, TSH, or renal panel was ordered because recent results are in the chart.
+
+The inbox showed no patient messages or monitoring alerts, so there was no item to mark done.

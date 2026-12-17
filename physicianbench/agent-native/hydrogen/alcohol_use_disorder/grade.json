@@ -1,0 +1,8 @@
+{
+  "task": "alcohol_use_disorder",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_aud_pharmacotherapy_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp4_benzodiazepine_taper_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp5_gabapentin_consideration - ...\n3 failed, 4 passed in 111.57s (0:01:51)"
+}

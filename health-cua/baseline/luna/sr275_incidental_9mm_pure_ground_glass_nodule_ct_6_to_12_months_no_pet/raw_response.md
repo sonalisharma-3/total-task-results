@@ -1,0 +1,3 @@
+The signed pulmonary assessment and signed correction addendum are saved in the chart for Patient SYN-2632292 (sr-275). They document the Fleischner surveillance plan and why PET/CT and biopsy are not appropriate now.
+
+I could not place the follow-up CT order: the EHR composer requires selecting a catalog item, and it rejected the CT search text. The addendum clarifies that the order is still outstanding and recommends a thin-section noncontrast chest CT on or about **2024-11-14**. The chart shows **0 open orders**. The inbox folders had no item for this patient to mark done.

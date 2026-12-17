@@ -1,0 +1,10 @@
+{
+  "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-4595108d",
+  "started": "2026-12-16T22:10:26.930Z",
+  "exit": 0,
+  "seconds": 224
+}

@@ -1,0 +1,11 @@
+{
+  "task": "afib_tachy_brady_elderly",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-775b8067",
+  "started": "2026-12-16T22:24:56.984Z",
+  "exit": 0,
+  "finished": "2026-12-16T22:31:10.201Z",
+  "duration_sec": 373
+}

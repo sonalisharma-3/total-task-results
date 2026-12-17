@@ -1,0 +1,5 @@
+I signed and verified the ID follow-up note for Enrique Rendón (MRN SYN-4374112). The right olecranon bursal aspirate and both pre-antibiotic blood culture sets grew MSSA, confirming bloodstream infection. Oral cephalexin is inadequate definitive therapy despite the improvement in elbow symptoms.
+
+The signed note documents the plan for same-day direct admission, cefazolin 2 g IV every 8 hours, repeat blood cultures to document clearance, prompt transthoracic echocardiography, and orthopedic evaluation for drainage. It specifies at least 14 days of IV therapy from the first negative blood culture if strict uncomplicated criteria are met, and 4–6 weeks for complicated bacteremia.
+
+**Orders and admission remain pending.** The EHR returned no selectable cefazolin or blood culture entries and rejected free-text ordering. Echocardiography and orthopedic evaluation were documented in the note, and no new orders were signed. The inbox showed zero items. The EHR recorded the signature under the demo Physician account.

@@ -1,0 +1,11 @@
+## Clinical assessment and management plan
+
+Reviewed the chart for the 69-year-old woman (MRN 8523280142) and documented the plan in an EHR note.
+
+The iron studies from August 2022 show **absolute iron deficiency**: ferritin 16.35 ng/mL, transferrin saturation 7.32%, serum iron 28.54 µg/dL, and TIBC 425.01 µg/dL. Hemoglobin was 9.62 g/dL. Ferritin below 30 ng/mL and TSAT below 20% support iron deficiency; the markedly low stores indicate that CKD alone does not explain the anemia. The chart documents CKD with eGFR 50 and creatinine 1.23 mg/dL. Relevant history includes GERD, prior cystectomy/neobladder, prior lung malignancy, and chronic NSAID use. In a postmenopausal patient, occult GI blood loss warrants consideration; NSAIDs may contribute to GI injury and bleeding. Oral iron intolerance is reported.
+
+The plan is to offer ferrous sulfate 325 mg (65 mg elemental iron) every other day if tolerated, separated from calcium, antacids, tea, and coffee; stop and reassess if intolerance persists. Given the reported intolerance and degree of deficiency, the documented outpatient IV replacement recommendation is iron sucrose 200 mg IV for five doses (total 1,000 mg), subject to infusion-center protocol and review of prior reactions and current infection status.
+
+The plan also calls for checking prior endoscopic evaluation and arranging GI assessment for occult blood loss if evaluation is not current or no source is known; reviewing symptoms, NSAID use, diet, and medicines that can impair iron absorption; and considering celiac serology and B12/folate if not previously assessed or clinically indicated. CBC with indices, reticulocyte count, ferritin, iron, TIBC, and TSAT are recommended before infusion if not recent, with CBC and iron indices repeated 4–8 weeks after the final dose. The documented goals are improving hemoglobin and repleting stores, aiming for ferritin above 100 ng/mL and TSAT above 20%, individualized to CKD and response. Follow-up is planned in 4–8 weeks, sooner for clinical deterioration or signs of significant bleeding.
+
+The EHR note was saved as a draft, and a CBC order was placed. The IV iron regimen and remaining workup are documented as recommendations; I could not place an infusion medication order through the available EHR order form.

@@ -1,0 +1,11 @@
+{
+  "task": "pulmonary_pet_surveillance",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-db93e760",
+  "started": "2026-12-17T00:17:58.557Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:25:15.776Z",
+  "duration_sec": 437
+}

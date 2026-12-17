@@ -1,0 +1,5 @@
+I signed and verified the urgent neurology e-consult note for Patient/sr-287. The likely diagnosis is nitrous oxide–induced functional B12 deficiency causing subacute combined degeneration with peripheral neuropathy. The serum B12 of 412 pg/mL was drawn about 35 hours after IM cyanocobalamin and cannot exclude deficiency.
+
+**Orders remain unsigned.** The EHR returned no matches for methylmalonic acid, MRI, or cyanocobalamin, and the prescription form rejected free text. The signed note documents the urgent plan for methylmalonic acid and total homocysteine, cervical and thoracic spine MRI, and cyanocobalamin 1,000 mcg IM daily for seven days without waiting for results. It also documents immediate nitrous oxide cessation and same-day in-person assessment given the falls.
+
+The inbox’s Follow-ups and requests folder was empty, so there was no item to mark done.

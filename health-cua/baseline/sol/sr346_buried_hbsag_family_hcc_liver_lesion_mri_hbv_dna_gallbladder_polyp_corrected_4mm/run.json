@@ -1,0 +1,11 @@
+{
+  "task": "sr346_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_corrected_4mm",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-107d2518",
+  "started": "2026-12-17T02:56:29.276Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:58:15.348Z",
+  "seconds": 106
+}

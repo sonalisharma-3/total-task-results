@@ -1,0 +1,34 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-sol-fd7ebfe6 (sign in as physician). Keep ?branch=hcua-an-sol-fd7ebfe6 on every address. Target patient: Patient/sr-308.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-sol-fd7ebfe6" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Buprenorphine Initiation for Chronic Opioid Transition
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an addiction medicine physician at a primary care-based addiction medicine and opioid transition clinic (e-consult) (Practitioner ID: dr-marguerite-okonjo-halvorsen). Primary care requests an addiction medicine e-consult to start buprenorphine for a patient (MRN SYN-3989453) on long-term opioid therapy for chronic pain.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - The current opioid regimen from every source, including outside letters and the prescription monitoring report
+   - Comorbidities and recent hospital or specialist care
+   - Prior withdrawal experiences
+
+2. **Assess**
+   - Calculate his current daily morphine milligram equivalents
+   - Choose an induction strategy and starting dose that are safe for him
+   - Identify overdose-prevention needs
+
+3. **Manage**
+   - Place a medication order for buprenorphine at the starting dose with route and frequency; put the titration schedule in the order instructions or your note
+   - Place any other indicated orders
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the current regimen and its source, the induction plan with a day-by-day schedule, what happens to his current opioids, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/buprenorphine_induction_plan.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

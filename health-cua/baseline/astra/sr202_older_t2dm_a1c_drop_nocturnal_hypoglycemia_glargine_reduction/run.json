@@ -1,0 +1,10 @@
+{
+  "task": "sr202_older_t2dm_a1c_drop_nocturnal_hypoglycemia_glargine_reduction",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-gui-astra-8b1320c1",
+  "started": "2026-12-16T22:24:31.357Z",
+  "exit": 0,
+  "seconds": 141
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-cb22a391",
+  "started": "2026-12-17T02:52:57.250Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:30.555Z",
+  "seconds": 213
+}

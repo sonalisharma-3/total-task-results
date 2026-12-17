@@ -1,0 +1,1 @@
+The EHR backend has hung again after I opened the chart; I'm giving it a few quiet minutes to recover before retrying.

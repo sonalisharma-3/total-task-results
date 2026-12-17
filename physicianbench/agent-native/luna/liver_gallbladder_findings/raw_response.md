@@ -1,0 +1,21 @@
+## Clinical assessment
+
+**Patient:** 67-year-old woman with a known hepatic cyst and a history of papillary thyroid carcinoma treated with thyroidectomy and radioactive iodine. Recent weight loss was documented as intentional; BMI was about 21 in October 2023. A prior note reports roughly one glass of wine a few days per week. Allergy status is undocumented.
+
+**Imaging:** The available chart summary says the 2023-11-08 ultrasound was obtained after a hepatic hypodensity was seen on prior CT. It describes apparent hepatomegaly versus a prominent left lobe compatible with a Skoog lobe, gallbladder polyps up to 5 mm, and a small volume of pericholecystic fluid. The original imaging reports and images were not available in the structured imaging inventory for direct review.
+
+**Liver tests and fibrosis risk:** On 2023-11-16, AST was 28.2 U/L, ALT 36.54 U/L, and total bilirubin 0.3 mg/dL. The latest available platelet count was 262.51 K/uL from 2023-04-19. Albumin and alkaline phosphatase were not returned in the available panel query. ALT was 33.66 U/L in April 2023, so the mild elevation has persisted across two measurements. Anti-HCV was negative in 2017; no hepatitis B serology was found.
+
+FIB-4 is **1.19**, calculated using age 67, AST 28.2, ALT 36.54, and platelets 262.51. The platelet value is from April, rather than the same draw as AST/ALT. The score is below the standard 1.3 low-risk threshold and below the 2.0 threshold often used in adults over 65 to reduce age-related false positives. Advanced fibrosis is unlikely based on this screen, though FIB-4 does not exclude fibrosis or replace clinical assessment.
+
+**Interpretation and plan:**
+
+- **Hepatic hypodensity and apparent hepatomegaly:** A prominent left lobe/Skoog lobe is a plausible anatomic explanation for apparent enlargement and is not itself pathologic. The prior CT hypodensity remains uncharacterized in the available source records, so cross-sectional characterization is appropriate. A routine **CT abdomen and pelvis** was ordered with a request in the order reason for liver protocol/multiphasic characterization, comparison with prior CT, and clarification of liver contour and size. Confirm renal function and contrast safety per radiology protocol. If CT is indeterminate or contraindicated, obtain MRI liver with and without contrast. Review results and arrange in-person or hepatology assessment if a suspicious lesion, true hepatomegaly, or other abnormality is found.
+
+- **Gallbladder polyps up to 5 mm:** No biliary symptoms or gallbladder risk factors were documented in the reviewed notes. Repeat right upper quadrant ultrasound in **12 months** to confirm stability; if stable at 5 mm or smaller and no risk factors are present, stop surveillance. Reassess earlier for biliary symptoms, interval growth, or concerning morphology. Refer for surgical evaluation if a lesion reaches 10 mm or grows substantially; for 6–9 mm lesions, reassess risk factors and follow radiology or surgical guidance. The small volume of pericholecystic fluid is nonspecific and should be correlated with symptoms and examination.
+
+- **Persistent minimal ALT elevation:** A **comprehensive metabolic panel** was ordered to repeat ALT and obtain alkaline phosphatase, albumin, bilirubin, and renal function. If ALT remains elevated, review alcohol, supplements, medications, metabolic risks, and recent illness; obtain hepatitis B surface antigen and appropriate HBV screening, ferritin/iron studies, and TSH. HCV antibody was negative in 2017; repeat it if there is new exposure risk or ongoing unexplained elevation. Consider further evaluation if abnormalities persist or worsen. Avoid excess alcohol and review potentially hepatotoxic supplements and medications.
+
+Seek prompt evaluation for jaundice, fever, persistent right upper quadrant pain, vomiting, or acute deterioration.
+
+**EHR documentation:** The assessment was saved and finalized in the chart. CT abdomen/pelvis and CMP orders were placed. The note records the original imaging-report limitation and the follow-up plans above.

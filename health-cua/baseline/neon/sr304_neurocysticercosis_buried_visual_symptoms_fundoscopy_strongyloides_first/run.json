@@ -1,0 +1,11 @@
+{
+  "task": "sr304_neurocysticercosis_buried_visual_symptoms_fundoscopy_strongyloides_first",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-ce4b28d0",
+  "started": "2026-12-17T02:45:00.638Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:49:06.382Z",
+  "seconds": 246
+}

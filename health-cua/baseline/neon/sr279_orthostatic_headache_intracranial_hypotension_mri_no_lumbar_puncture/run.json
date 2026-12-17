@@ -1,0 +1,11 @@
+{
+  "task": "sr279_orthostatic_headache_intracranial_hypotension_mri_no_lumbar_puncture",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-6d01bbd9",
+  "started": "2026-12-17T02:37:43.667Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:41:27.496Z",
+  "seconds": 224
+}

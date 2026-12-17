@@ -1,0 +1,16 @@
+{
+  "answer": {
+    "devices": [
+      {
+        "device": "surgical_clips",
+        "position": "Left axilla on the preceding AP film",
+        "change": "unchanged",
+        "note": "The axilla is poorly assessed on the newest lateral view."
+      }
+    ],
+    "regions_of_abnormality": 0,
+    "regions": [],
+    "urgent": false
+  },
+  "finalText": "{\n  \"devices\": [\n    {\n      \"device\": \"surgical_clips\",\n      \"position\": \"Left axilla on the preceding AP film\",\n      \"change\": \"unchanged\",\n      \"note\": \"The axilla is poorly assessed on the newest lateral view.\"\n    }\n  ],\n  \"regions_of_abnormality\": 0,\n  \"regions\": [],\n  \"urgent\": false\n}"
+}

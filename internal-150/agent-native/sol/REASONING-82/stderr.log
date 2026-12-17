@@ -1,0 +1,2 @@
+Reading additional input from stdin. Close stdin to start the turn.
+2026-12-16T22:24:03.385114Z  WARN codex_mcp_startup: MCP server unavailable server_name="agentnative" reason="startup still pending; omitted from this turn"

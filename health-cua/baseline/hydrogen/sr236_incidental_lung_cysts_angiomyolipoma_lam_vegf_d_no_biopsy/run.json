@@ -1,0 +1,11 @@
+{
+  "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-c79bcde3",
+  "started": "2026-12-17T02:24:39.332Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:26:28.647Z",
+  "seconds": 109
+}

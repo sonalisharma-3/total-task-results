@@ -1,0 +1,11 @@
+{
+  "task": "oligomenorrhea_pcos",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-an-neon-85dec961",
+  "started": "2026-12-16T23:34:13.905Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:47:40.896Z",
+  "duration_sec": 807
+}

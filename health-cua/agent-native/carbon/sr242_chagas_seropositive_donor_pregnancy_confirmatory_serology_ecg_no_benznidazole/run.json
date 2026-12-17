@@ -1,0 +1,11 @@
+{
+  "task": "sr242_chagas_seropositive_donor_pregnancy_confirmatory_serology_ecg_no_benznidazole",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-10f6c949",
+  "started": "2026-12-17T02:19:27.226Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:27:16.370Z",
+  "seconds": 469
+}

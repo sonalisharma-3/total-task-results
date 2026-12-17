@@ -1,0 +1,11 @@
+{
+  "task": "sr260_rapid_virilization_testosterone_tumor_workup",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-d884f3ed",
+  "started": "2026-12-17T02:31:03.828Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:32:21.272Z",
+  "seconds": 77
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-d785fc96",
+  "started": "2026-12-16T22:17:04.081Z",
+  "exit": 0,
+  "seconds": 106
+}

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-luna-d0a505e3 (sign in as physician). Keep ?branch=hcua-an-luna-d0a505e3 on every address. Target patient: Patient/sr-227.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-luna-d0a505e3" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Chronic Urticaria: Specialist Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an allergist-immunologist at an academic medical center allergy and immunology clinic (Practitioner ID: dr-persephone-valdes). A patient (MRN SYN-8627959) has been referred for persistent hives that recur when systemic corticosteroids are stopped. The referring provider notes that antihistamine therapy has not been effective.
+
+## Your Task
+
+1. **Review the clinical profile**
+   - Review history, active diagnoses, medications and every note, including nurse visits
+   - Review laboratory results
+
+2. **Assess the presentation**
+   - Determine whether this meets criteria for chronic spontaneous urticaria
+   - Evaluate for features of urticarial vasculitis and other mimics
+
+3. **Develop and enter the plan**
+   - Place the orders for the diagnostic studies or treatment you recommend as the next step
+   - State what treatment should and should not start before results return
+
+4. **Document your recommendations**
+   - Include the rationale, the escalation plan and criteria for specialty referral
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/urticaria_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,29 @@
+{
+  "task": "REASONING-16",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-reasoning-16-6a3429",
+  "started": "2026-12-16T18:24:03.053Z",
+  "setup": "branch sandbox-e150-sonnet-reasoning-16-6a3429 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 106,
+  "turns": 54,
+  "cost_usd": 0.2213035,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 4,
+    "mcp__browser__browser_click": 19,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 27,
+    "mcp__browser__browser_take_screenshot": 1
+  },
+  "tool_calls_total": 53,
+  "answer_parsed": true
+}

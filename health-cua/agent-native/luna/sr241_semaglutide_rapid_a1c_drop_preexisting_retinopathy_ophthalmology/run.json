@@ -1,0 +1,10 @@
+{
+  "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-29e607d4",
+  "started": "2026-12-16T21:47:27.302Z",
+  "exit": 0,
+  "seconds": 102
+}

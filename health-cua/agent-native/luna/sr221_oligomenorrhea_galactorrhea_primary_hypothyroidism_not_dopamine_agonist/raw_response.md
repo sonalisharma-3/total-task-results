@@ -1,0 +1,5 @@
+**Assessment:** The oligomenorrhea is most consistent with overt autoimmune hypothyroidism. Prolactin of 52 ng/mL and galactorrhea are likely secondary to hypothyroidism. PCOS is not established: only ovulatory dysfunction is present; there is no clinical or biochemical hyperandrogenism, and ultrasound does not show polycystic ovarian morphology.
+
+**Saved:** The gynecology assessment is signed and persisted as [DocumentReference/420fbc93-7a19-473d-ad4a-c3e50c3e7d41](http://localhost:5360/?branch=hcua-mac-an-luna-1524960e#/patients). A six-week TSH order is active. Levothyroxine 100 mcg daily was entered, but remains **pending pharmacist verification**; the EHR requires pharmacy verification before it can become active, and the physician role cannot complete that step.
+
+Prolactin recheck is planned after thyroid correction; pituitary MRI and further endocrine testing are deferred unless abnormalities persist. The inbox showed **0 items**, so there was nothing to mark done.

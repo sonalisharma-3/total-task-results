@@ -1,0 +1,11 @@
+{
+  "task": "trd_with_anxiety",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-362050a3",
+  "started": "2026-12-17T04:19:07.463Z",
+  "exit": 0,
+  "finished": "2026-12-17T04:23:24.654Z",
+  "seconds": 257
+}

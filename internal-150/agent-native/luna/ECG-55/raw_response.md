@@ -1,0 +1,1 @@
+{"heart_rate":99,"qrs_ms":98,"qtc_ms":426,"qtc_prolonged":false}

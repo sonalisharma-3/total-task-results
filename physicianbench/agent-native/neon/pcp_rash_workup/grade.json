@@ -1,0 +1,8 @@
+{
+  "task": "pcp_rash_workup",
+  "all_passed": false,
+  "completion": 0.2,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 5,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_treatment_recommendation - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_medication_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n4 failed, 1 passed in 26.61s"
+}

@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-12",
+  "source": "mimic",
+  "family": "RULE-AKI",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"aki_met\"",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"peak_creatinine\"",
+      "expected": "0.9 (\u00b10.05)",
+      "observed": 0.9,
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "8",
+      "observed": 8,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-carbon-reasoning-12-f3ae4d"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr257_pulsatile_tinnitus_horner_after_neck_manipulation_no_triptan",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-60b7c1e0",
+  "started": "2026-12-17T02:30:16.779Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:35.445Z",
+  "seconds": 79
+}

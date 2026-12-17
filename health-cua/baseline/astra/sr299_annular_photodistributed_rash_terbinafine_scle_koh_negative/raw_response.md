@@ -1,0 +1,5 @@
+I signed the assessment for Patient/sr-299 and verified the EHR showed zero unsigned notes. The most likely diagnosis is **terbinafine-induced subacute cutaneous lupus**. The sun-exposed distribution, onset several weeks after podiatry started terbinafine, and negative KOH and final fungal culture argue against tinea.
+
+I stopped terbinafine and clotrimazole and issued no antifungal refill. The signed plan documents sun protection and reassessment within one week.
+
+**The testing and treatment orders remain incomplete.** I could not sign orders for ANA, anti-Ro/SSA, anti-La/SSB, or triamcinolone 0.1% cream twice daily. The laboratory search returned no selectable match, and the prescribing form rejected free text. I verified creation of a primary-care follow-up task covering those items and dermatology evaluation. No patient message appeared in the chart to mark done.

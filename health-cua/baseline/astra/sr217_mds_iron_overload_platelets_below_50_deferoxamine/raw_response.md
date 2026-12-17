@@ -1,0 +1,5 @@
+I signed and verified the chelation consult note for Patient/sr-217. **The deferoxamine prescription remains unsigned.** The EHR required a formulary selection and returned no selectable match for deferoxamine or Desferal. I created a hematology pharmacy task to resolve the prescription, arrange pump teaching, and coordinate monitoring.
+
+Chelation is indicated given ongoing transfusions, approximately 58 units received, ferritin rising to 2,960 ng/mL, severe hepatic iron loading on MRI, and estimated survival over two years. Despite the preference for oral therapy, platelets of 38,000/µL contraindicate deferasirox. Deferiprone carries an agranulocytosis risk of particular concern with MDS and concurrent carbamazepine.
+
+The documented regimen is **deferoxamine 1,800 mg subcutaneously by pump over 10 hours, five nights weekly**, pending discussion with the patient. The note specifies monthly CBC, renal and liver testing, and ferritin, baseline and annual hearing and eye examinations, and repeat liver iron MRI in 6–12 months. These monitoring actions were documented and assigned for coordination. The signed-reports inbox contained no item to mark done.

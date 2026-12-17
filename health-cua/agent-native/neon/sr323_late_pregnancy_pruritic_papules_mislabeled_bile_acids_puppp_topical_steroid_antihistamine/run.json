@@ -1,0 +1,10 @@
+{
+  "task": "sr323_late_pregnancy_pruritic_papules_mislabeled_bile_acids_puppp_topical_steroid_antihistamine",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-32d43a4b",
+  "started": "2026-12-16T22:19:19.798Z",
+  "exit": 0,
+  "seconds": 212
+}

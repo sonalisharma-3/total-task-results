@@ -1,0 +1,11 @@
+{
+  "task": "sr227_chronic_hives_persistent_purpuric_wheals_urticarial_vasculitis_biopsy",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-30d0551d",
+  "started": "2026-12-17T02:21:19.640Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:22:53.185Z",
+  "seconds": 94
+}

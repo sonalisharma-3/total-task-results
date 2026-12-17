@@ -1,0 +1,11 @@
+{
+  "task": "recurrent_olecranon_bursitis",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-fa23d89e",
+  "started": "2026-12-17T03:01:19.685Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:07:12.648Z",
+  "seconds": 353
+}

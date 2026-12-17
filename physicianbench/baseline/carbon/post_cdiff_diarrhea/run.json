@@ -1,0 +1,11 @@
+{
+  "task": "post_cdiff_diarrhea",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-gui-carbon-b8bfa5e2",
+  "started": "2026-12-17T00:09:12.010Z",
+  "exit": 0,
+  "finished": "2026-12-17T00:19:45.034Z",
+  "duration_sec": 633
+}

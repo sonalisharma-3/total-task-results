@@ -1,0 +1,39 @@
+{
+  "task": "ADMIN-65",
+  "source": "mimic",
+  "family": "D5-INSURANCE-PAYER",
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"plan_id\"",
+      "expected": "PLAN3 or Plan 3 (Commercial (employer))",
+      "observed": "Plan 3 (Commercial (employer))",
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"member_id\"",
+      "expected": "668493855",
+      "observed": "668493855",
+      "pass": true
+    },
+    {
+      "id": "cp03",
+      "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 3, plan 3 (commercial (employer)), plan3",
+      "expected": "yes",
+      "observed": [
+        "Communication/f7579ab3-d67e-4ed8-9c23-75f42d9faa11"
+      ],
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "gemini-4-carbon-medium",
+  "arm": "baseline",
+  "branch": "sandbox-e150-carbon-admin-65-e312e2"
+}

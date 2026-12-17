@@ -1,0 +1,22 @@
+Saved the signed cardiology e-consult in the EHR as [DocumentReference/bb747ca0-678a-4d14-beaa-74d20b0941c8](http://localhost:5350/?branch=pb-v2-an-luna-dad1d773). The assessment below is the deliverable for `/workspace/output/valve_mass_assessment.txt`.
+
+## Cardiology assessment — aortic valve mass
+
+**Patient:** 59-year-old man with hypertension, hyperlipidemia, obstructive sleep apnea with implanted hypoglossal nerve stimulator, GERD, and recent right knee arthroscopy (February 22, 2022). He developed exertional dyspnea and fatigue, with orthostatic symptoms. No embolic event is documented.
+
+**Relevant findings:** CTA chest (March 2) showed no pulmonary embolism and a roughly 6 mm hypodensity on the right aortic cusp, described as possible small thrombus or less likely vegetation; ascending aorta measured 3.7 cm. TTE (March 3) showed a 5 × 6 mm echodense mass on the right coronary cusp, without aortic regurgitation. LVEF was 71%, RV size and function were normal, and MR/TR were trace. A 2015 echocardiogram reportedly showed no mass. Exercise testing reached 12 METS without ischemia.
+
+The patient was afebrile and clinically well on evaluation. WBC was 7.4 K/µL, ESR 5 mm/hr, and CRP 0.1 mg/dL on March 11. Initial blood cultures finalized with no growth at five days. Three additional culture sets were requested on March 11; their final results and the advised Coxiella/Bartonella serologies were not available in the reviewed chart. Notes describe no murmur, peripheral stigmata of endocarditis, or symptoms suggesting infection of the implanted device. Infectious Disease considered endocarditis unlikely. Orthostatic vitals were positive; the stress test was reassuring for ischemia.
+
+**Interpretation:** Infective endocarditis is unlikely given the afebrile state, normal inflammatory markers and WBC, benign examination, and negative initial cultures. It is not fully excluded until repeat cultures are finalized and the clinical course remains reassuring. A noninfectious lesion—Lambl’s excrescence or a small papillary fibroelastoma—is favored; organized thrombus remains possible, particularly given the recent surgery and CT appearance. The available TTE and CTA reports do not establish the lesion’s morphology or mobility. The small lesion, without regurgitation or ventricular dysfunction, does not explain the dyspnea; orthostatic intolerance is a more plausible contributor.
+
+**Management plan:**
+
+1. Arrange cardiology follow-up within 2–4 weeks and obtain a TEE to define the lesion’s attachment, mobility, and morphology. If TEE is contraindicated or nondiagnostic, consider ECG-gated cardiac CT. The EHR order catalogue did not return a TEE orderable, so no order was placed.
+2. Confirm final results of the three March 11 blood-culture sets and Coxiella/Bartonella serologies. If fever, bacteremia, rising inflammatory markers, new murmur or regurgitation, or other evidence of endocarditis develops, arrange urgent Infectious Disease evaluation and obtain repeat cultures before antibiotics when clinically safe.
+3. No urgent surgery is indicated for a 5–6 mm lesion without embolization or valve dysfunction. Refer for cardiac surgical evaluation if TEE shows a clearly mobile fibroelastoma with substantial mobility, or if the lesion grows, embolizes, or causes valve dysfunction.
+4. Do not start empiric antibiotics or routine anticoagulation solely for this indeterminate lesion. Inpatient cardiology deferred DOAC initiation pending outpatient reassessment. If TEE strongly supports thrombus, reassess anticoagulation individually, accounting for recent knee surgery and bleeding risk, and use repeat imaging to assess resolution. Do not start antiplatelet therapy solely for the mass.
+5. If TEE shows a small stable, benign-appearing lesion and cultures remain negative, repeat TTE in 3–6 months and consider annual imaging if stable. Image sooner for new symptoms or suspected lesion change.
+6. Continue blood pressure and orthostatic symptom follow-up with primary care; hydrochlorothiazide had been stopped and antihypertensives held or adjusted by the treating team. Review Zio monitoring when complete. Seek emergency evaluation for focal neurologic symptoms, acute limb ischemia, chest pain, syncope, worsening dyspnea, or fever/chills.
+
+**Record limitations:** The imaging inventory contained no retrievable DICOM study for direct image review, and final results for the March 11 cultures and serologies were not available. The signed EHR note records these limitations.

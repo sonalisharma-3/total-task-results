@@ -1,0 +1,5 @@
+I signed and verified the cardiology assessment for Patient/sr-276. The chart supports pill-in-the-pocket treatment after a successful monitored trial. The documented regimen is **metoprolol tartrate 25 mg orally once**, followed **30 minutes later by flecainide 300 mg orally once** for a familiar, recent-onset AF episode with stable symptoms. The note includes a maximum of one dose of each per 24 hours and instructions for urgent evaluation.
+
+**CHA₂DS₂-VASc is 0.** Chronic anticoagulation and aspirin are not indicated for AF stroke prevention.
+
+The medication orders remain incomplete. The EHR formulary search returned no selectable entries for either drug and rejected free-text entry. Home use is pending both prescriptions and review of the instructions with the patient. The physician inbox showed zero items.

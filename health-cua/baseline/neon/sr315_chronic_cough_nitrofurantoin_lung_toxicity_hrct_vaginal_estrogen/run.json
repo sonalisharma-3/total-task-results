@@ -1,0 +1,11 @@
+{
+  "task": "sr315_chronic_cough_nitrofurantoin_lung_toxicity_hrct_vaginal_estrogen",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-92700763",
+  "started": "2026-12-17T02:47:57.645Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:00.970Z",
+  "seconds": 183
+}

@@ -1,0 +1,5 @@
+Signed and verified the cardiology assessment for Patient/sr-328 (MRN SYN-7054527). The EHR recorded the note as final under the demo Physician account.
+
+The 14-day monitor confirmed symptomatic paroxysmal atrial fibrillation with 4% burden. CHA₂DS₂-VASc is **2**, entirely from the MRI-confirmed ischemic stroke. Creatinine was 0.94 mg/dL, with estimated creatinine clearance of 119 mL/min. The note recommends **apixaban 5 mg orally twice daily**, stopping aspirin when apixaban starts, and avoiding naproxen and other NSAIDs to reduce bleeding risk. It also calls for a baseline 12-lead ECG and documents the recent echocardiogram, CBC, creatinine, and TSH.
+
+**Orders remain pending.** The EHR did not provide selectable catalog entries for apixaban or the 12-lead ECG, so neither order was signed. The inbox showed zero items to mark done.

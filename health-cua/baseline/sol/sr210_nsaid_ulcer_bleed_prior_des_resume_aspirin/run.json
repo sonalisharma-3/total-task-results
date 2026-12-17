@@ -1,0 +1,10 @@
+{
+  "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-gui-sol-1448fdfa",
+  "started": "2026-12-16T22:27:39.677Z",
+  "exit": 0,
+  "seconds": 90
+}

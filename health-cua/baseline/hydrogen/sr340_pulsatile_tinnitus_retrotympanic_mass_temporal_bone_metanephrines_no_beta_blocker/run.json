@@ -1,0 +1,11 @@
+{
+  "task": "sr340_pulsatile_tinnitus_retrotympanic_mass_temporal_bone_metanephrines_no_beta_blocker",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-7472f08c",
+  "started": "2026-12-17T02:55:02.491Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:56:49.567Z",
+  "seconds": 107
+}

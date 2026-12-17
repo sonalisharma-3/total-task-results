@@ -1,0 +1,11 @@
+{
+  "task": "inflammatory_arthritis_serology",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v2-gui-neon-6cd58666",
+  "started": "2026-12-17T03:44:25.501Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:47:29.893Z",
+  "seconds": 184
+}

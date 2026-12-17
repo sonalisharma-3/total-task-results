@@ -1,0 +1,11 @@
+{
+  "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-1812e197",
+  "started": "2026-12-17T02:32:01.174Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:31.380Z",
+  "seconds": 90
+}

@@ -1,0 +1,29 @@
+{
+  "answer": {
+    "ckd": {
+      "patient": "N931699",
+      "sex": "female",
+      "birthDate": "2064-04-11",
+      "acr": {
+        "value": 9.1,
+        "unit": "mg/g",
+        "time": "2111-07-25T12:00:00Z",
+        "ref": "Observation/ee68edb4-d207-5d36-bb79-ba360deeeef2"
+      },
+      "creatinine": {
+        "value": 0.8,
+        "unit": "mg/dL",
+        "time": "2111-07-25T12:00:00Z",
+        "ref": "Observation/975a5af7-0ef7-5299-aa05-5161ed10baa2"
+      },
+      "age": 47,
+      "egfr": 91.4,
+      "egfr_unit": "mL/min/1.73m2",
+      "equation": "CKD-EPI 2021 race-free",
+      "g_stage": "G1",
+      "a_stage": "A1",
+      "stage": "G1A1"
+    }
+  },
+  "finalText": "{\"ckd\":{\"patient\":\"N931699\",\"sex\":\"female\",\"birthDate\":\"2064-04-11\",\"acr\":{\"value\":9.1,\"unit\":\"mg/g\",\"time\":\"2111-07-25T12:00:00Z\",\"ref\":\"Observation/ee68edb4-d207-5d36-bb79-ba360deeeef2\"},\"creatinine\":{\"value\":0.8,\"unit\":\"mg/dL\",\"time\":\"2111-07-25T12:00:00Z\",\"ref\":\"Observation/975a5af7-0ef7-5299-aa05-5161ed10baa2\"},\"age\":47,\"egfr\":91.4,\"egfr_unit\":\"mL/min/1.73m2\",\"equation\":\"CKD-EPI 2021 race-free\",\"g_stage\":\"G1\",\"a_stage\":\"A1\",\"stage\":\"G1A1\"}}"
+}

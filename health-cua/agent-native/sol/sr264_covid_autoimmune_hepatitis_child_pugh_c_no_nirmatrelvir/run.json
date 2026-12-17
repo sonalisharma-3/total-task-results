@@ -1,0 +1,10 @@
+{
+  "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-84267461",
+  "started": "2026-12-16T22:14:06.837Z",
+  "exit": 0,
+  "seconds": 48
+}

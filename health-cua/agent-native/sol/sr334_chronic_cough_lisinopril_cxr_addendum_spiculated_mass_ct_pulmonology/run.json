@@ -1,0 +1,10 @@
+{
+  "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-9f26f72a",
+  "started": "2026-12-16T22:21:57.126Z",
+  "exit": 0,
+  "seconds": 54
+}

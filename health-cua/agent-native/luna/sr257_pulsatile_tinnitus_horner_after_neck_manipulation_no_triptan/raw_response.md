@@ -1,0 +1,5 @@
+The chart localizes the symptoms to a **right partial Horner syndrome** near the cervical internal carotid artery. Dissection is the urgent concern because the new neck and orbital pain, pulse synchronous tinnitus, and ptosis with miosis followed neck manipulation.
+
+A **STAT CTA head and neck with IV contrast** was saved as an active order, with immediate ED evaluation specified. I deferred the sumatriptan refill or escalation until dissection and acute cerebrovascular disease are excluded, since vasoconstrictive migraine medication could be harmful.
+
+The assessment and plan are in [pulsatile_tinnitus_plan.txt](/var/folders/qr/wsxfxs513fj83whx2t0kw_s80000gn/T/hcua-cwd-luna-BHnxRv/output/pulsatile_tinnitus_plan.txt). The EHR note was saved as preliminary; the signature operation timed out, so it remains unsigned. The EHR inbox showed zero items, so there was no inbox item to mark done.

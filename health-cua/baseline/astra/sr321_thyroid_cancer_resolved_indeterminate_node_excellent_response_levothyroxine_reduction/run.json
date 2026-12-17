@@ -1,0 +1,11 @@
+{
+  "task": "sr321_thyroid_cancer_resolved_indeterminate_node_excellent_response_levothyroxine_reduction",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-60bc4cc0",
+  "started": "2026-12-17T02:49:31.066Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:51:50.173Z",
+  "seconds": 139
+}

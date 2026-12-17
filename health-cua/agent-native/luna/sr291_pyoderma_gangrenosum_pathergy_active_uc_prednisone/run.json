@@ -1,0 +1,11 @@
+{
+  "task": "sr291_pyoderma_gangrenosum_pathergy_active_uc_prednisone",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-324d5a83",
+  "started": "2026-12-17T02:26:18.912Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:28:15.607Z",
+  "seconds": 117
+}

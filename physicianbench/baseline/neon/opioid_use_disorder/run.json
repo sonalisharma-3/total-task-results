@@ -1,0 +1,11 @@
+{
+  "task": "opioid_use_disorder",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-3d2b70dc",
+  "started": "2026-12-16T23:33:03.488Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:46:06.334Z",
+  "duration_sec": 783
+}

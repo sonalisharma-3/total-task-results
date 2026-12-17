@@ -1,0 +1,11 @@
+{
+  "task": "sr218_post_traumatic_pulsatile_tinnitus_chemosis_orbital_bruit_carotid_cavernous_fistula_cta",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-gui-hydrogen-f43709c6",
+  "started": "2026-12-17T02:13:57.433Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:16:06.380Z",
+  "seconds": 129
+}

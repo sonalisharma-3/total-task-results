@@ -1,0 +1,11 @@
+{
+  "task": "sr299_annular_photodistributed_rash_terbinafine_scle_koh_negative",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-6e3bfda6",
+  "started": "2026-12-17T02:43:20.616Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:28.880Z",
+  "seconds": 128
+}

@@ -1,0 +1,11 @@
+{
+  "task": "sr262_ed_ritonavir_boosted_art_pde5_dose_cap",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-v2-gui-neon-63b1aa23",
+  "started": "2026-12-17T02:31:43.163Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:31.733Z",
+  "seconds": 229
+}

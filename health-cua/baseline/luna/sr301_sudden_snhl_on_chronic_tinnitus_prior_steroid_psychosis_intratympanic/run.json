@@ -1,0 +1,11 @@
+{
+  "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-gui-luna-34ec43ec",
+  "started": "2026-12-17T02:44:00.807Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:18.130Z",
+  "seconds": 77
+}

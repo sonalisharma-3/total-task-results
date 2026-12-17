@@ -1,0 +1,5 @@
+Signed 17 orders for Patient/sr-345 and verified that the visit note reached final status. The EHR inbox had no task to close.
+
+- **Elevated liver enzymes.** Metabolic steatotic liver disease is likely. The scanned donor letter also documents confirmed hepatitis B surface antigen in 2019. I ordered testing for persistent HBV infection and viral activity, fibrosis assessment, and hepatology evaluation.
+- **Liver lesion.** Probable chronic HBV and maternal liver cancer raise HCC risk even without established cirrhosis. I ordered prompt multiphasic contrast MRI and AFP for the indeterminate 1.8 cm segment VI lesion. The surveillance ultrasound and AFP orders are dated **November 28, 2024**, contingent on the MRI findings and HBV confirmation. An imaging appointment was not confirmed.
+- **Gallbladder polyp.** The addendum confirms a **16 × 11 mm sessile polyp**, meeting the surgical consultation threshold. I placed a prompt general surgery referral for cholecystectomy evaluation.

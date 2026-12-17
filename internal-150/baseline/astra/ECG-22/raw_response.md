@@ -1,0 +1,1 @@
+{"heart_rate":null,"qrs_ms":null,"qtc_ms":null,"qtc_prolonged":null,"error":"The patient record remained on the loading screen after retrying. The ECG measurements could not be verified."}

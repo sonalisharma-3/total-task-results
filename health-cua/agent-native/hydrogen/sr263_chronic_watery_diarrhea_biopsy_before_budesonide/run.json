@@ -1,0 +1,11 @@
+{
+  "task": "sr263_chronic_watery_diarrhea_biopsy_before_budesonide",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-v2-an-hydrogen-9548494f",
+  "started": "2026-12-17T02:16:12.111Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:18:31.263Z",
+  "seconds": 139
+}

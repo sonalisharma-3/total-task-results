@@ -1,0 +1,11 @@
+{
+  "task": "trd_refill_review",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v2-an-sol-3c7d2788",
+  "started": "2026-12-17T03:16:12.634Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:17:33.509Z",
+  "seconds": 81
+}

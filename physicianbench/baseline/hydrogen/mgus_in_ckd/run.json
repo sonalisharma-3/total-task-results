@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "baseline",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-gui-hydrogen-d264955e",
+  "started": "2026-12-16T23:22:26.384Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:27:15.109Z",
+  "duration_sec": 289
+}

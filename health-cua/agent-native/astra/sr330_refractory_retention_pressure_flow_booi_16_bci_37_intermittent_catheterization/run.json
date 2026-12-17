@@ -1,0 +1,11 @@
+{
+  "task": "sr330_refractory_retention_pressure_flow_booi_16_bci_37_intermittent_catheterization",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-9268c3f5",
+  "started": "2026-12-17T02:32:42.274Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:16.286Z",
+  "seconds": 34
+}

@@ -1,0 +1,11 @@
+{
+  "task": "tick_borne_coinfection",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "pb-v2-an-hydrogen-d8443c6e",
+  "started": "2026-12-17T03:15:30.207Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:18:30.404Z",
+  "seconds": 180
+}

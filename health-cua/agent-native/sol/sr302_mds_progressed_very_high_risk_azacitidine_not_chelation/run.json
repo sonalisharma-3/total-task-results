@@ -1,0 +1,10 @@
+{
+  "task": "sr302_mds_progressed_very_high_risk_azacitidine_not_chelation",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-an-sol-de5a86d3",
+  "started": "2026-12-16T22:17:18.013Z",
+  "exit": 0,
+  "seconds": 51
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr269_pregnancy_prior_estrogen_dvt_nadroparin_substitute",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-b5870ea6",
+  "started": "2026-12-16T21:58:06.037Z",
+  "exit": 0,
+  "seconds": 175
+}

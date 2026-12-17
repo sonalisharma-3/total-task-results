@@ -1,0 +1,31 @@
+{
+  "task": "ECG-35",
+  "category": "ECG",
+  "family": "ECG-MEASURE",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "sonnet",
+  "model_key": "sonnet",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sonnet-ecg-35-ee5508",
+  "started": "2026-12-16T17:22:50.392Z",
+  "setup": "branch sandbox-e150-sonnet-ecg-35-ee5508 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 262,
+  "turns": 59,
+  "cost_usd": 0.27092809999999995,
+  "quota_hit": false,
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 12,
+    "mcp__browser__browser_click": 6,
+    "mcp__browser__browser_type": 3,
+    "mcp__browser__browser_find": 7,
+    "mcp__browser__browser_wait_for": 15,
+    "mcp__browser__browser_take_screenshot": 11,
+    "mcp__browser__browser_mouse_click_xy": 2
+  },
+  "tool_calls_total": 58,
+  "answer_parsed": true
+}

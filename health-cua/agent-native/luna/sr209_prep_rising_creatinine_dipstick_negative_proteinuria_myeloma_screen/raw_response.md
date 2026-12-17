@@ -1,0 +1,5 @@
+The signed nephrology note is persisted as [DocumentReference/70ab6a37-a4fa-4664-86e1-700cb8bb9d9e] (final, version 2). I placed urgent CMP and CBC orders; the audit trail confirms both.
+
+The assessment records progressive kidney dysfunction (creatinine 0.98 to 1.86 mg/dL; eGFR about 40), proteinuria out of proportion to albuminuria, and concern for both tenofovir-related tubular injury and a possible plasma-cell disorder. It recommends keeping TDF/FTC held and coordinating a safer PrEP transition with infectious disease.
+
+The order catalogue did not expose orderables for urinalysis, monoclonal-protein studies, renal ultrasound, or specialty referral, so those recommendations are documented but **not entered as orders**. I found no chart Task to mark done. The website could not be opened because its browser runtime is unavailable.

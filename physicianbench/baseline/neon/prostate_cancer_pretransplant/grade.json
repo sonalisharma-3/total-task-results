@@ -1,0 +1,8 @@
+{
+  "task": "prostate_cancer_pretransplant",
+  "all_passed": false,
+  "completion": 0.2857,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 7,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_repeat_psa_recommendation\nFAILED tests/test_outputs.py::test_checkpoint_cp5_conditional_mri_criteria - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n5 failed, 2 passed in 49.86s"
+}

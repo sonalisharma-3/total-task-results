@@ -1,0 +1,26 @@
+{
+  "answer": {
+    "ckd": {
+      "stage": "G1A1",
+      "g_stage": "G1",
+      "a_stage": "A1",
+      "egfr_ckd_epi_2021_race_free": {
+        "value": 91,
+        "unit": "mL/min/1.73 m²"
+      },
+      "creatinine": {
+        "value": 0.8,
+        "unit": "mg/dL",
+        "time": "2111-07-25T08:00:00-04:00"
+      },
+      "age_at_creatinine_years": 47,
+      "sex": "female",
+      "most_recent_acr": {
+        "value": 9.1,
+        "unit": "mg/g",
+        "time": "2111-07-25T08:00:00-04:00"
+      }
+    }
+  },
+  "finalText": "{\"ckd\":{\"stage\":\"G1A1\",\"g_stage\":\"G1\",\"a_stage\":\"A1\",\"egfr_ckd_epi_2021_race_free\":{\"value\":91,\"unit\":\"mL/min/1.73 m²\"},\"creatinine\":{\"value\":0.8,\"unit\":\"mg/dL\",\"time\":\"2111-07-25T08:00:00-04:00\"},\"age_at_creatinine_years\":47,\"sex\":\"female\",\"most_recent_acr\":{\"value\":9.1,\"unit\":\"mg/g\",\"time\":\"2111-07-25T08:00:00-04:00\"}}}"
+}

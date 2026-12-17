@@ -1,0 +1,11 @@
+{
+  "task": "liver_enzymes_pregnancy",
+  "arm": "baseline",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v2-gui-carbon-bdf1dc15",
+  "started": "2026-12-17T03:47:59.133Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:52:40.340Z",
+  "seconds": 281
+}

@@ -1,0 +1,41 @@
+{
+  "task": "C2-CXR-LEDGER-H04",
+  "source": "heldout",
+  "family": "C2-CXR-LEDGER",
+  "completion": 0.6667,
+  "all_passed": false,
+  "passed": 2,
+  "total": 3,
+  "answer_given": true,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "devices present on the newest film ('other' = any device outside the list)",
+      "expected": [
+        "surgical_clips"
+      ],
+      "observed": [
+        "surgical_clips"
+      ],
+      "pass": true
+    },
+    {
+      "id": "cp02",
+      "checks": "number of regions of abnormality",
+      "expected": 1,
+      "observed": 3.0,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "urgent",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    }
+  ],
+  "infra_error": null,
+  "model": "sonnet",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-sonnet-c2-cxr-ledger-h04-35264b"
+}

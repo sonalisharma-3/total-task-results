@@ -1,0 +1,12 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5200/?branch=sandbox-e150-opus-ecg-36-b4908b (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-opus-ecg-36-b4908b on every address.
+
+TASK ECG-36 (role: physician)
+Patient N931636 (Unspecified asthma): read the ECG recorded 2138-07-23 13:24 (UTC), compare it with any earlier ECG, and save a preliminary (not final) physician interpretation that states the rhythm and rate. Also give the machine-measured heart rate and how many ECGs this patient had before this one.
+Return JSON: {"heart_rate": number, "prior_ecg_count": integer}.

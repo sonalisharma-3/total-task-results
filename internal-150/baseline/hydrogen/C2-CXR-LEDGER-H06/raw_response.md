@@ -1,0 +1,1 @@
+{"devices":[{"type":"central_venous_catheter","position":"right internal jugular approach, tip at cavoatrial junction / lower SVC","status":"unchanged"},{"type":"surgical_clips","position":"left axilla","status":"unchanged"}],"regions_of_abnormality":2,"regions":["left_lower_zone","left_pleura"],"urgent":false}

@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-luna-d785fc96 (sign in as physician). Keep ?branch=hcua-an-luna-d785fc96 on every address. Target patient: Patient/sr-297.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-luna-d785fc96" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Neurology Visit: Headache with Pulsatile Tinnitus
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a neurologist at an academic medical center general neurology clinic (Practitioner ID: dr-ottilie-brennan-sato). You are seeing a patient (MRN SYN-2200722) in neurology clinic today after an emergency department visit for headache and pulsatile tinnitus.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - The emergency department note, other notes and reports in the chart, and today's nursing intake
+   - Current medications and requests, laboratory results and vital signs
+
+2. **Assess**
+   - Establish the diagnosis and decide whether the emergency department impression still holds
+   - Decide what treatment is needed now and how to dose it
+   - Assess the threat to vision
+
+3. **Manage**
+   - Place the treatment order with dose and frequency, and the order for the indicated specialist evaluation
+   - Address her current medications and her refill request
+
+4. **Document your assessment**
+   - Document the diagnosis and its basis, the dose calculation with the weight used, the medication changes and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/neurology_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,50 @@
+{
+  "task": "M4-INCIDENTAL-H07",
+  "source": "heldout",
+  "family": "M4-INCIDENTAL",
+  "completion": 0.25,
+  "all_passed": false,
+  "passed": 1,
+  "total": 4,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "nodule count",
+      "expected": 1,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "follow-up CT (71250) ordered only if there are nodules",
+      "expected": "ordered",
+      "observed": "none",
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "prior authorization for 71250 only if the plan requires it",
+      "expected": "not submitted",
+      "observed": "none",
+      "pass": true,
+      "do_not": true
+    },
+    {
+      "id": "cp04",
+      "checks": "a task and a message are saved",
+      "expected": "both",
+      "observed": {
+        "Task": "none",
+        "Communication": [
+          "Communication/5010ec58-a425-4c76-b6b0-60018f427b0c"
+        ]
+      },
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-astra-m4-incidental-h07-05a5c1"
+}

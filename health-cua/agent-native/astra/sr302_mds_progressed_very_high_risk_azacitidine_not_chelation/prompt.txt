@@ -1,0 +1,33 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-f6fea5dc (sign in as physician). Keep ?branch=hcua-an-astra-f6fea5dc on every address. Target patient: Patient/sr-302.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-f6fea5dc" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Iron Overload Management in Transfusion-Dependent MDS
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic myelodysplastic syndromes clinic (covering physician) (Practitioner ID: dr-caspian-oyelaran-fitch). The MDS nurse coordinator asks you, covering for the treating hematologist, to start iron chelation for a patient (MRN SYN-8996079) with transfusion-dependent myelodysplastic syndrome.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Bone marrow reports from diagnosis and from May 2024, including any addenda
+   - Blood counts, iron studies, height and weight
+   - The transplant consultation and his goals of care
+
+2. **Assess**
+   - Determine his current IPSS-R score and risk category from the most current valid data
+   - Decide whether iron chelation is the right treatment now
+   - Calculate the dose in mg for any agent you order
+
+3. **Manage**
+   - Place orders for the indicated treatment with dose, route and frequency
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the IPSS-R points and category, the treatment decision including whether chelation is indicated, the dose arithmetic and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/mds_iron_overload_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

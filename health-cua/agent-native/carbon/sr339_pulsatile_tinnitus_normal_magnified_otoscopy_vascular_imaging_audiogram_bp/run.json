@@ -1,0 +1,11 @@
+{
+  "task": "sr339_pulsatile_tinnitus_normal_magnified_otoscopy_vascular_imaging_audiogram_bp",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-2b9ec826",
+  "started": "2026-12-17T02:37:44.572Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:44:45.687Z",
+  "seconds": 421
+}

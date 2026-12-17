@@ -1,0 +1,11 @@
+{
+  "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-gui-astra-664c3048",
+  "started": "2026-12-17T02:43:50.396Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:45:55.461Z",
+  "seconds": 125
+}

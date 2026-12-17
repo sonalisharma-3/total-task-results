@@ -1,0 +1,11 @@
+{
+  "task": "chronic_cough_geriatric",
+  "arm": "baseline",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v2-gui-luna-3a9863d2",
+  "started": "2026-12-17T03:28:00.206Z",
+  "exit": 0,
+  "finished": "2026-12-17T03:30:21.653Z",
+  "seconds": 141
+}

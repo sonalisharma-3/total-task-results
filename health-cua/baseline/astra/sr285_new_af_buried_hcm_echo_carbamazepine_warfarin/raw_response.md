@@ -1,0 +1,5 @@
+I signed and verified the cardiology note for Patient/sr-285. The outside echocardiogram documents hypertrophic cardiomyopathy with provocable outflow obstruction. Clinical AF in this setting warrants long-term anticoagulation despite a CHA₂DS₂-VASc score of 0. I recommended warfarin 5 mg orally daily initially, titrated to INR 2–3, because carbamazepine can reduce DOAC exposure.
+
+**The prescription and diagnostic orders remain unsigned.** The EHR required catalog selections and returned no selectable matches for warfarin, thyroid testing, transthoracic echocardiography, PT/INR, or Holter monitoring. Warfarin initiation is therefore unconfirmed.
+
+I created an anticoagulation clinic task to coordinate prescribing and an INR check within three days of initiation. I left the inbox work open because the orders remain pending.

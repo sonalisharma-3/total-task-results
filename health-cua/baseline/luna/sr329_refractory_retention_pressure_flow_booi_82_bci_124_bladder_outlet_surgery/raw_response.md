@@ -1,0 +1,3 @@
+The signed assessment is in the chart. It documents the retention history, the incomplete supine study and completed seated study, and the index arithmetic: **BOOI = 94 − 2×6 = 82** (obstructed) and **BCI = 94 + 5×6 = 124** (preserved contractility). The interpretation is prostatic outlet obstruction with preserved detrusor function. TURP is recommended; detrusor-directed treatments that could worsen emptying are avoided.
+
+I created a care-coordination request for TURP planning and marked it done in the inbox. **The EHR order composer only offered lab, panel, imaging and ECG orders; it had no surgical procedure order for TURP, so no signed TURP order was placed and the procedure is not confirmed as scheduled.**

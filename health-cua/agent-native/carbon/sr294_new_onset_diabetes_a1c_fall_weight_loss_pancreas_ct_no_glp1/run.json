@@ -1,0 +1,11 @@
+{
+  "task": "sr294_new_onset_diabetes_a1c_fall_weight_loss_pancreas_ct_no_glp1",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "hcua-v2-an-carbon-1376e7f4",
+  "started": "2026-12-17T02:26:32.287Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:31:53.309Z",
+  "seconds": 321
+}

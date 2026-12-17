@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-hydrogen-64608784 (sign in as physician). Keep ?branch=hcua-an-hydrogen-64608784 on every address. Target patient: Patient/sr-248.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-hydrogen-64608784" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Rising Creatinine in a Patient on HIV PrEP
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious diseases physician at an academic medical center sexual health and PrEP clinic (Practitioner ID: dr-ambrose-kettering-diallo). A laboratory alert has flagged a rise in serum creatinine for a patient (MRN SYN-4687964) taking HIV pre-exposure prophylaxis, and his PrEP renewal is pending.
+
+## Your Task
+
+1. **Retrieve clinical data**
+   - Review the creatinine trend, weight history, urine studies, PrEP history and HIV test results
+   - Review notes from other clinicians for factors that affect creatinine
+
+2. **Assess kidney function and PrEP eligibility**
+   - Decide whether the rise reflects a true fall in kidney function
+   - Estimate creatinine clearance and decide whether the current PrEP regimen remains appropriate
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic testing that best answers the kidney question
+   - Place any medication orders your plan requires, deciding on the pending PrEP renewal
+   - Respond to the request for pain medication
+
+4. **Document your assessment**
+   - Document the kidney function assessment, the PrEP decision, the response to the pain medication request, and monitoring
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/prep_kidney_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

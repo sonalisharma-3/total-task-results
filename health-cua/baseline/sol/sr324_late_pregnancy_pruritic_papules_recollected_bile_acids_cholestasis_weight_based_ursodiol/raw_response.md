@@ -1,0 +1,5 @@
+Signed and verified the prenatal assessment and placed a comprehensive metabolic panel order for Patient/sr-324. The corrected May 31 specimen supports **intrahepatic cholestasis of pregnancy** with bile acids 46 µmol/L, ALT 104 U/L, and AST 81 U/L. The May 29 bile acids and transaminases were retracted after a specimen mix-up. The rash distribution also supports a concurrent polymorphic eruption of pregnancy.
+
+I verified that the urgent OB/MFM care task persisted. It requests same-day evaluation and fetal surveillance, repeat total bile acids, and delivery planning. The EHR returned no selectable ursodiol product, so **ursodiol 300 mg by mouth three times daily** remains unsigned. Repeat bile acids and fetal surveillance also remain pending as standalone orders.
+
+The only matching inbox item was the new care task. I left it open because the requested follow-up is still pending.

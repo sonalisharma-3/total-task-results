@@ -1,0 +1,1 @@
+{"heart_rate":null,"qrs_ms":null,"qtc_ms":null,"qtc_prolonged":null,"error":"The patient record remained on the loading screen. I could not verify the ECG measurements or determine whether QTc exceeded 470 ms."}

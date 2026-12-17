@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v2-gui-carbon-977b35f8 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-carbon-977b35f8 on every address. Target patient: Patient/sr-251.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Septic Olecranon Bursitis in an Immunocompromised Patient: Culture Follow-up
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease physician at an academic medical center infectious diseases clinic with a same-day direct-admission pathway (Practitioner ID: dr-cordelia-mbatha-strand). You are seeing a patient (MRN SYN-4374112) on long-term prednisone who was started on oral antibiotics in urgent care for septic olecranon bursitis; culture results have since returned.
+
+## Your Task
+
+1. **Review the clinical course**
+   - Review the urgent care visit, the aspirate findings, the immunosuppressive medications and today's clinic assessment
+   - Review every culture result reported since the urgent care visit
+
+2. **Assess the extent of infection**
+   - Decide whether the infection is confined to the bursa
+   - Decide whether the current antibiotic regimen is adequate
+
+3. **Develop and enter the plan**
+   - Place the antimicrobial order with dose, frequency and route
+   - Order the diagnostic studies you judge indicated
+
+4. **Document your assessment**
+   - Summarize the diagnosis, the treatment choice and its reasons, the planned duration and the follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/elbow_infection_id_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

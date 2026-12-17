@@ -1,0 +1,14 @@
+You are working in a hospital's software through its website, in a real browser. Complete the task below.
+- All times in the record and in this task are UTC (the browser is set to UTC).
+- Sign in as the role named for the task ("Try as" on the sign-in screen) and stay in that role for the whole task:
+  do not switch roles. Everything the task asks for can be done in that role.
+- Do the work through the applications. Everything you change is on your own practice copy of the record.
+- When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
+
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-neon-reasoning-66-edf65a (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-an-neon-reasoning-66-edf65a on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-neon-reasoning-66-edf65a" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+
+TASK REASONING-66 (role: pharmacist)
+Patient N931664 (Personal history of tobacco use): medication reconciliation. Is "Brimonidine Tartrate 0.15% Ophth." on this patient's medication order list, and how many orders with that exact name are on file (0 if none)? Also, how many doses of "Brimonidine Tartrate 0.15% Ophth." were actually given (completed on the MAR)?
+Count only the dose entries listed under exactly that drug name; entries listed only by a pharmacy code do not count.
+Return JSON: {"ordered": true|false, "drug_order_count": integer, "mar_admin_count": integer}.

@@ -1,0 +1,10 @@
+{
+  "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-67f29af7",
+  "started": "2026-12-16T22:05:49.682Z",
+  "exit": 0,
+  "seconds": 186
+}

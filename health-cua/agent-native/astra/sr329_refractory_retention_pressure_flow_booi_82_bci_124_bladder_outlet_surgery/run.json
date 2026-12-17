@@ -1,0 +1,11 @@
+{
+  "task": "sr329_refractory_retention_pressure_flow_booi_82_bci_124_bladder_outlet_surgery",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "hcua-v2-an-astra-f5c8f681",
+  "started": "2026-12-17T02:32:33.960Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:33:04.735Z",
+  "seconds": 31
+}

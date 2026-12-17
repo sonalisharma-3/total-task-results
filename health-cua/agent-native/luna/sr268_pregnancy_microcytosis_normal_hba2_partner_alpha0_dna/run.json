@@ -1,0 +1,11 @@
+{
+  "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-v2-an-luna-0e58ef9c",
+  "started": "2026-12-17T02:19:30.524Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:20:49.350Z",
+  "seconds": 79
+}

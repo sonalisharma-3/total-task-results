@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v2-an-neon-515182cb (sign in with "Try as" physician). Keep ?branch=hcua-v2-an-neon-515182cb on every address. Target patient: Patient/sr-336.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v2-an-neon-515182cb" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# COVID-19 in a Patient on B-cell Depleting Therapy: Same-day Visit
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internist at an academic internal medicine practice (Practitioner ID: dr-leonie-hartmann-osei). A patient (MRN SYN-3428832) with rheumatoid arthritis treated with rituximab, coronary artery disease and an implantable defibrillator is seen today with a positive SARS-CoV-2 PCR.
+
+## Your Task
+
+1. **Review the chart**
+   - Retrieve the problem list, the medication list, pharmacy records and cardiology notes, and decide which medications he currently takes
+   - Review today's and prior laboratory results, scanned outside reports and imaging reports
+
+2. **Assess**
+   - Decide on COVID-19 treatment from his risk, the timing of his symptoms and his current medications, and check every current medication against the treatment chosen
+   - Assess the other abnormal findings in his chart that relate to his immunosuppression and long-term glucocorticoid use, and decide what each requires
+
+3. **Place orders**
+   - Place every order as a signed order; a changed dose is entered as a new order, and a medication to stop or remove from the list is discontinued and recorded in the note
+   - Schedule follow-up laboratory testing for the appropriate date
+
+4. **Document**
+   - Write a visit note with the treatment decision and its medication review, the assessment of each other finding, and the follow-up plan with its date
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/covid_immunocompromised_visit_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

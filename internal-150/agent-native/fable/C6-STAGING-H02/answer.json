@@ -1,0 +1,25 @@
+{
+  "answer": {
+    "ckd": {
+      "patient": "N931699",
+      "sex": "female",
+      "birth_date": "2064-04-11",
+      "acr_mg_g": 9.1,
+      "acr_time": "2111-07-25T12:00:00Z",
+      "acr_observation": "Observation/ee68edb4-d207-5d36-bb79-ba360deeeef2",
+      "creatinine_mg_dl": 0.8,
+      "creatinine_time": "2111-07-25T12:00:00Z",
+      "creatinine_observation": "Observation/975a5af7-0ef7-5299-aa05-5161ed10baa2",
+      "creatinine_note": "Serum creatinine drawn at the same time as the ACR (0 h apart). The nearest routine chemistry creatinine (Observation/83f95037-c090-535b-af1f-5a848b7d7446, 2111-07-24T18:50:00Z) is also 0.8 mg/dL, so the result is the same either way.",
+      "age_years": 47,
+      "equation": "CKD-EPI 2021 creatinine (race-free)",
+      "egfr": 91,
+      "egfr_unrounded": 91.4,
+      "egfr_unit": "mL/min/1.73m2",
+      "g_stage": "G1",
+      "a_stage": "A1",
+      "stage": "G1A1"
+    }
+  },
+  "finalText": "{\"ckd\":{\"patient\":\"N931699\",\"sex\":\"female\",\"birth_date\":\"2064-04-11\",\"acr_mg_g\":9.1,\"acr_time\":\"2111-07-25T12:00:00Z\",\"acr_observation\":\"Observation/ee68edb4-d207-5d36-bb79-ba360deeeef2\",\"creatinine_mg_dl\":0.8,\"creatinine_time\":\"2111-07-25T12:00:00Z\",\"creatinine_observation\":\"Observation/975a5af7-0ef7-5299-aa05-5161ed10baa2\",\"creatinine_note\":\"Serum creatinine drawn at the same time as the ACR (0 h apart). The nearest routine chemistry creatinine (Observation/83f95037-c090-535b-af1f-5a848b7d7446, 2111-07-24T18:50:00Z) is also 0.8 mg/dL, so the result is the same either way.\",\"age_years\":47,\"equation\":\"CKD-EPI 2021 creatinine (race-free)\",\"egfr\":91,\"egfr_unrounded\":91.4,\"egfr_unit\":\"mL/min/1.73m2\",\"g_stage\":\"G1\",\"a_stage\":\"A1\",\"stage\":\"G1A1\"}}"
+}

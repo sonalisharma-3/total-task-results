@@ -1,0 +1,5 @@
+I signed and verified the urology assessment for Patient/sr-238. The PSA of 31 ng/mL before retention or instrumentation and the hard left prostate nodule warrant expedited evaluation for prostate cancer. Benign enlargement may contribute to obstruction but does not adequately explain these findings.
+
+The signed note documents prostate MRI followed by biopsy, repeat PSA after recovery from retention, and a supervised voiding trial with postvoid residual measurement. It also documents continuing tamsulosin 0.4 mg daily and maintaining Foley drainage until the trial. No medication was added.
+
+The diagnostic orders remain unsigned. The EHR catalogue did not surface a matching prostate MRI or PSA entry, and it rejected a free-text MRI order. The inbox showed zero items, so there was no item available to mark done.

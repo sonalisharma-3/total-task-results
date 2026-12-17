@@ -1,0 +1,10 @@
+{
+  "task": "sr307_small_bowel_angiodysplasia_rebleed_buried_severe_as_heyde_iv_iron",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-588ed143",
+  "started": "2026-12-16T22:06:20.849Z",
+  "exit": 0,
+  "seconds": 199
+}

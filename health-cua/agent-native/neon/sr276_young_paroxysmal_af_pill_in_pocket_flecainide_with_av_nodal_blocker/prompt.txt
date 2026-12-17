@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-neon-6637ebbf (sign in as physician). Keep ?branch=hcua-an-neon-6637ebbf on every address. Target patient: Patient/sr-276.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-neon-6637ebbf" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Paroxysmal Atrial Fibrillation in a Young Adult: Episodic Treatment Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a cardiologist at an academic medical center outpatient cardiology clinic (Practitioner ID: dr-matthias-oyama-reyes). A patient (MRN SYN-3902729) with paroxysmal atrial fibrillation has asked for medication to use at home for episodes.
+
+## Your Task
+
+1. **Review the patient's history**
+   - Review episode frequency, structural and ischemic evaluation, ECG intervals and the emergency department treatment
+   - Calculate stroke risk
+
+2. **Decide on the strategy**
+   - Decide whether an as-needed oral strategy is safe for this patient and what it requires
+
+3. **Develop and enter the plan**
+   - Place the medication orders for your plan, with the correct dose, frequency and instructions for this patient
+   - Decide whether antithrombotic therapy is indicated
+
+4. **Document your assessment**
+   - Summarize the risk assessment, the dosing rationale and the instructions
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

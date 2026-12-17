@@ -1,0 +1,5 @@
+Signed and verified the neurology consult note for Patient SYN-2200722. The final CT venogram confirms **acute right transverse and sigmoid cerebral venous sinus thrombosis extending to the jugular bulb**, which supersedes the ED impression of idiopathic intracranial hypertension. The associated papilledema threatens vision despite preserved central acuity.
+
+I discontinued norgestimate/ethinyl estradiol in the EHR and documented that the refill was declined.
+
+**The urgent orders remain unsigned.** The prescribing form did not offer enoxaparin, and I could not place the neuro-ophthalmology referral through the available interface. The signed note specifies immediate ED transfer for monitored admission, **enoxaparin 86 mg subcutaneously every 12 hours** based on today’s measured weight of 86 kg, and same-day neuro-ophthalmology evaluation. Transfer and treatment initiation were not verified. The inbox showed zero items.

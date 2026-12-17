@@ -1,0 +1,11 @@
+{
+  "task": "mgus_in_ckd",
+  "arm": "baseline",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-gui-neon-baeb680e",
+  "started": "2026-12-16T23:22:10.121Z",
+  "exit": 0,
+  "finished": "2026-12-16T23:31:56.094Z",
+  "duration_sec": 586
+}

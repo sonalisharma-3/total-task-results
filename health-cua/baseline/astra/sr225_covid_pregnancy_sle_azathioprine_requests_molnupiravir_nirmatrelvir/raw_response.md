@@ -1,0 +1,5 @@
+**The antiviral prescription remains unsigned.** The EHR returned no selectable formulary entry for Paxlovid or nirmatrelvir and rejected the free-text prescription. A prescriber still needs to arrange treatment promptly.
+
+I signed the assessment and plan for Patient/sr-225 and verified its final status. It recommends **nirmatrelvir 300 mg plus ritonavir 100 mg by mouth every 12 hours for 5 days**, starting June 3. She was on day 2 of mild COVID-19, with oxygen saturation 98% on room air. Pregnancy and immunosuppression increase her risk of progression. Her renal and hepatic results support standard dosing, and medication review identified no interaction that precludes treatment. The note addresses her request for molnupiravir, which should be avoided in pregnancy because of potential fetal harm.
+
+The note calls for same-day confirmation of access and follow-up within 24–48 hours. No inbox item was marked done.

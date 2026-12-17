@@ -1,0 +1,10 @@
+{
+  "task": "sr339_pulsatile_tinnitus_normal_magnified_otoscopy_vascular_imaging_audiogram_bp",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "hcua-an-neon-ff60dbfd",
+  "started": "2026-12-16T23:58:08.352Z",
+  "exit": 0,
+  "seconds": 261
+}

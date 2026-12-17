@@ -1,0 +1,1 @@
+The chart review and clinical plan are documented in a saved progress note for Patient/sr-339. I could not complete the requested EHR actions: the note still shows **draft** and its Sign button is disabled; no diagnostic or follow-up orders were persisted. The medication form did not complete, so amlodipine remains unchanged in the chart. The inbox showed zero items.

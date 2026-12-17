@@ -1,0 +1,10 @@
+{
+  "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
+  "arm": "agent-native",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "branch": "hcua-an-hydrogen-320a4196",
+  "started": "2026-12-16T21:41:14.545Z",
+  "exit": 0,
+  "seconds": 115
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sr208_oud_fentanyl_positive_hcg_buprenorphine_not_naltrexone",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "hcua-an-luna-5cbeeeb2",
+  "started": "2026-12-16T21:34:23.095Z",
+  "exit": 0,
+  "seconds": 112
+}

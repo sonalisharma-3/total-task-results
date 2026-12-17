@@ -1,0 +1,11 @@
+{
+  "task": "sr273_sheep_farming_enlarging_multiseptated_liver_cyst_echinococcus_serology_no_aspiration",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v2-gui-sol-8b4254ec",
+  "started": "2026-12-17T02:34:10.145Z",
+  "exit": 0,
+  "finished": "2026-12-17T02:35:54.522Z",
+  "seconds": 104
+}

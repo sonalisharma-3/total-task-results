@@ -1,0 +1,9 @@
+{
+  "answer": {
+    "ecg_count": null,
+    "first_ecg_date": null,
+    "latest_ecg_date": null,
+    "error": "The ECG screen failed to load after retry. The count and dates could not be verified."
+  },
+  "finalText": "{\"ecg_count\":null,\"first_ecg_date\":null,\"latest_ecg_date\":null,\"error\":\"The ECG screen failed to load after retry. The count and dates could not be verified.\"}"
+}

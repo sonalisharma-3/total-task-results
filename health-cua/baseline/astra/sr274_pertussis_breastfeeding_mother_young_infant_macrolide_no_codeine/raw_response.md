@@ -1,0 +1,5 @@
+I signed the assessment and plan for **suspected pertussis** in the chart for MRN SYN-4519882 and verified its signed status. The note documents the breastfeeding-compatible azithromycin regimen, the reason to avoid codeine, transmission precautions, and maternal and infant escalation signs.
+
+**Two orders remain outstanding.** The EHR required a formulary selection for azithromycin and did not accept the free-text prescription. I also could not verify a signed nasopharyngeal pertussis PCR order. Both require same-day follow-through. Treatment should begin without waiting for the PCR result.
+
+I verified an open care-coordination request for **same-day pediatric evaluation of the exposed 5-week-old infant**, prophylaxis assessment for the partner, public health notification, and confirmation of maternal treatment and testing. This was the only item in the follow-up inbox, and I left it open because those actions remain pending.

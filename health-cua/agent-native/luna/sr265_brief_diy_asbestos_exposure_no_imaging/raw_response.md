@@ -1,0 +1,5 @@
+Reviewed the nurse visit and documented a signed assessment in the EHR: [Home asbestos exposure assessment](http://localhost:5350/?branch=hcua-an-luna-fefe731e#/ehr/DocumentReference/8d2fd5a1-933d-488f-a540-71d471a74636).
+
+The assessment concludes that this brief, one-time exposure carries a low expected risk, though the inhaled dose cannot be quantified. No CT, X-ray, pulmonary function test, or blood test is indicated now: tests cannot measure this exposure or detect future asbestos disease weeks after the event. The note includes home containment and licensed-remediation guidance, reassurance, and symptoms that warrant care. No orders were placed.
+
+I verified that the note persisted as final. The EHR Task list returned no items for this branch, and the browser could not launch, so I could not mark a separate inbox item done.

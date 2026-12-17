@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-astra-58642dac (sign in as physician). Keep ?branch=hcua-an-astra-58642dac on every address. Target patient: Patient/sr-216.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-astra-58642dac" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Osteoporosis Treatment Initiation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at an outpatient endocrine clinic (Practitioner ID: dr-imogen-faraday). A patient (MRN SYN-4959438) has been referred after a DXA scan showed osteoporosis. The referring provider asks you to choose and start treatment.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review the DXA report, fracture risk, metabolic labs, renal function and dental status
+   - Review comorbidities and specialist notes that affect the choice or route of treatment
+
+2. **Assess the treatment options**
+   - Confirm the indication for pharmacologic treatment
+   - Consider the available agents and their safety for this patient
+
+3. **Enter the treatment plan**
+   - Place the medication order with dose, route and frequency
+   - Adjust calcium and vitamin D supplementation if needed
+
+4. **Document your plan**
+   - Summarize the indication, the agent chosen and why, and the monitoring plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/osteoporosis_plan.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

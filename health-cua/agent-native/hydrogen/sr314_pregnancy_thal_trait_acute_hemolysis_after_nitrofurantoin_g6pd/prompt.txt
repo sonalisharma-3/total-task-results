@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-an-hydrogen-c1bb0fda (sign in as physician). Keep ?branch=hcua-an-hydrogen-c1bb0fda on every address. Target patient: Patient/sr-314.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-an-hydrogen-c1bb0fda" is bound on the URL). Use these fast MCP tools to read the chart and commit required orders/notes/messages safely, and use the website if needed.
+
+# Anemia in Pregnancy With Beta Thalassemia Trait
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a maternal-fetal medicine physician at a hospital-based maternal-fetal medicine clinic (Practitioner ID: dr-anastasia-oduya-brenner). Obstetrics has referred a pregnant patient (MRN SYN-2974234) with beta thalassemia trait and a new fall in hemoglobin.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Hemoglobin trend and other laboratory results
+   - Recent medicines and telephone notes, including prescriptions from triage
+   - Ancestry and baseline red-cell indices
+
+2. **Assess**
+   - Decide whether the new anemia is explained by her trait or by a new process, and identify its likely cause
+   - Identify any infection that remains untreated and a safe regimen for it
+
+3. **Manage**
+   - Place orders for the indicated laboratory evaluation and for treatment of any untreated infection with dose and frequency
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the cause of the anemia, agents to avoid, the treatment and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/pregnancy_anemia_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.
