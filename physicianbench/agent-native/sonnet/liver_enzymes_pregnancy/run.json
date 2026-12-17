@@ -1,0 +1,54 @@
+{
+  "at": 1707586320000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "liver_enzymes_pregnancy",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-an-sonnet-1ae6a5ce-at1707586320000",
+  "started": "2026-12-17T23:34:45.034Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 22,
+  "cost_usd": 0.3712571,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 50427,
+    "cache_read_input_tokens": 677291,
+    "output_tokens": 10178,
+    "output_tokens_details": {
+      "thinking_tokens": 772
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 50427,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3785,
+        "cache_read_input_tokens": 86824,
+        "cache_creation_input_tokens": 2799,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2799
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:35:55.093Z",
+  "seconds": 70
+}

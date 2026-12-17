@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr291_pyoderma_gangrenosum_pathergy_active_uc_prednisone",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-b9b3f50c-at1717426800000",
+  "started": "2026-12-17T23:36:24.460Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 78,
+  "cost_usd": 0.6054383999999997,
+  "usage": {
+    "input_tokens": 88,
+    "cache_creation_input_tokens": 79861,
+    "cache_read_input_tokens": 1934384,
+    "output_tokens": 9238,
+    "output_tokens_details": {
+      "thinking_tokens": 909
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 79861,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 807,
+        "cache_read_input_tokens": 81876,
+        "cache_creation_input_tokens": 3629,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3629
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:38:12.381Z",
+  "seconds": 108
+}

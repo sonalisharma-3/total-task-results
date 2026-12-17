@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr329_refractory_retention_pressure_flow_booi_82_bci_124_bladder_outlet_surgery",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-790253d3",
-  "started": "2026-12-17T02:51:32.934Z",
+  "branch": "hcua-v3-gui-sol-e18a9328-at1717426800000",
+  "started": "2026-12-17T23:32:33.741Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:52:56.828Z",
-  "seconds": 84
+  "turns": 1,
+  "usage": {
+    "input_tokens": 808566,
+    "cached_input_tokens": 760753,
+    "output_tokens": 2737
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:34:09.046Z",
+  "seconds": 95
 }

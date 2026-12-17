@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr340_pulsatile_tinnitus_retrotympanic_mass_temporal_bone_metanephrines_no_beta_blocker",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-15267b67-at1717426800000",
+  "started": "2026-12-17T23:38:28.087Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 114,
+  "cost_usd": 0.9266550000000001,
+  "usage": {
+    "input_tokens": 150,
+    "cache_creation_input_tokens": 99131,
+    "cache_read_input_tokens": 4038810,
+    "output_tokens": 12595,
+    "output_tokens_details": {
+      "thinking_tokens": 876
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 99131,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 965,
+        "cache_read_input_tokens": 104008,
+        "cache_creation_input_tokens": 767,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 767
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:41:06.627Z",
+  "seconds": 159
+}

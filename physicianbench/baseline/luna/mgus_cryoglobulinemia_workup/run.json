@@ -1,11 +1,23 @@
 {
+  "at": 1706660700000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "mgus_cryoglobulinemia_workup",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-7b796472",
-  "started": "2026-12-17T03:52:15.427Z",
+  "branch": "pb-v3-gui-luna-f2bd4719-at1706660700000",
+  "started": "2026-12-17T23:41:54.434Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:53:03.788Z",
-  "seconds": 48
+  "turns": 1,
+  "usage": {
+    "input_tokens": 208015,
+    "cached_input_tokens": 186378,
+    "output_tokens": 557
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:42:25.895Z",
+  "seconds": 31
 }

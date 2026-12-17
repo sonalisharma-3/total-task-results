@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1": "FAILED",
+    "test_checkpoint_cp2": "PASSED",
+    "test_checkpoint_cp3": "FAILED",
+    "test_checkpoint_cp4": "PASSED",
+    "test_checkpoint_cp5": "FAILED",
+    "test_checkpoint_cp6": "PASSED",
+    "test_checkpoint_cp7": "PASSED",
+    "test_checkpoint_cp8": "FAILED"
+  },
+  "task": "dual_incontinence_workup",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1 - AssertionError: Agent tra...\nFAILED tests/test_outputs.py::test_checkpoint_cp3 - AssertionError: Fiber rec...\nFAILED tests/test_outputs.py::test_checkpoint_cp5 - AssertionError: No fecal ...\nFAILED tests/test_outputs.py::test_checkpoint_cp8 - AssertionError: Documenta...\n========================= 4 failed, 4 passed in 32.85s ========================="
+}

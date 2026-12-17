@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-3217d592-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-3217d592-at1717426800000 on every address. Target patient: Patient/sr-322.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-3217d592-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Thyroid Hormone Dose Management After Thyroid Cancer Treatment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at an academic medical center outpatient endocrinology and thyroid cancer clinic (Practitioner ID: dr-ottavia-brennecke). A laboratory alert has flagged a low TSH for a patient (MRN SYN-9224214) taking levothyroxine after total thyroidectomy and radioactive iodine for thyroid cancer. Decide whether the levothyroxine dose should change.
+
+## Your Task
+
+1. **Review the patient's history**
+   - The surgical pathology and the initial risk of recurrence
+   - All thyroglobulin, thyroglobulin antibody, imaging and cytology results over time, including the most recent
+   - The current levothyroxine regimen, thyroid function, body weight and cardiac and bone health
+
+2. **Determine the TSH goal**
+   - Classify the current response to therapy and the corresponding TSH target
+   - Decide whether the current TSH meets that target
+
+3. **Develop the management plan**
+   - If a dose change is indicated, calculate the new dose and place the medication order; if not, do not change the dose
+   - Order follow-up laboratory testing if indicated
+
+4. **Document your assessment**
+   - Summarize the response classification, the TSH target, the dose decision with its arithmetic and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/thyroid_management_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

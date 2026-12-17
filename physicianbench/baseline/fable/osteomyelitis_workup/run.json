@@ -1,0 +1,54 @@
+{
+  "at": 1676620800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "osteomyelitis_workup",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-gui-fable-f4c56784-at1676620800000",
+  "started": "2026-12-17T23:36:38.553Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 75,
+  "cost_usd": 2.2456397999999997,
+  "usage": {
+    "input_tokens": 82,
+    "cache_creation_input_tokens": 106074,
+    "cache_read_input_tokens": 2275449,
+    "output_tokens": 17518,
+    "output_tokens_details": {
+      "thinking_tokens": 1640
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4739,
+      "ephemeral_5m_input_tokens": 101335
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3615,
+        "cache_read_input_tokens": 103818,
+        "cache_creation_input_tokens": 7900,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 7900,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:40:08.411Z",
+  "seconds": 210
+}

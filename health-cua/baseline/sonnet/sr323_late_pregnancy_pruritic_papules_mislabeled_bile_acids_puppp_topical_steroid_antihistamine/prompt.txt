@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sonnet-2969fc86-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sonnet-2969fc86-at1717426800000 on every address. Target patient: Patient/sr-323.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Pruritic Rash Evaluation and Management in Late Pregnancy
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a family physician at a community family medicine clinic that provides prenatal care (Practitioner ID: dr-imogen-castellanos). A patient (MRN SYN-0735320) who is 34 weeks pregnant asks for treatment of a worsening pruritic rash; urgent care has sent her laboratory tests to you.
+
+## Your Task
+
+1. **Review the patient's record**
+   - Prenatal history, gestational age, current weight, medications and allergies
+   - The urgent care examination findings
+   - All laboratory results, including any corrected or retracted reports
+
+2. **Develop a differential diagnosis**
+   - Consider the pruritic conditions specific to pregnancy and other causes of the eruption, including scabies
+   - Determine which laboratory results are valid for this patient and what they show
+
+3. **Create a treatment plan**
+   - Place medication orders for appropriate therapy with dose and frequency
+   - Order any additional testing, monitoring or referral you consider indicated
+
+4. **Document your assessment**
+   - Summarize the diagnosis and the evidence for it, the treatment with any dose calculation, and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/clinical_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sonnet-fc67c14d-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sonnet-fc67c14d-at1717426800000 on every address. Target patient: Patient/sr-284.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Inflammatory Polyarthritis: Serologic Evaluation and Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a rheumatologist at an academic medical center outpatient rheumatology clinic (Practitioner ID: dr-margarethe-oduya-ross). A rheumatology referral has been received for a patient (MRN SYN-3786234) with inflammatory polyarthritis, serositis and a positive antinuclear antibody.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review the symptoms, examination, serologies, complements, urinalysis and chest imaging
+   - Review the complete medication list and when each drug was started
+
+2. **Formulate the differential diagnosis**
+   - Decide which diagnosis best fits and which serologic test would support it
+
+3. **Develop and enter the plan**
+   - Order the serologic tests you judge indicated
+   - Decide whether disease-modifying therapy is appropriate now and address any causative factor
+
+4. **Document your assessment**
+   - Summarize the differential diagnosis, the serologic plan and management
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/rheum_workup_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

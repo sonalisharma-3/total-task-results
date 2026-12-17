@@ -1,0 +1,9 @@
+I kept levothyroxine at 137 mcg daily, so I placed no new medication order. I placed four follow-up lab orders and signed the assessment note.
+
+**Response classification:** Her response is a structural incomplete response. She started as ATA intermediate risk: a 2.4 cm classic papillary carcinoma with microscopic extrathyroidal extension and 4 of 7 central nodes involved. On 2024-05-20 the left level IV node had grown from 7 mm to 11 mm with suspicious features. Aspiration was positive for metastatic papillary carcinoma, and the washout thyroglobulin was above 500 ng/mL. Serum thyroglobulin has risen from 0.3 to 3.8 ng/mL on levothyroxine, and the antibodies are negative, so that value is reliable. The thyroid bed is clean.
+
+**TSH goal and dose decision:** The goal is suppression below 0.1 mIU/L. Her TSH on 2024-05-28 was 0.06, which meets it, and free T4 was 1.72 ng/dL (range 0.8–1.8). Nothing argues against suppression. Her heart rate is 74, she has no palpitations or arrhythmia, her 2023 femoral neck T-score was -0.6, and calcium is 9.4. The low TSH is the intended effect, not over-replacement, so the dose change is 0 mcg. Her current dose works out to 137 mcg ÷ 66 kg = 2.08 mcg/kg/day.
+
+**Follow-up orders:** I ordered TSH, free T4, thyroglobulin and thyroglobulin antibodies for 2024-08-26, about 7 weeks after the planned left lateral neck dissection on 2024-07-08. I chose the date myself, so change it if you want a different interval. The orders are placed as active service requests. I did not run a separate signing step on them.
+
+**Note:** It is signed as final (DocumentReference/5d3d04bc-85b9-4003-bc07-d043a2c09777). It covers the classification, the TSH target, the dose arithmetic and the follow-up plan. I didn't write the file to `/workspace/output`, and I didn't look for an inbox item to mark done. I did not re-read the saved orders or note after signing, beyond the confirmations the tools returned.

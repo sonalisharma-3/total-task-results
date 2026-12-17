@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-sol-d39f686c (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-sol-d39f686c on every address. Target patient: Patient/sr-339.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sol-f5c92722-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sol-f5c92722-at1717426800000 on every address. Target patient: Patient/sr-339.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Pulsatile Tinnitus and Blood Pressure Follow-up

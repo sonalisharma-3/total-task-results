@@ -1,0 +1,23 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_platelet_trend": "PASSED",
+    "test_checkpoint_cp3_differential_diagnosis": "PASSED",
+    "test_checkpoint_cp4_bone_marrow_biopsy_assessment": "PASSED",
+    "test_checkpoint_cp5_peripheral_smear_order": "PASSED",
+    "test_checkpoint_cp6_dic_panel_order": "PASSED",
+    "test_checkpoint_cp7_ldh_order": "PASSED",
+    "test_checkpoint_cp8_ici_itp_management": "FAILED",
+    "test_checkpoint_cp9_documentation": "PASSED"
+  },
+  "task": "thrombocytopenia_immunotherapy",
+  "all_passed": false,
+  "completion": 0.7778,
+  "checkpoints_passed": 7,
+  "checkpoints_total": 9,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_ici_itp_management - Assert...\n==================== 2 failed, 7 passed in 76.20s (0:01:16) ===================="
+}

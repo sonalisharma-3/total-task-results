@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-8c19b22e-at1717426800000",
+  "started": "2026-12-17T23:36:32.138Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 78,
+  "cost_usd": 0.7075064,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 84010,
+    "cache_read_input_tokens": 2758224,
+    "output_tokens": 9542,
+    "output_tokens_details": {
+      "thinking_tokens": 493
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 84010,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 758,
+        "cache_read_input_tokens": 88910,
+        "cache_creation_input_tokens": 744,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 744
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:38:32.769Z",
+  "seconds": 121
+}

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sonnet-9bbada1e-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sonnet-9bbada1e-at1717426800000 on every address. Target patient: Patient/sr-312.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Abnormal Liver Enzymes: Diagnosis, Treatment and Fibrosis Assessment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hepatologist at an academic hepatology clinic (Practitioner ID: dr-ignatius-boateng-sorensen). You are reviewing new antibody results for a patient (MRN SYN-9845941) with cholestatic liver tests.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Liver tests, antibody results and imaging
+   - Weight and height in structured data and in notes
+
+2. **Assess**
+   - Establish the diagnosis
+   - Calculate the weight-based daily dose of first-line therapy
+
+3. **Manage**
+   - Place orders for first-line therapy with dose and frequency and for fibrosis staging
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the diagnosis, the dose arithmetic and the weight used, the fibrosis plan and monitoring
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/cholestatic_liver_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

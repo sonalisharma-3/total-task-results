@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr348_bullous_pemphigoid_sitagliptin_lives_alone_cannot_apply_doxycycline_biopsy",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-8df33ff6",
-  "started": "2026-12-17T02:57:08.899Z",
+  "branch": "hcua-v3-gui-sol-1647e666-at1717426800000",
+  "started": "2026-12-17T23:33:08.588Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:59:16.406Z",
-  "seconds": 128
+  "turns": 1,
+  "usage": {
+    "input_tokens": 790734,
+    "cached_input_tokens": 724149,
+    "output_tokens": 891
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:56.143Z",
+  "seconds": 48
 }

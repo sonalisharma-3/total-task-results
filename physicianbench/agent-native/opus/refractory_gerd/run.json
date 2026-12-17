@@ -1,0 +1,54 @@
+{
+  "at": 1652562600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "refractory_gerd",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-8609e963-at1652562600000",
+  "started": "2026-12-17T23:28:28.207Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 74,
+  "cost_usd": 2.4388807999999997,
+  "usage": {
+    "input_tokens": 94,
+    "cache_creation_input_tokens": 110064,
+    "cache_read_input_tokens": 4602664,
+    "output_tokens": 31873,
+    "output_tokens_details": {
+      "thinking_tokens": 4329
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 110064,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4756,
+        "cache_read_input_tokens": 148250,
+        "cache_creation_input_tokens": 1010,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1010
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:34:43.564Z",
+  "seconds": 375
+}

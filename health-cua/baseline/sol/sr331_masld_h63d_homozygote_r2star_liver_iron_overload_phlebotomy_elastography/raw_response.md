@@ -1,5 +1,19 @@
-Signed the hepatology consultation and verified that the CBC and CMP orders were active in the EHR.
+Completed the hepatology evaluation for Patient/sr-331. Verified the signed consultation note and seven active orders in the EHR.
 
-The MRI confirms moderate hepatic iron overload. Calculated liver iron concentration was **5.54 mg Fe/g dry weight** (99.1 µmol/g), transferrin saturation was **53.0%**, and FIB-4 was **1.63**, an intermediate result. The February pneumonia drove the acute ferritin spike. Persistent hyperferritinemia after recovery reflects hepatic iron overload and coexisting MASLD. H63D homozygosity may contribute.
+**Clinical findings**
 
-**Still pending:** The EHR order entry did not accept the remaining studies and treatment as signed orders. Baseline ferritin and iron/TIBC, transient elastography, and supervised therapeutic phlebotomy with hemoglobin and ferritin monitoring were documented in the signed plan. No matching inbox item was available to mark done.
+- Transferrin saturation **53.0%**
+- FIB-4 **1.63**, intermediate fibrosis risk
+- Liver iron concentration **5.54 mg/g dry weight**, confirming hepatic iron overload
+
+The assessment documents concurrent MASLD, low-penetrance HFE H63D homozygosity, and the inflammatory contribution to the earlier ferritin elevation.
+
+**Signed orders**
+
+- Transient elastography (FibroScan)
+- Therapeutic phlebotomy
+- CBC, ferritin, iron and TIBC, comprehensive metabolic panel, and CRP
+
+The signed note includes treatment parameters, monitoring, lifestyle counseling, family screening, and follow-up recommendations.
+
+The inbox showed zero pending items. No item required completion.

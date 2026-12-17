@@ -1,0 +1,54 @@
+{
+  "at": 1654225260000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "oligomenorrhea_pcos",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-an-sonnet-5c8df854-at1654225260000",
+  "started": "2026-12-17T23:35:24.492Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 16,
+  "cost_usd": 0.35069360000000005,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 54950,
+    "cache_read_input_tokens": 518216,
+    "output_tokens": 7904,
+    "output_tokens_details": {
+      "thinking_tokens": 686
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 54950,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4332,
+        "cache_read_input_tokens": 91145,
+        "cache_creation_input_tokens": 3001,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3001
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:36:24.131Z",
+  "seconds": 60
+}

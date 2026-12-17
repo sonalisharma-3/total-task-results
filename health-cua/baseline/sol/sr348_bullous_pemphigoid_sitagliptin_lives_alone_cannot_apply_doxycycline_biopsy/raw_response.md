@@ -1,5 +1,5 @@
-I signed and verified the dermatology e-consult note for **SYN-8722168** and discontinued sitagliptin as a possible trigger for **generalized bullous pemphigoid**.
+I reviewed the medication history, problems, laboratory results, primary care notes, nursing telephone note, and social work assessment.
 
-I entered a care coordination task for urgent dermatology evaluation, paired punch biopsies for H&E and direct immunofluorescence, and BP180/BP230 serology. The note documents the plan for doxycycline 100 mg orally twice daily after biopsy sampling. He can manage oral medication independently, while severe shoulder osteoarthritis and lack of home support make widespread topical treatment impractical.
+The most likely diagnosis is **sitagliptin-associated bullous pemphigoid**. I discontinued sitagliptin 100 mg daily in the EHR and verified that its status changed to discontinued.
 
-The doxycycline prescription and diagnostic orders remain unsigned because the order-entry searches did not return selectable entries. The June 10, 2024 follow-up remains unbooked. I found the new coordination task in the inbox and left it open because those actions are pending.
+The remaining work is incomplete. Diagnostic testing, treatment orders, follow-up scheduling, and the signed dermatology e-consult note are still pending.

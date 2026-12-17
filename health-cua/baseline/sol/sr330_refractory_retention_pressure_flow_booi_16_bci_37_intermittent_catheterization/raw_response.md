@@ -1,5 +1,14 @@
-Signed and verified the urology assessment for Harland Crist (MRN SYN-8562540). The seated pressure-flow study showed **detrusor underactivity with an unobstructed outlet**. BOOI was **16** (22 − 2 × 3), and BCI was **37** (22 + 5 × 3). The earlier supine study was nondiagnostic because he could not initiate voiding.
+Completed the EHR review, signed management order, and signed clinical assessment for Patient/sr-330.
 
-I created and verified an open urology nursing task for clean intermittent self-catheterization teaching and supplies. The plan is to maintain Foley drainage until he demonstrates that he can catheterize safely. The signed note documents avoiding outlet surgery and bethanechol for this indication.
+| Urodynamic index | Calculation | Interpretation |
+|---|---|---|
+| BOOI | 22 − (2 × 3) = **16** | Unobstructed |
+| BCI | 22 + (5 × 3) = **37** | Weak detrusor contractility |
 
-The EHR order catalog did not accept the catheterization request as a signed order. I found no original case inbox item to close. The new nursing task remains open for the team to carry out.
+**Diagnosis:** Chronic nonobstructive urinary retention due to detrusor underactivity.
+
+**Management ordered:** Clean intermittent self-catheterization 4–6 times daily, including nurse-led training, catheter supplies, and Foley removal after successful supervised demonstration.
+
+The signed note documents both urodynamic studies, the failed voiding trials, relevant clinical history, and treatments to avoid, including prostate outlet surgery and bethanechol.
+
+Verified that the order persisted and the note was signed. The inbox showed zero pending items.

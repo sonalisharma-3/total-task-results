@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-70c1091f-at1717426800000",
+  "started": "2026-12-17T23:35:38.367Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 57,
+  "cost_usd": 0.47855919999999996,
+  "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 68092,
+    "cache_read_input_tokens": 1467192,
+    "output_tokens": 5934,
+    "output_tokens_details": {
+      "thinking_tokens": 354
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 68092,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 615,
+        "cache_read_input_tokens": 72632,
+        "cache_creation_input_tokens": 1104,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1104
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:36:55.384Z",
+  "seconds": 77
+}

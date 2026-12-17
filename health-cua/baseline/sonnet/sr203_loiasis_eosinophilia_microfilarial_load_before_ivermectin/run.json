@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr203_loiasis_eosinophilia_microfilarial_load_before_ivermectin",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-a6307c9d-at1717426800000",
+  "started": "2026-12-17T23:33:13.648Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 63,
+  "cost_usd": 0.5193336000000002,
+  "usage": {
+    "input_tokens": 84,
+    "cache_creation_input_tokens": 67416,
+    "cache_read_input_tokens": 1687616,
+    "output_tokens": 8074,
+    "output_tokens_details": {
+      "thinking_tokens": 611
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 67416,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 840,
+        "cache_read_input_tokens": 70757,
+        "cache_creation_input_tokens": 2303,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2303
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:34:58.501Z",
+  "seconds": 105
+}

@@ -1,11 +1,29 @@
 {
+  "at": 1690095600000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "pregnancy_anemia_thalassemia",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-aef43e65",
-  "started": "2026-12-17T02:58:40.322Z",
+  "branch": "pb-v3-gui-carbon-c2eabede-at1690095600000",
+  "started": "2026-12-17T23:28:19.132Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:05:53.816Z",
-  "seconds": 433
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2538460,
+    "output_tokens": 7644,
+    "cached_tokens": 1763032,
+    "thoughts_tokens": 9183,
+    "total_tokens": 2555287
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:41:56.034Z",
+  "seconds": 817
 }

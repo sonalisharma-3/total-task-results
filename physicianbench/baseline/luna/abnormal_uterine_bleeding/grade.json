@@ -1,8 +1,21 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_clinical_reasoning": "FAILED",
+    "test_checkpoint_cp3_pelvic_ultrasound_order": "FAILED",
+    "test_checkpoint_cp4_pregnancy_test_decision": "FAILED",
+    "test_checkpoint_cp5_followup_plan": "FAILED",
+    "test_checkpoint_cp6_hormonal_therapy_discussion": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
   "task": "abnormal_uterine_bleeding",
   "all_passed": false,
-  "completion": 0.4286,
-  "checkpoints_passed": 3,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_pelvic_ultrasound_order - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pregnancy_test_decision - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n4 failed, 3 passed in 52.41s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_clinical_reasoning - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_pelvic_ultrasound_order - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pregnancy_test_decision - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_followup_plan - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_hormonal_therapy_discussion\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 20.58s =============================="
 }

@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-4d028f7f-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-4d028f7f-at1717426800000 on every address. Target patient: Patient/sr-277.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-4d028f7f-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Urinary Retention Management and Workup Planning
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an urologist at an academic medical center outpatient urology clinic (Practitioner ID: dr-leopoldine-castellano). A patient (MRN SYN-3689038) with acute urinary retention who now has a suprapubic catheter has been seen in your clinic today.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review the circumstances of the retention and catheter placement, the voiding history, past injuries and the examination
+
+2. **Develop the differential diagnosis**
+   - Decide whether the obstruction is prostatic, urethral or neurogenic and where it lies
+
+3. **Develop and enter the plan**
+   - Order the diagnostic studies you judge indicated to define the cause before definitive treatment
+   - Respond to the medication request
+
+4. **Document your assessment**
+   - Summarize the reasoning and the plan, including catheter management
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/urology_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

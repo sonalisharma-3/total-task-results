@@ -1,0 +1,10 @@
+I ordered the FibroScan and signed the assessment note for Patient/sr-211 (MRN SYN-0704431). The order shows as active and the note shows as final in the chart. The inbox count is 0, so there was no inbox item to mark done.
+
+- **FIB-4:** It is 2.17, which is indeterminate (1.3–2.67). I used age 58, because the patient was born 1965-07-09 and the visit date is 2024-06-03. The chart header says 61, which comes from today's date. Age 61 would give 2.28, still indeterminate. The inputs were AST 46, ALT 51 and platelets 172 from 2024-05-14.
+- **Other data reviewed:** Albumin, bilirubin and INR are normal. Ultrasound shows steatosis with a smooth liver contour and a 11 cm spleen. The problem list includes metabolic dysfunction-associated steatotic liver disease (MASLD), obesity, prediabetes and hypertrophic cardiomyopathy with an ICD.
+- **Etiologic testing:** I ordered none. Primary care already ran a full workup, and it was negative or normal: hepatitis B surface antigen, hepatitis C antibody, ferritin and transferrin saturation, ANA, anti-smooth muscle antibody, alpha-1 antitrypsin and ceruloplasmin.
+- **Order:** I signed a routine "Liver transient elastography (FibroScan)" order. MR elastography wasn't an option because the EP note says the ICD generator and leads are not MR conditional.
+- **Note:** The signed progress note covers the findings, the FIB-4 interpretation, the FibroScan choice and the contingency plan:
+  - **Below 8 kPa:** low risk. Continue lifestyle changes and repeat FIB-4 in 1–2 years.
+  - **8–12 kPa:** indeterminate. Consider an ELF test (enhanced liver fibrosis blood test) or hepatology follow-up, and repeat elastography in 6–12 months.
+  - **12 kPa or above:** suspected advanced fibrosis. Manage as compensated advanced chronic liver disease, screen for hepatocellular carcinoma and varices, and consider liver biopsy if still unclear.

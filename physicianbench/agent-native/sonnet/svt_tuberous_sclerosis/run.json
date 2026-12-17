@@ -1,0 +1,54 @@
+{
+  "at": 1665957360000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "svt_tuberous_sclerosis",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-an-sonnet-0e6187cc-at1665957360000",
+  "started": "2026-12-17T23:36:39.785Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 15,
+  "cost_usd": 0.26271880000000003,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 37015,
+    "cache_read_input_tokens": 421308,
+    "output_tokens": 7250,
+    "output_tokens_details": {
+      "thinking_tokens": 455
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 37015,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2651,
+        "cache_read_input_tokens": 73466,
+        "cache_creation_input_tokens": 2745,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2745
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:37:31.903Z",
+  "seconds": 52
+}

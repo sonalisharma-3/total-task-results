@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr258_sensory_ataxic_neuropathy_otc_pyridoxine_b6_level",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-7c7ebb24-at1717426800000",
+  "started": "2026-12-17T23:35:12.330Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 61,
+  "cost_usd": 0.47684060000000006,
+  "usage": {
+    "input_tokens": 70,
+    "cache_creation_input_tokens": 66129,
+    "cache_read_input_tokens": 1378146,
+    "output_tokens": 7437,
+    "output_tokens_details": {
+      "thinking_tokens": 723
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 66129,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 705,
+        "cache_read_input_tokens": 70565,
+        "cache_creation_input_tokens": 1208,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1208
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:36:37.377Z",
+  "seconds": 85
+}

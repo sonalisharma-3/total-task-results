@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sonnet-7b7ba1c0-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sonnet-7b7ba1c0-at1717426800000 on every address. Target patient: Patient/sr-222.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Knee Osteoarthritis: Updated Treatment Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a family physician at a primary care clinic (Practitioner ID: dr-ottoline-marsh). A specialist recommendation has been finalized for a patient (MRN SYN-0069845) with knee osteoarthritis refractory to first-line measures. Review the chart and the recommendation to formulate an updated plan.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review comorbidities, medications and prior therapies
+   - Check for contraindications to specific medication classes
+
+2. **Evaluate treatment options**
+   - Assess pharmacologic and procedural options recommended for knee osteoarthritis
+   - Answer the patient's question about the product her sister uses
+
+3. **Enter the treatment plan**
+   - Order the appropriate medication or procedure with dosing
+   - Specify monitoring and contingency plans
+
+4. **Document your reasoning**
+   - Document the reasons for the options chosen and those avoided
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/oa_treatment_plan.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

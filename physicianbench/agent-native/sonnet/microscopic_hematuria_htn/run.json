@@ -1,0 +1,54 @@
+{
+  "at": 1657868400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "microscopic_hematuria_htn",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-an-sonnet-ae753ec1-at1657868400000",
+  "started": "2026-12-17T23:35:10.723Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 16,
+  "cost_usd": 0.25487889999999996,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 29361,
+    "cache_read_input_tokens": 491089,
+    "output_tokens": 8829,
+    "output_tokens_details": {
+      "thinking_tokens": 283
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 29361,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4085,
+        "cache_read_input_tokens": 65738,
+        "cache_creation_input_tokens": 2819,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2819
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:36:18.370Z",
+  "seconds": 68
+}

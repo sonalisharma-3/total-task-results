@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr302_mds_progressed_very_high_risk_azacitidine_not_chelation",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-d5f1f74f-at1717426800000",
+  "started": "2026-12-17T23:36:54.904Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 73,
+  "cost_usd": 0.6421818000000001,
+  "usage": {
+    "input_tokens": 86,
+    "cache_creation_input_tokens": 85651,
+    "cache_read_input_tokens": 2092158,
+    "output_tokens": 9019,
+    "output_tokens_details": {
+      "thinking_tokens": 1042
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 85651,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 990,
+        "cache_read_input_tokens": 90505,
+        "cache_creation_input_tokens": 790,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 790
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:38:38.919Z",
+  "seconds": 104
+}

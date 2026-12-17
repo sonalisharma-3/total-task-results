@@ -1,11 +1,29 @@
 {
+  "at": 1676620800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "osteomyelitis_workup",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "pb-gui-hydrogen-a174f046",
-  "started": "2026-12-16T23:38:29.145Z",
+  "branch": "pb-v3-gui-hydrogen-f71e955f-at1676620800000",
+  "started": "2026-12-17T23:28:59.149Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-16T23:49:07.455Z",
-  "duration_sec": 638
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2049068,
+    "output_tokens": 4971,
+    "cached_tokens": 1464956,
+    "thoughts_tokens": 6460,
+    "total_tokens": 2060499
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:38:44.549Z",
+  "seconds": 585
 }

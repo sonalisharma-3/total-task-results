@@ -1,5 +1,10 @@
-Signed the June 3 visit note and verified that the lipid panel order appeared in the chart for patient SYN-6118561.
+Completed the results visit in the EHR for Patient/sr-341 (SYN-6118561).
 
-Two fasting early-morning testosterone levels, 238 and 226 ng/dL, confirm symptomatic testosterone deficiency. The note documents deferring testosterone therapy pending an updated PSA and prostate risk review. It also records the treatment plan for erectile dysfunction, lifelong premature ejaculation, and persistent hypertension, along with cardiovascular risk assessment and counseling.
+- Confirmed symptomatic testosterone deficiency from two fasting, early-morning testosterone measurements. Deferred testosterone replacement pending updated PSA and safety evaluation.
+- Ordered sildenafil for erectile dysfunction, sertraline for premature ejaculation, and losartan for hypertension.
+- Ordered PSA, fasting lipids, and baseline metabolic testing for June 4, with repeat metabolic testing on June 17.
+- Booked follow-up for June 17, 2024.
 
-The EHR did not surface selectable entries for PSA, sildenafil, or losartan, so those orders remain unsigned. The follow-up BMP and visits were documented as targets for June 17 and July 1 and were not scheduled. The inbox showed no patient messages to mark done.
+The visit note was signed and verified. All seven orders were verified in the chart. The three medication orders are pending pharmacy verification.
+
+The inbox counter showed zero items.

@@ -1,11 +1,23 @@
 {
+  "at": 1644189420000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "abnormal_uterine_bleeding",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-mac-gui-luna-a40f7c20",
-  "started": "2026-12-17T01:11:30.894Z",
+  "branch": "pb-v3-gui-luna-9a0b1dab-at1644189420000",
+  "started": "2026-12-17T23:40:56.363Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T01:21:35.857Z",
-  "seconds": 605
+  "turns": 1,
+  "usage": {
+    "input_tokens": 106844,
+    "cached_input_tokens": 95930,
+    "output_tokens": 393
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:41:23.521Z",
+  "seconds": 27
 }

@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sonnet-4194f69c-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sonnet-4194f69c-at1717426800000 on every address. Target patient: Patient/sr-250.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Abnormal Liver Enzymes Workup and Fibrosis Assessment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hepatologist at an academic medical center outpatient hepatology clinic (Practitioner ID: dr-isidora-nwachukwu-berg). A referral has been received for a patient (MRN SYN-5248919) with persistently elevated liver transaminases.
+
+## Your Task
+
+1. **Review relevant clinical data**
+   - Review liver tests, blood counts, the ultrasound, prior serologies, symptoms and family history
+
+2. **Formulate the differential diagnosis**
+   - Identify the most likely cause and the tests needed to confirm it
+
+3. **Develop and enter the management plan**
+   - Order the confirmatory laboratory tests, examinations and referrals you judge indicated
+   - Decide whether any treatment should be started now
+
+4. **Document your assessment**
+   - Document the differential diagnosis, the confirmatory plan and the treatment decision
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/liver_enzymes_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

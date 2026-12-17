@@ -1,11 +1,29 @@
 {
+  "at": 1700256720000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "endocrine_lab_abnormality",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-dd891dbe",
-  "started": "2026-12-17T02:44:37.997Z",
+  "branch": "pb-v3-gui-carbon-6ec86afe-at1700256720000",
+  "started": "2026-12-17T23:28:18.833Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:53:11.381Z",
-  "seconds": 513
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2066734,
+    "output_tokens": 7057,
+    "cached_tokens": 1522963,
+    "thoughts_tokens": 8851,
+    "total_tokens": 2082642
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:40:22.752Z",
+  "seconds": 724
 }

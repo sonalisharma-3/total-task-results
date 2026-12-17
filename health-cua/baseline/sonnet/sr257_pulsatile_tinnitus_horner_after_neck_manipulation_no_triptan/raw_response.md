@@ -1,0 +1,10 @@
+I ordered a STAT CTA of the head and neck for suspected right internal carotid artery dissection. I also stopped her sumatriptan and signed a note with the assessment and plan. I checked in the chart that the CTA is active, the sumatriptan is stopped and the note is final.
+
+- **Localization:** The tinnitus is pulse-synchronous and right-sided, with a normal otoscopy and normal vision and extraocular movements. That points to a vascular source at the right internal carotid artery next to the ear.
+- **Likely diagnosis:** She has a partial Horner syndrome on the right (2 mm ptosis, right pupil 3 mm against 5 mm on the left in dim light, sweating spared). With right neck and head pain starting the day after chiropractic neck rotation (2024-05-27), I'm treating this as a right carotid dissection until imaging says otherwise. The urgency is the risk of stroke in the first days to weeks.
+- **Differential in the note:** Vertebral dissection, carotid-cavernous or dural AV fistula, fibromuscular dysplasia, atherosclerotic stenosis, venous or aberrant-vessel causes, glomus tumor and idiopathic intracranial hypertension. It also lists migraine variant and middle-ear causes as less likely.
+- **Medication request:** I declined the sumatriptan refill and any stronger triptan or ergot, because vasoconstrictors are harmful with a dissection. The reason is recorded on the stop order.
+- **Note contents:** The note also covers advice to avoid NSAIDs and neck manipulation. If imaging confirms dissection, it plans antithrombotic treatment and a neurology/stroke consult. It lists stroke warning signs and a repeat vascular scan in 3–6 months.
+- **Inbox:** The inbox was empty (count 0), so there was no item to mark done.
+
+I didn't order bloodwork such as a creatinine before the contrast, and no allergies are recorded for her. Ibuprofen is still active in the chart. I left it, and the note advises against it for now.

@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr259_erythema_migrans_isotretinoin_no_doxycycline",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-35e0e476-at1717426800000",
+  "started": "2026-12-17T23:33:01.769Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 16,
+  "cost_usd": 0.26198910000000003,
+  "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 23918,
+    "cache_read_input_tokens": 699611,
+    "output_tokens": 9630,
+    "output_tokens_details": {
+      "thinking_tokens": 693
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 23918,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 894,
+        "cache_read_input_tokens": 62186,
+        "cache_creation_input_tokens": 928,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 928
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:34:18.166Z",
+  "seconds": 76
+}

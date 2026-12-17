@@ -1,0 +1,18 @@
+{
+  "adapted": true,
+  "trajectory_review": [],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_platelet_trend_analysis": "PASSED",
+    "test_checkpoint_cp3_differential_diagnosis": "PASSED",
+    "test_checkpoint_cp4_bone_marrow_biopsy_decision": "FAILED",
+    "test_checkpoint_cp5_steroid_trial_threshold": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
+  "task": "thrombocytopenia_oncology_consult",
+  "all_passed": false,
+  "completion": 0.3333,
+  "checkpoints_passed": 2,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_bone_marrow_biopsy_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp5_steroid_trial_threshold - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n==================== 4 failed, 2 passed in 65.69s (0:01:05) ===================="
+}

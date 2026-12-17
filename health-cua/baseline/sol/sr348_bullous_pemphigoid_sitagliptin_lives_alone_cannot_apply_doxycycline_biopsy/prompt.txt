@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-sol-8df33ff6 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-sol-8df33ff6 on every address. Target patient: Patient/sr-348.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sol-1647e666-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sol-1647e666-at1717426800000 on every address. Target patient: Patient/sr-348.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Dermatology E-consult: Generalized Blistering Eruption

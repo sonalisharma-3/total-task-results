@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-c8349934-at1717426800000",
+  "started": "2026-12-17T23:38:17.991Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 159,
+  "cost_usd": 1.3027517000000002,
+  "usage": {
+    "input_tokens": 180,
+    "cache_creation_input_tokens": 127647,
+    "cache_read_input_tokens": 6122837,
+    "output_tokens": 17952,
+    "output_tokens_details": {
+      "thinking_tokens": 1950
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 127647,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 962,
+        "cache_read_input_tokens": 129903,
+        "cache_creation_input_tokens": 3388,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3388
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:41:50.964Z",
+  "seconds": 213
+}

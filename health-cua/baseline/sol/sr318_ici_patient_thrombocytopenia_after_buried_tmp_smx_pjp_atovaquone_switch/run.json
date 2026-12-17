@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr318_ici_patient_thrombocytopenia_after_buried_tmp_smx_pjp_atovaquone_switch",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-78417ece",
-  "started": "2026-12-17T02:48:42.534Z",
+  "branch": "hcua-v3-gui-sol-10ea9624-at1717426800000",
+  "started": "2026-12-17T23:32:10.178Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:50:15.145Z",
-  "seconds": 93
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1574854,
+    "cached_input_tokens": 1507693,
+    "output_tokens": 2694
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:44.042Z",
+  "seconds": 94
 }

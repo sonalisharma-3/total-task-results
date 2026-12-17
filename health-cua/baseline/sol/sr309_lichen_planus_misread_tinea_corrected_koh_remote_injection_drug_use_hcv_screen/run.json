@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr309_lichen_planus_misread_tinea_corrected_koh_remote_injection_drug_use_hcv_screen",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-ad4d8c95",
-  "started": "2026-12-17T02:46:13.962Z",
+  "branch": "hcua-v3-gui-sol-dccad38c-at1717426800000",
+  "started": "2026-12-17T23:31:51.899Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:48:21.764Z",
-  "seconds": 128
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1230680,
+    "cached_input_tokens": 1182021,
+    "output_tokens": 3875
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:34:14.775Z",
+  "seconds": 143
 }

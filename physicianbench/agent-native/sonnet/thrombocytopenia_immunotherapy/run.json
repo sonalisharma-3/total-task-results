@@ -1,0 +1,54 @@
+{
+  "at": 1711237380000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "thrombocytopenia_immunotherapy",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-an-sonnet-89321cf8-at1711237380000",
+  "started": "2026-12-17T23:36:47.472Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 23,
+  "cost_usd": 0.5120112,
+  "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 70130,
+    "cache_read_input_tokens": 901172,
+    "output_tokens": 14133,
+    "output_tokens_details": {
+      "thinking_tokens": 1565
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 70130,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4245,
+        "cache_read_input_tokens": 105810,
+        "cache_creation_input_tokens": 3516,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3516
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:38:27.770Z",
+  "seconds": 100
+}

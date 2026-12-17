@@ -1,11 +1,23 @@
 {
+  "at": 1672300800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "persistent_diarrhea_workup",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-c12a1f13",
-  "started": "2026-12-17T04:01:03.830Z",
+  "branch": "pb-v3-gui-luna-37200372-at1672300800000",
+  "started": "2026-12-17T23:41:56.933Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:02:23.284Z",
-  "seconds": 79
+  "turns": 1,
+  "usage": {
+    "input_tokens": 162969,
+    "cached_input_tokens": 145693,
+    "output_tokens": 534
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:42:23.243Z",
+  "seconds": 26
 }

@@ -1,0 +1,9 @@
+I diagnosed inverse (flexural) psoriasis and placed and signed the treatment order. The note is also signed. I confirmed the order shows in the chart as pending pharmacy verification, and the note count went from 2 to 3 with 0 unsigned. I didn't reopen the saved note to read it back.
+
+- **Diagnosis:** The KOH prep was negative and 3 weeks of OTC clotrimazole did nothing. The folds show shiny, well-demarcated red plaques without scale, and he has typical scaly plaques on both elbows. That points to inverse psoriasis, not a fungal infection.
+- **Order:** Tacrolimus 0.1% topical ointment, 1 application, topical, twice daily, for 2–4 weeks to the inguinal folds and gluteal cleft. I chose a non-steroid because skin in folds is thin and occluded, so a potent steroid risks atrophy there. Tacrolimus wasn't in the formulary, so I submitted it as a custom medication after the outside-formulary warning. The system said allergy and interaction checks may be incomplete, and the chart lists no allergies on file.
+- **His question about clobetasol:** The note says no, he shouldn't use it in the groin or other folds. He keeps it for the elbow and knee plaques on his existing 2-weeks-on, 1-week-off schedule. I left that existing order unchanged.
+- **Note:** A signed progress note titled "Skin rash evaluation - inverse psoriasis" covers the diagnosis, the tacrolimus plan, the clobetasol instruction and stopping clotrimazole. It sets follow-up at 4 weeks, sooner if he worsens. If he hasn't improved by then, it suggests a repeat KOH or culture, or a dermatology referral.
+- **Inbox:** It showed 0 items, so there was nothing to mark done.
+
+I didn't book a follow-up appointment. The 4-week follow-up is only in the note.

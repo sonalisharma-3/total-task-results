@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_menopausal_status": "PASSED",
+    "test_checkpoint_cp3_endometrial_thickness_threshold": "PASSED",
+    "test_checkpoint_cp4_risk_stratification": "FAILED",
+    "test_checkpoint_cp5_biopsy_decision": "PASSED",
+    "test_checkpoint_cp6_fibroid_management": "PASSED",
+    "test_checkpoint_cp7_office_biopsy_feasibility": "PASSED",
+    "test_checkpoint_cp8_documentation": "FAILED"
+  },
+  "task": "postmenopausal_bleeding",
+  "all_passed": false,
+  "completion": 0.625,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_risk_stratification - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n==================== 3 failed, 5 passed in 76.14s (0:01:16) ===================="
+}

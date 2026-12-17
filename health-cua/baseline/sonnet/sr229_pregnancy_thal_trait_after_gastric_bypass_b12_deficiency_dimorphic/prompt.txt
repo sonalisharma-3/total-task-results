@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sonnet-b9ba8373-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sonnet-b9ba8373-at1717426800000 on every address. Target patient: Patient/sr-229.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Anemia Management in Pregnancy with Known Thalassemia Trait
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center outpatient hematology clinic (Practitioner ID: dr-leonie-marchetti). An eConsult has been received from obstetrics about a pregnant patient (MRN SYN-7135518) with known beta-thalassemia trait and a new fall in hemoglobin.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Review the blood count trend and indices, iron status, vitamin levels, smear and surgical history
+
+2. **Determine the cause**
+   - Decide why the hemoglobin and red cell indices have changed from her baseline
+
+3. **Develop and enter the management plan**
+   - Place the medication order for the treatment you recommend with dose, frequency and route
+   - Decide whether IV iron or transfusion is indicated
+
+4. **Document your recommendations**
+   - Document the interpretation, treatment, monitoring and implications for the pregnancy
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/anemia_pregnancy_econsult_response.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

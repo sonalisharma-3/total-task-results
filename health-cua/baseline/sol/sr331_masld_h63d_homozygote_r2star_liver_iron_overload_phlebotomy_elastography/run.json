@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr331_masld_h63d_homozygote_r2star_liver_iron_overload_phlebotomy_elastography",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-92277ac7",
-  "started": "2026-12-17T02:52:12.249Z",
+  "branch": "hcua-v3-gui-sol-4cfe6d23-at1717426800000",
+  "started": "2026-12-17T23:32:36.706Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:53:51.400Z",
-  "seconds": 99
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1173930,
+    "cached_input_tokens": 1118055,
+    "output_tokens": 4062
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:34:50.007Z",
+  "seconds": 133
 }

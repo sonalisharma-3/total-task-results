@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr337_post_polypectomy_bleed_piecemeal_emr_6_month_colonoscopy_clopidogrel_iron",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-6a201ada-at1717426800000",
+  "started": "2026-12-17T23:38:26.512Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 113,
+  "cost_usd": 0.8130459999999999,
+  "usage": {
+    "input_tokens": 126,
+    "cache_creation_input_tokens": 92421,
+    "cache_read_input_tokens": 3193000,
+    "output_tokens": 12381,
+    "output_tokens_details": {
+      "thinking_tokens": 1064
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 92421,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1113,
+        "cache_read_input_tokens": 96869,
+        "cache_creation_input_tokens": 1196,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1196
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:40:50.791Z",
+  "seconds": 144
+}

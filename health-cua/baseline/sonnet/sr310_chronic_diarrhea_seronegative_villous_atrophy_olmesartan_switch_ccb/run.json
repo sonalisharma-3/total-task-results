@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-327de48b-at1717426800000",
+  "started": "2026-12-17T23:37:04.744Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 75,
+  "cost_usd": 0.7094661000000001,
+  "usage": {
+    "input_tokens": 94,
+    "cache_creation_input_tokens": 94906,
+    "cache_read_input_tokens": 2435341,
+    "output_tokens": 8612,
+    "output_tokens_details": {
+      "thinking_tokens": 727
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 94906,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 868,
+        "cache_read_input_tokens": 98707,
+        "cache_creation_input_tokens": 1843,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1843
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:38:49.838Z",
+  "seconds": 105
+}

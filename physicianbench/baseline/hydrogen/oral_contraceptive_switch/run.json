@@ -1,11 +1,29 @@
 {
+  "at": 1660114800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "oral_contraceptive_switch",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "pb-gui-hydrogen-7ab45600",
-  "started": "2026-12-16T23:34:10.998Z",
+  "branch": "pb-v3-gui-hydrogen-00864421-at1660114800000",
+  "started": "2026-12-17T23:29:01.202Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-16T23:45:53.034Z",
-  "duration_sec": 702
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 1980955,
+    "output_tokens": 4689,
+    "cached_tokens": 1482518,
+    "thoughts_tokens": 6076,
+    "total_tokens": 1991720
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:40:03.994Z",
+  "seconds": 663
 }

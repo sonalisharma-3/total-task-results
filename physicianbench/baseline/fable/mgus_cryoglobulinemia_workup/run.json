@@ -1,0 +1,54 @@
+{
+  "at": 1706660700000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "mgus_cryoglobulinemia_workup",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-gui-fable-97009f52-at1706660700000",
+  "started": "2026-12-17T23:28:23.587Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 149,
+  "cost_usd": 4.147997799999998,
+  "usage": {
+    "input_tokens": 180,
+    "cache_creation_input_tokens": 151951,
+    "cache_read_input_tokens": 6686909,
+    "output_tokens": 31532,
+    "output_tokens_details": {
+      "thinking_tokens": 5954
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4731,
+      "ephemeral_5m_input_tokens": 147220
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3997,
+        "cache_read_input_tokens": 156659,
+        "cache_creation_input_tokens": 936,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 936,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:38:29.647Z",
+  "seconds": 606
+}

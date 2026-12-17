@@ -1,11 +1,29 @@
 {
+  "at": 1644393600000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "chronic_cough_geriatric",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-9400d1b1",
-  "started": "2026-12-17T02:38:06.210Z",
+  "branch": "pb-v3-gui-carbon-d98dcb3c-at1644393600000",
+  "started": "2026-12-17T23:28:18.847Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:47:02.280Z",
-  "seconds": 536
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2715050,
+    "output_tokens": 8150,
+    "cached_tokens": 1955097,
+    "thoughts_tokens": 9365,
+    "total_tokens": 2732565
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:40:48.516Z",
+  "seconds": 750
 }

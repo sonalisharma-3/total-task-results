@@ -1,0 +1,54 @@
+{
+  "at": 1636478100000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "quantiferon_renal_tb",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-4c91587f-at1636478100000",
+  "started": "2026-12-17T23:28:27.929Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 61,
+  "cost_usd": 3.1475034000000006,
+  "usage": {
+    "input_tokens": 100,
+    "cache_creation_input_tokens": 163747,
+    "cache_read_input_tokens": 7216737,
+    "output_tokens": 19689,
+    "output_tokens_details": {
+      "thinking_tokens": 2446
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 163747,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4613,
+        "cache_read_input_tokens": 201109,
+        "cache_creation_input_tokens": 1834,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1834
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:32:40.688Z",
+  "seconds": 253
+}

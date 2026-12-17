@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr209_prep_rising_creatinine_dipstick_negative_proteinuria_myeloma_screen",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-058a6f39-at1717426800000",
+  "started": "2026-12-17T23:33:32.234Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 111,
+  "cost_usd": 0.9901179000000001,
+  "usage": {
+    "input_tokens": 116,
+    "cache_creation_input_tokens": 114918,
+    "cache_read_input_tokens": 3754039,
+    "output_tokens": 15481,
+    "output_tokens_details": {
+      "thinking_tokens": 1601
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 114918,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1243,
+        "cache_read_input_tokens": 119347,
+        "cache_creation_input_tokens": 1215,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1215
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:36:22.691Z",
+  "seconds": 170
+}

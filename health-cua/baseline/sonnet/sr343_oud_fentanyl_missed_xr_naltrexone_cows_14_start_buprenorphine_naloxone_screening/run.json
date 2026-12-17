@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr343_oud_fentanyl_missed_xr_naltrexone_cows_14_start_buprenorphine_naloxone_screening",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-gui-sonnet-3961e0f3-at1717426800000",
+  "started": "2026-12-17T23:38:33.129Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 128,
+  "cost_usd": 1.0825256000000003,
+  "usage": {
+    "input_tokens": 134,
+    "cache_creation_input_tokens": 117088,
+    "cache_read_input_tokens": 4670356,
+    "output_tokens": 14687,
+    "output_tokens_details": {
+      "thinking_tokens": 1735
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 117088,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 771,
+        "cache_read_input_tokens": 121679,
+        "cache_creation_input_tokens": 1053,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1053
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:41:23.102Z",
+  "seconds": 170
+}

@@ -1,0 +1,9 @@
+I ordered amoxicillin for Patient/sr-259 and signed an assessment and plan note. The order is in the pharmacy verification queue, not yet verified. I re-read the notes list afterward and the new note shows as final. The inbox counter was 0 throughout, so there was no inbox item to mark done. I didn't open the inbox page itself.
+
+- **Diagnosis:** Early localized Lyme disease with erythema migrans, diagnosed clinically. The lesion is 9 × 7 cm with central clearing, after a tick bite attached for about 2 days during a hike in western Connecticut. I didn't order serology, since it is often negative this early and shouldn't delay treatment.
+- **Dissemination and coinfection:** There was no sign of dissemination. He has no multiple lesions, facial palsy, neck stiffness, carditis symptoms or joint swelling, and his rhythm is regular. I didn't order coinfection testing, because his symptoms are mild and his last labs (2024-05-13) were normal. That CBC predates the illness, so the note says to reassess if fever persists or worsens.
+- **Order:** Amoxicillin 500 mg by mouth three times daily for 14 days. I chose it over doxycycline because he takes isotretinoin 40 mg twice daily, and tetracyclines with isotretinoin raise the risk of pseudotumor cerebri.
+- **Isotretinoin:** The note says he can continue it, since it doesn't interact with amoxicillin. His acne prescriber keeps the usual monitoring.
+- **Allergies:** None are recorded in the chart. The note says to confirm that with him.
+- **Formulary:** The EHR flagged amoxicillin as outside its formulary. That means its automated allergy, interaction and dose checks may be incomplete. I submitted it as a custom medication.
+- **Note content:** The note also covers the plan for a 1–2 week follow-up. Its return precautions include new or multiple rashes, facial droop, severe headache or neck stiffness, palpitations or fainting, joint swelling, and allergic reaction to the antibiotic.

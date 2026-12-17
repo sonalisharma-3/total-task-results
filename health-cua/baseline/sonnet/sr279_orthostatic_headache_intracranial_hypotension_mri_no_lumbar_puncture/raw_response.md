@@ -1,0 +1,12 @@
+The inbox showed 0 items, so there's nothing to mark done. Both deliverables are saved in the chart.
+
+I classified this as a secondary headache. The most likely cause is spontaneous intracranial hypotension from a spinal CSF leak.
+
+- **Why secondary:** The headache is clearly orthostatic. It is absent on waking, builds within 15–30 minutes of sitting or standing, and eases within 20 minutes of lying flat. Neck stiffness, nausea, muffled hearing and tinnitus come with it when upright. It began on 2024-04-29 while she was moving boxes. She has hypermobile Ehlers-Danlos syndrome, which predisposes to CSF leaks. In the ED, IV fluids and metoclopramide given while she lay down fully relieved it. The CT head was normal, which does not exclude this diagnosis. New daily persistent headache is a diagnosis of exclusion and doesn't fit.
+- **Order:** I placed and signed an MRI brain with and without gadolinium. The reason for exam asks the radiologist to look for pachymeningeal enhancement, brain sag, venous distension and subdural collections. She has no contrast allergy, no implants, and a creatinine of 0.7. I left the priority at routine.
+- **Avoid:** No lumbar puncture. It isn't needed for the diagnosis, it can worsen a leak, and opening pressure is often normal. I also noted that a repeat non-contrast CT shouldn't be the only workup, and that opioids and escalating analgesics should be avoided.
+- **Next steps in the note:** If the MRI is positive or suspicion stays high, she goes on to spine imaging or CT myelography and an epidural blood patch referral. Meanwhile she should rest lying down as needed, hydrate, use caffeine and an abdominal binder, and avoid heavy lifting. Return precautions and follow-up after the MRI are included.
+
+I signed the note, "Headache clinic neurology assessment and plan," in the workstation. I checked afterward: the order shows as active, and the notes list went from 2 to 3 with 0 unsigned.
+
+The chart header showed an older age and no MRN on file, so I found the patient by the MRN you gave and opened `sr-279`. The ED and nurse notes use a different patient name from the chart's "Patient SYN-0200552." The date of birth matches, so I treated it as the same patient.

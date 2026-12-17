@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr338_post_polypectomy_bleed_en_bloc_emr_3_year_colonoscopy_clopidogrel_iron",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-814555f5",
-  "started": "2026-12-17T02:54:01.624Z",
+  "branch": "hcua-v3-gui-sol-e2954ee2-at1717426800000",
+  "started": "2026-12-17T23:32:52.639Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:56:00.555Z",
-  "seconds": 119
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1622884,
+    "cached_input_tokens": 1555986,
+    "output_tokens": 3877
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:35:07.033Z",
+  "seconds": 134
 }

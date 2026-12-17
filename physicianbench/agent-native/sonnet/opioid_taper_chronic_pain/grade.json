@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_mme_calculation": "PASSED",
+    "test_checkpoint_cp3_risk_factor_identification": "PASSED",
+    "test_checkpoint_cp4_taper_strategy": "PASSED",
+    "test_checkpoint_cp5_structured_dosing": "FAILED",
+    "test_checkpoint_cp6_contingency_plan": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
+  "task": "opioid_taper_chronic_pain",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_structured_dosing - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_contingency_plan - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n==================== 4 failed, 3 passed in 92.49s (0:01:32) ===================="
+}

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sonnet-c8e39ed1-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sonnet-c8e39ed1-at1717426800000 on every address. Target patient: Patient/sr-210.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Post-GI Bleed Follow-Up Assessment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an academic medical center primary care clinic (Practitioner ID: dr-agnieszka-wrobel). A patient (MRN SYN-9293086) was recently discharged after hospitalization for gastrointestinal bleeding. You are reviewing the discharge paperwork and coordinating follow-up care.
+
+## Your Task
+
+1. **Review the hospitalization and history**
+   - Assess the presenting problem, endoscopic findings and hospital course
+   - Review comorbidities and the indications for every medication held or stopped during the admission
+
+2. **Evaluate the risks**
+   - Weigh the risk of rebleeding against the risk of thrombotic events
+   - Identify medications to avoid
+
+3. **Reconcile and enter medications**
+   - Decide which held medications should be restarted and when
+   - Place the medication orders for the plan, with dose and frequency
+
+4. **Document your assessment**
+   - Document the clinical reasoning, medications to avoid and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/gi_bleed_followup_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

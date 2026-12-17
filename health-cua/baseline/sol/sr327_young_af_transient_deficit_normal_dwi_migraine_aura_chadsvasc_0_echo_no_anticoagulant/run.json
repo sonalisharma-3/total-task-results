@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr327_young_af_transient_deficit_normal_dwi_migraine_aura_chadsvasc_0_echo_no_anticoagulant",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-d75d86a2",
-  "started": "2026-12-17T02:51:03.565Z",
+  "branch": "hcua-v3-gui-sol-72306f97-at1717426800000",
+  "started": "2026-12-17T23:32:32.452Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:52:47.533Z",
-  "seconds": 104
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1370517,
+    "cached_input_tokens": 1317097,
+    "output_tokens": 3248
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:34:39.761Z",
+  "seconds": 127
 }

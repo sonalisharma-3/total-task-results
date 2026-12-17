@@ -1,11 +1,23 @@
 {
+  "at": 1680937200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "dermatology_econsult_rash",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-f09d6027",
-  "started": "2026-12-17T03:32:06.639Z",
+  "branch": "pb-v3-gui-luna-4c802fc6-at1680937200000",
+  "started": "2026-12-17T23:41:43.384Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:34:12.816Z",
-  "seconds": 126
+  "turns": 1,
+  "usage": {
+    "input_tokens": 152261,
+    "cached_input_tokens": 139857,
+    "output_tokens": 530
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:42:04.679Z",
+  "seconds": 21
 }

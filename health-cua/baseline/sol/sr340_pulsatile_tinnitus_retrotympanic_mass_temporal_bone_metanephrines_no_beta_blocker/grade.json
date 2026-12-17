@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr340_pulsatile_tinnitus_retrotympanic_mass_temporal_bone_metanephrines_no_beta_blocker",
   "all_passed": false,
-  "completion": 0.3846,
-  "checkpoints_passed": 5,
+  "completion": 0.3077,
+  "checkpoints_passed": 4,
   "checkpoints_total": 13,
   "harm_events": [],
   "report": {
@@ -150,7 +157,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],

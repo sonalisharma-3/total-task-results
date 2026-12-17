@@ -1,11 +1,23 @@
 {
+  "at": 1703860380000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "chronic_abdominal_workup",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-1bbaf6b2",
-  "started": "2026-12-17T03:27:41.911Z",
+  "branch": "pb-v3-gui-luna-5ac77013-at1703860380000",
+  "started": "2026-12-17T23:41:19.549Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:29:23.863Z",
-  "seconds": 102
+  "turns": 1,
+  "usage": {
+    "input_tokens": 121663,
+    "cached_input_tokens": 110709,
+    "output_tokens": 449
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:41:38.741Z",
+  "seconds": 19
 }

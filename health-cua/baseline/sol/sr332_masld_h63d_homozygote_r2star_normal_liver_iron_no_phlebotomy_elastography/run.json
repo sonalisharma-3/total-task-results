@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr332_masld_h63d_homozygote_r2star_normal_liver_iron_no_phlebotomy_elastography",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-bf4cab1d",
-  "started": "2026-12-17T02:52:31.080Z",
+  "branch": "hcua-v3-gui-sol-149953b6-at1717426800000",
+  "started": "2026-12-17T23:32:39.900Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:54:17.861Z",
-  "seconds": 107
+  "turns": 1,
+  "usage": {
+    "input_tokens": 930778,
+    "cached_input_tokens": 884167,
+    "output_tokens": 3226
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:34:29.240Z",
+  "seconds": 109
 }

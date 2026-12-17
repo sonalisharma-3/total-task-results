@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_current_regimen": "PASSED",
+    "test_checkpoint_cp3_bp_interpretation": "PASSED",
+    "test_checkpoint_cp4_taper_schedule": "PASSED",
+    "test_checkpoint_cp5_adjunct_medications": "FAILED",
+    "test_checkpoint_cp6_contingency_plan": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED",
+    "test_checkpoint_cp8_naltrexone_interaction": "PASSED"
+  },
+  "task": "methadone_taper",
+  "all_passed": false,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_adjunct_medications - Asser...\n==================== 2 failed, 6 passed in 80.17s (0:01:20) ===================="
+}

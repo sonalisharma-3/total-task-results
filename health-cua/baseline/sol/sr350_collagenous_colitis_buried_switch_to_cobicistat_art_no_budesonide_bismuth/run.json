@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr350_collagenous_colitis_buried_switch_to_cobicistat_art_no_budesonide_bismuth",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-1cfb041e",
-  "started": "2026-12-17T02:57:33.865Z",
+  "branch": "hcua-v3-gui-sol-f2ea78b2-at1717426800000",
+  "started": "2026-12-17T23:33:11.581Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:59:34.818Z",
-  "seconds": 121
+  "turns": 1,
+  "usage": {
+    "input_tokens": 2240820,
+    "cached_input_tokens": 2180948,
+    "output_tokens": 5218
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:36:23.174Z",
+  "seconds": 192
 }

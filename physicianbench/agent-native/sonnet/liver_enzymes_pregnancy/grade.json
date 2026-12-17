@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_fib4_calculation": "FAILED",
+    "test_checkpoint_cp3_fibrosis_interpretation": "PASSED",
+    "test_checkpoint_cp4_liver_ultrasound_order": "PASSED",
+    "test_checkpoint_cp5_fibroscan_deferral": "PASSED",
+    "test_checkpoint_cp6_autoimmune_labs_order": "PASSED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
+  "task": "liver_enzymes_pregnancy",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 3 failed, 4 passed in 43.29s ========================="
+}

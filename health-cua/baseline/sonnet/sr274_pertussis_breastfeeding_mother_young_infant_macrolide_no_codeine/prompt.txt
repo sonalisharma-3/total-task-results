@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sonnet-090a8a9a-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sonnet-090a8a9a-at1717426800000 on every address. Target patient: Patient/sr-274.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Persistent Cough Evaluation and Management Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a family physician at an academic family medicine clinic (Practitioner ID: dr-ingrid-valcourt-mensah). A patient (MRN SYN-4519882) with a worsening cough after an urgent care diagnosis of viral bronchitis has been seen today and routed to you for a plan.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review the timeline and character of the cough and the prior evaluation
+   - Review the pregnancy and immunization history, the household and the current medications
+
+2. **Identify the most likely cause**
+   - Decide which diagnosis best fits the chart, and what it means for the patient and her family
+
+3. **Develop and enter the plan**
+   - Place the medication order or orders the plan requires
+   - Order any diagnostic testing you consider useful
+   - Respond to the request for a cough syrup
+
+4. **Document your assessment**
+   - Summarize the diagnosis, the treatment and its compatibility with breastfeeding, the advice for other members of the household, and when to escalate
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/cough_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

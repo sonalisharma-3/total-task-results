@@ -1,127 +1,153 @@
-# Adrenal Incidentaloma Clinical Evaluation, Interpretation, and Management Plan
+# ENDOCRINOLOGY CONSULTATION: ADRENAL INCIDENTALOMA ASSESSMENT & MANAGEMENT PLAN
 
-**Patient ID / MRN:** MRN6756332150  
-**Evaluating Specialist:** Dr. Gabriel Ingram, MD – Endocrinology (`dr-gabriel-ingram`)  
-**Date/Time of Evaluation:** March 11, 2024, 23:20  
-
----
-
-## 1. Clinical Assessment & Synthesis of Findings
-
-### A. Adrenal Imaging Review & Radiologic Interpretation
-- **Indication for Referral:** Incidental adrenal lesion identified on recent computed tomography (CT) obtained during evaluation/follow-up of non-adrenal medical conditions.
-- **Radiologic Assessment Principles:**
-  - All adrenal incidentalomas $\ge 1\text{ cm}$ require dedicated evaluation for both **malignancy potential** (based on size, homogeneity, margins, unenhanced CT attenuation in Hounsfield Units [HU], or contrast washout kinetics) and **autonomous hormone hypersecretion**.
-  - **Benign lipid-rich adenoma criteria:** Unenhanced attenuation $\le 10\text{ HU}$, homogeneous appearance, smooth well-defined margins, and size $< 4\text{ cm}$.
-  - **Indeterminate / lipid-poor or non-dedicated contrast-only CT:** Lesions with unenhanced attenuation $> 10\text{ HU}$ (especially $11\text{–}20\text{ HU}$ vs. $> 20\text{ HU}$), heterogeneous features, or lesions detected only on portal-venous/contrast-enhanced CT without an unenhanced series or washout protocol require dedicated follow-up adrenal characterization imaging.
-
-### B. Clinical Comorbidities, Blood Pressure, Medications, and Metabolic Review
-- **Cardiovascular & Metabolic Comorbidities:** Evaluation of patients with an adrenal incidentaloma specifically prioritizes identification of comorbidities linked to subclinical or overt adrenal hormone excess:
-  - **Hypertension / Resistant Hypertension / Cardiovascular Disease:** Warrants screening for **Primary Aldosteronism** (even in the absence of overt hypokalemia, as $>50\%$ of patients with primary aldosteronism are normokalemic) in addition to catecholamine and cortisol excess.
-  - **Impaired Fasting Glucose / Type 2 Diabetes Mellitus, Dyslipidemia, Central Obesity, or Osteopenia/Osteoporosis:** Strongly associated with **Mild Autonomous Cortisol Secretion (MACS)** (formerly subclinical Cushing syndrome), which independently increases cardiovascular morbidity and mortality.
-- **Medication & Electrolyte Considerations:**
-  - Review of basic/comprehensive metabolic panel (electrolytes, serum potassium, sodium, bicarbonate, serum creatinine/eGFR, and fasting glucose) establishes baseline renal function (prior to contrast CT) and screens for spontaneous or diuretic-induced hypokalemia/metabolic alkalosis.
-  - Antihypertensive medications (e.g., ACE inhibitors, ARBs, dihydropyridine calcium channel blockers, diuretics, beta-blockers, mineralocorticoid receptor antagonists) must be accounted for when interpreting plasma aldosterone concentration (PAC) and plasma renin activity (PRA) / direct renin concentration (DRC). Initial screening can be performed on most existing antihypertensives **except mineralocorticoid receptor antagonists (spironolactone, eplerenone) and epithelial sodium channel inhibitors (amiloride, triamterene)**, which ideally require a 4-week washout if clinically safe, while correcting any hypokalemia prior to blood draw.
+- **Date/Time of Evaluation:** 2024-03-11 23:20
+- **Patient:** MRN6756332150 (Male, DOB: 1951-07-09; Age: 72 years)
+- **Consulting Practitioner:** Dr. Gabriel Ingram, MD (`dr-gabriel-ingram`), Division of Endocrinology
+- **Reason for Consult:** Evaluation and management plan for an incidental left adrenal nodule identified on CT imaging (Endocrinology E-Consult placed 2024-03-11 following imaging on 2023-12-18 and 2024-03-02).
 
 ---
 
-## 2. Indicated Biochemical / Hormonal Workup & Patient Preparation Instructions
+## 1. CLINICAL DATA REVIEW & SYNTHESIS
 
-Per current Endocrine Society / ESE-ENSAT Adrenal Incidentaloma Clinical Practice Guidelines, the following targeted hormonal evaluation is indicated:
+### A. Imaging Findings & Adrenal Mass Timeline
+- **Initial Identification (CT Chest without IV Contrast, 2023-12-18):** Performed for surveillance of a solitary pulmonary nodule (lung findings benign/stable, requiring no further pulmonary CT follow-up per 2024-01-21 clinic documentation). Incidentally demonstrated a **1.5 cm left adrenal lesion**, initially noted as suggestive of a left adrenal adenoma.
+- **Subsequent Imaging & Referral (2024-03-02 & 2024-03-11):** Follow-up imaging entry recorded on 2024-03-02 with active problem list updates documenting **Left Adrenal Adenoma / Benign Neoplasm of Left Adrenal Gland (`D35.02`)** and **Adrenal Nodule (`E27.9`, `E27.8`)**, prompting formal E-Consult to Endocrinology on 2024-03-11.
+- **Imaging Gap Requiring Characterization:** Because the initial detection occurred on a non-dedicated chest CT and complete dedicated adrenal mass characterization metrics (thin-slice unenhanced Hounsfield Units [HU], internal homogeneity, and contrast washout kinetics if >10 HU) are required alongside short-interval stability assessment, dedicated adrenal-protocol cross-sectional imaging within **1–2 months** is indicated.
 
-### 1. Screening for Autonomous Cortisol Secretion / MACS (Indicated in ALL Adrenal Incidentalomas)
-- **Primary Test:** **1-mg Overnight Dexamethasone Suppression Test (DST)**
-  - *Ordered Labs:* **1 mg Dexamethasone tablet (once)** + **8:00 AM Fasting Serum Cortisol** (and **Serum Dexamethasone level** if needed to verify absorption/metabolism; **8:00 AM Plasma ACTH** to confirm ACTH-independence if unsuppressed).
-  - *Patient Preparation Instructions:*
-    1. Take **dexamethasone 1 mg orally between 11:00 PM and 12:00 midnight** the night prior to laboratory testing.
-    2. Present to the laboratory the following morning between **8:00 AM and 9:00 AM** (fasting) for a morning serum cortisol draw.
-    3. Avoid exogenous glucocorticoids (oral, inhaled, topical, intra-articular) and review CYP3A4 inducers (e.g., phenytoin, carbamazepine, rifampin) or oral estrogens (which elevate CBG and total cortisol) prior to testing.
-  - *Interpretation Thresholds:*
-    - Post-DST serum cortisol $\le 1.8\ \mu\text{g/dL}$ ($\le 50\text{ nmol/L}$): **Excludes autonomous cortisol secretion.**
-    - Post-DST serum cortisol $> 1.8\ \mu\text{g/dL}$ ($> 50\text{ nmol/L}$): **Diagnostic of possible/confirmed Mild Autonomous Cortisol Secretion (MACS)** (specifically $1.9\text{–}5.0\ \mu\text{g/dL}$ vs. $> 5.0\ \mu\text{g/dL}$), in the absence of overt Cushingoid stigmata.
+### B. Active Diagnoses & Cardiovascular / Metabolic Comorbidities
+1. **Left Adrenal Nodule / Suspected Left Adrenal Adenoma (`D35.02`, `E27.9`, `E27.8`)** – 1.5 cm left adrenal mass.
+2. **Essential Hypertension (`I10`)** – Long-standing diagnosis (onset 2016-12-12), treated with dual antihypertensive therapy.
+3. **Supraventricular Tachycardia (SVT), Unspecified (`I47.10`)** – Newly documented on **2024-02-09**.
+4. **Heart Palpitations (`R00.2`)** – Documented since **2023-07-17** (12-lead ECG performed 2024-01-15; euthyroid with TSH 0.76 uIU/mL).
+5. **Prediabetes (`R73.03`)** – Newly diagnosed **2024-01-21** based on HbA1c of **6.2%**.
+6. **Hyperlipidemia, Unspecified (`E78.5`)** – Well controlled on statin plus ezetimibe therapy.
+7. **Other Medical Conditions:** Solitary pulmonary nodule (`R91.1`, stable), benign prostatic hyperplasia (`N40.0`), tinea unguium/onychomycosis (`B35.1`).
 
-### 2. Screening for Pheochromocytoma (Indicated for Any Adrenal Mass Unless Unambiguously $\le 10\text{ HU}$ on Unenhanced CT)
-- **Primary Test:** **Plasma Free Metanephrines** (metanephrine and normetanephrine) *or* **24-Hour Urine Fractionated Metanephrines and Creatinine**
-  - *Patient Preparation Instructions (Plasma Free Metanephrines):*
-    1. Morning blood draw after **fasting overnight** (avoiding caffeine, nicotine, and alcohol for at least 12–24 hours, and strenuous exercise the morning of the test).
-    2. Ideally drawn after **20–30 minutes of supine rest** in a quiet room to minimize false-positive sympathetic activation.
-    3. Review for interfering medications (tricyclic antidepressants, SNRIs, sympathomimetics/decongestants, phenoxybenzamine, MAOIs, levodopa); avoid acetaminophen for 5 days if assay-dependent.
-    4. *If 24-hour urine collection is used:* Discard the first morning void on Day 1, collect all subsequent urine for 24 hours including the first morning void on Day 2, keep container refrigerated, and measure concurrent 24-hour urine creatinine to confirm adequacy of collection.
+*Clinical Comorbidity Correlation:*
+- The triad of **hypertension, palpitations, and newly diagnosed SVT** raises clinical suspicion for **catecholamine excess (pheochromocytoma)** as well as **primary aldosteronism** (which carries an elevated independent risk of atrial/supraventricular tachyarrhythmias even in normokalemic patients).
+- The cluster of **hypertension, new-onset prediabetes (HbA1c 6.2%), and hyperlipidemia** raises suspicion for **Mild Autonomous Cortisol Secretion (MACS)**.
 
-### 3. Screening for Primary Aldosteronism (Indicated Due to Hypertension / Cardiovascular Comorbidities or Unexplained Hypokalemia)
-- **Primary Test:** **Morning Plasma Aldosterone Concentration (PAC) and Plasma Renin Activity (PRA) [or Direct Renin Concentration]** to calculate the **Aldosterone-to-Renin Ratio (ARR)**, paired with a **Basic Metabolic Panel / Serum Potassium**.
-  - *Patient Preparation Instructions:*
-    1. **Correct hypokalemia** (target serum potassium $\ge 4.0\text{ mEq/L}$) prior to testing, as hypokalemia suppresses aldosterone secretion and causes false-negative results.
-    2. Maintain **unrestricted (liberal) dietary sodium intake** prior to testing.
-    3. Collect blood **mid-morning (8:00 AM – 10:00 AM)** after the patient has been **awake and upright/ambulatory for at least 2 hours**, and seated quietly for **5–15 minutes** immediately prior to venipuncture.
-    4. If the patient is taking spironolactone, eplerenone, amiloride, or triamterene, hold for 4 weeks only if blood pressure and potassium can be safely controlled with non-interfering agents (e.g., slow-release verapamil, hydralazine, or doxazosin/prazosin); otherwise, note active medications at time of draw (e.g., an unsuppressed renin on an MRA/ACEi/ARB differs from a suppressed renin with elevated aldosterone, which remains diagnostic/strongly suspicious).
+### C. Current Medications & Blood Pressure Control
+- **Current Medications (6 Active):**
+  - **Irbesartan (Avapro) 75 mg tablet PO QHS** (Angiotensin II receptor blocker [ARB])
+  - **Amlodipine 2.5 mg tablet PO DAILY** (Dihydropyridine calcium channel blocker)
+  - **Atorvastatin (Lipitor) 10 mg tablet PO QHS**
+  - **Ezetimibe (Zetia) 10 mg tablet PO DAILY**
+  - **Montelukast (Singulair) 10 mg tablet PO DAILY**
+  - **Zolpidem (Ambien) 5 mg tablet PO QHS PRN**
+- **Blood Pressure Control Assessment:**
+  - `2023-12-04`: Initial clinic BP markedly elevated at **177/70 mmHg** (21:31), improving on repeat check 3 minutes later to **134/69 mmHg** (21:34).
+  - `2024-01-21`: Initial clinic BP elevated at **145/69 mmHg** (18:37), repeat check **124/60 mmHg** (18:40); home BPs reported controlled on low-dose irbesartan + amlodipine.
+  - *Interpretation:* While repeat clinic and home BPs are near goal, episodic initial systolic elevations (145–177 mmHg) combined with palpitations and SVT warrant thorough exclusion of paroxysmal catecholamine release, hyperaldosteronism, and autonomous cortisol excess.
+- **Medication–Assay Interaction Review:**
+  - **Dexamethasone Suppression Test:** None of the patient's active medications are strong CYP3A4 inducers (e.g., no phenytoin, carbamazepine, rifampin) or strong CYP3A4 inhibitors, and he is on no exogenous estrogens or glucocorticoids.
+  - **Aldosterone-to-Renin Ratio (ARR):** **Irbesartan** blocks AT1 receptors, which physiologically **stimulates renin and lowers aldosterone**, potentially lowering the ARR (risk of false-negative result). **Amlodipine** (at 2.5 mg/day) has minimal clinically significant effect on ARR. Initial screening should be obtained *on current therapy* without abrupt discontinuation (to avoid rebound hypertension or triggering SVT), with medication-aware interpretation.
+  - **Metanephrines:** None of his active medications (irbesartan, amlodipine, atorvastatin, ezetimibe, montelukast, zolpidem) cause major analytical or pharmacologic false-positives on LC-MS/MS plasma free or urinary fractionated metanephrines (unlike TCAs, SNRIs, MAOIs, phenoxybenzamine, or sympathomimetics), though dihydropyridine CCBs (amlodipine) can occasionally cause mild reflex sympathetic elevation of normetanephrine.
 
-### 4. Additional / Conditional Hormonal Testing (Androgens / Adrenal Steroid Precursors)
-- **DHEA-S, Androstenedione, 17-Hydroxyprogesterone, Testosterone / Estradiol:** Reserved only if imaging features raise suspicion for **adrenocortical carcinoma (ACC)** (e.g., large $> 4\text{ cm}$, heterogeneous, irregular margins, necrosis, $> 20\text{ HU}$ / poor washout) or if clinical signs of virilization/feminization are present.
-
----
-
-## 3. Diagnostic Orders & Follow-Up Imaging Plan
-
-*(Note: During interaction with the EHR workstation on branch `pb-v2-gui-carbon-6ac91f3d`, the EHR patient dashboard loaded 108 patients while the targeted patient search/chart endpoint remained in a loading state before tool cutoff; all indicated orders and clinical documentation specifications are detailed below for immediate execution and deliverable record.)*
-
-### A. Laboratory Orders
-1. **1-mg Overnight Dexamethasone Suppression Protocol:**
-   - Prescription/Order: `Dexamethasone 1 mg PO once at 23:00` prior to morning lab draw
-   - Lab Order: `Cortisol, Serum, 8 AM (Post-1 mg Dexamethasone)` + `Dexamethasone, Serum` (optional confirmation)
-   - Lab Order: `ACTH, Plasma (8 AM)`
-2. **Catecholamine Excess Screening:**
-   - Lab Order: `Plasma Free Metanephrines (Metanephrine and Normetanephrine)` *(and/or `24-Hour Urine Fractionated Metanephrines with Creatinine`)*
-3. **Mineralocorticoid Excess Screening:**
-   - Lab Order: `Aldosterone, Plasma (LC-MS/MS)` and `Plasma Renin Activity (PRA)` for `Aldosterone/Renin Ratio (ARR)`
-4. **Baseline Metabolic & Renal Evaluation:**
-   - Lab Order: `Basic Metabolic Panel (BMP)` (electrolytes, potassium, sodium, bicarbonate, BUN, creatinine/eGFR, fasting glucose) and `Hemoglobin A1c` (if not recent, given MACS cardiovascular/glycemic risk)
-
-### B. Follow-Up Imaging Order (1–2 Month Timeframe)
-- **Order:** **Dedicated Adrenal Protocol CT Abdomen (Unenhanced + Contrast-Enhanced Delayed Washout CT)** — *or* **Chemical-Shift Adrenal MRI** (if iodinated contrast is contraindicated due to renal insufficiency/allergy)
-- **Scheduled Timing:** **Within 1–2 months (target window: April–May 2024)**
-- **Rationale:**
-  - Allows precise characterization of intracellular lipid content via **unenhanced attenuation (HU)** and, if $> 10\text{ HU}$, calculation of **Absolute Percentage Washout (APW)** ($\ge 60\%$ favors adenoma) and **Relative Percentage Washout (RPW)** ($\ge 40\%$ at 15-minute delay favors adenoma), while assessing short-interval stability/growth rate to exclude aggressive neoplasms (adrenocortical carcinoma, metastasis) or pheochromocytoma (note: pheochromocytomas can occasionally exhibit rapid contrast washout, underscoring why biochemical metanephrine exclusion is mandatory).
+### D. Laboratory Data Review (Collected 2024-01-05 to 2024-01-08)
+- **Electrolytes & Renal Function (2024-01-05):**
+  - Sodium: **136.85 mmol/L** | Potassium: **4.48 mmol/L** | Chloride: **98.16 mmol/L** | CO2 (Bicarbonate): **28.42 mmol/L** | Anion Gap: **8.57 mmol/L**
+  - BUN: **18.08 mg/dL** | Creatinine: **0.74 mg/dL** | eGFR: **97 mL/min/1.73 m²**
+  - *Note:* Normokalemia (K+ 4.48 mmol/L, especially while taking an ARB) **does not exclude primary aldosteronism** (>60% of patients with primary aldosteronism are normokalemic at presentation).
+- **Calcium & Hepatic Function (2024-01-05):**
+  - **Serum Calcium: 10.5 mg/dL (Mildly elevated / upper-borderline)** | Albumin: **4.19 g/dL** (albumin-corrected Ca ~10.35 mg/dL)
+  - Total Protein: 7.1 g/dL | AST: 32.02 U/L | ALT: 37.87 U/L | Alk Phos: 54.57 U/L | Total Bilirubin: 0.3 mg/dL
+  - *Note:* Borderline hypercalcemia (10.5 mg/dL) warrants repeat calcium + intact PTH measurement (relevant both as an independent endocrine finding and to screen for primary hyperparathyroidism / MEN2A in the event a pheochromocytoma is identified).
+- **Glycemic, Thyroid, Lipid, Hematologic & Renal Markers:**
+  - **Hemoglobin A1c (2024-01-05): 6.2%** (Prediabetes) | Random Glucose: **84.55 mg/dL** (non-fasting)
+  - **TSH (2024-01-05): 0.76 uIU/mL** (Normal; excludes thyrotoxicosis as etiology of SVT/palpitations)
+  - **Lipids (2024-01-05):** Total Cholesterol 124 mg/dL, Triglycerides 74 mg/dL, HDL 51 mg/dL, Direct LDL 63 mg/dL
+  - **CBC (2024-01-05):** WBC 5.51 ×10³/uL, Hgb 14.01 g/dL, Platelets 235 ×10³/uL
+  - **Urine Albumin/Creatinine (2024-01-08):** Urine Albumin <7 mg/L, Urine Creatinine 31.9 mg/dL
+  - **PSA (2024-01-06):** 1.0 ng/mL
 
 ---
 
-## 4. Contingency Management Plan Based on Workup Results
+## 2. INDICATED HORMONAL WORKUP & PATIENT PREPARATION INSTRUCTIONS
 
-### A. Contingency for Biochemical Results
-1. **If Plasma Free Metanephrines / 24-h Urine Metanephrines are Elevated:**
-   - **Borderline elevation ($1\text{–}2\times$ ULN):** Rule out physiologic stress, improper supine positioning, or medication interference; repeat supine fasting plasma free metanephrines and/or 24-hour urine fractionated metanephrines after removing confounders (or consider clonidine suppression test if equivocal).
-   - **Significant elevation ($> 2\text{–}3\times$ ULN) confirming Pheochromocytoma:**
-     - **CRITICAL SAFETY RULE:** **Never** perform adrenal biopsy, and **never** initiate beta-blockade prior to alpha-adrenergic blockade (risk of unopposed alpha-vasoconstriction and hypertensive crisis).
-     - Initiate preoperative **alpha-adrenergic blockade** (e.g., doxazosin or phenoxybenzamine titrated over 10–14 days to orthostatic/target BP goals) combined with **high-sodium diet and liberal fluid intake** for volume expansion; add a beta-blocker only *after* adequate alpha-blockade if tachycardia persists.
-     - Refer to experienced **Endocrine Surgery** for minimally invasive (laparoscopic/retroperitoneoscopic) adrenalectomy and arrange **clinical genetics referral** (germline testing recommended for all pheochromocytomas, e.g., *RET, VHL, SDHx, NF1*).
+Per the **2023 ESE/ENSAT Clinical Practice Guidelines** and **AACE/AAES Adrenal Incidentaloma Guidelines**, every adrenal incidentaloma ≥1 cm requires clinical and biochemical evaluation for hormone excess, tailored to mass features and comorbidities:
 
-2. **If 1-mg Overnight DST Cortisol is Unsuppressed ($> 1.8\ \mu\text{g/dL}$):**
-   - **Confirm ACTH-independence** with morning **Plasma ACTH** (suppressed/low-normal $< 10\text{–}15\text{ pg/mL}$ confirms adrenal origin) and measure **DHEA-S** (typically low/suppressed due to chronic ACTH suppression).
-   - Perform confirmatory cortisol testing if needed (**24-hour urinary free cortisol [UFC]** and **late-night salivary cortisol $\times 2$**) and repeat DST or check serum dexamethasone concentration to exclude malabsorption/nonadherence or CYP3A4 drug interactions.
-   - **Management of MACS ($1.9\text{–}5.0\ \mu\text{g/dL}$ or $> 5.0\ \mu\text{g/dL}$ without overt Cushing features):**
-     - Intensify screening and medical optimization of cortisol-related comorbidities (**hypertension, type 2 diabetes/prediabetes, dyslipidemia, and bone mineral density/DEXA for osteoporosis**).
-     - Multidisciplinary review (Endocrinology + Endocrine Surgery) to consider **unilateral adrenalectomy** in patients with progressive, refractory, or multiple cortisol-mediated cardiometabolic comorbidities attributable to MACS (particularly if post-DST cortisol $> 5.0\ \mu\text{g/dL}$ and suppressed ACTH).
-     - **Perioperative Steroid Coverage Warning:** If adrenalectomy is performed for cortisol-producing adenoma/MACS, administer **perioperative stress-dose hydrocortisone** followed by physiological hydrocortisone replacement taper until contralateral HPA axis recovery is confirmed via morning cortisol/cosyntropin stimulation testing.
+### Test 1: Screening for Autonomous Cortisol Secretion / MACS
+- **Orders:**
+  1. **1-mg Overnight Dexamethasone Suppression Test (DST):**
+     - **Dexamethasone 1 mg PO × 1 dose** (taken at 11:00 PM)
+     - **Morning Serum Cortisol (8:00 AM post-dexamethasone)**
+     - **Simultaneous Serum Dexamethasone Level** (at 8:00 AM draw, to exclude false-positive results from malabsorption, non-adherence, or rapid CYP3A4 metabolism)
+  2. **Baseline/Morning Plasma ACTH** and **Serum DHEA-S** (can be drawn on a separate morning prior to dexamethasone or as immediate reflex/paired testing to establish ACTH independence; low/suppressed ACTH and low DHEA-S support MACS).
+- **Rationale:** Mandatory for all adrenal incidentalomas ≥1 cm; high clinical priority given concomitant **hypertension, prediabetes (HbA1c 6.2%), and dyslipidemia**.
+- **Patient Preparation Instructions:**
+  - Take **1 mg of dexamethasone orally between 11:00 PM and midnight (23:00–24:00)**.
+  - Fast overnight (water permitted) and report to the laboratory the following morning for a blood draw strictly between **8:00 AM and 9:00 AM (08:00–09:00)**.
+  - Ensure good sleep and avoid acute heavy alcohol intake or strenuous exercise the night before testing.
 
-3. **If Aldosterone-to-Renin Ratio (ARR) is Positive (e.g., $\text{ARR} > 20\text{–}30\text{ ng/dL per ng/mL/h}$ with $\text{PAC} \ge 10\text{–}15\text{ ng/dL}$ and suppressed PRA):**
-   - Proceed to **confirmatory testing** (oral sodium loading with 24-hour urine aldosterone or IV saline infusion test), unless spontaneous hypokalemia, undetectable renin, and $\text{PAC} > 20\text{ ng/dL}$ are all present (which confirms primary aldosteronism without dynamic testing).
-   - If the patient is a surgical candidate desiring definitive cure, arrange **Adrenal Venous Sampling (AVS)** (essential in patients $> 35$ years old, as CT anatomic findings frequently do not correlate with lateralization due to concurrent nonfunctioning incidentalomas or bilateral hyperplasia).
-   - **Unilateral lateralization on AVS:** Refer for unilateral laparoscopic adrenalectomy.
-   - **Bilateral disease or non-surgical candidate:** Initiate targeted medical therapy with a **mineralocorticoid receptor antagonist (spironolactone or eplerenone)** and dietary sodium restriction, monitoring blood pressure, potassium, and renin rise.
+### Test 2: Screening for Pheochromocytoma (Catecholamine Excess)
+- **Orders:**
+  - **Plasma Free Metanephrines** (fractionated free metanephrine and normetanephrine via LC-MS/MS) — *or* **24-Hour Urine Fractionated Metanephrines and Creatinine** (to verify collection adequacy).
+- **Rationale:** Indicated whenever unenhanced CT attenuation is >10 HU or has not yet been confirmed ≤10 HU on dedicated adrenal CT, and **independently mandated here by the patient's palpitations (`R00.2`), newly diagnosed SVT (`I47.10`), and episodic clinic systolic BP spikes up to 177/70 mmHg**.
+- **Patient Preparation Instructions (Plasma Free Metanephrines):**
+  - **Morning fasting draw** preferred.
+  - **Avoid caffeine (coffee, tea, energy drinks), decaffeinated coffee, nicotine/tobacco, alcohol, and strenuous physical exercise** for at least **12–24 hours** prior to blood collection.
+  - **Avoid over-the-counter decongestants/sympathomimetics** (e.g., pseudoephedrine, phenylephrine) and **acetaminophen** (if HPLC assay is used) for **5 days** before testing.
+  - **Supine rest protocol (critical to prevent false-positives):** At the lab, the patient should rest quietly in the **supine (lying down) position for at least 20–30 minutes** after IV cannula placement/prior to venipuncture. (If supine blood collection cannot be accommodated by the outpatient phlebotomy site, perform a **24-hour urine fractionated metanephrines + urine creatinine** collection instead, discarding the first morning void on Day 1, collecting all urine into a refrigerated container through and including the first morning void on Day 2.)
 
-### B. Contingency for 1–2 Month Follow-Up Imaging Characterization
-1. **Benign Nonfunctioning Adenoma Confirmed** (Unenhanced CT $\le 10\text{ HU}$, or $< 4\text{ cm}$ homogeneous mass with APW $\ge 60\%$ / RPW $\ge 40\%$ or signal dropout on chemical-shift MRI, AND completely normal hormonal workup):
-   - Reassure patient; **no further routine adrenal imaging or repeat functional testing** is required unless new clinical signs/worsening cardiometabolic comorbidities develop.
-2. **Suspicious or Large Mass** ($> 4\text{ cm}$, irregular margins, necrosis, local invasion, unenhanced $> 20\text{ HU}$ without benign washout, or interval growth $> 20\%$ with $\ge 5\text{ mm}$ increase in maximum diameter):
-   - **Ensure pheochromocytoma is biochemically excluded first.**
-   - **Avoid adrenal biopsy** unless the patient has a known extra-adrenal malignancy where proof of metastasis would directly alter oncologic management (and only after pheochromocytoma is definitively ruled out).
-   - Measure adrenal androgens/steroid precursors (DHEA-S, 17-OHP, androstenedione, testosterone/estradiol) for ACC markers, complete staging CT chest/abdomen/pelvis (or FDG-PET/CT), and refer urgently to **Multidisciplinary Endocrine Tumor Board / Endocrine Surgery** for surgical resection.
-3. **Indeterminate Small Lesion ($1\text{–}4\text{ cm}$, $11\text{–}20\text{ HU}$ / equivocal washout, hormonally inactive):**
-   - Multidisciplinary discussion: either **repeat non-contrast CT/MRI in 6–12 months** to confirm absence of clinically significant growth, immediate FDG-PET/CT, or surgical consultation depending on patient risk profile and preference.
+### Test 3: Screening for Primary Aldosteronism (Mineralocorticoid Excess)
+- **Orders:**
+  - **Plasma Aldosterone Concentration (PAC)**
+  - **Plasma Renin Activity (PRA)** *(or Direct Renin Concentration [DRC], per institutional lab)*
+  - **Calculated Aldosterone-to-Renin Ratio (ARR)**
+  - **Concurrent Basic Metabolic Panel (BMP)** (specifically checking **Serum Potassium**, Sodium, Bicarbonate, and Creatinine)
+- **Rationale:** Recommended in **all patients with an adrenal incidentaloma and hypertension**, regardless of normal baseline serum potassium (4.48 mmol/L). Primary aldosteronism also markedly increases susceptibility to supraventricular arrhythmias (SVT/AFib).
+- **Patient Preparation Instructions:**
+  - Maintain **unrestricted (normal) dietary salt/sodium intake** for at least 3 days prior to testing (do not follow a strict low-sodium diet before the draw).
+  - Have blood drawn in the **morning (between 8:00 AM and 10:00 AM)**, at least **2 hours after waking and being upright/ambulatory**, and after sitting quietly in a chair for **5–15 minutes** immediately prior to venipuncture.
+  - **Continue current irbesartan 75 mg QHS and amlodipine 2.5 mg DAILY** for initial screening (do not abruptly stop antihypertensives). Note: Draw on a **separate morning** from the post-dexamethasone blood draw (or prior to taking dexamethasone), as overnight dexamethasone suppresses ACTH-mediated morning aldosterone pulsatility minimally, and supine rest is needed for plasma metanephrines whereas seated posture is needed for ARR (if drawn on the same visit: draw **seated ARR + BMP + ACTH/DHEA-S + Calcium/PTH first**, then have patient lie **supine for 30 minutes** for **plasma free metanephrines**, then take **1 mg dexamethasone at 11:00 PM** that night and return at **8:00 AM next morning** for **post-DST serum cortisol + serum dexamethasone**).
+
+### Test 4: Adjunctive Evaluation of Borderline Hypercalcemia
+- **Orders:**
+  - **Repeat Serum Calcium, Albumin, Phosphorus, Intact Parathyroid Hormone (iPTH), and 25-Hydroxyvitamin D**
+- **Rationale:** Serum calcium on 2024-01-05 was **10.5 mg/dL** (albumin 4.19 g/dL). Evaluates for mild primary hyperparathyroidism and ensures exclusion of MEN2A should catecholamine screening prove abnormal.
 
 ---
 
-## 5. Summary of Next Steps & Patient Communication
-- Contact patient to review the incidental CT adrenal finding, provide reassurance that the majority of incidental adrenal nodules are benign, and explain the two-part evaluation (hormonal blood/urine tests + 1–2 month dedicated adrenal protocol imaging).
-- Provide written instructions for the **11:00 PM 1-mg dexamethasone dose**, **8:00 AM fasting lab draw** (cortisol, ACTH, supine fasting plasma free metanephrines, BMP), and **upright mid-morning aldosterone/renin draw** (after confirming normokalemia and reviewing antihypertensives).
-- Schedule **Endocrinology Clinic follow-up in 4–6 weeks** after completion of biochemical panel and dedicated adrenal imaging to finalize definitive management.
+## 3. DIAGNOSTIC ORDERS & FOLLOW-UP IMAGING PLAN
+
+### A. Laboratory Orders Placed / Recommended
+1. **Overnight 1-mg Dexamethasone Suppression Panel:**
+   - Prescription: `Dexamethasone 1 mg tablet PO × 1 dose at 23:00`
+   - Labs: `Cortisol, Serum (8:00 AM post-1 mg DST)` + `Dexamethasone Level, Serum (8:00 AM)`
+2. **Adrenal Pituitary/Androgen Baseline:**
+   - `ACTH, Plasma (Morning, pre-DST)`
+   - `DHEA-Sulfate (DHEA-S), Serum`
+3. **Catecholamine Excess Screen:**
+   - `Metanephrines, Fractionated, Free, Plasma` (with 30-min supine rest order instruction) *or* `Metanephrines, Fractionated, 24-Hour Urine with Creatinine`
+4. **Primary Aldosteronism Screen:**
+   - `Aldosterone, Serum/Plasma (PAC)` + `Renin Activity, Plasma (PRA)` (with `Aldosterone/Renin Ratio [ARR]`) — morning seated draw
+   - `Basic Metabolic Panel (BMP)` (to verify normokalemia at time of ARR)
+5. **Calcium/Parathyroid Evaluation:**
+   - `Intact PTH`, `Calcium`, `Albumin`, `25-OH Vitamin D`
+
+### B. Follow-Up Imaging Order (Timeframe: 1–2 Months [Target: April–May 2024])
+- **Order:** **CT Abdomen Without and With IV Contrast — Dedicated Adrenal Mass Protocol (Washout Protocol)** *(scheduled within 1–2 months; eGFR is normal at 97 mL/min/1.73 m², no contrast allergy on file)*:
+  - **Step 1 (Unenhanced Phase):** Thin-slice (2–3 mm) non-contrast CT through the adrenal glands to measure exact 3-dimensional size, borders/homogeneity, and **unenhanced attenuation (HU)** of the 1.5 cm left adrenal nodule.
+    - *Protocol Rule:* If the lesion is homogeneous, well-circumscribed, <4 cm, and measures **≤10 HU on unenhanced CT**, it is definitively a **benign lipid-rich adrenocortical adenoma**; IV contrast administration can be omitted and no further longitudinal adrenal imaging surveillance is required.
+  - **Step 2 (Contrast-Enhanced & 15-Minute Delayed Washout Phases — if Unenhanced Attenuation >10 HU):** Administer IV contrast with portal venous phase (60–75 seconds) and 15-minute delayed adrenal washout images.
+    - Benign lipid-poor adenoma typically demonstrates **Absolute Percentage Washout (APW) ≥60%** or **Relative Percentage Washout (RPW) ≥40%** (note: pheochromocytomas can occasionally mimic adenoma washout, underscoring why biochemical metanephrine testing is mandatory whenever HU >10).
+  - *Alternative Modality:* **MRI Abdomen Without IV Contrast with Chemical Shift (In-Phase / Opposed-Phase) Imaging** within 1–2 months if radiation/contrast avoidance is preferred (signal dropout on opposed-phase imaging confirms intracellular lipid characteristic of benign adenoma for lesions 10–20 HU).
+
+---
+
+## 4. CONTINGENCY PLANNING FOR ABNORMAL RESULTS & LONG-TERM MANAGEMENT
+
+### A. 1-mg Overnight Dexamethasone Suppression Test (Cortisol / MACS)
+- **Normal (`8:00 AM Cortisol ≤1.8 µg/dL [≤50 nmol/L]`):** Excludes autonomous cortisol secretion. No further cortisol testing required.
+- **Abnormal (`8:00 AM Cortisol >1.8 µg/dL [>50 nmol/L]`):**
+  1. **Verify Serum Dexamethasone Level:** Confirm adequate morning serum dexamethasone (>140–180 ng/dL, per lab reference) to rule out false-positive non-suppression.
+  2. **Confirm ACTH-Independence:** Verify low/suppressed morning **plasma ACTH (<10–15 pg/mL)** and low-normal/suppressed **DHEA-S**, and repeat 1-mg DST (plus 24-hour urinary free cortisol and late-night salivary cortisol × 2 if overt Cushing features or cortisol >5.0 µg/dL).
+  3. **Clinical Classification & Action (2023 ESE/ENSAT Guidelines):** Any confirmed post-DST cortisol >1.8 µg/dL without overt Cushing stigmata defines **Mild Autonomous Cortisol Secretion (MACS)**:
+     - Aggressively optimize MACS-related cardiometabolic comorbidities (**hypertension** and **prediabetes [HbA1c 6.2%]**; assess bone mineral density / DXA for vertebral osteoporosis if persistent MACS).
+     - Refer for multidisciplinary adrenal discussion / **Endocrine Surgery consultation** for consideration of **minimally invasive (laparoscopic/retroperitoneoscopic) unilateral left adrenalectomy** if ACTH-independent MACS is confirmed and judged to contribute significantly to progressive hypertension, dysglycemia, or bone loss, taking into account patient age (72 y), low surgical risk, and patient preference.
+     - *Perioperative Precaution:* If adrenalectomy is performed for MACS, administer **perioperative stress-dose hydrocortisone** and postoperative glucocorticoid replacement taper until contralateral HPA axis recovery is biochemically confirmed.
+
+### B. Plasma Free or 24-Hour Urine Fractionated Metanephrines (Pheochromocytoma)
+- **Normal (`Within upper limit of normal [ULN]`):** Excludes pheochromocytoma.
+- **Borderline Elevation (`1–2× ULN`):** Review pre-analytical adherence (confirm 30-min supine rest,

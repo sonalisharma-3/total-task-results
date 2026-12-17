@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr319_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_6_days_molnupiravir",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-74624024",
-  "started": "2026-12-17T02:49:06.684Z",
+  "branch": "hcua-v3-gui-sol-905b89c6-at1717426800000",
+  "started": "2026-12-17T23:32:10.696Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:50:27.606Z",
-  "seconds": 81
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1727099,
+    "cached_input_tokens": 1680577,
+    "output_tokens": 4260
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:34:32.674Z",
+  "seconds": 142
 }

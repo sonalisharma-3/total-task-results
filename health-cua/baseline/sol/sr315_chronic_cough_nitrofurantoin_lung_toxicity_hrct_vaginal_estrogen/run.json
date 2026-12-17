@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr315_chronic_cough_nitrofurantoin_lung_toxicity_hrct_vaginal_estrogen",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-13796752",
-  "started": "2026-12-17T02:47:54.092Z",
+  "branch": "hcua-v3-gui-sol-c9d3f40b-at1717426800000",
+  "started": "2026-12-17T23:32:04.798Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:49:27.418Z",
-  "seconds": 93
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1061154,
+    "cached_input_tokens": 1020135,
+    "output_tokens": 3161
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:49.249Z",
+  "seconds": 104
 }
