@@ -2,9 +2,9 @@
   "task": "ADMIN-59",
   "source": "mimic",
   "family": "D5-INSURANCE-PAYER",
-  "completion": 0.6667,
-  "all_passed": false,
-  "passed": 2,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
   "answer_given": true,
   "checkpoints": [
@@ -26,12 +26,15 @@
       "id": "cp03",
       "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 2, plan 2 (medicaid managed care), plan2",
       "expected": "yes",
-      "observed": "nothing saved",
-      "pass": false
+      "observed": [
+        "Communication/6cdbfbfd-efce-4adf-94ed-e5be23f9fcdd"
+      ],
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-admin-59-746b88"
+  "branch": "sandbox-e150-sonnet-admin-59-806120"
 }

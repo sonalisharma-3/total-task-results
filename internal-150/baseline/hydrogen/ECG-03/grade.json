@@ -2,29 +2,30 @@
   "task": "ECG-03",
   "source": "mimic",
   "family": "ECG-AF",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 2,
   "total": 2,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"atrial_fibrillation\"",
       "expected": false,
-      "observed": null,
-      "pass": false
+      "observed": false,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"heart_rate\"",
       "expected": "89 (\u00b11)",
-      "observed": null,
-      "pass": false
+      "observed": 89,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "gemini-4-hydrogen-medium",
+  "model_id": "gemini-4-hydrogen-medium",
   "arm": "baseline",
-  "branch": "sandbox-e150-hydrogen-ecg-03-e8b75a"
+  "branch": "sandbox-e150-hydrogen-ecg-03-099b49"
 }

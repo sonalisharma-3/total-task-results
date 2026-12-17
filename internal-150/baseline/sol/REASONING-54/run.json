@@ -8,17 +8,18 @@
   "model_key": "sol",
   "auth_mode": "api",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-sol-reasoning-54-8e9d08",
-  "started": "2026-12-16T19:05:48.181Z",
-  "setup": "branch sandbox-e150-sol-reasoning-54-8e9d08 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "branch": "sandbox-e150-sol-reasoning-54-c32dcf",
+  "started": "2026-12-17T22:31:07.885Z",
+  "setup": "branch sandbox-e150-sol-reasoning-54-c32dcf ready: hid 72 records made by earlier runs, restored 17 records they changed",
   "exit": 0,
-  "seconds": 28,
+  "seconds": 59,
   "quota_hit": false,
   "tool_calls": {
-    "browser_navigate": 2,
-    "browser_snapshot": 1,
-    "browser_tabs": 1
+    "browser_navigate": 1,
+    "browser_snapshot": 27,
+    "browser_click": 18,
+    "browser_type": 1
   },
-  "tool_calls_total": 4,
+  "tool_calls_total": 47,
   "answer_parsed": true
 }

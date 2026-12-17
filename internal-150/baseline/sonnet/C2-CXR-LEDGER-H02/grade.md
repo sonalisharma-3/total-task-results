@@ -1,6 +1,6 @@
 # C2-CXR-LEDGER-H02: 0 of 3 checkpoints passed (completion 0.00)
 
-Branch `sandbox-e150-sonnet-c2-cxr-ledger-h02-e6f32f`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-sonnet-c2-cxr-ledger-h02-b71fbf`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|

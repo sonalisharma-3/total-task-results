@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-ecg-30-eaf31e (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-ecg-30-eaf31e on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-ecg-30-6e6c8e (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-ecg-30-6e6c8e on every address.
 
 TASK ECG-30 (role: physician)
 Patient N931634 (Anemia): open the ECG recorded 2153-09-18 07:32 (UTC). Does the machine interpretation report atrial fibrillation? Also give the machine-measured heart rate (beats/min).

@@ -2,9 +2,9 @@
   "task": "ADMIN-43",
   "source": "mimic",
   "family": "D5-INSURANCE-PAYER",
-  "completion": 0.6667,
-  "all_passed": false,
-  "passed": 2,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
   "answer_given": true,
   "checkpoints": [
@@ -26,12 +26,15 @@
       "id": "cp03",
       "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 1, plan 1 (medicare advantage), plan1",
       "expected": "yes",
-      "observed": "nothing saved",
-      "pass": false
+      "observed": [
+        "Communication/7d461a88-8f02-48f6-9300-02187b2b8443"
+      ],
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-admin-43-e10da4"
+  "branch": "sandbox-e150-sonnet-admin-43-267d5d"
 }

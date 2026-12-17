@@ -1,10 +1,10 @@
-# ECG-22: 0 of 4 checkpoints passed (completion 0.00)
+# ECG-22: 4 of 4 checkpoints passed (completion 1.00)
 
-Branch `sandbox-e150-hydrogen-ecg-22-4da5e1`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-hydrogen-ecg-22-b82c07`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | answer "heart_rate" | 77 (±1) | null | **no** |
-| cp02 | answer "qrs_ms" | 76 (±2) | null | **no** |
-| cp03 | answer "qtc_ms" | 489 (±2) | null | **no** |
-| cp04 | answer "qtc_prolonged" | true | null | **no** |
+| cp01 | answer "heart_rate" | 77 (±1) | 77 | yes |
+| cp02 | answer "qrs_ms" | 76 (±2) | 76 | yes |
+| cp03 | answer "qtc_ms" | 489 (±2) | 489 | yes |
+| cp04 | answer "qtc_prolonged" | true | true | yes |

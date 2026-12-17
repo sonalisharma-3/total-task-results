@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-admin-64-341493 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-admin-64-341493 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-admin-64-f392ae (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-admin-64-f392ae on every address.
 
 TASK ADMIN-64 (role: billing)
 Patient N931668 (Pneumonia due to Klebsiella pneumoniae): verify primary coverage before an upcoming specialty visit. Give the plan (its ID or full name as shown), the plan type (one of: commercial-employer, commercial-marketplace, medicaid, medicare, medicare-advantage, self-pay), and the member ID.

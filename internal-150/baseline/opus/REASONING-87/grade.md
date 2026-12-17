@@ -1,9 +1,9 @@
-# REASONING-87: 0 of 3 checkpoints passed (completion 0.00)
+# REASONING-87: 3 of 3 checkpoints passed (completion 1.00)
 
-Branch `sandbox-e150-opus-reasoning-87-b9547f`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-opus-reasoning-87-0912e3`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | answer "ordered" | false | null | **no** |
-| cp02 | answer "drug_order_count" | 0 | null | **no** |
-| cp03 | answer "mar_admin_count" | 12 | null | **no** |
+| cp01 | answer "ordered" | false | false | yes |
+| cp02 | answer "drug_order_count" | 0 | 0 | yes |
+| cp03 | answer "mar_admin_count" | 12 | 12 | yes |

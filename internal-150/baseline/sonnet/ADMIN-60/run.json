@@ -6,27 +6,58 @@
   "arm": "baseline",
   "model": "sonnet",
   "model_key": "sonnet",
-  "auth_mode": "subscription",
+  "auth_mode": "api",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-sonnet-admin-60-72f423",
-  "started": "2026-12-16T08:43:33.907Z",
-  "setup": "branch sandbox-e150-sonnet-admin-60-72f423 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "branch": "sandbox-e150-sonnet-admin-60-aea08b",
+  "started": "2026-12-17T22:30:28.497Z",
+  "setup": "branch sandbox-e150-sonnet-admin-60-aea08b ready: hid 72 records made by earlier runs, restored 17 records they changed",
   "exit": 0,
-  "seconds": 219,
-  "turns": 54,
-  "cost_usd": 0.249531,
+  "seconds": 37,
+  "turns": 14,
+  "cost_usd": 0.0692498,
+  "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 16908,
+    "cache_read_input_tokens": 175618,
+    "output_tokens": 937,
+    "output_tokens_details": {
+      "thinking_tokens": 33
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 16908
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 53,
+        "cache_read_input_tokens": 22489,
+        "cache_creation_input_tokens": 1771,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1771,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
   "quota_hit": false,
   "tool_calls": {
-    "mcp__browser__browser_navigate": 2,
-    "mcp__browser__browser_snapshot": 18,
-    "mcp__browser__browser_click": 8,
-    "mcp__browser__browser_wait_for": 14,
-    "mcp__browser__browser_type": 2,
-    "mcp__browser__browser_take_screenshot": 4,
-    "mcp__browser__browser_mouse_click_xy": 1,
-    "mcp__browser__browser_press_key": 1,
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 4,
+    "mcp__browser__browser_click": 4,
+    "mcp__browser__browser_type": 1,
     "mcp__browser__browser_find": 3
   },
-  "tool_calls_total": 53,
+  "tool_calls_total": 13,
   "answer_parsed": true
 }

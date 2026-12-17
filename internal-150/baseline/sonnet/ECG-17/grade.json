@@ -2,43 +2,44 @@
   "task": "ECG-17",
   "source": "mimic",
   "family": "ECG-MEASURE",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
   "total": 4,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"heart_rate\"",
       "expected": "62 (\u00b11)",
-      "observed": null,
-      "pass": false
+      "observed": 62,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"qrs_ms\"",
       "expected": "80 (\u00b12)",
-      "observed": null,
-      "pass": false
+      "observed": 80,
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "answer \"qtc_ms\"",
       "expected": "474 (\u00b12)",
-      "observed": null,
-      "pass": false
+      "observed": 474,
+      "pass": true
     },
     {
       "id": "cp04",
       "checks": "answer \"qtc_prolonged\"",
       "expected": true,
-      "observed": null,
-      "pass": false
+      "observed": true,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-ecg-17-ec7675"
+  "branch": "sandbox-e150-sonnet-ecg-17-b48f8c"
 }

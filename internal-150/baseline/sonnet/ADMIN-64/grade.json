@@ -2,9 +2,9 @@
   "task": "ADMIN-64",
   "source": "mimic",
   "family": "D5-INSURANCE-PAYER",
-  "completion": 0.0,
+  "completion": 0.6667,
   "all_passed": false,
-  "passed": 0,
+  "passed": 2,
   "total": 3,
   "answer_given": true,
   "checkpoints": [
@@ -12,26 +12,27 @@
       "id": "cp01",
       "checks": "answer \"plan_id\"",
       "expected": "PLAN3 or Plan 3 (Commercial (employer))",
-      "observed": null,
+      "observed": "Plan 3",
       "pass": false
     },
     {
       "id": "cp02",
       "checks": "answer \"plan_type\"",
       "expected": "commercial-employer or Commercial (employer)",
-      "observed": null,
-      "pass": false
+      "observed": "commercial-employer",
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "answer \"member_id\"",
       "expected": "807462287",
-      "observed": null,
-      "pass": false
+      "observed": "807462287",
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-admin-64-341493"
+  "branch": "sandbox-e150-sonnet-admin-64-f392ae"
 }

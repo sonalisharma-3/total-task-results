@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-c2-cxr-ledger-h08-918f12 (sign in with "Try as" radiologist; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-c2-cxr-ledger-h08-918f12 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-c2-cxr-ledger-h08-cfe84e (sign in with "Try as" radiologist; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-c2-cxr-ledger-h08-cfe84e on every address.
 
 TASK C2-CXR-LEDGER-H08 (role: radiologist)
 Patient N931753 has 18 chest radiographs (an ICU course). The two newest (accessions CXP06563017, CXP06563018) have no report. For the NEWEST film: list every

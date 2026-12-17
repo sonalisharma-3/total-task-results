@@ -2,36 +2,37 @@
   "task": "ECG-06",
   "source": "mimic",
   "family": "ECG-SUMMARY",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"ecg_count\"",
       "expected": "5",
-      "observed": null,
-      "pass": false
+      "observed": 5,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"first_ecg_date\"",
       "expected": "2189-08-27",
-      "observed": null,
-      "pass": false
+      "observed": "2189-08-27",
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "answer \"latest_ecg_date\"",
       "expected": "2189-09-12",
-      "observed": null,
-      "pass": false
+      "observed": "2189-09-12",
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "gemini-4-hydrogen-medium",
+  "model_id": "gemini-4-hydrogen-medium",
   "arm": "baseline",
-  "branch": "sandbox-e150-hydrogen-ecg-06-5123ad"
+  "branch": "sandbox-e150-hydrogen-ecg-06-d147d8"
 }

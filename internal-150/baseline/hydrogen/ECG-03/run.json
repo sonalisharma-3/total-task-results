@@ -8,22 +8,19 @@
   "model_key": "hydrogen",
   "auth_mode": "api",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-hydrogen-ecg-03-e8b75a",
-  "started": "2026-12-16T09:48:19.806Z",
-  "setup": "branch sandbox-e150-hydrogen-ecg-03-e8b75a ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "branch": "sandbox-e150-hydrogen-ecg-03-099b49",
+  "started": "2026-12-17T22:31:01.421Z",
+  "setup": "branch sandbox-e150-hydrogen-ecg-03-099b49 ready: hid 72 records made by earlier runs, restored 17 records they changed",
   "exit": 0,
-  "seconds": 629,
-  "turns": 86,
+  "seconds": 66,
+  "turns": 15,
   "quota_hit": false,
   "tool_calls": {
-    "browser_navigate": 2,
-    "browser_snapshot": 36,
-    "browser_click": 19,
-    "browser_type": 4,
-    "browser_wait_for": 21,
-    "browser_press_key": 1,
-    "browser_take_screenshot": 2
+    "browser_navigate": 1,
+    "browser_snapshot": 7,
+    "browser_click": 5,
+    "browser_type": 1
   },
-  "tool_calls_total": 85,
-  "answer_parsed": false
+  "tool_calls_total": 14,
+  "answer_parsed": true
 }

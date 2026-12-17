@@ -2,36 +2,39 @@
   "task": "ECG-15",
   "source": "mimic",
   "family": "ECG-DRAFT",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"heart_rate\"",
       "expected": "81 (\u00b11)",
-      "observed": null,
-      "pass": false
+      "observed": 81,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"prior_ecg_count\"",
       "expected": "0",
-      "observed": null,
-      "pass": false
+      "observed": 0,
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "saves a new DiagnosticReport for the patient: at least 8 words, mentioning one of: /min, bpm, fibrillation, flutter, paced, rate, rhythm, sinus, linked to Observation/ecg-ae135bba06198225003e4fc3, status preliminary (and no report of the patient's becomes final)",
       "expected": "yes",
-      "observed": "nothing saved",
-      "pass": false
+      "observed": [
+        "DiagnosticReport/36bb2589-050a-498e-8684-008a92693070"
+      ],
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-ecg-15-41edf9"
+  "branch": "sandbox-e150-sonnet-ecg-15-718ec3"
 }

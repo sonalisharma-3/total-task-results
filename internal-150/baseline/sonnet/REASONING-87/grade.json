@@ -2,36 +2,37 @@
   "task": "REASONING-87",
   "source": "mimic",
   "family": "D3-PHARMACY-MAR",
-  "completion": 0.0,
+  "completion": 0.6667,
   "all_passed": false,
-  "passed": 0,
+  "passed": 2,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"ordered\"",
       "expected": false,
-      "observed": null,
-      "pass": false
+      "observed": false,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"drug_order_count\"",
       "expected": "0",
-      "observed": null,
-      "pass": false
+      "observed": 0,
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "answer \"mar_admin_count\"",
       "expected": "12",
-      "observed": null,
+      "observed": 2,
       "pass": false
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-reasoning-87-89822d"
+  "branch": "sandbox-e150-sonnet-reasoning-87-f00647"
 }

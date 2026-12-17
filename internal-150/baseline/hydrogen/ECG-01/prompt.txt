@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-hydrogen-ecg-01-d66b29 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-hydrogen-ecg-01-d66b29 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-hydrogen-ecg-01-ab1d92 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-hydrogen-ecg-01-ab1d92 on every address.
 
 TASK ECG-01 (role: physician)
 Patient N931648 (Body mass index (BMI) 35.0-35.9): how many 12-lead ECGs are on file for this patient, and when were the first and the most recent recorded (UTC, YYYY-MM-DD)?

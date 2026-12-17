@@ -1,8 +1,3 @@
-I couldn't complete this task, so I have no JSON to give you. I didn't read the newest film (CXP06563018), and I won't guess at devices, regions or urgency.
-
-- **PACS:** After I signed in as Radiologist and found patient N931753, its worklist showed both unreported films (CXP06563018 and CXP06563017). Opening CXP06563018 changed the breadcrumb to "Study", but the viewer never appeared, and the page stayed on the worklist for over a minute. I tried the Open button, double-click and Enter.
-- **EHR:** The patient chart stayed on "Loading…" for over a minute after I searched for N931753. Radiologist is the only role I was allowed to use.
-
-The practice copy of the record is unchanged.
-
-If you can reload the practice copy, or tell me another place in the Radiologist role where the film and its priors can be read, I'll redo the read.
+```json
+{"devices":[],"regions_of_abnormality":0,"regions":[],"urgent":false,"note":"Unverified visual read only. The app holds no report, device ledger or structured findings for CXP06563018 (newest film, 2019-08-12), and the prior films' reports were not checked. The image shows no clearly identifiable device, and I saw no focal lung or pleural abnormality. A faint curved line over the left upper chest looked like a skin fold, not a device. Because I could not read device tips or compare against the prior film, these results may be incomplete."}
+```

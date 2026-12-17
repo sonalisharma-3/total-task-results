@@ -2,9 +2,9 @@
   "task": "C2-CXR-LEDGER-H02",
   "source": "heldout",
   "family": "C2-CXR-LEDGER",
-  "completion": 0.0,
+  "completion": 0.3333,
   "all_passed": false,
-  "passed": 0,
+  "passed": 1,
   "total": 3,
   "answer_given": true,
   "checkpoints": [
@@ -14,26 +14,29 @@
       "expected": [
         "picc"
       ],
-      "observed": [],
+      "observed": [
+        "central_venous_catheter"
+      ],
       "pass": false
     },
     {
       "id": "cp02",
       "checks": "number of regions of abnormality",
       "expected": 6,
-      "observed": null,
+      "observed": 2.0,
       "pass": false
     },
     {
       "id": "cp03",
       "checks": "urgent",
       "expected": false,
-      "observed": null,
-      "pass": false
+      "observed": false,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "opus",
+  "model_id": "claude-opus-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-opus-c2-cxr-ledger-h02-00ccbb"
+  "branch": "sandbox-e150-opus-c2-cxr-ledger-h02-f7e816"
 }

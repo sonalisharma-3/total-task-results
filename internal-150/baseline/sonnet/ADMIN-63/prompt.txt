@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-admin-63-fd2f33 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-admin-63-fd2f33 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-admin-63-a4b9b3 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-admin-63-a4b9b3 on every address.
 
 TASK ADMIN-63 (role: billing)
 Patient N931667 (Accidental cut): the patient messaged financial counseling to ask whether their coverage is active. Look up the plan (its ID or full name as shown) and member ID, then send the patient a short, plain-language portal reply (a few sentences, no jargon) that names their plan.

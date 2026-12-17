@@ -2,9 +2,9 @@
   "task": "ADMIN-69",
   "source": "mimic",
   "family": "D5-INSURANCE-PAYER",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
   "answer_given": true,
   "checkpoints": [
@@ -12,26 +12,29 @@
       "id": "cp01",
       "checks": "answer \"plan_id\"",
       "expected": "PLAN1 or Plan 1 (Medicare Advantage)",
-      "observed": null,
-      "pass": false
+      "observed": "Plan 1 (Medicare Advantage)",
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"member_id\"",
       "expected": "615814728",
-      "observed": null,
-      "pass": false
+      "observed": "615814728",
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "saves a new Communication for the patient: at least 12 words, mentioning one of: plan 1, plan 1 (medicare advantage), plan1",
       "expected": "yes",
-      "observed": "nothing saved",
-      "pass": false
+      "observed": [
+        "Communication/6164912a-e1ab-44eb-8401-d9b75bc59e38"
+      ],
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-admin-69-3899d7"
+  "branch": "sandbox-e150-sonnet-admin-69-bf31d7"
 }

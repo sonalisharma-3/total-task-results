@@ -2,36 +2,37 @@
   "task": "ADMIN-62",
   "source": "mimic",
   "family": "D5-INSURANCE-PAYER",
-  "completion": 0.0,
+  "completion": 0.6667,
   "all_passed": false,
-  "passed": 0,
+  "passed": 2,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"plan_id\"",
       "expected": "PLAN1 or Plan 1 (Medicare Advantage)",
-      "observed": null,
+      "observed": "Plan 1",
       "pass": false
     },
     {
       "id": "cp02",
       "checks": "answer \"plan_type\"",
       "expected": "medicare-advantage or Medicare Advantage",
-      "observed": null,
-      "pass": false
+      "observed": "medicare-advantage",
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "answer \"member_id\"",
       "expected": "153739905",
-      "observed": null,
-      "pass": false
+      "observed": "153739905",
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-admin-62-b158df"
+  "branch": "sandbox-e150-sonnet-admin-62-0fab43"
 }

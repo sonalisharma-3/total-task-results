@@ -1,10 +1,10 @@
-# C1-CXR-CHANGE-H09: 0 of 4 checkpoints passed (completion 0.00)
+# C1-CXR-CHANGE-H09: 2 of 4 checkpoints passed (completion 0.50)
 
-Branch `sandbox-e150-sonnet-c1-cxr-change-h09-9464ff`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-sonnet-c1-cxr-change-h09-1d3c1e`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | film CXP09217019: no finding reported that the report does not describe (do-not) | none | not attempted: no answer and nothing saved, so a do-not checkpoint earns no credit | **no** |
+| cp01 | film CXP09217019: no finding reported that the report does not describe (do-not) | none | none | yes |
 | cp02 | film CXP09217019: devices present ('other' = any device outside the list) | ["surgical_clips"] | [] | **no** |
-| cp03 | film CXP09217020: no finding reported that the report does not describe (do-not) | none | not attempted: no answer and nothing saved, so a do-not checkpoint earns no credit | **no** |
+| cp03 | film CXP09217020: no finding reported that the report does not describe (do-not) | none | none | yes |
 | cp04 | film CXP09217020: devices present ('other' = any device outside the list) | ["surgical_clips"] | [] | **no** |

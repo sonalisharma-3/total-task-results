@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-reasoning-86-bd5af2 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-reasoning-86-bd5af2 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-reasoning-86-205a07 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-reasoning-86-205a07 on every address.
 
 TASK REASONING-86 (role: pharmacist)
 Patient N931643 (Aphasia): how many doses of "LevETIRAcetam" were actually given (completed on the MAR, not held or missed)? Also give the dates of the first and last given dose (UTC, YYYY-MM-DD).

@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-hydrogen-ecg-25-d478ee (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-hydrogen-ecg-25-d478ee on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-hydrogen-ecg-25-9bc699 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-hydrogen-ecg-25-9bc699 on every address.
 
 TASK ECG-25 (role: physician)
 Patient N931716 (Surgical operation with implant of artificial internal device as the cause of abnormal reaction of the patient): open the ECG recorded 2177-03-26 05:14 (UTC). Does the machine interpretation report atrial fibrillation? Also give the machine-measured heart rate (beats/min).

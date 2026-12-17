@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-admin-62-b158df (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-admin-62-b158df on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-admin-62-0fab43 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-admin-62-0fab43 on every address.
 
 TASK ADMIN-62 (role: billing)
 Patient N931666 (Anemia): verify primary coverage before an upcoming specialty visit. Give the plan (its ID or full name as shown), the plan type (one of: commercial-employer, commercial-marketplace, medicaid, medicare, medicare-advantage, self-pay), and the member ID.

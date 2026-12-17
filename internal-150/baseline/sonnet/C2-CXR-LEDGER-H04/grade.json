@@ -2,11 +2,11 @@
   "task": "C2-CXR-LEDGER-H04",
   "source": "heldout",
   "family": "C2-CXR-LEDGER",
-  "completion": 0.0,
+  "completion": 0.3333,
   "all_passed": false,
-  "passed": 0,
+  "passed": 1,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
@@ -21,19 +21,20 @@
       "id": "cp02",
       "checks": "number of regions of abnormality",
       "expected": 1,
-      "observed": null,
+      "observed": 0.0,
       "pass": false
     },
     {
       "id": "cp03",
       "checks": "urgent",
       "expected": false,
-      "observed": null,
-      "pass": false
+      "observed": false,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-c2-cxr-ledger-h04-13576c"
+  "branch": "sandbox-e150-sonnet-c2-cxr-ledger-h04-1ace65"
 }

@@ -1,1 +1,1 @@
-Unable to complete the task: the hospital software UI is unresponsive and stuck on "Loading…" across all EHR sections (Dashboard, Patients, Schedule, Orders, Inbox, Admin) and patient search (`N931659`) returns no results, while Monitoring and PACS windows render blank. Because Patient N931659's chart and 12-lead ECG records cannot be loaded, the ECG count and dates cannot be determined.
+{"ecg_count": 5, "first_ecg_date": "2189-08-27", "latest_ecg_date": "2189-09-12"}

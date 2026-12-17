@@ -8,23 +8,56 @@
   "model_key": "sonnet",
   "auth_mode": "api",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-sonnet-ecg-17-ec7675",
-  "started": "2026-12-16T10:02:58.773Z",
-  "setup": "branch sandbox-e150-sonnet-ecg-17-ec7675 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "branch": "sandbox-e150-sonnet-ecg-17-b48f8c",
+  "started": "2026-12-17T22:39:03.473Z",
+  "setup": "branch sandbox-e150-sonnet-ecg-17-b48f8c ready: hid 72 records made by earlier runs, restored 17 records they changed",
   "exit": 0,
-  "seconds": 152,
-  "turns": 40,
-  "cost_usd": 0.17322249999999995,
+  "seconds": 47,
+  "turns": 15,
+  "cost_usd": 0.0631139,
+  "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 14899,
+    "cache_read_input_tokens": 164084,
+    "output_tokens": 941,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 14899
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 47,
+        "cache_read_input_tokens": 21368,
+        "cache_creation_input_tokens": 883,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 883,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
   "quota_hit": false,
   "tool_calls": {
-    "mcp__browser__browser_navigate": 2,
-    "mcp__browser__browser_snapshot": 10,
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 3,
     "mcp__browser__browser_click": 5,
-    "mcp__browser__browser_type": 2,
-    "mcp__browser__browser_wait_for": 10,
-    "mcp__browser__browser_take_screenshot": 6,
+    "mcp__browser__browser_type": 1,
     "mcp__browser__browser_find": 4
   },
-  "tool_calls_total": 39,
-  "answer_parsed": false
+  "tool_calls_total": 14,
+  "answer_parsed": true
 }

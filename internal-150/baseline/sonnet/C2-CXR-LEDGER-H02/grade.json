@@ -34,6 +34,7 @@
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-c2-cxr-ledger-h02-e6f32f"
+  "branch": "sandbox-e150-sonnet-c2-cxr-ledger-h02-b71fbf"
 }

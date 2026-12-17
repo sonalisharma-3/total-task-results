@@ -8,25 +8,56 @@
   "model_key": "opus",
   "auth_mode": "api",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-opus-reasoning-87-b9547f",
-  "started": "2026-12-16T20:04:54.481Z",
-  "setup": "branch sandbox-e150-opus-reasoning-87-b9547f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "branch": "sandbox-e150-opus-reasoning-87-0912e3",
+  "started": "2026-12-17T22:37:06.556Z",
+  "setup": "branch sandbox-e150-opus-reasoning-87-0912e3 ready: hid 72 records made by earlier runs, restored 17 records they changed",
   "exit": 0,
-  "seconds": 747,
-  "turns": 76,
-  "cost_usd": 0.6075844000000001,
+  "seconds": 54,
+  "turns": 39,
+  "cost_usd": 0.5950172,
+  "usage": {
+    "input_tokens": 52,
+    "cache_creation_input_tokens": 63705,
+    "cache_read_input_tokens": 1075021,
+    "output_tokens": 3064,
+    "output_tokens_details": {
+      "thinking_tokens": 317
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 63705
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 33,
+        "cache_read_input_tokens": 70927,
+        "cache_creation_input_tokens": 130,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 130,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
   "quota_hit": false,
   "tool_calls": {
-    "mcp__browser__browser_navigate": 8,
-    "mcp__browser__browser_snapshot": 16,
-    "mcp__browser__browser_find": 7,
-    "mcp__browser__browser_click": 4,
-    "mcp__browser__browser_wait_for": 28,
-    "mcp__browser__browser_type": 2,
-    "mcp__browser__browser_take_screenshot": 7,
-    "mcp__browser__browser_mouse_click_xy": 1,
-    "mcp__browser__browser_tabs": 2
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_find": 18,
+    "mcp__browser__browser_click": 12,
+    "mcp__browser__browser_snapshot": 5,
+    "mcp__browser__browser_type": 1
   },
-  "tool_calls_total": 75,
-  "answer_parsed": false
+  "tool_calls_total": 38,
+  "answer_parsed": true
 }

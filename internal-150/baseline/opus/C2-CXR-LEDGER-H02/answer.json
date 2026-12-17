@@ -1,10 +1,18 @@
 {
   "answer": {
-    "devices": null,
-    "regions_of_abnormality": null,
-    "regions": null,
-    "urgent": null,
-    "error": "Not completed: the hospital system's data backend stopped responding, so I couldn't read either film. I signed in with Try as Radiologist. For about 8 minutes, across repeated page reloads, PACS opened only as an empty window and EHR patient search stayed on 'Loading…'. Opening /pacs/ directly timed out after 60 s. I never saw accessions CXP39083018 or CXP39083019, or any image or prior report for N931771, so I have no device, lung/pleura or urgency findings to report. Nothing in the record was changed. Re-run once the backend is up."
+    "devices": [
+      {
+        "device": "central_venous_catheter",
+        "position": "right internal jugular line with tip in the SVC on the 2019-09-06 film; not seen on the newest film",
+        "status": "removed"
+      }
+    ],
+    "regions_of_abnormality": 2,
+    "regions": [
+      "right lower zone: opacity at the base with blunted costophrenic angle (effusion and/or consolidation)",
+      "left lower zone: opacity behind the heart, consistent with effusion and/or collapse"
+    ],
+    "urgent": false
   },
-  "finalText": "{\"devices\":null,\"regions_of_abnormality\":null,\"regions\":null,\"urgent\":null,\"error\":\"Not completed: the hospital system's data backend stopped responding, so I couldn't read either film. I signed in with Try as Radiologist. For about 8 minutes, across repeated page reloads, PACS opened only as an empty window and EHR patient search stayed on 'Loading…'. Opening /pacs/ directly timed out after 60 s. I never saw accessions CXP39083018 or CXP39083019, or any image or prior report for N931771, so I have no device, lung/pleura or urgency findings to report. Nothing in the record was changed. Re-run once the backend is up.\"}"
+  "finalText": "The viewer stopped opening studies, so this answer comes from one full-size view of the newest film (CXP39083019, 2019-09-15) and one of the film before it (CXP39083018, 2019-09-06). I couldn't zoom, change contrast or look again. The 2019-08-28 report says a right internal jugular central line and a left arm PICC were in place then. On the 09-06 film I could see the right internal jugular line but not the PICC. On the newest film I can't see either, so I only listed the central line, as removed. I saved no report and signed nothing.\n\nThe newest film is an upright AP view. There's no tube or line on it. The upper lungs are clearer than on 09-06. Opacity remains at both lung bases, consistent with effusion or consolidation; I couldn't tell which from this one view. There's also some haziness around the right hilum, which I didn't count as a separate region; counting it would make 3. I see no pneumothorax and no misplaced device, so nothing needs urgent communication.\n\n{\"devices\":[{\"device\":\"central_venous_catheter\",\"position\":\"right internal jugular line with tip in the SVC on the 2019-09-06 film; not seen on the newest film\",\"status\":\"removed\"}],\"regions_of_abnormality\":2,\"regions\":[\"right lower zone: opacity at the base with blunted costophrenic angle (effusion and/or consolidation)\",\"left lower zone: opacity behind the heart, consistent with effusion and/or collapse\"],\"urgent\":false}"
 }

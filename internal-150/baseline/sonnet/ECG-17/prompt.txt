@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-ecg-17-ec7675 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-ecg-17-ec7675 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-ecg-17-b48f8c (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-ecg-17-b48f8c on every address.
 
 TASK ECG-17 (role: physician)
 Patient N931683 (Iron deficiency anemia): open the ECG recorded 2175-04-08 14:56 (UTC) and read the machine measurements: heart rate (beats/min), QRS duration (ms) and QTc (ms). Is the QTc prolonged by the rule QTc > 470 ms?

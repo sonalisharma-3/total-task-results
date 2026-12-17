@@ -2,36 +2,37 @@
   "task": "ECG-12",
   "source": "mimic",
   "family": "ECG-SUMMARY",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"ecg_count\"",
       "expected": "9",
-      "observed": null,
-      "pass": false
+      "observed": 9,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"first_ecg_date\"",
       "expected": "2154-02-05",
-      "observed": null,
-      "pass": false
+      "observed": "2154-02-05",
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "answer \"latest_ecg_date\"",
       "expected": "2154-08-03",
-      "observed": null,
-      "pass": false
+      "observed": "2154-08-03",
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-ecg-12-96f410"
+  "branch": "sandbox-e150-sonnet-ecg-12-542f00"
 }

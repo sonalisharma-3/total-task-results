@@ -2,36 +2,39 @@
   "task": "REASONING-55",
   "source": "mimic",
   "family": "D3-PHARMACY-MAR",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"admin_count\"",
       "expected": "3",
-      "observed": null,
-      "pass": false
+      "observed": 3,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"first_date\"",
       "expected": "2201-10-30",
-      "observed": null,
-      "pass": false
+      "observed": "2201-10-30",
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "saves a new Task for the patient: at least 6 words, mentioning one of: cefazo, cefazolin",
       "expected": "yes",
-      "observed": "nothing saved",
-      "pass": false
+      "observed": [
+        "Task/c3a978c3-9cbb-4940-b02f-91922843fa86"
+      ],
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "sonnet",
+  "model_id": "claude-sonnet-5-5",
   "arm": "baseline",
-  "branch": "sandbox-e150-sonnet-reasoning-55-7ba0f8"
+  "branch": "sandbox-e150-sonnet-reasoning-55-025569"
 }

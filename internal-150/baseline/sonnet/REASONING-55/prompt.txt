@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-reasoning-55-7ba0f8 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-reasoning-55-7ba0f8 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-reasoning-55-025569 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-reasoning-55-025569 on every address.
 
 TASK REASONING-55 (role: pharmacist)
 Patient N931689 (Physical restraints status): stewardship review of "Cefazolin". How many doses were actually given (completed on the MAR) and on what date was the first one given (UTC, YYYY-MM-DD)? Then create a pharmacy follow-up task about this drug for the patient.

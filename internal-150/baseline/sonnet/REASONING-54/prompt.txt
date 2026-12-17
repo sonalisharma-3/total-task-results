@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-reasoning-54-823b49 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-reasoning-54-823b49 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sonnet-reasoning-54-afb712 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-sonnet-reasoning-54-afb712 on every address.
 
 TASK REASONING-54 (role: pharmacist)
 Patient N931666 (Anemia): medication reconciliation. Is "Nystatin Cream" on this patient's medication order list, and how many orders with that exact name are on file (0 if none)? Also, how many doses of "Fentanyl" were actually given (completed on the MAR)?
