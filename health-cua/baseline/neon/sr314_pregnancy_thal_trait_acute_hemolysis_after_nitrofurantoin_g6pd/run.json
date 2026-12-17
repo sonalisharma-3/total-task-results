@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr314_pregnancy_thal_trait_acute_hemolysis_after_nitrofurantoin_g6pd",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-1a37f256",
-  "started": "2026-12-17T02:47:32.625Z",
+  "branch": "hcua-v3-gui-neon-b2a4a0b6-at1717426800000",
+  "started": "2026-12-17T23:16:26.900Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:51:28.473Z",
-  "seconds": 236
+  "stop": "final",
+  "turns": 93,
+  "usage": {
+    "input_tokens": 1878573,
+    "output_tokens": 5689,
+    "cached_tokens": 1184631,
+    "thoughts_tokens": 8021,
+    "total_tokens": 1892283
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:24:08.132Z",
+  "seconds": 461
 }

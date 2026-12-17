@@ -1,0 +1,54 @@
+{
+  "at": 1664089200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "buprenorphine_initiation",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-844daee3-at1664089200000",
+  "started": "2026-12-17T23:17:31.211Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 53,
+  "cost_usd": 2.022692,
+  "usage": {
+    "input_tokens": 76,
+    "cache_creation_input_tokens": 96912,
+    "cache_read_input_tokens": 3856260,
+    "output_tokens": 23792,
+    "output_tokens_details": {
+      "thinking_tokens": 2696
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 96912,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3946,
+        "cache_read_input_tokens": 133818,
+        "cache_creation_input_tokens": 2290,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2290
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:21:08.450Z",
+  "seconds": 217
+}

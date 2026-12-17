@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-1aa7bb0e-at1717426800000",
+  "started": "2026-12-17T23:20:47.026Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 60,
+  "cost_usd": 1.5545960000000003,
+  "usage": {
+    "input_tokens": 76,
+    "cache_creation_input_tokens": 81082,
+    "cache_read_input_tokens": 2872180,
+    "output_tokens": 16560,
+    "output_tokens_details": {
+      "thinking_tokens": 1081
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 81082,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1185,
+        "cache_read_input_tokens": 119215,
+        "cache_creation_input_tokens": 1063,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1063
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:23:38.400Z",
+  "seconds": 171
+}

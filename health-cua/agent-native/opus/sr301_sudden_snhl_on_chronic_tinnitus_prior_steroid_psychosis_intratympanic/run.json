@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-9aa618f1-at1717426800000",
+  "started": "2026-12-17T23:22:06.967Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 60,
+  "cost_usd": 1.2102318,
+  "usage": {
+    "input_tokens": 84,
+    "cache_creation_input_tokens": 54295,
+    "cache_read_input_tokens": 2860879,
+    "output_tokens": 10168,
+    "output_tokens_details": {
+      "thinking_tokens": 909
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 54295,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1113,
+        "cache_read_input_tokens": 91707,
+        "cache_creation_input_tokens": 1784,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1784
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:24:08.069Z",
+  "seconds": 121
+}

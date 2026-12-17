@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-0fa1bd5f-at1717426800000",
+  "started": "2026-12-17T23:22:32.834Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 17,
+  "cost_usd": 0.6947604000000002,
+  "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 41108,
+    "cache_read_input_tokens": 775962,
+    "output_tokens": 10530,
+    "output_tokens_details": {
+      "thinking_tokens": 525
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 41108,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1219,
+        "cache_read_input_tokens": 79334,
+        "cache_creation_input_tokens": 970,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 970
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:24:09.327Z",
+  "seconds": 96
+}

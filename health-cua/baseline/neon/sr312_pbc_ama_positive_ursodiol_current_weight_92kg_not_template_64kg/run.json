@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr312_pbc_ama_positive_ursodiol_current_weight_92kg_not_template_64kg",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-f9840637",
-  "started": "2026-12-17T02:47:08.360Z",
+  "branch": "hcua-v3-gui-neon-ddd230c7-at1717426800000",
+  "started": "2026-12-17T23:16:26.474Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:50:46.791Z",
-  "seconds": 218
+  "stop": "final",
+  "turns": 64,
+  "usage": {
+    "input_tokens": 1054633,
+    "output_tokens": 4488,
+    "cached_tokens": 569221,
+    "thoughts_tokens": 6796,
+    "total_tokens": 1065917
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:22:28.739Z",
+  "seconds": 362
 }

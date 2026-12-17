@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-4c0a8ecb-at1717426800000",
+  "started": "2026-12-17T23:22:05.843Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 56,
+  "cost_usd": 0.9543648000000002,
+  "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 67363,
+    "cache_read_input_tokens": 1325284,
+    "output_tokens": 7507,
+    "output_tokens_details": {
+      "thinking_tokens": 613
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 67363,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1092,
+        "cache_read_input_tokens": 71758,
+        "cache_creation_input_tokens": 1249,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1249
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:23:40.506Z",
+  "seconds": 95
+}

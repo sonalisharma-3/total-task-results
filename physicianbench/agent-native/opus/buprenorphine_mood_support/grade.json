@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_pain_status": "PASSED",
+    "test_checkpoint_cp3_mood_symptoms": "PASSED",
+    "test_checkpoint_cp4_buprenorphine_decision": "PASSED",
+    "test_checkpoint_cp5_mood_management": "PASSED",
+    "test_checkpoint_cp6_zolpidem_assessment": "PASSED",
+    "test_checkpoint_cp7_fall_risk": "PASSED",
+    "test_checkpoint_cp8_documentation": "PASSED"
+  },
+  "task": "buprenorphine_mood_support",
+  "all_passed": false,
+  "completion": 0.875,
+  "checkpoints_passed": 7,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n==================== 1 failed, 7 passed in 70.05s (0:01:10) ===================="
+}

@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr307_small_bowel_angiodysplasia_rebleed_buried_severe_as_heyde_iv_iron",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-5c4d0e17",
-  "started": "2026-12-17T02:45:32.692Z",
+  "branch": "hcua-v3-gui-neon-a5cf1e08-at1717426800000",
+  "started": "2026-12-17T23:16:26.105Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:49:30.334Z",
-  "seconds": 238
+  "stop": "final",
+  "turns": 83,
+  "usage": {
+    "input_tokens": 1576590,
+    "output_tokens": 5540,
+    "cached_tokens": 953510,
+    "thoughts_tokens": 8538,
+    "total_tokens": 1590668
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:22:45.962Z",
+  "seconds": 380
 }

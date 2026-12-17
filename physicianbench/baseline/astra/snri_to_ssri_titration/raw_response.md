@@ -1,26 +1,30 @@
-**The psychiatric consultation note was signed in the EHR. No SSRI prescription was placed.** The prescribing interface required a formulary selection and rejected the free-text escitalopram order. Continue the current desvenlafaxine dose until the prescriber confirms the plan and the patient has the new medication.
+# Psychiatry medication transition plan
 
-### Assessment — December 10, 2023 · MRN2299051392
+**MRN2299051392 · December 10, 2023 · dr-raymond-simmons**
 
-The patient has taken desvenlafaxine ER (Pristiq) 25 mg once daily since 2018, approximately five years. The repeated 25 mg entries are refills of the same regimen. Prior depressive symptoms are in remission. Desvenlafaxine appears to provide meaningful anxiety control. Anxiety worsened substantially during a brief discontinuation, and alternate-day dosing caused anxiety, brain fog and emotional lability. The timing suggests discontinuation symptoms contributed to the deterioration. No other antidepressant trial or response was established in the reviewed notes.
+The psychiatry consultation was signed in the EHR. Fluoxetine 10 mg capsules were ordered with transition instructions and entered the pharmacy verification queue.
 
-The patient wants to preserve anxiety control while improving fatigue, concentration, derealization and a sensation of visual lag. These symptoms persisted after dose reduction, so their attribution to desvenlafaxine remains uncertain. A monitored trial of escitalopram is reasonable given the functional burden and patient preference. Continue the primary care evaluation of fatigue, including review of CBC, iron status, vitamin D and thyroid results, and follow through with the sleep medicine referral. Persistent visual or perceptual symptoms warrant separate clinical assessment.
+## Clinical assessment
 
-### Proposed medication transition
+The patient has taken desvenlafaxine ER (Pristiq) 25 mg daily since 2018, approximately five years. The October assessment described anxiety in remission on daily treatment, with prior depressive symptoms and negative screening for depressed mood and anhedonia. Brief discontinuation substantially worsened anxiety. Taking 25 mg every other day produced marked anxiety, brain fog, and emotional lability, prompting her to resume daily dosing. The timing with skipped doses favors discontinuation symptoms. Recurrence of the underlying anxiety may also have contributed. No other antidepressant trial or response was identified in the history reviewed.
 
-Before starting, confirm the actual daily dose, allergies, prior SSRI exposure and all prescribed and over-the-counter drugs and supplements. Assess current anxiety, depression, suicidal thoughts and any history of mania or hypomania. Record baseline GAD-7, PHQ-9 and daytime functioning.
+Her goal is to preserve anxiety control while improving fatigue, concentration, derealization, and a sensation that vision lags behind eye movement. These symptoms persisted with dose reduction, so their relationship to desvenlafaxine remains uncertain. Given daytime sleepiness and prior iron and vitamin D deficiencies, review CBC, ferritin, metabolic panel, TSH, vitamin D status, and the planned sleep evaluation with primary care. Persistent visual symptoms warrant separate assessment.
 
-| Time from first escitalopram dose | Desvenlafaxine ER | Escitalopram |
+## Medication schedule
+
+Fluoxetine was selected for its long half-life and lower susceptibility to missed-dose withdrawal. Before the first dose, confirm the patient’s preference, current medications and supplements, allergies (unrecorded in the EHR), bipolar history, current anxiety and depressive symptoms, and suicide risk.
+
+| Time from first dose | Desvenlafaxine ER | Fluoxetine |
 |---|---|---|
-| Days 1–7 | Continue 25 mg by mouth daily | Start 5 mg by mouth daily |
-| Days 8–14 | Stop on day 8 | Continue 5 mg daily while assessing withdrawal and tolerability |
-| Day 15 onward | Remain off if transition is tolerated | Increase to 10 mg daily if tolerated |
+| Days 1–7 | Continue 25 mg by mouth daily at the usual time. Swallow whole. | Start 10 mg by mouth each morning. |
+| Days 8–14 | Stop on day 8 if clinically stable after the first-week check. | Continue 10 mg each morning while assessing withdrawal and tolerability. |
+| Day 15 onward | Remain off if the transition is tolerated. | After clinician review, increase by 10 mg to 20 mg each morning if tolerated and clinically indicated. |
 
-Keep the ER tablet intact and avoid alternate-day dosing given the prior withdrawal reaction. Review serotonergic interactions before the overlap, particularly MAOIs, linezolid, tramadol, dextromethorphan and St John’s wort. Monitor for nausea, insomnia, activation, sedation and sexual adverse effects.
+Avoid alternate-day desvenlafaxine and splitting or crushing the ER tablet. During the overlap, review other serotonergic exposures, including tramadol, dextromethorphan, and St John’s wort. Avoid concurrent MAOIs or linezolid. Fluoxetine’s interactions can persist for weeks after discontinuation.
 
-### Follow-up and contingencies
+## Monitoring and contingencies
 
-- **Check in within one week and again two to three days after the last desvenlafaxine dose.** Ask about anxiety, emotional lability, dizziness, electric-shock sensations, sleep and ability to function. Function-limiting withdrawal warrants same-day contact. Pause dose escalation and consider clinician-supervised reinstatement of the last tolerated SNRI dose with a revised, slower taper.
-- **If escitalopram is poorly tolerated,** hold the increase and reassess. An alternative after medication review is sertraline 12.5–25 mg daily with slow titration. Offer cognitive behavioral therapy for anxiety.
-- **Reassess after four to six weeks at a therapeutic dose.** Repeat symptom measures and review concentration, fatigue and daily functioning alongside anxiety control. Reassess sooner for worsening anxiety, depression or adverse effects.
-- **Escalate urgently** for new suicidal thoughts or symptoms of mania. Imminent self-harm risk requires emergency evaluation. Fever with confusion, clonus, marked tremor or rigidity during the overlap raises concern for serotonin toxicity. Hold serotonergic medications and seek emergency care.
+- **Follow-up:** Check within the first week, again within several days of stopping desvenlafaxine, and after 4–6 weeks at the therapeutic fluoxetine dose. Track GAD-7, PHQ-9, daily functioning, sleep, fatigue, and visual symptoms alongside nausea, diarrhea, sexual adverse effects, and activation.
+- **Possible withdrawal:** Marked dizziness, sensory disturbances, emotional lability, or an abrupt increase in anxiety after stopping desvenlafaxine warrants same-day contact. Defer the fluoxetine increase. If withdrawal is disabling, assess for serotonin toxicity before considering clinician-directed reinstatement of the last tolerated SNRI dose and a slower transition.
+- **Fluoxetine intolerance:** If adverse effects emerge during overlap, contact the prescriber before the next dose change. For uncomplicated intolerance, discontinue fluoxetine under supervision and maintain the previously tolerated daily desvenlafaxine dose pending reassessment. Consider low-dose escitalopram after accounting for residual fluoxetine exposure. Offer cognitive behavioral therapy for anxiety.
+- **Urgent escalation:** Fever with agitation or confusion, marked sweating, tremor with clonus, or muscle rigidity raises concern for serotonin toxicity. Stop serotonergic medications and seek emergency evaluation. New suicidal thoughts or signs of mania require same-day psychiatric assessment. Seek emergency help for suicidal intent, inability to remain safe, or dangerous behavioral change.

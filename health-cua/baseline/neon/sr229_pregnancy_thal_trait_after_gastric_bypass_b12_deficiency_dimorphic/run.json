@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr229_pregnancy_thal_trait_after_gastric_bypass_b12_deficiency_dimorphic",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-73f33d3b",
-  "started": "2026-12-17T02:22:40.230Z",
+  "branch": "hcua-v3-gui-neon-3c3cfca8-at1717426800000",
+  "started": "2026-12-17T23:15:57.551Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:27:05.530Z",
-  "seconds": 265
+  "stop": "final",
+  "turns": 70,
+  "usage": {
+    "input_tokens": 1211848,
+    "output_tokens": 5614,
+    "cached_tokens": 688486,
+    "thoughts_tokens": 8499,
+    "total_tokens": 1225961
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:21:18.857Z",
+  "seconds": 321
 }

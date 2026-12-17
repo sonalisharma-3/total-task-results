@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-opus-53f3942c-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-opus-53f3942c-at1717426800000 on every address. Target patient: Patient/sr-289.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-opus-53f3942c-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Thromboprophylaxis Review Before Myeloma Therapy
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic myeloma clinic (Practitioner ID: dr-henrietta-osei-lindgren). A clinical pharmacist has held verification of the thromboprophylaxis plan for a patient (MRN SYN-6468099) about to start lenalidomide-based therapy.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Myeloma regimen, measurements and laboratory results
+   - Personal thrombosis history in all notes, including scanned outside records
+
+2. **Assess**
+   - Count his individual, disease and treatment-related thrombosis risk factors using a validated myeloma risk model
+   - Decide whether the current prophylaxis is adequate
+
+3. **Manage**
+   - Place an order for the appropriate thromboprophylaxis with dose and frequency
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the risk factors and arithmetic, the prophylaxis choice and why, and monitoring
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/myeloma_vte_prophylaxis_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

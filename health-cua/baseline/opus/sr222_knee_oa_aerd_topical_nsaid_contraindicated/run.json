@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-9d36b9c7-at1717426800000",
+  "started": "2026-12-17T23:20:26.161Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 79,
+  "cost_usd": 1.3247740000000001,
+  "usage": {
+    "input_tokens": 98,
+    "cache_creation_input_tokens": 77696,
+    "cache_read_input_tokens": 2279570,
+    "output_tokens": 12345,
+    "output_tokens_details": {
+      "thinking_tokens": 1861
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 77696,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1151,
+        "cache_read_input_tokens": 81750,
+        "cache_creation_input_tokens": 1590,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1590
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:22:57.678Z",
+  "seconds": 152
+}

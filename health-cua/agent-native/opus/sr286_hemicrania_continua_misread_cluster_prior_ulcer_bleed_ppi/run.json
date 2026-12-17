@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr286_hemicrania_continua_misread_cluster_prior_ulcer_bleed_ppi",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-8c60c086-at1717426800000",
+  "started": "2026-12-17T23:20:12.900Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 64,
+  "cost_usd": 2.0016317999999997,
+  "usage": {
+    "input_tokens": 114,
+    "cache_creation_input_tokens": 86140,
+    "cache_read_input_tokens": 4569879,
+    "output_tokens": 19904,
+    "output_tokens_details": {
+      "thinking_tokens": 1442
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 86140,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1102,
+        "cache_read_input_tokens": 123891,
+        "cache_creation_input_tokens": 1445,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1445
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:23:45.688Z",
+  "seconds": 213
+}

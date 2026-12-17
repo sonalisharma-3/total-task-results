@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_symptom_progression": "PASSED",
+    "test_checkpoint_cp3_egd_recommendation": "PASSED",
+    "test_checkpoint_cp4_ct_consideration": "FAILED",
+    "test_checkpoint_cp5_contingency_criteria": "FAILED",
+    "test_checkpoint_cp6_documentation": "PASSED"
+  },
+  "task": "chronic_abdominal_workup",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ct_consideration - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_contingency_criteria - Asse...\n========================= 3 failed, 3 passed in 47.57s ========================="
+}

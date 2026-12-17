@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-b030f7ae",
-  "started": "2026-12-17T02:44:50.972Z",
+  "branch": "hcua-v3-gui-neon-3a3f4bd8-at1717426800000",
+  "started": "2026-12-17T23:16:24.145Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:48:21.272Z",
-  "seconds": 210
+  "stop": "final",
+  "turns": 62,
+  "usage": {
+    "input_tokens": 1127973,
+    "output_tokens": 4808,
+    "cached_tokens": 594291,
+    "thoughts_tokens": 6223,
+    "total_tokens": 1139004
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:21:32.693Z",
+  "seconds": 309
 }

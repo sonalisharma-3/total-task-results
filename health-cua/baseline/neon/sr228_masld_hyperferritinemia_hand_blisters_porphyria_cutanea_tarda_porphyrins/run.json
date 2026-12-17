@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr228_masld_hyperferritinemia_hand_blisters_porphyria_cutanea_tarda_porphyrins",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-0c2be00c",
-  "started": "2026-12-17T02:21:57.098Z",
+  "branch": "hcua-v3-gui-neon-ae52b832-at1717426800000",
+  "started": "2026-12-17T23:15:54.238Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:26:15.213Z",
-  "seconds": 258
+  "stop": "final",
+  "turns": 71,
+  "usage": {
+    "input_tokens": 1425255,
+    "output_tokens": 7670,
+    "cached_tokens": 776534,
+    "thoughts_tokens": 8589,
+    "total_tokens": 1441514
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:21:36.977Z",
+  "seconds": 343
 }

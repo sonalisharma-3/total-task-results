@@ -1,11 +1,23 @@
 {
+  "at": 1658646000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "chronic_cough_stepwise",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-af0deb33",
-  "started": "2026-12-17T03:28:04.322Z",
+  "branch": "pb-v3-gui-astra-2d2b1602-at1658646000000",
+  "started": "2026-12-17T23:15:02.396Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:30:28.926Z",
-  "seconds": 145
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1014587,
+    "cached_input_tokens": 991860,
+    "output_tokens": 3881
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:20:12.984Z",
+  "seconds": 311
 }

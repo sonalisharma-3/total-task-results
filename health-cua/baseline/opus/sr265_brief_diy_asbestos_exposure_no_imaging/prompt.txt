@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-opus-4854a22c-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-opus-4854a22c-at1717426800000 on every address. Target patient: Patient/sr-265.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Asbestos Exposure Assessment and Testing Request
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an academic medical center primary care clinic (Practitioner ID: dr-percival-nakashima). A patient (MRN SYN-9272545) has asked for testing after a recent home asbestos exposure; she was seen at a nurse visit last week.
+
+## Your Task
+
+1. **Review the history**
+   - Review the nature, duration and timing of the exposure and any prior exposures
+   - Review symptoms, examination and prior imaging
+
+2. **Assess the risk**
+   - Estimate the health risk from this exposure and what testing could detect now
+
+3. **Respond to the request**
+   - Place any orders you judge indicated and address the home environment
+
+4. **Document your assessment**
+   - Summarize the risk assessment, your decision on the requested tests with its reasons and when to seek care
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/asbestos_consultation_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

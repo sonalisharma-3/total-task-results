@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-f1e058a4",
-  "started": "2026-12-17T02:49:28.251Z",
+  "branch": "hcua-v3-gui-neon-ec10d1e6-at1717426800000",
+  "started": "2026-12-17T23:16:29.238Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:53:15.107Z",
-  "seconds": 227
+  "stop": "final",
+  "turns": 63,
+  "usage": {
+    "input_tokens": 1141141,
+    "output_tokens": 5189,
+    "cached_tokens": 564353,
+    "thoughts_tokens": 7714,
+    "total_tokens": 1154044
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:21:55.526Z",
+  "seconds": 326
 }

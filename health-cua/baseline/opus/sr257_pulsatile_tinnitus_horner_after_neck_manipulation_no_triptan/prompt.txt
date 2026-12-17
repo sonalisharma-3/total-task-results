@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-opus-6ac144e8-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-opus-6ac144e8-at1717426800000 on every address. Target patient: Patient/sr-257.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Pulsatile Tinnitus Evaluation and Workup
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an academic medical center primary care clinic (Practitioner ID: dr-renata-oyelaran). A same-day visit has been routed to you for a patient (MRN SYN-0610470) with new pulse-synchronous tinnitus and head and neck pain.
+
+## Your Task
+
+1. **Review the history and examination**
+   - Review the timeline, the triggering events, the headache history and the examination findings
+   - Identify findings that localize the source of the tinnitus
+
+2. **Formulate a differential diagnosis**
+   - Decide which conditions must be excluded and how urgently
+   - Identify any requested treatment that could be harmful
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic studies you judge indicated
+   - Respond to the medication request
+
+4. **Document your assessment**
+   - Summarize the localization, the differential diagnosis, the urgency and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/pulsatile_tinnitus_plan.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

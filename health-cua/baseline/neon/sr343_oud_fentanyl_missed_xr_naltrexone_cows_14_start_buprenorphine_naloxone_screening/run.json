@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr343_oud_fentanyl_missed_xr_naltrexone_cows_14_start_buprenorphine_naloxone_screening",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-1e2b0318",
-  "started": "2026-12-17T02:55:42.863Z",
+  "branch": "hcua-v3-gui-neon-277958dc-at1717426800000",
+  "started": "2026-12-17T23:16:42.580Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:00:14.386Z",
-  "seconds": 272
+  "stop": "final",
+  "turns": 83,
+  "usage": {
+    "input_tokens": 1663277,
+    "output_tokens": 5645,
+    "cached_tokens": 946916,
+    "thoughts_tokens": 9328,
+    "total_tokens": 1678250
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:23:33.962Z",
+  "seconds": 411
 }

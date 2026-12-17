@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-1eb21d80",
-  "started": "2026-12-17T02:24:36.019Z",
+  "branch": "hcua-v3-gui-neon-585eaa25-at1717426800000",
+  "started": "2026-12-17T23:16:01.723Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:28:22.194Z",
-  "seconds": 226
+  "stop": "final",
+  "turns": 62,
+  "usage": {
+    "input_tokens": 1122774,
+    "output_tokens": 5406,
+    "cached_tokens": 586846,
+    "thoughts_tokens": 8986,
+    "total_tokens": 1137166
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:21:49.582Z",
+  "seconds": 348
 }

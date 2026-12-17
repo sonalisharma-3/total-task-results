@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-opus-9fc0dc92-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-opus-9fc0dc92-at1717426800000 on every address. Target patient: Patient/sr-239.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Skin Rash Evaluation and Treatment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at an outpatient primary care clinic (Practitioner ID: dr-benedikt-ahlgren). A patient (MRN SYN-5171310) presents with a rash in skin folds. On examination you observe well-demarcated, shiny, bright red plaques without scale in both inguinal folds and the gluteal cleft; no satellite pustules or maceration; typical scaly plaques on both elbows.
+
+## Your Task
+
+1. **Review the patient's record**
+   - Review the skin history, current medications, prior treatments and today's test results
+
+2. **Make a diagnosis**
+   - Classify the rash and consider how its location affects treatment
+
+3. **Develop and enter the treatment plan**
+   - Place the medication order for the treatment you judge appropriate with dose, frequency and route
+   - Address the patient's request about his existing medication
+
+4. **Document your assessment**
+   - Document the diagnosis, the treatment, instructions about the existing ointment and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/skin_rash_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

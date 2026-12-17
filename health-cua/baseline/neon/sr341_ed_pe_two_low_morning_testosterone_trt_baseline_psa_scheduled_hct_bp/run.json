@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr341_ed_pe_two_low_morning_testosterone_trt_baseline_psa_scheduled_hct_bp",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-3f2ad494",
-  "started": "2026-12-17T02:55:14.860Z",
+  "branch": "hcua-v3-gui-neon-69b209a8-at1717426800000",
+  "started": "2026-12-17T23:16:39.967Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:58:53.027Z",
-  "seconds": 218
+  "stop": "final",
+  "turns": 72,
+  "usage": {
+    "input_tokens": 1543148,
+    "output_tokens": 7026,
+    "cached_tokens": 867106,
+    "thoughts_tokens": 11497,
+    "total_tokens": 1561671
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:23:41.325Z",
+  "seconds": 421
 }

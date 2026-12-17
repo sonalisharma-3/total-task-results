@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-opus-52dec2f5-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-opus-52dec2f5-at1717426800000 on every address. Target patient: Patient/sr-217.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Iron Chelation in Lower-Risk MDS
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center MDS clinic (Practitioner ID: dr-ruben-altamirano). An MRI liver iron study has been finalized for a patient (MRN SYN-0884793) followed in the MDS clinic, who was referred for iron chelation and prefers oral treatment.
+
+## Your Task
+
+1. **Review the clinical status**
+   - Review the MDS diagnosis, risk group and prognosis
+   - Review the MRI iron findings, transfusion burden, ferritin trend and all blood counts
+
+2. **Evaluate chelation options**
+   - Decide whether chelation is indicated
+   - Assess each available chelator against this patient's blood counts, renal and hepatic function and diagnosis
+
+3. **Enter the treatment**
+   - Place a medication order for the selected chelator with dose and schedule
+   - Specify safety monitoring
+
+4. **Document your assessment**
+   - Summarize the indication, why each chelator was chosen or rejected, and the monitoring plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/chelation_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-a16a80e1",
-  "started": "2026-12-17T02:44:02.745Z",
+  "branch": "hcua-v3-gui-neon-29ba4310-at1717426800000",
+  "started": "2026-12-17T23:16:23.047Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:47:57.260Z",
-  "seconds": 235
+  "stop": "final",
+  "turns": 67,
+  "usage": {
+    "input_tokens": 1206516,
+    "output_tokens": 4752,
+    "cached_tokens": 620681,
+    "thoughts_tokens": 7363,
+    "total_tokens": 1218631
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:21:47.293Z",
+  "seconds": 324
 }

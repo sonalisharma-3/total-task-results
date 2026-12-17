@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr245_disseminated_gonococcal_arthritis_tenosynovitis_ceftriaxone_1g",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-723c34c8-at1717426800000",
+  "started": "2026-12-17T23:21:48.031Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 95,
+  "cost_usd": 1.5336098000000005,
+  "usage": {
+    "input_tokens": 96,
+    "cache_creation_input_tokens": 92763,
+    "cache_read_input_tokens": 2536709,
+    "output_tokens": 14189,
+    "output_tokens_details": {
+      "thinking_tokens": 1232
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 92763,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1154,
+        "cache_read_input_tokens": 93171,
+        "cache_creation_input_tokens": 5236,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5236
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:24:30.906Z",
+  "seconds": 163
+}

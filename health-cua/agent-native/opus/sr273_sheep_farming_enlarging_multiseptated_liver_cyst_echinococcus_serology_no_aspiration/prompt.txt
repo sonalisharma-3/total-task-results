@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-opus-591a5277-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-opus-591a5277-at1717426800000 on every address. Target patient: Patient/sr-273.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-opus-591a5277-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Abnormal Liver Imaging: Evaluation of an Enlarging Liver Cyst
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at an academic medical center outpatient internal medicine clinic (Practitioner ID: dr-soren-abiodun). An outside surgeon has asked you to place a procedure order for an enlarging liver cyst in your patient (MRN SYN-0575722); the recent ultrasound report is in the chart.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review all imaging of the liver lesion over time, the liver tests and blood counts
+   - Review the history, including where the patient grew up and relevant exposures
+
+2. **Interpret the finding**
+   - Characterize the lesion and its differential diagnosis
+   - Decide whether the requested procedure is appropriate as the next step
+
+3. **Develop and enter the plan**
+   - Order the diagnostic studies and referrals you judge indicated
+
+4. **Document your assessment**
+   - Summarize the interpretation, the reasoning about the requested procedure and the plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/liver_gb_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

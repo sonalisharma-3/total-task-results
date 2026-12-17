@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr295_acute_retention_aki_cataract_surgery_scheduled_no_alpha_blocker",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-7870d9f8-at1717426800000",
+  "started": "2026-12-17T23:21:29.092Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 57,
+  "cost_usd": 1.4489736000000006,
+  "usage": {
+    "input_tokens": 100,
+    "cache_creation_input_tokens": 65850,
+    "cache_read_input_tokens": 3408268,
+    "output_tokens": 12006,
+    "output_tokens_details": {
+      "thinking_tokens": 1774
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 65850,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1220,
+        "cache_read_input_tokens": 103683,
+        "cache_creation_input_tokens": 1363,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1363
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:23:52.361Z",
+  "seconds": 143
+}

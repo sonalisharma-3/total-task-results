@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr274_pertussis_breastfeeding_mother_young_infant_macrolide_no_codeine",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-5f562ccd",
-  "started": "2026-12-17T02:37:41.979Z",
+  "branch": "hcua-v3-gui-neon-ef201ea1-at1717426800000",
+  "started": "2026-12-17T23:16:15.063Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:41:46.781Z",
-  "seconds": 245
+  "stop": "final",
+  "turns": 58,
+  "usage": {
+    "input_tokens": 979182,
+    "output_tokens": 4678,
+    "cached_tokens": 510409,
+    "thoughts_tokens": 6730,
+    "total_tokens": 990590
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:21:26.498Z",
+  "seconds": 311
 }

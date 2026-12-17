@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr279_orthostatic_headache_intracranial_hypotension_mri_no_lumbar_puncture",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-b2f9b332-at1717426800000",
+  "started": "2026-12-17T23:19:54.693Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 37,
+  "cost_usd": 0.7716025999999999,
+  "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 33097,
+    "cache_read_input_tokens": 1728093,
+    "output_tokens": 8048,
+    "output_tokens_details": {
+      "thinking_tokens": 605
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 33097,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 952,
+        "cache_read_input_tokens": 70782,
+        "cache_creation_input_tokens": 1511,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1511
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:21:29.777Z",
+  "seconds": 95
+}

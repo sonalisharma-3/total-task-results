@@ -1,11 +1,23 @@
 {
+  "at": 1707656340000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "travel_parasitic_infection",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-7dbb868a",
-  "started": "2026-12-17T04:16:27.558Z",
+  "branch": "pb-v3-gui-astra-aa697ed2-at1707656340000",
+  "started": "2026-12-17T23:18:33.005Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:18:17.659Z",
-  "seconds": 110
+  "turns": 1,
+  "usage": {
+    "input_tokens": 593728,
+    "cached_input_tokens": 570103,
+    "output_tokens": 4137
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:21:19.554Z",
+  "seconds": 167
 }

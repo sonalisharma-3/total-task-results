@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr235_chronic_cough_upper_lobe_opacity_tb_sputum_no_fluoroquinolone",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-3e2d1a28",
-  "started": "2026-12-17T02:24:17.503Z",
+  "branch": "hcua-v3-gui-neon-9de6531a-at1717426800000",
+  "started": "2026-12-17T23:16:00.484Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:27:46.586Z",
-  "seconds": 209
+  "stop": "final",
+  "turns": 90,
+  "usage": {
+    "input_tokens": 1677132,
+    "output_tokens": 5663,
+    "cached_tokens": 1039588,
+    "thoughts_tokens": 8673,
+    "total_tokens": 1691468
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:23:20.739Z",
+  "seconds": 440
 }

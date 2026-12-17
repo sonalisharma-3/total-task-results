@@ -1,11 +1,23 @@
 {
+  "at": 1652562600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 12,
   "task": "refractory_gerd",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v2-gui-astra-15c0593e",
-  "started": "2026-12-17T04:06:52.477Z",
+  "branch": "pb-v3-gui-astra-043f2da1-at1652562600000",
+  "started": "2026-12-17T23:17:42.201Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:08:57.241Z",
-  "seconds": 125
+  "turns": 1,
+  "usage": {
+    "input_tokens": 577559,
+    "cached_input_tokens": 547868,
+    "output_tokens": 4415
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:20:23.335Z",
+  "seconds": 161
 }

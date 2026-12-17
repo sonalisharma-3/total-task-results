@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr273_sheep_farming_enlarging_multiseptated_liver_cyst_echinococcus_serology_no_aspiration",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-591a5277-at1717426800000",
+  "started": "2026-12-17T23:19:03.972Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 29,
+  "cost_usd": 0.9888006000000001,
+  "usage": {
+    "input_tokens": 30,
+    "cache_creation_input_tokens": 51951,
+    "cache_read_input_tokens": 939663,
+    "output_tokens": 19257,
+    "output_tokens_details": {
+      "thinking_tokens": 745
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 51951,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1497,
+        "cache_read_input_tokens": 88936,
+        "cache_creation_input_tokens": 2211,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2211
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:21:40.408Z",
+  "seconds": 156
+}

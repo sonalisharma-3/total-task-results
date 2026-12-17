@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr221_oligomenorrhea_galactorrhea_primary_hypothyroidism_not_dopamine_agonist",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-d7a156ca",
-  "started": "2026-12-17T02:15:16.825Z",
+  "branch": "hcua-v3-gui-neon-741cdf24-at1717426800000",
+  "started": "2026-12-17T23:15:50.155Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:19:06.563Z",
-  "seconds": 230
+  "stop": "final",
+  "turns": 89,
+  "usage": {
+    "input_tokens": 1615703,
+    "output_tokens": 5748,
+    "cached_tokens": 932721,
+    "thoughts_tokens": 9068,
+    "total_tokens": 1630519
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:22:35.486Z",
+  "seconds": 405
 }

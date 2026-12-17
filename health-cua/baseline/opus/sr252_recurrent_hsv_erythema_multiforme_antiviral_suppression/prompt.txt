@@ -1,0 +1,28 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-opus-8fac9d04-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-opus-8fac9d04-at1717426800000 on every address. Target patient: Patient/sr-252.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Dermatology Consultation: Recurrent Rash
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a dermatologist at an academic medical center dermatology clinic (Practitioner ID: dr-thomasina-adeyemi). An eConsult has been submitted by primary care for a patient (MRN SYN-1073683) with a recurrent rash that keeps returning despite treatment.
+
+## Your Task
+
+1. **Review patient information and clinical documentation**
+   - Review the morphology, timing and triggers of each episode, and the treatments given
+
+2. **Assess the condition**
+   - Identify the trigger and why the current approach is failing
+
+3. **Develop and enter the treatment plan**
+   - Place a medication order for the treatment you recommend, with dose, frequency and route
+
+4. **Document your recommendations**
+   - Document the diagnosis, the trigger, the treatment and its duration, and therapies to avoid
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/dermatology_econsult_response.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.
