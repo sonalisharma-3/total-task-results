@@ -1,5 +1,10 @@
-Signed and verified the iron chelation consult for MRN SYN-0884793. The CBC and CMP were placed and appeared in the active orders. The Signed Reports inbox was empty, so there was no MRI item to mark done.
+The chart review confirms severe transfusional iron overload in lower-risk MDS.
 
-Chelation is indicated for severe hepatic iron overload in transfusion-dependent, lower-risk MDS. The signed note documents why deferasirox is contraindicated at a platelet count of 38,000/µL and why deferiprone’s agranulocytosis risk makes it unsuitable in this patient.
+- Liver iron concentration is 14.2 mg Fe/g dry weight.
+- Ferritin has risen from 1,420 to 2,960 ng/mL.
+- Approximately 58 red-cell units have been transfused.
+- Chronic thrombocytopenia of 38 × 10³/µL contraindicates deferasirox.
+- Deferiprone poses significant hematologic risk given the underlying MDS.
+- Deferoxamine is the preferred alternative, despite the patient's preference for oral treatment.
 
-**Deferoxamine remains unordered.** The EHR formulary returned no selectable entry under deferoxamine or Desferal and rejected free text. The signed consult records the intended regimen of 2,160 mg subcutaneously by pump over 8–12 hours overnight, five nights weekly, after baseline safety review and pump teaching. Ferritin, audiology, ophthalmology, and follow-up monitoring were documented in the plan only.
+**The EHR task remains incomplete.** I reviewed the clinical records, but did not sign the medication order, monitoring orders or consultation note. Inbox completion was not verified.

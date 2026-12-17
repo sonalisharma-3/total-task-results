@@ -1,10 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-gui-sol-b3de67ea",
-  "started": "2026-12-16T22:24:33.408Z",
+  "branch": "hcua-v3-gui-sol-1a812487-at1717426800000",
+  "started": "2026-12-17T23:27:35.082Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "seconds": 138
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1177873,
+    "cached_input_tokens": 1123593,
+    "output_tokens": 2543
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:29:08.760Z",
+  "seconds": 94
 }

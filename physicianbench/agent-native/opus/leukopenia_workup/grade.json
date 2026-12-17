@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_wbc_trend_assessment": "PASSED",
+    "test_checkpoint_cp3_differential_interpretation": "FAILED",
+    "test_checkpoint_cp4_workup_completeness_assessment": "FAILED",
+    "test_checkpoint_cp5_monitoring_plan": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
+  },
+  "task": "leukopenia_workup",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_differential_interpretation\nFAILED tests/test_outputs.py::test_checkpoint_cp4_workup_completeness_assessment\n==================== 3 failed, 3 passed in 97.11s (0:01:37) ===================="
+}

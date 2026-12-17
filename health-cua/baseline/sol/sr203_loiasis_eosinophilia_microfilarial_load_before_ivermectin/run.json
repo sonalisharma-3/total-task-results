@@ -1,10 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr203_loiasis_eosinophilia_microfilarial_load_before_ivermectin",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-gui-sol-4ddbeaf1",
-  "started": "2026-12-16T22:24:32.290Z",
+  "branch": "hcua-v3-gui-sol-3b0841be-at1717426800000",
+  "started": "2026-12-17T23:27:31.849Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "seconds": 98
+  "turns": 1,
+  "usage": {
+    "input_tokens": 757871,
+    "cached_input_tokens": 705848,
+    "output_tokens": 2604
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:28:59.962Z",
+  "seconds": 88
 }

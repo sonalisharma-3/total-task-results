@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-8904396c-at1717426800000",
+  "started": "2026-12-17T23:23:11.844Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 121,
+  "cost_usd": 2.0542054000000003,
+  "usage": {
+    "input_tokens": 136,
+    "cache_creation_input_tokens": 113053,
+    "cache_read_input_tokens": 3777987,
+    "output_tokens": 19682,
+    "output_tokens_details": {
+      "thinking_tokens": 1538
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 113053,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1489,
+        "cache_read_input_tokens": 113203,
+        "cache_creation_input_tokens": 5494,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5494
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:26:51.691Z",
+  "seconds": 220
+}

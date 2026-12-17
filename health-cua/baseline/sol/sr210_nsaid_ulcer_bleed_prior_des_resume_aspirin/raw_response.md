@@ -1,3 +1,13 @@
-I signed and verified the post–GI bleed follow-up note for MRN SYN-9293086. It documents the plan to resume aspirin 81 mg by mouth daily for secondary prevention after NSTEMI and LAD stenting, continue the existing pantoprazole 40 mg twice-daily course, and keep meloxicam discontinued. It also documents NSAID avoidance, follow-up for anemia and ulcer healing, and emergency return precautions.
+I reviewed the hospitalization, cardiology history, and follow-up laboratory results for Patient SYN-9293086.
 
-**The aspirin order remains unsigned.** The EHR required a formulary selection and returned no selectable aspirin entry. The aspirin plan is recorded in the signed note. I found no matching inbox item to mark done.
+**Orders entered and verified in the EHR**
+
+- Aspirin 81 mg orally daily, restarting June 3 for secondary cardiovascular prevention.
+- Acetaminophen 650 mg orally every eight hours as needed for knee pain.
+- Complete blood count to monitor recovery from blood loss.
+
+Aspirin resumption is warranted given the prior NSTEMI and coronary stent, resolved melena, clean-based gastric ulcer, and improving hemoglobin.
+
+Meloxicam should remain discontinued. Avoid systemic NSAIDs and continue pantoprazole 40 mg twice daily for the prescribed eight-week ulcer-healing course.
+
+**Incomplete items:** The signed clinical note and inbox completion remain outstanding. The medication orders are awaiting pharmacy verification.

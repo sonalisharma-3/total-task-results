@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr293_recurrent_mrsa_bursitis_household_retracted_nasal_swab_decolonization_bursectomy",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-01898d5a",
-  "started": "2026-12-17T02:41:45.926Z",
+  "branch": "hcua-v3-gui-neon-edfa2e2e-at1717426800000",
+  "started": "2026-12-17T23:16:19.280Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:45:30.212Z",
-  "seconds": 224
+  "stop": "final",
+  "turns": 119,
+  "usage": {
+    "input_tokens": 2770327,
+    "output_tokens": 6586,
+    "cached_tokens": 1457175,
+    "thoughts_tokens": 12682,
+    "total_tokens": 2789595
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:25:33.978Z",
+  "seconds": 555
 }

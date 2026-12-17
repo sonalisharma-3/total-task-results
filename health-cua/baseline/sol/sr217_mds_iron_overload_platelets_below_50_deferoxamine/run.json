@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr217_mds_iron_overload_platelets_below_50_deferoxamine",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-3e962d61",
-  "started": "2026-12-17T02:13:34.261Z",
+  "branch": "hcua-v3-gui-sol-b6d242c9-at1717426800000",
+  "started": "2026-12-17T23:28:15.366Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:15:09.137Z",
-  "seconds": 95
+  "turns": 1,
+  "usage": {
+    "input_tokens": 366695,
+    "cached_input_tokens": 328498,
+    "output_tokens": 728
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:28:50.913Z",
+  "seconds": 36
 }

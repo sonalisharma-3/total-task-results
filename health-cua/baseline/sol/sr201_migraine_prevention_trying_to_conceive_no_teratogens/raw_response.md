@@ -1,5 +1,11 @@
-Signed and verified the neurology assessment for MRN SYN-2488252. It documents high-frequency episodic migraine without aura, with 9 migraine days per month, severe disability (MIDAS 24), and acute medication use below medication-overuse thresholds. Neuroimaging was deferred based on the typical migraine history, normal documented neurologic exam, and absence of red flags.
+Completed the neurology assessment for **Patient/sr-201 (MRN SYN-2488252)** in the EHR.
 
-The note recommends propranolol 20 mg by mouth twice daily, with preconception counseling, blood pressure and pulse monitoring, and review of the rizatriptan interaction before starting. **The prescription remains unsigned and unplaced.** The EHR formulary search returned no selectable propranolol entry and rejected free-text prescribing.
+- **Classification:** High-frequency episodic migraine without aura, with nine migraine days per month.
+- **Disability:** Severe, with a MIDAS score of 24.
+- **Acute medication use:** Below medication-overuse thresholds.
+- **Preventive order:** Metoprolol 25 mg orally twice daily, selected with pregnancy plans in mind.
+- **Neuroimaging:** Deferred given the typical migraine presentation, normal neurological examination and absence of red flags.
 
-The inbox showed zero items, and the Follow-ups and Requests folder was empty.
+Verified that the medication order persisted and awaits pharmacy verification. The clinical assessment and management note was saved and signed.
+
+The inbox contained no pending referral item to mark done.

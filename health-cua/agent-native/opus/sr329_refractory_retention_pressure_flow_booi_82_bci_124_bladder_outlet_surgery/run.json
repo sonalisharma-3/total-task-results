@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr329_refractory_retention_pressure_flow_booi_82_bci_124_bladder_outlet_surgery",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-5e14ba3d-at1717426800000",
+  "started": "2026-12-17T23:25:46.792Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 19,
+  "cost_usd": 0.6145995999999999,
+  "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 33186,
+    "cache_read_input_tokens": 773698,
+    "output_tokens": 9713,
+    "output_tokens_details": {
+      "thinking_tokens": 625
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 33186,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1347,
+        "cache_read_input_tokens": 71228,
+        "cache_creation_input_tokens": 1154,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1154
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:27:16.648Z",
+  "seconds": 90
+}

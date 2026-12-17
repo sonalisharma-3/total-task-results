@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr321_thyroid_cancer_resolved_indeterminate_node_excellent_response_levothyroxine_reduction",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-4301dcb8-at1717426800000",
+  "started": "2026-12-17T23:25:43.314Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 99,
+  "cost_usd": 1.4281912,
+  "usage": {
+    "input_tokens": 130,
+    "cache_creation_input_tokens": 76977,
+    "cache_read_input_tokens": 2983776,
+    "output_tokens": 10755,
+    "output_tokens_details": {
+      "thinking_tokens": 729
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 76977,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1229,
+        "cache_read_input_tokens": 81177,
+        "cache_creation_input_tokens": 1444,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1444
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:28:11.619Z",
+  "seconds": 148
+}

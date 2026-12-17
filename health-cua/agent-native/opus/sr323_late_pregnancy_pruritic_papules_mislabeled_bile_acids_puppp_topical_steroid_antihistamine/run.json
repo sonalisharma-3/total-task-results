@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr323_late_pregnancy_pruritic_papules_mislabeled_bile_acids_puppp_topical_steroid_antihistamine",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-145665e5-at1717426800000",
+  "started": "2026-12-17T23:24:46.305Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 75,
+  "cost_usd": 2.0569272000000005,
+  "usage": {
+    "input_tokens": 128,
+    "cache_creation_input_tokens": 78204,
+    "cache_read_input_tokens": 5354316,
+    "output_tokens": 17996,
+    "output_tokens_details": {
+      "thinking_tokens": 3199
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 78204,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1282,
+        "cache_read_input_tokens": 114721,
+        "cache_creation_input_tokens": 2679,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2679
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:28:24.660Z",
+  "seconds": 218
+}

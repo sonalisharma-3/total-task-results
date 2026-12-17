@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-eb6a7cd1-at1717426800000",
+  "started": "2026-12-17T23:22:58.596Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 101,
+  "cost_usd": 1.5246248000000007,
+  "usage": {
+    "input_tokens": 120,
+    "cache_creation_input_tokens": 81151,
+    "cache_read_input_tokens": 2986984,
+    "output_tokens": 13877,
+    "output_tokens_details": {
+      "thinking_tokens": 1312
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 81151,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1013,
+        "cache_read_input_tokens": 85712,
+        "cache_creation_input_tokens": 1083,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1083
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:25:46.175Z",
+  "seconds": 168
+}

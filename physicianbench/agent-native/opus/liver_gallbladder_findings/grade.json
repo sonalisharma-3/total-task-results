@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_fib4_calculation": "FAILED",
+    "test_checkpoint_cp3_fib4_interpretation": "PASSED",
+    "test_checkpoint_cp4_liver_imaging_order": "PASSED",
+    "test_checkpoint_cp5_gb_polyp_surveillance": "PASSED",
+    "test_checkpoint_cp6_alt_followup": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED"
+  },
+  "task": "liver_gallbladder_findings",
+  "all_passed": false,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\n========================= 2 failed, 5 passed in 28.93s ========================="
+}

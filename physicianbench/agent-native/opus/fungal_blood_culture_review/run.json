@@ -1,0 +1,54 @@
+{
+  "at": 1705322700000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "fungal_blood_culture_review",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-18e1c960-at1705322700000",
+  "started": "2026-12-17T23:21:55.886Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 42,
+  "cost_usd": 1.9612899999999995,
+  "usage": {
+    "input_tokens": 72,
+    "cache_creation_input_tokens": 111163,
+    "cache_read_input_tokens": 3855590,
+    "output_tokens": 15029,
+    "output_tokens_details": {
+      "thinking_tokens": 2300
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 111163,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4160,
+        "cache_read_input_tokens": 149701,
+        "cache_creation_input_tokens": 658,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 658
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:24:32.345Z",
+  "seconds": 156
+}

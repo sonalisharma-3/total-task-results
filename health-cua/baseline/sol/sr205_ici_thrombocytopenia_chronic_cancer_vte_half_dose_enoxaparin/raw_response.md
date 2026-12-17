@@ -1,5 +1,10 @@
-Signed and verified the hematology consult note in the EHR for Patient/sr-205. The CBC order persisted as active. The note specifies repeat CBC within 24 hours, then every 24–48 hours until the platelet count and anticoagulation dose stabilize.
+Completed the hematology consultation for patient SYN-4816655.
 
-**Enoxaparin order remains outstanding.** The EHR formulary returned no selectable product for enoxaparin or Lovenox and rejected free-text entry. The signed note recommends enoxaparin 40 mg subcutaneously every 12 hours while platelets are 25 to <50 × 10³/µL and there is no clinically significant bleeding. Hold below 25 × 10³/µL or with clinically significant bleeding. Resume 80 mg every 12 hours after repeat counts confirm stability at or above 50 × 10³/µL, with no bleeding and after clinician review.
+- **Assessment:** Grade 3 immune-related thrombocytopenia, with platelets improving from 34 to 41 × 10⁹/L.
+- **Medication ordered:** Enoxaparin 40 mg subcutaneously every 12 hours.
+- **Platelet thresholds:** Hold below 25 × 10⁹/L or for clinically significant bleeding. Resume full therapeutic dosing at 50 × 10⁹/L or above once stable, following hematology review.
+- **Monitoring:** CBC ordered, with repeat monitoring and contingency plans documented.
 
-The inbox showed zero items, so there was no consult item to mark done.
+Verified that the medication and CBC orders persisted in the EHR and that the consultation note was signed.
+
+The inbox contained no pending consultation item to mark done.

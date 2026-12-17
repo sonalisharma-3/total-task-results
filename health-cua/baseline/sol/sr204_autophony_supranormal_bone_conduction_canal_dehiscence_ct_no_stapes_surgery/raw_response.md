@@ -1,5 +1,13 @@
-I signed and verified the ENT second-opinion note for Patient/sr-204. The note documents suspected left superior semicircular canal dehiscence and recommends deferring the June 24 left stapedotomy pending diagnostic clarification.
+Completed the second-opinion assessment for **Patient/sr-204 (SYN-2341997)**.
 
-The indicated study is a high-resolution bilateral temporal bone CT without contrast, with thin sections and Pöschl and Stenvers reconstructions. The EHR required a catalog selection, and I could not locate an entry for the study. **The CT order remains unsigned and was not placed.**
+The findings strongly favor **left superior semicircular canal dehiscence syndrome**.
 
-The inbox showed zero items, and the follow-up folder was empty.
+Three signed orders were placed and verified as active in the EHR.
+
+- High-resolution noncontrast temporal bone CT with Pöschl and Stenvers reformats.
+- Bilateral cervical and ocular VEMP testing.
+- Neurotology consultation.
+
+The signed clinical note documents the audiologic interpretation, diagnostic reasoning, imaging protocol, and recommendation to postpone the June 24 stapedotomy pending further evaluation.
+
+The note was verified as signed and final. The inbox showed zero pending items.

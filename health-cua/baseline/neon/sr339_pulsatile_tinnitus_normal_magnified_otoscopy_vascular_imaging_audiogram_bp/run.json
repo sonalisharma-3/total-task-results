@@ -1,11 +1,29 @@
 {
+  "at": 1717426800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr339_pulsatile_tinnitus_normal_magnified_otoscopy_vascular_imaging_audiogram_bp",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "hcua-v2-gui-neon-3c694d30",
-  "started": "2026-12-17T02:54:27.415Z",
+  "branch": "hcua-v3-gui-neon-0608502f-at1717426800000",
+  "started": "2026-12-17T23:16:34.303Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:58:02.572Z",
-  "seconds": 215
+  "stop": "final",
+  "turns": 106,
+  "usage": {
+    "input_tokens": 2496241,
+    "output_tokens": 6333,
+    "cached_tokens": 1466632,
+    "thoughts_tokens": 13275,
+    "total_tokens": 2515849
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:25:29.699Z",
+  "seconds": 535
 }

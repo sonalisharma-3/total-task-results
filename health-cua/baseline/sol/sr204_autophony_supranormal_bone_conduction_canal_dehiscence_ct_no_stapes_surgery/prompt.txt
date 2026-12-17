@@ -1,5 +1,5 @@
-Hospital website: http://localhost:5200/?branch=hcua-gui-sol-b3de67ea (sign in as physician). Keep ?branch=hcua-gui-sol-b3de67ea on every address. Target patient: Patient/sr-204.
-Complete all required clinical orders, notes, and actions through the EHR web interface.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sol-1a812487-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sol-1a812487-at1717426800000 on every address. Target patient: Patient/sr-204.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Unilateral Tinnitus: Second Opinion and Imaging Decision
 

@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-b319b4a9-at1717426800000",
+  "started": "2026-12-17T23:22:23.476Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 114,
+  "cost_usd": 2.204092,
+  "usage": {
+    "input_tokens": 140,
+    "cache_creation_input_tokens": 112529,
+    "cache_read_input_tokens": 4940300,
+    "output_tokens": 15762,
+    "output_tokens_details": {
+      "thinking_tokens": 3097
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 112529,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1276,
+        "cache_read_input_tokens": 115292,
+        "cache_creation_input_tokens": 2881,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2881
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:25:45.755Z",
+  "seconds": 202
+}

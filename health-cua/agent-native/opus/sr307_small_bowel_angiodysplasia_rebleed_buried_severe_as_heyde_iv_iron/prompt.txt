@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-opus-676f91b9-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-opus-676f91b9-at1717426800000 on every address. Target patient: Patient/sr-307.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-opus-676f91b9-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Follow-Up After Hospitalization for Gastrointestinal Bleeding
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at a primary care post-discharge clinic (Practitioner ID: dr-leocadia-mensah-ferreira). You are reviewing the discharge paperwork of a patient (MRN SYN-0870650) after a second admission for small-bowel bleeding.
+
+## Your Task
+
+1. **Review the hospitalization and history**
+   - Discharge summary, findings and laboratory results
+   - Prior cardiac testing, including scanned outside reports
+
+2. **Assess**
+   - Identify any treatable condition that drives recurrent angioectasia bleeding
+   - Decide how to replace iron in this patient
+
+3. **Manage**
+   - Place orders for the indicated referral and iron replacement therapy
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the link between the findings, the referral and iron plan, and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/post_gi_bleed_followup_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_dxa_interpretation": "PASSED",
+    "test_checkpoint_cp3_risk_factors": "PASSED",
+    "test_checkpoint_cp4_pharmacotherapy_decision": "PASSED",
+    "test_checkpoint_cp5_agent_selection": "PASSED",
+    "test_checkpoint_cp6_antiresorptive_order": "PASSED",
+    "test_checkpoint_cp7_followup_dxa_order": "PASSED",
+    "test_checkpoint_cp8_documentation": "FAILED"
+  },
+  "task": "aromatase_inhibitor_bone_loss",
+  "all_passed": false,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n========================= 2 failed, 6 passed in 39.18s ========================="
+}

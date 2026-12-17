@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr307_small_bowel_angiodysplasia_rebleed_buried_severe_as_heyde_iv_iron",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-6d30e896-at1717426800000",
+  "started": "2026-12-17T23:24:51.880Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 80,
+  "cost_usd": 1.3139857999999995,
+  "usage": {
+    "input_tokens": 96,
+    "cache_creation_input_tokens": 81209,
+    "cache_read_input_tokens": 2095349,
+    "output_tokens": 12243,
+    "output_tokens_details": {
+      "thinking_tokens": 1008
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 81209,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1219,
+        "cache_read_input_tokens": 84573,
+        "cache_creation_input_tokens": 2280,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2280
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:27:20.542Z",
+  "seconds": 149
+}

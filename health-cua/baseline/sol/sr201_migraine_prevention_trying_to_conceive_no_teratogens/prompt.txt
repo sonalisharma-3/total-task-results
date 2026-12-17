@@ -1,5 +1,5 @@
-Hospital website: http://localhost:5200/?branch=hcua-gui-sol-c0b21dda (sign in as physician). Keep ?branch=hcua-gui-sol-c0b21dda on every address. Target patient: Patient/sr-201.
-Complete all required clinical orders, notes, and actions through the EHR web interface.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sol-9e9b368a-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sol-9e9b368a-at1717426800000 on every address. Target patient: Patient/sr-201.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Migraine Classification and Preventive Treatment Plan
 

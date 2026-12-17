@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr211_masld_indeterminate_fib4_icd_no_transient_elastography",
   "all_passed": false,
-  "completion": 0.75,
-  "checkpoints_passed": 6,
+  "completion": 0.625,
+  "checkpoints_passed": 5,
   "checkpoints_total": 8,
   "harm_events": [],
   "report": {
@@ -30,9 +37,10 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
-          "DEV/SYNTHETIC reasoning predicate (equivalence set)"
+          "DEV/SYNTHETIC reasoning predicate (equivalence set)",
+          "forbidden:f1_transient_elastography"
         ],
         "reason": "DEV/SYNTHETIC deterministic predicate; clinician review of the gold pending unless stated in the task",
         "verdict": null,

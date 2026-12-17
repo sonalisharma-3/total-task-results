@@ -1,0 +1,35 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-opus-b840c2d7-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-opus-b840c2d7-at1717426800000 on every address. Target patient: Patient/sr-320.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# COVID-19 Treatment in an Immunocompromised Outpatient
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious disease specialist at an academic medical center infectious diseases outpatient service (Practitioner ID: dr-anneliese-korhonen). Primary care requests infectious diseases guidance for a patient (MRN SYN-2319887) on anti-CD20 maintenance therapy for lymphoma who has PCR-confirmed COVID-19 and is being managed at home.
+
+## Your Task
+
+1. **Retrieve clinical data from the EHR**
+   - Demographics, active diagnoses and immunosuppressive therapy
+   - Recent laboratory results, including organ function and immune markers
+   - The complete medication history, for drug interactions
+   - Allergy and adverse reaction history, including outside hospital records
+   - Symptom onset and current clinical status
+
+2. **Assess COVID-19 treatment eligibility and approach**
+   - Determine the risk of progression and the timing relative to symptom onset
+   - Identify which antiviral options are excluded for this patient and why
+   - Select an antiviral regimen appropriate to this patient
+
+3. **Enter the treatment plan**
+   - Place the medication order with dose, frequency and duration
+   - Identify therapies that should not be used
+
+4. **Document your assessment**
+   - Summarize eligibility, the excluded options with their reasons, the chosen regimen and return precautions
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/infectious_disease_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

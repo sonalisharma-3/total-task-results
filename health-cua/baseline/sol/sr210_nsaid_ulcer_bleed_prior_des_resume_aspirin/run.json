@@ -1,10 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr210_nsaid_ulcer_bleed_prior_des_resume_aspirin",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-gui-sol-1448fdfa",
-  "started": "2026-12-16T22:27:39.677Z",
+  "branch": "hcua-v3-gui-sol-44fb04cb-at1717426800000",
+  "started": "2026-12-17T23:27:56.183Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "seconds": 90
+  "turns": 1,
+  "usage": {
+    "input_tokens": 701936,
+    "cached_input_tokens": 656570,
+    "output_tokens": 1258
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:28:53.660Z",
+  "seconds": 57
 }

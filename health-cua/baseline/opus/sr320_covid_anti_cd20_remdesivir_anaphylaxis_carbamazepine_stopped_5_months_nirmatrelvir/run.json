@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr320_covid_anti_cd20_remdesivir_anaphylaxis_carbamazepine_stopped_5_months_nirmatrelvir",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-b840c2d7-at1717426800000",
+  "started": "2026-12-17T23:25:34.335Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 70,
+  "cost_usd": 1.3752148000000002,
+  "usage": {
+    "input_tokens": 82,
+    "cache_creation_input_tokens": 91693,
+    "cache_read_input_tokens": 2219814,
+    "output_tokens": 9869,
+    "output_tokens_details": {
+      "thinking_tokens": 1008
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 91693,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 979,
+        "cache_read_input_tokens": 96247,
+        "cache_creation_input_tokens": 1090,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1090
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:27:52.628Z",
+  "seconds": 138
+}
