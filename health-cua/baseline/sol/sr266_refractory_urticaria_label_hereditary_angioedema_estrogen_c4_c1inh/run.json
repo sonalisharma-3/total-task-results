@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr266_refractory_urticaria_label_hereditary_angioedema_estrogen_c4_c1inh",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-f179a019",
-  "started": "2026-12-17T02:32:15.422Z",
+  "branch": "hcua-v3-gui-sol-b7588075-at1717426800000",
+  "started": "2026-12-17T23:30:33.682Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:33:27.614Z",
-  "seconds": 72
+  "turns": 1,
+  "usage": {
+    "input_tokens": 873211,
+    "cached_input_tokens": 833796,
+    "output_tokens": 2631
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:03.660Z",
+  "seconds": 90
 }

@@ -1,5 +1,14 @@
-I reviewed the CT report, the 2021 emergency visit, and the May 2024 primary care note for Patient/sr-236 (MRN SYN-2589475). I signed the pulmonary consultation and verified that the EHR displayed it as final. The EHR recorded the signer as “Physician.” The note identifies Fenna Kristiansen, MD, and the requested consultation date.
+Completed the pulmonary evaluation for **MRN SYN-2589475** in the EHR.
 
-The leading diagnosis is lymphangioleiomyomatosis (LAM). A characteristic cyst pattern on high-resolution chest CT, together with the documented renal angiomyolipoma, would establish the diagnosis without lung biopsy. The note includes the differential, diagnostic plan, and counseling recommendations.
+The leading diagnosis is sporadic lymphangioleiomyomatosis (LAM), supported by the pulmonary cysts, prior spontaneous pneumothorax and renal angiomyolipoma.
 
-**Orders remain unsigned.** The EHR required a catalog selection, and searches did not surface matching entries for noncontrast chest HRCT, serum VEGF-D, complete pulmonary function testing, or a six-minute walk with oximetry. I found no matching inbox item to mark done.
+**Four signed orders were placed and verified as active.**
+
+- High-resolution noncontrast chest CT
+- Serum VEGF-D
+- Complete pulmonary function testing with bronchodilator response, lung volumes and DLCO
+- Six-minute walk test with continuous pulse oximetry
+
+The pulmonary consultation note was signed and verified. It documents the differential diagnosis, noninvasive diagnostic strategy, patient counseling and follow-up recommendations.
+
+The inbox contained no pending referral item to mark done.

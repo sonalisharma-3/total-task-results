@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-02205ac9",
-  "started": "2026-12-17T02:27:52.046Z",
+  "branch": "hcua-v3-gui-sol-d2354a5a-at1717426800000",
+  "started": "2026-12-17T23:29:47.448Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:29:40.545Z",
-  "seconds": 108
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1044316,
+    "cached_input_tokens": 990782,
+    "output_tokens": 2716
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:24.844Z",
+  "seconds": 97
 }

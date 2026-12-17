@@ -1,8 +1,21 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_iron_status_assessment": "FAILED",
+    "test_checkpoint_cp3_iron_supplementation_decision": "FAILED",
+    "test_checkpoint_cp4_hemolysis_workup_order": "FAILED",
+    "test_checkpoint_cp5_b12_order": "FAILED",
+    "test_checkpoint_cp6_monitoring_plan": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
   "task": "pregnancy_anemia_thalassemia",
   "all_passed": false,
   "completion": 0,
   "checkpoints_passed": 0,
   "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_b12_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_monitoring_plan - TypeError...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - TypeError: ...\n7 failed in 0.36s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_iron_status_assessment - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_iron_supplementation_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp4_hemolysis_workup_order - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_b12_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_monitoring_plan - TypeError...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - TypeError: ...\n============================== 7 failed in 1.54s ==============================="
 }

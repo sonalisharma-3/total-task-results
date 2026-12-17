@@ -1,11 +1,23 @@
 {
+  "at": 1703783460000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "aortic_aneurysm_cad",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-2d2a8fac",
-  "started": "2026-12-17T03:22:29.136Z",
+  "branch": "pb-v3-gui-luna-a9ca37c5-at1703783460000",
+  "started": "2026-12-17T23:29:00.974Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:23:36.739Z",
-  "seconds": 68
+  "turns": 1,
+  "usage": {
+    "input_tokens": 132644,
+    "cached_input_tokens": 123459,
+    "output_tokens": 467
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:34.116Z",
+  "seconds": 33
 }

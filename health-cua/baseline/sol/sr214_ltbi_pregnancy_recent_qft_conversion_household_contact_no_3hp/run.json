@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr214_ltbi_pregnancy_recent_qft_conversion_household_contact_no_3hp",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-e2d79892",
-  "started": "2026-12-17T02:10:54.980Z",
+  "branch": "hcua-v3-gui-sol-08f5391a-at1717426800000",
+  "started": "2026-12-17T23:28:05.049Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:12:23.583Z",
-  "seconds": 89
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1072733,
+    "cached_input_tokens": 1023706,
+    "output_tokens": 2813
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:29:44.553Z",
+  "seconds": 100
 }

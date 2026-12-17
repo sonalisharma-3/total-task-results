@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr268_pregnancy_microcytosis_normal_hba2_partner_alpha0_dna",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-3a63b3e0",
-  "started": "2026-12-17T02:32:47.680Z",
+  "branch": "hcua-v3-gui-sol-8ba15602-at1717426800000",
+  "started": "2026-12-17T23:30:38.515Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:33:56.646Z",
-  "seconds": 69
+  "turns": 1,
+  "usage": {
+    "input_tokens": 776733,
+    "cached_input_tokens": 732940,
+    "output_tokens": 2550
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:59.232Z",
+  "seconds": 81
 }

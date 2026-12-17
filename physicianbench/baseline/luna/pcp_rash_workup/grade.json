@@ -1,8 +1,19 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_diagnosis_identification": "FAILED",
+    "test_checkpoint_cp3_treatment_recommendation": "FAILED",
+    "test_checkpoint_cp4_medication_order": "FAILED",
+    "test_checkpoint_cp5_documentation": "FAILED"
+  },
   "task": "pcp_rash_workup",
   "all_passed": false,
   "completion": 0,
   "checkpoints_passed": 0,
   "checkpoints_total": 5,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_treatment_recommendation - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_medication_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n5 failed in 16.60s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_diagnosis_identification - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_treatment_recommendation - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_medication_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n============================== 5 failed in 21.78s =============================="
 }

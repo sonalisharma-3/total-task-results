@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr303_hypertrophic_osteoarthropathy_clubbing_periostitis_ct_before_dmard",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-c9b34e40",
-  "started": "2026-12-17T02:44:41.620Z",
+  "branch": "hcua-v3-gui-sol-3d3c7753-at1717426800000",
+  "started": "2026-12-17T23:31:33.152Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:46:19.183Z",
-  "seconds": 98
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1587743,
+    "cached_input_tokens": 1521751,
+    "output_tokens": 2589
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:08.215Z",
+  "seconds": 95
 }

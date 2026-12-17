@@ -1,11 +1,23 @@
 {
+  "at": 1690095600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "pregnancy_anemia_thalassemia",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-0324f269",
-  "started": "2026-12-17T04:02:47.362Z",
+  "branch": "pb-v3-gui-luna-6774a8e0-at1690095600000",
+  "started": "2026-12-17T23:29:00.873Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:05:23.831Z",
-  "seconds": 156
+  "turns": 1,
+  "usage": {
+    "input_tokens": 88024,
+    "cached_input_tokens": 81549,
+    "output_tokens": 348
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:23.870Z",
+  "seconds": 23
 }

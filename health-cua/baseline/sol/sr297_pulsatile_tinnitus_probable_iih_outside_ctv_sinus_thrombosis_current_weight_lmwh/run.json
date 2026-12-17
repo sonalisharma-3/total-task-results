@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr297_pulsatile_tinnitus_probable_iih_outside_ctv_sinus_thrombosis_current_weight_lmwh",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-7c3355de",
-  "started": "2026-12-17T02:42:50.468Z",
+  "branch": "hcua-v3-gui-sol-561750c6-at1717426800000",
+  "started": "2026-12-17T23:31:25.218Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:44:41.236Z",
-  "seconds": 111
+  "turns": 1,
+  "usage": {
+    "input_tokens": 922083,
+    "cached_input_tokens": 866956,
+    "output_tokens": 2508
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:53.134Z",
+  "seconds": 88
 }

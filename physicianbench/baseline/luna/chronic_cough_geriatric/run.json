@@ -1,11 +1,23 @@
 {
+  "at": 1644393600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "chronic_cough_geriatric",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-3a9863d2",
-  "started": "2026-12-17T03:28:00.206Z",
+  "branch": "pb-v3-gui-luna-135b9542-at1644393600000",
+  "started": "2026-12-17T23:28:59.608Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:30:21.653Z",
-  "seconds": 141
+  "turns": 1,
+  "usage": {
+    "input_tokens": 151616,
+    "cached_input_tokens": 140481,
+    "output_tokens": 474
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:34.206Z",
+  "seconds": 35
 }

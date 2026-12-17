@@ -1,8 +1,22 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_dxa_interpretation": "FAILED",
+    "test_checkpoint_cp3_risk_factors": "FAILED",
+    "test_checkpoint_cp4_pharmacotherapy_decision": "FAILED",
+    "test_checkpoint_cp5_agent_selection": "FAILED",
+    "test_checkpoint_cp6_antiresorptive_order": "FAILED",
+    "test_checkpoint_cp7_followup_dxa_order": "FAILED",
+    "test_checkpoint_cp8_documentation": "FAILED"
+  },
   "task": "aromatase_inhibitor_bone_loss",
   "all_passed": false,
-  "completion": 0.125,
-  "checkpoints_passed": 1,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 8,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp6_antiresorptive_order - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_followup_dxa_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n7 failed, 1 passed in 60.01s (0:01:00)"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_dxa_interpretation - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_risk_factors - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pharmacotherapy_decision - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_agent_selection - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_antiresorptive_order - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_followup_dxa_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n============================== 8 failed in 20.26s =============================="
 }

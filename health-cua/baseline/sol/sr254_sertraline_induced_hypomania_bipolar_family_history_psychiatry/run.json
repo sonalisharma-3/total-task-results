@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr254_sertraline_induced_hypomania_bipolar_family_history_psychiatry",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-924c3636",
-  "started": "2026-12-17T02:29:40.072Z",
+  "branch": "hcua-v3-gui-sol-37685bbb-at1717426800000",
+  "started": "2026-12-17T23:30:00.656Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:31:13.202Z",
-  "seconds": 93
+  "turns": 1,
+  "usage": {
+    "input_tokens": 928290,
+    "cached_input_tokens": 880917,
+    "output_tokens": 2012
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:15.266Z",
+  "seconds": 75
 }

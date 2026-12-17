@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr264_covid_autoimmune_hepatitis_child_pugh_c_no_nirmatrelvir",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-1812e197",
-  "started": "2026-12-17T02:32:01.174Z",
+  "branch": "hcua-v3-gui-sol-0e87b8d7-at1717426800000",
+  "started": "2026-12-17T23:30:28.147Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:33:31.380Z",
-  "seconds": 90
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1376125,
+    "cached_input_tokens": 1317780,
+    "output_tokens": 2769
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:09.018Z",
+  "seconds": 101
 }

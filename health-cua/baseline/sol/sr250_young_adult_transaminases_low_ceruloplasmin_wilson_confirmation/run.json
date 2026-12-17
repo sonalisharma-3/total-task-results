@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr250_young_adult_transaminases_low_ceruloplasmin_wilson_confirmation",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-ee39dcbc",
-  "started": "2026-12-17T02:28:16.688Z",
+  "branch": "hcua-v3-gui-sol-d7a58327-at1717426800000",
+  "started": "2026-12-17T23:29:51.110Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:30:01.268Z",
-  "seconds": 105
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1043600,
+    "cached_input_tokens": 985058,
+    "output_tokens": 2630
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:32.798Z",
+  "seconds": 102
 }

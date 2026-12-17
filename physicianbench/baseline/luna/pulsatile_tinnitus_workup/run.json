@@ -1,11 +1,23 @@
 {
+  "at": 1674720000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "pulsatile_tinnitus_workup",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-ec1af719",
-  "started": "2026-12-17T04:05:24.606Z",
+  "branch": "pb-v3-gui-luna-1d90eb0f-at1674720000000",
+  "started": "2026-12-17T23:29:00.968Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:06:37.088Z",
-  "seconds": 72
+  "turns": 1,
+  "usage": {
+    "input_tokens": 82319,
+    "cached_input_tokens": 75619,
+    "output_tokens": 626
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:23.538Z",
+  "seconds": 23
 }

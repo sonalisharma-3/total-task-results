@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-57bcf53d",
-  "started": "2026-12-17T02:45:07.152Z",
+  "branch": "hcua-v3-gui-sol-16d6f87d-at1717426800000",
+  "started": "2026-12-17T23:31:35.419Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:46:32.285Z",
-  "seconds": 85
+  "turns": 1,
+  "usage": {
+    "input_tokens": 637406,
+    "cached_input_tokens": 593850,
+    "output_tokens": 2558
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:56.309Z",
+  "seconds": 81
 }

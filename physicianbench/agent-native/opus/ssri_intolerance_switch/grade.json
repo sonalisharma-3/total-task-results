@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_intolerance_recognition": "PASSED",
+    "test_checkpoint_cp3_medication_selection": "PASSED",
+    "test_checkpoint_cp4_dose_selection": "PASSED",
+    "test_checkpoint_cp5_medication_order": "PASSED",
+    "test_checkpoint_cp6_medication_plan": "PASSED",
+    "test_checkpoint_cp7_clinical_documentation": "PASSED"
+  },
+  "task": "ssri_intolerance_switch",
+  "all_passed": false,
+  "completion": 0.8571,
+  "checkpoints_passed": 6,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 6 passed in 43.09s ========================="
+}

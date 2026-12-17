@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr296_depression_after_sertraline_child_pugh_b_cirrhosis_no_duloxetine",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-19f4cdc2",
-  "started": "2026-12-17T02:42:42.078Z",
+  "branch": "hcua-v3-gui-sol-6b11249b-at1717426800000",
+  "started": "2026-12-17T23:31:24.791Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:44:23.602Z",
-  "seconds": 102
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1145383,
+    "cached_input_tokens": 1088981,
+    "output_tokens": 3396
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:08.907Z",
+  "seconds": 104
 }

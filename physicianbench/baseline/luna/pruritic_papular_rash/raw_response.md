@@ -1,18 +1,7 @@
-The signed progress note is saved in the EHR for MRN8121374291. The medication composer rejected free text and I could not complete a formulary selection, so **no medication prescription was placed**.
+I could not complete the chart review or save the clinical note. The EHR remained on “Loading…” after I searched for MRN8121374291, so I couldn’t verify the patient’s demographics, medications, allergies, or history, or place an order.
 
-## Clinical assessment
+Based on the supplied history alone, the differential includes arthropod bites (including fleas or mites associated with the dog), allergic or contact dermatitis related to outdoor exposure, papular urticaria, and scabies. Scabies should be considered because the itch is severe and the rash is spreading, though the ankle onset and lack of household symptoms do not confirm it. The chart and an exam—especially inspection for burrows and involvement of finger webs, wrists, waistline, and other typical sites—are needed before deciding whether empiric permethrin is appropriate.
 
-45-year-old woman with one week of constant, severe itch and papules that began on both ankles and spread up the legs and to the back. She has been caring for a dog; cherry blossoms are blooming near her home. No household contacts have a similar rash. Diphenhydramine has not helped. Her prior stress-related upper-back and chest rashes feel different to her.
+Symptomatic options include a nonsedating oral antihistamine and soothing topical measures; a topical corticosteroid may help localized inflammation if the exam supports dermatitis. Diphenhydramine has not helped, so review its use and sedation risk. I can’t safely select or prescribe a medication without the chart review and clinical examination.
 
-The chart lists trazodone 50 mg (duplicate entries, one at bedtime), naproxen 500 mg, an oral contraceptive, and senna 8.6 mg (duplicate entries). Allergies are not recorded. Relevant history includes insomnia, obstructive sleep apnea, fatigue/hypersomnia, elevated blood pressure readings without established hypertension, irregular menses/abnormal uterine bleeding, uterine leiomyoma, cervical dysplasia, and constipation. No current vitals or rash examination findings were available; the most recent charted temperature was 97.04°F on 2023-04-18.
-
-The leading possibility is arthropod bites or papular urticaria, including flea exposure associated with the dog. Allergic or contact dermatitis, including seasonal plant exposure, is also possible. Scabies should remain in the differential because of the intense itch and distribution, but is less likely given no household spread and no reported burrows or typical web-space, wrist, waistline, or genital involvement. Those features and whether itching is worse at night need directed history and examination. Stress-related rash is less likely because this feels different from her usual episodes. Other insect bites and, less likely, folliculitis are also considered.
-
-## Management plan
-
-- For itch, recommend cetirizine 10 mg by mouth once daily as needed. Because trazodone may add to drowsiness, use caution with driving if sedated and avoid combining with diphenhydramine or other sedatives.
-- For localized inflamed lesions, recommend triamcinolone 0.1% cream in a thin layer twice daily for up to seven days. Avoid the face, groin, axillae, and broken or infected skin.
-- Use cool compresses and bland emollient; avoid hot showers and scratching, and keep nails short.
-- Check the dog for fleas and arrange veterinary treatment if indicated; wash recently used bedding and clothing and vacuum upholstered areas. Avoid suspected plant or animal triggers and use protective clothing outdoors.
-- Defer empiric permethrin unless examination or progression raises suspicion for scabies. If typical findings or close-contact exposure support scabies, treat the patient and close household contacts simultaneously with permethrin 5% overnight, repeat in seven days, and hot-wash/dry linens and clothing or seal them for 72 hours.
-- Reassess in one week if not improving, or sooner for rapid spread, severe pain, fever, pus, facial swelling, mucosal involvement, breathing difficulty, or new household cases. For persistent or atypical rash, perform a focused skin examination and consider scraping or dermatology referral.
+No EHR note or `/workspace/output/clinical_note.txt` was saved.

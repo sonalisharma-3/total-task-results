@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr336_covid_rituximab_amiodarone_active_no_ritonavir_simvastatin_cap_hypogammaglobulinemia_giop",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-4cb04246-at1717426800000",
+  "started": "2026-12-17T23:26:41.242Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 75,
+  "cost_usd": 3.105826599999999,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 136151,
+    "cache_read_input_tokens": 6630453,
+    "output_tokens": 34504,
+    "output_tokens_details": {
+      "thinking_tokens": 5817
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 136151,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1265,
+        "cache_read_input_tokens": 171096,
+        "cache_creation_input_tokens": 4251,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4251
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:32:27.555Z",
+  "seconds": 346
+}

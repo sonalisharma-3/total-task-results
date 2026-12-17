@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_eosinophilia_assessment": "FAILED",
+    "test_checkpoint_cp3_schistosomiasis_workup": "FAILED",
+    "test_checkpoint_cp4_urine_op_order": "FAILED",
+    "test_checkpoint_cp5_schistosoma_serology_order": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
   "task": "travel_parasitic_infection",
   "all_passed": false,
   "completion": 0,
   "checkpoints_passed": 0,
   "checkpoints_total": 6,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_urine_op_order - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_schistosoma_serology_order\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n6 failed in 44.71s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_eosinophilia_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_schistosomiasis_workup - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_urine_op_order - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_schistosoma_serology_order\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 9.22s ==============================="
 }

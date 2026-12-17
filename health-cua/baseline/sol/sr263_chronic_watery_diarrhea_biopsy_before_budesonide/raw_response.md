@@ -1,3 +1,10 @@
-I signed and verified the GI assessment for Soraya Kihn (MRN SYN-7953087) and sent her a portal message with interim symptom guidance. The note identifies microscopic colitis as the leading diagnosis and documents deferring budesonide until biopsies are obtained.
+Completed the chronic diarrhea evaluation for patient **SYN-7953087**.
 
-The diagnostic colonoscopy with right- and left-colon biopsies remains **unordered**. The EHR order catalog returned no colonoscopy option and rejected free-text entry. The inbox showed zero items, so there was no item to mark done.
+- Signed an urgent colonoscopy order with right and left colon biopsies to evaluate suspected microscopic colitis and inflammatory bowel disease.
+- Signed the gastroenterology assessment and management note.
+- Discontinued ibuprofen and reviewed other potentially contributing medications.
+- Sent the patient a treatment response with interim symptom management, an expedited evaluation plan, and return precautions.
+
+Budesonide was deferred pending diagnostic biopsies.
+
+Verified the persisted order, signed note, and sent message. The inbox was empty, with no item available to mark done.

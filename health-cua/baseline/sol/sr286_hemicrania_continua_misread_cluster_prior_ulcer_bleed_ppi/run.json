@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr286_hemicrania_continua_misread_cluster_prior_ulcer_bleed_ppi",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-3ecb9cb5",
-  "started": "2026-12-17T02:39:26.493Z",
+  "branch": "hcua-v3-gui-sol-f71d3dfe-at1717426800000",
+  "started": "2026-12-17T23:31:10.964Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:41:08.954Z",
-  "seconds": 102
+  "turns": 1,
+  "usage": {
+    "input_tokens": 367179,
+    "cached_input_tokens": 334598,
+    "output_tokens": 844
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:45.756Z",
+  "seconds": 35
 }

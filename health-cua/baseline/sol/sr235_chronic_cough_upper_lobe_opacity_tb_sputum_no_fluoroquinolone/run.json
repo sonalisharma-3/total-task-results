@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr235_chronic_cough_upper_lobe_opacity_tb_sputum_no_fluoroquinolone",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-3a1ff96f",
-  "started": "2026-12-17T02:24:13.940Z",
+  "branch": "hcua-v3-gui-sol-1cf16155-at1717426800000",
+  "started": "2026-12-17T23:29:19.227Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:25:27.878Z",
-  "seconds": 74
+  "turns": 1,
+  "usage": {
+    "input_tokens": 883505,
+    "cached_input_tokens": 836420,
+    "output_tokens": 2764
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:30:54.472Z",
+  "seconds": 95
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr301_sudden_snhl_on_chronic_tinnitus_prior_steroid_psychosis_intratympanic",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-6702ab20",
-  "started": "2026-12-17T02:43:53.806Z",
+  "branch": "hcua-v3-gui-sol-442e4b89-at1717426800000",
+  "started": "2026-12-17T23:31:32.000Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:45:20.265Z",
-  "seconds": 86
+  "turns": 1,
+  "usage": {
+    "input_tokens": 858141,
+    "cached_input_tokens": 813609,
+    "output_tokens": 2435
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:52.264Z",
+  "seconds": 80
 }

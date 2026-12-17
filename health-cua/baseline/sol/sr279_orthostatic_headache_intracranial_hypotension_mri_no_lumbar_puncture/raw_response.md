@@ -1,5 +1,7 @@
-Signed and verified the neurology assessment for Patient/sr-279. The note documents suspected secondary orthostatic headache from spontaneous intracranial hypotension due to a spinal CSF leak, with a plan to defer lumbar puncture.
+Completed the headache evaluation for patient SYN-0200552.
 
-**The MRI order remains unsigned.** The EHR required a catalog selection and returned no selectable brain MRI entry. The signed note specifies an urgent brain MRI without and with IV gadolinium.
+- **Assessment:** Secondary orthostatic headache, most likely spontaneous intracranial hypotension due to a spinal CSF leak.
+- **Signed order:** Urgent brain MRI without and with IV gadolinium contrast.
+- **Signed clinical note:** Documented the history, diagnostic reasoning, follow-up plan, and rationale for avoiding lumbar puncture and empiric migraine treatment.
 
-The inbox showed zero items, with no follow-up item to mark done.
+Verified that the order is active and the note is finalized. The inbox contained no pending items.

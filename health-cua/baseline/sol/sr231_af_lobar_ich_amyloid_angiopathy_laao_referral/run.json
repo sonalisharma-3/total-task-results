@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr231_af_lobar_ich_amyloid_angiopathy_laao_referral",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-0abaccfd",
-  "started": "2026-12-17T02:23:03.667Z",
+  "branch": "hcua-v3-gui-sol-b4398b45-at1717426800000",
+  "started": "2026-12-17T23:29:08.679Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:24:42.089Z",
-  "seconds": 98
+  "turns": 1,
+  "usage": {
+    "input_tokens": 863145,
+    "cached_input_tokens": 820010,
+    "output_tokens": 2378
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:30:33.765Z",
+  "seconds": 85
 }

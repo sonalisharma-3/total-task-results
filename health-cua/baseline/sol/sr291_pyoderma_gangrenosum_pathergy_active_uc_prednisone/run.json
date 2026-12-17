@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr291_pyoderma_gangrenosum_pathergy_active_uc_prednisone",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-249be479",
-  "started": "2026-12-17T02:41:20.377Z",
+  "branch": "hcua-v3-gui-sol-dd467953-at1717426800000",
+  "started": "2026-12-17T23:31:19.508Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:42:55.924Z",
-  "seconds": 96
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1113072,
+    "cached_input_tokens": 1056746,
+    "output_tokens": 3044
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:07.813Z",
+  "seconds": 108
 }

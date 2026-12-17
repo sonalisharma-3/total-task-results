@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-mac-gui-sol-74fd3d90",
-  "started": "2026-12-17T01:36:53.455Z",
+  "branch": "hcua-v3-gui-sol-8b41effc-at1717426800000",
+  "started": "2026-12-17T23:27:59.802Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T01:38:38.335Z",
-  "seconds": 105
+  "turns": 1,
+  "usage": {
+    "input_tokens": 864147,
+    "cached_input_tokens": 808864,
+    "output_tokens": 3152
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:29:46.721Z",
+  "seconds": 107
 }

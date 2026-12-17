@@ -1,3 +1,5 @@
-Signed and verified the visit note for Patient/sr-349. The biopsy addendum confirmed **collagenous colitis**. I discontinued lansoprazole as a possible contributor and verified the discontinued status. The note confirms her current unboosted Biktarvy regimen and documents the budesonide interaction review.
+I located the correct patient and confirmed biopsy-proven **collagenous colitis**. The May 29 pathology addendum documents a subepithelial collagen band measuring up to 24 µm in both right and left colon biopsies.
 
-I placed a CMP order. Order entry remains incomplete. The EHR formulary search returned no selectable budesonide or potassium chloride product. The ECG, celiac serologies, and repeat electrolyte testing for June 5 were documented in the plan but were not ordered or scheduled. The physician inbox showed zero items.
+The chart lists bictegravir/emtricitabine/tenofovir alafenamide, lansoprazole, and loperamide as active medications.
+
+**The visit remains incomplete.** I did not finish reviewing the laboratory results or HIV clinic note, place signed orders, discontinue medication, sign the visit note, or verify persistence.

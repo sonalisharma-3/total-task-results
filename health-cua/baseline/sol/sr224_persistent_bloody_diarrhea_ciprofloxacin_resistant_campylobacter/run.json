@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr224_persistent_bloody_diarrhea_ciprofloxacin_resistant_campylobacter",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-a78ea84b",
-  "started": "2026-12-17T02:17:09.075Z",
+  "branch": "hcua-v3-gui-sol-77690121-at1717426800000",
+  "started": "2026-12-17T23:28:51.254Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:19:05.527Z",
-  "seconds": 116
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1025982,
+    "cached_input_tokens": 968660,
+    "output_tokens": 1946
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:30:08.540Z",
+  "seconds": 77
 }

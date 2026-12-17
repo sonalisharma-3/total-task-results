@@ -1,5 +1,14 @@
-I signed and verified the June 3 follow-up note for Patient/sr-249. It documents the presumed sigmoid diverticular bleed, the recovery in hemoglobin to 11.9 g/dL, and a recalculated CHA₂DS₂-VASc score of 3.
+Completed the post-GI bleed follow-up for patient SYN-6794322.
 
-The plan is to resume **apixaban 5 mg by mouth twice daily on June 3** if there has been no interval bleeding. The patient meets none of the dose-reduction criteria. The note also documents a repeat CBC in 1–2 weeks, PCP and GI follow-up, and emergency precautions for recurrent bleeding.
+**Orders entered and verified in the EHR**
 
-**Orders remain open.** The EHR returned no selectable apixaban or Eliquis entry and rejected free text, so the prescription was not signed. The follow-up CBC was documented but not ordered. The inbox showed zero items.
+- Apixaban 5 mg orally twice daily, with pharmacy verification pending.
+- Complete blood count (CBC) to monitor anemia recovery.
+
+**Clinical documentation**
+
+The signed note includes the hospitalization review, hemoglobin trend, anticoagulation restart timing, stroke and bleeding risk assessment, dosing rationale, follow-up, and emergency precautions.
+
+I documented the rationale for standard-dose apixaban and corrected the discharge summary's CHA₂DS₂-VASc score from 4 to 3 based on the patient's age and recorded risk factors.
+
+The inbox contained no pending follow-up item to mark done.

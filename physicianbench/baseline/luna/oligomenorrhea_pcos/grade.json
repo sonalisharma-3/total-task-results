@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_rotterdam_assessment": "FAILED",
+    "test_checkpoint_cp3_workup_gap_identification": "FAILED",
+    "test_checkpoint_cp4_lab_orders": "FAILED",
+    "test_checkpoint_cp5_treatment_recommendation": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
   "task": "oligomenorrhea_pcos",
   "all_passed": false,
-  "completion": 0.5,
-  "checkpoints_passed": 3,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 6,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_workup_gap_identification\nFAILED tests/test_outputs.py::test_checkpoint_cp4_lab_orders - AssertionError...\n3 failed, 3 passed in 63.90s (0:01:03)"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_rotterdam_assessment - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_workup_gap_identification\nFAILED tests/test_outputs.py::test_checkpoint_cp4_lab_orders - AssertionError...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_treatment_recommendation - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 6 failed in 28.04s =============================="
 }

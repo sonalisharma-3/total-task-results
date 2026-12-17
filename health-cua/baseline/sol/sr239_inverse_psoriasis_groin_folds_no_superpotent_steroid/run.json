@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr239_inverse_psoriasis_groin_folds_no_superpotent_steroid",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-2b525aa9",
-  "started": "2026-12-17T02:25:10.163Z",
+  "branch": "hcua-v3-gui-sol-19369ab3-at1717426800000",
+  "started": "2026-12-17T23:29:34.270Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:26:47.731Z",
-  "seconds": 98
+  "turns": 1,
+  "usage": {
+    "input_tokens": 931581,
+    "cached_input_tokens": 879313,
+    "output_tokens": 1912
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:30:47.822Z",
+  "seconds": 74
 }

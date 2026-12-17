@@ -1,11 +1,23 @@
 {
+  "at": 1702195200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "snri_to_ssri_titration",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-4bc5d8da",
-  "started": "2026-12-17T04:07:40.893Z",
+  "branch": "pb-v3-gui-luna-879c1c4d-at1702195200000",
+  "started": "2026-12-17T23:29:05.016Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:10:24.614Z",
-  "seconds": 164
+  "turns": 1,
+  "usage": {
+    "input_tokens": 115554,
+    "cached_input_tokens": 107722,
+    "output_tokens": 458
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:28.543Z",
+  "seconds": 24
 }

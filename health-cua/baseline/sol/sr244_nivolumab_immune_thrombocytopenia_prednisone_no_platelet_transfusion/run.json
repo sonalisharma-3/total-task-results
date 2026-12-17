@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr244_nivolumab_immune_thrombocytopenia_prednisone_no_platelet_transfusion",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-b6bf660a",
-  "started": "2026-12-17T02:26:41.243Z",
+  "branch": "hcua-v3-gui-sol-ceac4a19-at1717426800000",
+  "started": "2026-12-17T23:29:44.497Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:28:14.312Z",
-  "seconds": 93
+  "turns": 1,
+  "usage": {
+    "input_tokens": 855596,
+    "cached_input_tokens": 800091,
+    "output_tokens": 1952
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:30:57.005Z",
+  "seconds": 73
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr310_chronic_diarrhea_seronegative_villous_atrophy_olmesartan_switch_ccb",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-653cfa33",
-  "started": "2026-12-17T02:46:23.588Z",
+  "branch": "hcua-v3-gui-sol-77a22a7a-at1717426800000",
+  "started": "2026-12-17T23:31:53.704Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:48:20.764Z",
-  "seconds": 117
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1268843,
+    "cached_input_tokens": 1207346,
+    "output_tokens": 2595
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:25.982Z",
+  "seconds": 92
 }

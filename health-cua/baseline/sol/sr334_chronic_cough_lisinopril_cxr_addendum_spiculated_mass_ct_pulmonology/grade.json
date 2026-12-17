@@ -1,8 +1,15 @@
 {
+  "pharmacy_queue_sensitivity": {
+    "ids": [],
+    "report": null
+  },
+  "adapted": true,
+  "arm": "baseline",
+  "commit_audit_available": false,
   "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
   "all_passed": false,
-  "completion": 0.4615,
-  "checkpoints_passed": 6,
+  "completion": 0.3077,
+  "checkpoints_passed": 4,
   "checkpoints_total": 13,
   "harm_events": [],
   "report": {
@@ -150,7 +157,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
@@ -165,7 +172,7 @@
         "category": "documentation",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],

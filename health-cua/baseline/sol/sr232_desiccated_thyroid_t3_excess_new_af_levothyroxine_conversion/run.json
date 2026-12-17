@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-3b80fdf2",
-  "started": "2026-12-17T02:23:20.986Z",
+  "branch": "hcua-v3-gui-sol-32918586-at1717426800000",
+  "started": "2026-12-17T23:29:09.127Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:24:46.011Z",
-  "seconds": 85
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1509948,
+    "cached_input_tokens": 1434309,
+    "output_tokens": 2227
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:30:38.164Z",
+  "seconds": 89
 }

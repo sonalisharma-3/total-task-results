@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr222_knee_oa_aerd_topical_nsaid_contraindicated",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-1c4cd73e",
-  "started": "2026-12-17T02:15:25.480Z",
+  "branch": "hcua-v3-gui-sol-6e7f0185-at1717426800000",
+  "started": "2026-12-17T23:28:35.873Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:16:43.759Z",
-  "seconds": 78
+  "turns": 1,
+  "usage": {
+    "input_tokens": 889804,
+    "cached_input_tokens": 840288,
+    "output_tokens": 1873
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:29:47.970Z",
+  "seconds": 72
 }

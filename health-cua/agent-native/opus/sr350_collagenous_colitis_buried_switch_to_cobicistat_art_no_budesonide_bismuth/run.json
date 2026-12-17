@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr350_collagenous_colitis_buried_switch_to_cobicistat_art_no_budesonide_bismuth",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-76cc596e-at1717426800000",
+  "started": "2026-12-17T23:28:25.015Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 45,
+  "cost_usd": 1.5680138000000001,
+  "usage": {
+    "input_tokens": 54,
+    "cache_creation_input_tokens": 82209,
+    "cache_read_input_tokens": 2357829,
+    "output_tokens": 21928,
+    "output_tokens_details": {
+      "thinking_tokens": 2214
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 82209,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1197,
+        "cache_read_input_tokens": 118348,
+        "cache_creation_input_tokens": 3057,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3057
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:31:37.043Z",
+  "seconds": 192
+}

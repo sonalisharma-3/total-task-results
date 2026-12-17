@@ -1,11 +1,23 @@
 {
+  "at": 1637946900000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "osteoarthritis_nsaid_intolerant",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-41fe1ad0",
-  "started": "2026-12-17T03:56:51.459Z",
+  "branch": "pb-v3-gui-luna-2e2100b3-at1637946900000",
+  "started": "2026-12-17T23:29:00.535Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:58:52.278Z",
-  "seconds": 121
+  "turns": 1,
+  "usage": {
+    "input_tokens": 137387,
+    "cached_input_tokens": 127515,
+    "output_tokens": 525
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:32.473Z",
+  "seconds": 32
 }

@@ -1,3 +1,5 @@
-Signed the June 3 results note for MRN SYN-1853106 and verified that the CBC and CMP orders were active. The note documents suspected chronic hepatitis B with elevated liver cancer risk, the need for prompt multiphasic MRI to characterize the 1.8 cm liver lesion, and surgical evaluation of the confirmed 16 × 11 mm sessile gallbladder polyp.
+I located the correct patient and reviewed the laboratory trends and ultrasound addendum.
 
-The MRI, additional labs, and hepatology and general surgery referrals remain unsigned. The EHR rejected the MRI entry and no imaging appointment was booked. I verified that the care coordination task listing the outstanding work appeared in the inbox and left it open. The EHR recorded the CBC and CMP under its current system date, December 17, 2026.
+The addendum confirms a **16 × 11 mm sessile gallbladder polyp**, which warrants surgical referral for consideration of cholecystectomy.
+
+The task remains incomplete. I did not finish reviewing the outside records or liver lesion report, place signed orders, schedule follow-up imaging, sign the visit note, or mark the inbox item done.

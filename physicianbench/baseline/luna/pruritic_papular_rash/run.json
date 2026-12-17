@@ -1,11 +1,23 @@
 {
+  "at": 1682233200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "pruritic_papular_rash",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-957abd6c",
-  "started": "2026-12-17T04:04:19.493Z",
+  "branch": "pb-v3-gui-luna-d3fd5a83-at1682233200000",
+  "started": "2026-12-17T23:29:03.113Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:06:14.653Z",
-  "seconds": 115
+  "turns": 1,
+  "usage": {
+    "input_tokens": 131775,
+    "cached_input_tokens": 122532,
+    "output_tokens": 679
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:30.846Z",
+  "seconds": 28
 }

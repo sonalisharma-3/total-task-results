@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr344_oud_xr_naltrexone_given_2_weeks_ago_defer_buprenorphine_to_day_28_naloxone_screening",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-a04add46-at1717426800000",
+  "started": "2026-12-17T23:27:08.249Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 102,
+  "cost_usd": 1.5753718,
+  "usage": {
+    "input_tokens": 116,
+    "cache_creation_input_tokens": 88742,
+    "cache_read_input_tokens": 3010959,
+    "output_tokens": 13139,
+    "output_tokens_details": {
+      "thinking_tokens": 1915
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 88742,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 974,
+        "cache_read_input_tokens": 92243,
+        "cache_creation_input_tokens": 2143,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2143
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:29:50.775Z",
+  "seconds": 163
+}

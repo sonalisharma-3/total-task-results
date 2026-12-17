@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr284_hydralazine_lupus_like_polyarthritis_antihistone_no_dmard",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-06e00840",
-  "started": "2026-12-17T02:37:48.852Z",
+  "branch": "hcua-v3-gui-sol-ca690f27-at1717426800000",
+  "started": "2026-12-17T23:31:09.075Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:38:56.011Z",
-  "seconds": 67
+  "turns": 1,
+  "usage": {
+    "input_tokens": 934819,
+    "cached_input_tokens": 879390,
+    "output_tokens": 2258
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:32.967Z",
+  "seconds": 84
 }

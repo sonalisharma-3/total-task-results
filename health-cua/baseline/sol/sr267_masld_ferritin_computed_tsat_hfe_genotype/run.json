@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr267_masld_ferritin_computed_tsat_hfe_genotype",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-ad905c50",
-  "started": "2026-12-17T02:32:33.630Z",
+  "branch": "hcua-v3-gui-sol-4e298a7b-at1717426800000",
+  "started": "2026-12-17T23:30:34.114Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:33:43.472Z",
-  "seconds": 70
+  "turns": 1,
+  "usage": {
+    "input_tokens": 719673,
+    "cached_input_tokens": 677576,
+    "output_tokens": 2304
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:51.560Z",
+  "seconds": 77
 }

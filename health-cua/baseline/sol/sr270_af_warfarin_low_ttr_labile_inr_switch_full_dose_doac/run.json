@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr270_af_warfarin_low_ttr_labile_inr_switch_full_dose_doac",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-318b0423",
-  "started": "2026-12-17T02:33:28.027Z",
+  "branch": "hcua-v3-gui-sol-4caa4d29-at1717426800000",
+  "started": "2026-12-17T23:30:42.545Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:34:49.803Z",
-  "seconds": 82
+  "turns": 1,
+  "usage": {
+    "input_tokens": 921645,
+    "cached_input_tokens": 867953,
+    "output_tokens": 2027
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:58.720Z",
+  "seconds": 76
 }

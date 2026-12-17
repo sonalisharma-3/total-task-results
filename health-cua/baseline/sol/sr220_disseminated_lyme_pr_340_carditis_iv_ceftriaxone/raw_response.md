@@ -1,5 +1,17 @@
-I signed and verified the assessment for Patient/sr-220. The ECG and near-syncope are consistent with symptomatic Lyme carditis with second-degree AV block and a PR interval of 340 ms. Both coinfection PCRs were negative, so no additional coinfection therapy was indicated.
+Completed the results review and entered a signed assessment and management plan for Patient/sr-220.
 
-I placed CBC and CMP orders and verified that they persisted. I also verified a STAT care coordination task requesting immediate EMS transfer for monitored admission, continuous telemetry, serial ECGs, and IV ceftriaxone. The signed note documents when to step down to oral doxycycline.
+**Assessment:** Severe symptomatic Lyme carditis with a PR interval of 340 ms, intermittent Mobitz I second-degree AV block, and presyncope. Negative co-infection testing and reassuring blood counts and liver tests support no additional co-infection treatment.
 
-The EHR did not offer matching catalog entries for ceftriaxone, ECG, or magnesium in the searches I tried. Telemetry and admission were documented in the task and note and remain unsigned as orders. Transfer and treatment are unconfirmed. I found no separate ECG inbox item to mark done and left the STAT task open.
+**Orders entered:**
+
+- Urgent hospital admission
+- Ceftriaxone 2 g IV every 24 hours
+- Hold oral doxycycline
+- Continuous cardiac telemetry
+- Serial 12-lead ECGs
+- Urgent cardiology consultation
+- CBC, comprehensive metabolic panel, magnesium and troponin
+
+The signed note documents cardiac monitoring, temporary pacing indications, and criteria for oral antibiotic step-down.
+
+The EHR confirmed eight open orders and zero unsigned notes. Ceftriaxone awaits pharmacy verification. The inbox displayed zero items, so no item was available to mark done. Actual hospital transfer and medication administration remain unconfirmed.

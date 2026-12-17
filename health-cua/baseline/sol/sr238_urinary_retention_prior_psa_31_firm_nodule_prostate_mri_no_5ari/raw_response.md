@@ -1,5 +1,18 @@
-I signed and verified the urology assessment for Patient/sr-238. The PSA of 31 ng/mL before retention or instrumentation and the hard left prostate nodule warrant expedited evaluation for prostate cancer. Benign enlargement may contribute to obstruction but does not adequately explain these findings.
+Completed the urology assessment for patient **SYN-2395614** and verified that the clinical note and six signed orders persisted in the EHR.
 
-The signed note documents prostate MRI followed by biopsy, repeat PSA after recovery from retention, and a supervised voiding trial with postvoid residual measurement. It also documents continuing tamsulosin 0.4 mg daily and maintaining Foley drainage until the trial. No medication was added.
+**Assessment:** The markedly elevated PSA predating urinary retention and the hard prostatic nodule raise substantial suspicion for prostate cancer.
 
-The diagnostic orders remain unsigned. The EHR catalogue did not surface a matching prostate MRI or PSA entry, and it rejected a free-text MRI order. The inbox showed zero items, so there was no item available to mark done.
+**Signed orders**
+
+- Multiparametric prostate MRI
+- Prostate biopsy
+- Whole-body bone scan
+- CT abdomen and pelvis with contrast
+- Repeat total PSA
+- Voiding trial with postvoid residual measurement
+
+Continue tamsulosin 0.4 mg daily. Defer additional medication pending diagnostic evaluation.
+
+The signed consultation note includes catheter management, follow-up timing and emergency return precautions.
+
+The inbox showed zero pending items.

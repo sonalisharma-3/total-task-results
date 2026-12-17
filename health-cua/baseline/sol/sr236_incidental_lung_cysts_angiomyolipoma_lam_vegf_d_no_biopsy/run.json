@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr236_incidental_lung_cysts_angiomyolipoma_lam_vegf_d_no_biopsy",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-642ce587",
-  "started": "2026-12-17T02:24:32.992Z",
+  "branch": "hcua-v3-gui-sol-f35cbb15-at1717426800000",
+  "started": "2026-12-17T23:29:19.938Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:26:01.876Z",
-  "seconds": 89
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1139866,
+    "cached_input_tokens": 1098881,
+    "output_tokens": 2937
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:10.611Z",
+  "seconds": 111
 }

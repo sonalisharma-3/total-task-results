@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr234_solid_hepatic_lesion_on_combined_ocp_mri_no_estrogen",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-5700e54d",
-  "started": "2026-12-17T02:23:59.304Z",
+  "branch": "hcua-v3-gui-sol-69ff02cc-at1717426800000",
+  "started": "2026-12-17T23:29:16.513Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:25:42.410Z",
-  "seconds": 103
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1366583,
+    "cached_input_tokens": 1311309,
+    "output_tokens": 3779
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:19.571Z",
+  "seconds": 123
 }

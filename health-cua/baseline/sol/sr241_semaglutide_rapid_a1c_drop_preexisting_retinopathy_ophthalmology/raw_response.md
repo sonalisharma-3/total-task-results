@@ -1,5 +1,11 @@
-Signed and verified the diabetes reassessment note for Patient/sr-241. A1c improved from 11.3% to 6.4%. The plan continues semaglutide 1 mg weekly and metformin 1,000 mg twice daily, defers escalation to semaglutide 2 mg, and calls for repeat A1c in about three months.
+Completed the diabetes reassessment for **Patient/sr-241 (SYN-9785914)**.
 
-Created and verified an urgent care coordination task for same-day ophthalmology or retina evaluation of the new right-eye visual symptoms. The task remains open for outreach and appointment confirmation.
+- A1c improved from 11.3% to 8.4% to 6.4%.
+- Continued semaglutide 1 mg weekly and metformin 1,000 mg twice daily. Deferred the planned semaglutide increase.
+- Signed an urgent ophthalmology referral for new right-eye visual symptoms and possible worsening diabetic retinopathy.
+- Signed repeat A1c and urine albumin-to-creatinine ratio orders.
+- Signed and verified the clinical assessment and follow-up plan in the EHR.
 
-The EHR order catalog did not offer a selectable ophthalmology referral or A1c order, so those orders remain unsigned. No original A1c alert was available to mark done.
+All three orders were verified as active. The inbox showed zero items, so there was no available alert to mark done.
+
+Urgent ophthalmology evaluation remains pending.

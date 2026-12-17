@@ -1,0 +1,54 @@
+{
+  "at": 1699237140000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "opioid_taper_chronic_pain",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-1c3887f1-at1699237140000",
+  "started": "2026-12-17T23:28:20.761Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 22,
+  "cost_usd": 1.4134222,
+  "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 97932,
+    "cache_read_input_tokens": 1231311,
+    "output_tokens": 19180,
+    "output_tokens_details": {
+      "thinking_tokens": 2644
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 97932,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3927,
+        "cache_read_input_tokens": 136197,
+        "cache_creation_input_tokens": 931,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 931
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:31:39.481Z",
+  "seconds": 199
+}

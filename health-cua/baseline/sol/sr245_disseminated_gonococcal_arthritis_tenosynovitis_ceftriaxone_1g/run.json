@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr245_disseminated_gonococcal_arthritis_tenosynovitis_ceftriaxone_1g",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-5fab26cd",
-  "started": "2026-12-17T02:26:59.634Z",
+  "branch": "hcua-v3-gui-sol-9263e2f3-at1717426800000",
+  "started": "2026-12-17T23:29:44.905Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:28:29.659Z",
-  "seconds": 90
+  "turns": 1,
+  "usage": {
+    "input_tokens": 892809,
+    "cached_input_tokens": 845281,
+    "output_tokens": 2957
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:24.426Z",
+  "seconds": 100
 }

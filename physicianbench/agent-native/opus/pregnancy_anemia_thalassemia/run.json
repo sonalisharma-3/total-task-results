@@ -1,0 +1,54 @@
+{
+  "at": 1690095600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "pregnancy_anemia_thalassemia",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-d9a45c3e-at1690095600000",
+  "started": "2026-12-17T23:28:25.407Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 55,
+  "cost_usd": 1.5333536000000003,
+  "usage": {
+    "input_tokens": 76,
+    "cache_creation_input_tokens": 74091,
+    "cache_read_input_tokens": 3117408,
+    "output_tokens": 15842,
+    "output_tokens_details": {
+      "thinking_tokens": 1148
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 74091,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3502,
+        "cache_read_input_tokens": 110662,
+        "cache_creation_input_tokens": 2625,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2625
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:31:37.380Z",
+  "seconds": 192
+}

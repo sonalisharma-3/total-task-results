@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-sol-924c3636 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-sol-924c3636 on every address. Target patient: Patient/sr-254.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sol-37685bbb-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sol-37685bbb-at1717426800000 on every address. Target patient: Patient/sr-254.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Depression Medication Management After an Adverse Reaction

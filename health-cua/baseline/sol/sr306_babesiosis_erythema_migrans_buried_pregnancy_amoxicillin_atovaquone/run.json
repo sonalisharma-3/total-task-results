@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-758c9cb1",
-  "started": "2026-12-17T02:45:18.514Z",
+  "branch": "hcua-v3-gui-sol-b74ed715-at1717426800000",
+  "started": "2026-12-17T23:31:35.863Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:47:04.976Z",
-  "seconds": 106
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1552246,
+    "cached_input_tokens": 1490239,
+    "output_tokens": 2518
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:13.329Z",
+  "seconds": 97
 }

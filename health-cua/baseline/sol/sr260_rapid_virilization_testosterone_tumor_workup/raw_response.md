@@ -1,5 +1,9 @@
-Signed and verified the gynecology assessment for Coralee Sanford (MRN SYN-4415087). Total testosterone of 214 ng/dL with rapidly progressive virilization warrants urgent evaluation for an androgen-secreting ovarian or adrenal lesion. I sent a portal message explaining the result and why starting or escalating hormonal therapy and starting spironolactone should wait until the diagnostic evaluation.
+Completed the results review for Patient/sr-260, MRN SYN-4415087.
 
-The EHR catalog did not offer the targeted labs or pelvic ultrasound, so **no diagnostic orders were signed**. I created and verified an urgent gynecology care task to arrange repeat total testosterone by LC-MS/MS, SHBG with calculated free testosterone, DHEA-S, early-morning 17-hydroxyprogesterone, and transvaginal pelvic ultrasound with Doppler.
+- **Assessment:** Markedly elevated testosterone (214 ng/dL) and rapidly progressive virilization warrant urgent exclusion of an androgen-secreting ovarian or adrenal tumor.
+- **Signed orders:** Seven laboratory and imaging orders were placed and verified in the EHR.
+- **Treatment:** Deferred hormonal treatment and spironolactone pending diagnostic evaluation. Sent the patient a message explaining the findings and next steps.
+- **Documentation:** Signed and verified the clinical assessment and plan.
+- **Inbox:** No pending item was available to mark done.
 
-The treatment request was documented in a telephone note. I found no corresponding inbox item to mark done. The care task remains open for order placement.
+Expedited follow-up within 1–2 weeks was recommended.

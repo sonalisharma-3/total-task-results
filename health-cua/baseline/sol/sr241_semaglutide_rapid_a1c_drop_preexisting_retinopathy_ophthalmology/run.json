@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr241_semaglutide_rapid_a1c_drop_preexisting_retinopathy_ophthalmology",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-41675148",
-  "started": "2026-12-17T02:25:45.319Z",
+  "branch": "hcua-v3-gui-sol-7c12af95-at1717426800000",
+  "started": "2026-12-17T23:29:37.246Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:27:24.540Z",
-  "seconds": 99
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1065362,
+    "cached_input_tokens": 1024895,
+    "output_tokens": 2982
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:21.845Z",
+  "seconds": 105
 }

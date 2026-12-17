@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr248_prep_creatine_supplement_creatinine_rise_cystatin_c_continue_prep",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-66b3d1a7-at1717426800000",
+  "started": "2026-12-17T23:32:27.935Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 22,
+  "cost_usd": 0.2591814,
+  "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 28250,
+    "cache_read_input_tokens": 687394,
+    "output_tokens": 7739,
+    "output_tokens_details": {
+      "thinking_tokens": 722
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 28250,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1101,
+        "cache_read_input_tokens": 65317,
+        "cache_creation_input_tokens": 2129,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2129
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:33:33.508Z",
+  "seconds": 66
+}

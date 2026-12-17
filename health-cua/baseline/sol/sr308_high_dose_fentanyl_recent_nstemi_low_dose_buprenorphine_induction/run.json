@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr308_high_dose_fentanyl_recent_nstemi_low_dose_buprenorphine_induction",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-718b64e1",
-  "started": "2026-12-17T02:45:43.211Z",
+  "branch": "hcua-v3-gui-sol-d61b77fc-at1717426800000",
+  "started": "2026-12-17T23:31:46.113Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:47:35.997Z",
-  "seconds": 113
+  "turns": 1,
+  "usage": {
+    "input_tokens": 982991,
+    "cached_input_tokens": 947484,
+    "output_tokens": 3352
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:38.180Z",
+  "seconds": 112
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1698424500000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "mds_iron_overload",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-97f2be4d",
-  "started": "2026-12-17T03:50:23.161Z",
+  "branch": "pb-v3-gui-luna-c53182b3-at1698424500000",
+  "started": "2026-12-17T23:29:02.599Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:51:51.191Z",
-  "seconds": 88
+  "turns": 1,
+  "usage": {
+    "input_tokens": 88315,
+    "cached_input_tokens": 81813,
+    "output_tokens": 335
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:22.687Z",
+  "seconds": 20
 }

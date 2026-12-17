@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr259_erythema_migrans_isotretinoin_no_doxycycline",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-ab6e25cb",
-  "started": "2026-12-17T02:30:31.411Z",
+  "branch": "hcua-v3-gui-sol-ad291b48-at1717426800000",
+  "started": "2026-12-17T23:30:16.772Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:32:14.585Z",
-  "seconds": 103
+  "turns": 1,
+  "usage": {
+    "input_tokens": 940101,
+    "cached_input_tokens": 891542,
+    "output_tokens": 1933
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:27.181Z",
+  "seconds": 70
 }

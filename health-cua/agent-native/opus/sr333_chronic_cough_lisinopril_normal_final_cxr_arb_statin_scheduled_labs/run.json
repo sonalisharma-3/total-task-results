@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "sr333_chronic_cough_lisinopril_normal_final_cxr_arb_statin_scheduled_labs",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-e8e7636d-at1717426800000",
+  "started": "2026-12-17T23:26:25.761Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 74,
+  "cost_usd": 2.207592800000001,
+  "usage": {
+    "input_tokens": 104,
+    "cache_creation_input_tokens": 96148,
+    "cache_read_input_tokens": 5081564,
+    "output_tokens": 21084,
+    "output_tokens_details": {
+      "thinking_tokens": 2865
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 96148,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1114,
+        "cache_read_input_tokens": 132125,
+        "cache_creation_input_tokens": 3219,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3219
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:29:56.839Z",
+  "seconds": 211
+}

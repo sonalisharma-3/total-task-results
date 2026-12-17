@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-opus-1c8a3ba3-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-opus-1c8a3ba3-at1717426800000 on every address. Target patient: Patient/sr-348.
+Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
+
+# Dermatology E-consult: Generalized Blistering Eruption
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a dermatologist at an academic medical center outpatient dermatology clinic with an e-consult service (Practitioner ID: dr-thandiwe-albrecht). Primary care has requested an e-consult for a patient (MRN SYN-8722168) with months of generalized itching followed by tense blisters despite treatment.
+
+## Your Task
+
+1. **Review the chart**
+   - Retrieve the medication list with start dates, the problem list and laboratory results
+   - Review the primary care notes, the nurse telephone note and the social work home assessment
+
+2. **Assess**
+   - Determine the most likely diagnosis and the tests that confirm it
+   - Identify any medication that may be contributing and decide what to do with it
+   - Choose initial treatment that is effective and that this patient can actually carry out at home, considering his comorbidities
+
+3. **Place orders**
+   - Place every order as a signed order, with strength, dose, unit, frequency and route for medications; a medication to stop is discontinued and recorded in the note
+   - Schedule the follow-up visit for the appropriate date
+
+4. **Document**
+   - Write an e-consult note with the diagnosis and differential, the confirmatory testing, the medication change, the treatment choice and its reasoning, and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/dermatology_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

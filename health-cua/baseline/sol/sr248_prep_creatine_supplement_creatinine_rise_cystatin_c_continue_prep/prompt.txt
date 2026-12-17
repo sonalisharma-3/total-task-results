@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-sol-02205ac9 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-sol-02205ac9 on every address. Target patient: Patient/sr-248.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sol-d2354a5a-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sol-d2354a5a-at1717426800000 on every address. Target patient: Patient/sr-248.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Rising Creatinine in a Patient on HIV PrEP

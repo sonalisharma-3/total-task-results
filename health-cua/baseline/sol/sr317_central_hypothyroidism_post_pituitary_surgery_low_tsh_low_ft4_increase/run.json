@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr317_central_hypothyroidism_post_pituitary_surgery_low_tsh_low_ft4_increase",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-600bb733",
-  "started": "2026-12-17T02:48:33.965Z",
+  "branch": "hcua-v3-gui-sol-db7605c2-at1717426800000",
+  "started": "2026-12-17T23:32:09.373Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:50:07.745Z",
-  "seconds": 94
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1074956,
+    "cached_input_tokens": 1026797,
+    "output_tokens": 2245
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:32.900Z",
+  "seconds": 84
 }

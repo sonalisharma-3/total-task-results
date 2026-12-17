@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr279_orthostatic_headache_intracranial_hypotension_mri_no_lumbar_puncture",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-64d834cf",
-  "started": "2026-12-17T02:35:59.445Z",
+  "branch": "hcua-v3-gui-sol-c45603f9-at1717426800000",
+  "started": "2026-12-17T23:30:57.781Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:37:18.295Z",
-  "seconds": 79
+  "turns": 1,
+  "usage": {
+    "input_tokens": 623831,
+    "cached_input_tokens": 576707,
+    "output_tokens": 1603
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:53.373Z",
+  "seconds": 56
 }

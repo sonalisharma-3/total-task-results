@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr277_young_man_retention_prior_straddle_injury_stricture_urethrogram",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-20a29f01",
-  "started": "2026-12-17T02:35:14.534Z",
+  "branch": "hcua-v3-gui-sol-178c4f32-at1717426800000",
+  "started": "2026-12-17T23:30:54.821Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:36:42.117Z",
-  "seconds": 88
+  "turns": 1,
+  "usage": {
+    "input_tokens": 600885,
+    "cached_input_tokens": 561702,
+    "output_tokens": 2101
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:07.395Z",
+  "seconds": 73
 }

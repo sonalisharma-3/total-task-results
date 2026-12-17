@@ -1,11 +1,23 @@
 {
+  "at": 1649487600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "symptomatic_hydrocele",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-a9e24e39",
-  "started": "2026-12-17T04:10:11.102Z",
+  "branch": "pb-v3-gui-luna-ecee814f-at1649487600000",
+  "started": "2026-12-17T23:29:03.126Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:11:25.212Z",
-  "seconds": 74
+  "turns": 1,
+  "usage": {
+    "input_tokens": 169418,
+    "cached_input_tokens": 157817,
+    "output_tokens": 738
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:37.618Z",
+  "seconds": 34
 }

@@ -1,0 +1,28 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-7d2f9d61-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-7d2f9d61-at1717426800000 on every address. Target patient: Patient/sr-241.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-7d2f9d61-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Diabetes Management Reassessment After Dramatic A1C Improvement
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an endocrinologist at an academic medical center outpatient endocrinology clinic (Practitioner ID: dr-rosamund-teixeira). A laboratory alert has flagged a markedly improved hemoglobin A1c for a patient (MRN SYN-9785914) with type 2 diabetes.
+
+## Your Task
+
+1. **Review the diabetes history and current status**
+   - Review the A1c trend, current regimen and planned changes, complications and recent telephone notes
+
+2. **Assess the implications of the improvement**
+   - Decide whether the regimen should change and whether the rate of improvement creates any risk
+
+3. **Develop and enter the management plan**
+   - Place any medication, referral or monitoring orders you judge indicated
+
+4. **Document your assessment**
+   - Document the interpretation, regimen decision, complication surveillance and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/diabetes_reassessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

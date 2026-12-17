@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-8b76d884-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-8b76d884-at1717426800000 on every address. Target patient: Patient/sr-223.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-8b76d884-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Sexual Dysfunction: Results Review and Treatment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an outpatient adult medicine clinic (Practitioner ID: dr-gideon-farrow). A patient (MRN SYN-6592107) has a follow-up visit to review hormone results and discuss a sexual health concern present for many years.
+
+## Your Task
+
+1. **Retrieve the clinical data**
+   - Review hormone results, diagnoses, active medications and specialist notes
+
+2. **Assess the results and the complaint**
+   - Decide whether the hormone results are normal
+   - Classify the sexual dysfunction and decide whether erectile dysfunction is present
+
+3. **Develop and enter the treatment plan**
+   - Order appropriate first-line pharmacotherapy
+   - Counsel on behavioral options and consider referral
+
+4. **Document your assessment**
+   - Summarize the interpretation, treatment rationale, medications avoided and counseling
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/sexual_health_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

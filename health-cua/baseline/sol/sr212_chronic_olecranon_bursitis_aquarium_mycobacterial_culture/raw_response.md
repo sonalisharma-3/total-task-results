@@ -1,5 +1,10 @@
-I signed the infectious disease consult for Patient/sr-212 and verified that the EHR shows it as final. I reviewed the December nurse wound check, the February aspiration, and the May follow-up, which documented the April aspirate results.
+Completed the infectious diseases consultation for **Patient/sr-212 (MRN SYN-9469998)**.
 
-The aquarium-associated abrasion, lymphocyte-predominant bursal fluid, negative routine cultures, and new violaceous forearm nodules make *Mycobacterium marinum* the leading suspicion. The note recommends repeat bursal aspiration and deep nodule biopsy with specific microbiology and pathology handling. It also recommends deferring empiric antibiotics while the patient remains clinically stable and avoiding intrabursal steroids while infection is under evaluation.
+The leading diagnosis is suspected *Mycobacterium marinum* olecranon bursitis following the documented saltwater aquarium abrasion.
 
-The diagnostic orders remain outstanding. The EHR did not accept the combined sampling and culture request, so specimen collection and testing instructions are documented in the signed note. The inbox showed zero items to mark done.
+- Reviewed all three available clinical notes, including the nurse visit.
+- Placed and verified nine signed diagnostic and procedural orders, including specialized mycobacterial cultures with specimen-handling instructions.
+- Signed the consultation note with the differential diagnosis, management plan and follow-up recommendations.
+- Deferred additional antibiotics pending diagnostic sampling and advised against corticosteroid injection.
+
+The EHR confirmed the note was saved and signed. No pending inbox item was available to mark done.

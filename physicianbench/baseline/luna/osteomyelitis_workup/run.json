@@ -1,11 +1,23 @@
 {
+  "at": 1676620800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "osteomyelitis_workup",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-8e9ab384",
-  "started": "2026-12-17T03:57:17.506Z",
+  "branch": "pb-v3-gui-luna-6d05914c-at1676620800000",
+  "started": "2026-12-17T23:29:03.445Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:59:40.226Z",
-  "seconds": 143
+  "turns": 1,
+  "usage": {
+    "input_tokens": 64290,
+    "cached_input_tokens": 58501,
+    "output_tokens": 317
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:21.183Z",
+  "seconds": 18
 }

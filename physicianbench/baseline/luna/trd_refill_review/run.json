@@ -1,11 +1,23 @@
 {
+  "at": 1708416000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "trd_refill_review",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-9460cf70",
-  "started": "2026-12-17T04:18:07.353Z",
+  "branch": "pb-v3-gui-luna-9ef04c4a-at1708416000000",
+  "started": "2026-12-17T23:29:05.355Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:19:21.545Z",
-  "seconds": 74
+  "turns": 1,
+  "usage": {
+    "input_tokens": 97386,
+    "cached_input_tokens": 90311,
+    "output_tokens": 395
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:27.333Z",
+  "seconds": 22
 }

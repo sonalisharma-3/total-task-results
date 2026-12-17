@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr272_third_trimester_febrile_anicteric_hepatitis_hsv_iv_acyclovir",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-f9e55c30",
-  "started": "2026-12-17T02:33:57.035Z",
+  "branch": "hcua-v3-gui-sol-48dcde23-at1717426800000",
+  "started": "2026-12-17T23:30:46.395Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:35:21.552Z",
-  "seconds": 85
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1389085,
+    "cached_input_tokens": 1338549,
+    "output_tokens": 3677
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:52.700Z",
+  "seconds": 126
 }

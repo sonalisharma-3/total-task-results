@@ -1,0 +1,54 @@
+{
+  "at": 1654225260000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "oligomenorrhea_pcos",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-088f1ae1-at1654225260000",
+  "started": "2026-12-17T23:28:20.507Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 29,
+  "cost_usd": 1.402656,
+  "usage": {
+    "input_tokens": 46,
+    "cache_creation_input_tokens": 81325,
+    "cache_read_input_tokens": 2056060,
+    "output_tokens": 17033,
+    "output_tokens_details": {
+      "thinking_tokens": 2284
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 81325,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3603,
+        "cache_read_input_tokens": 119521,
+        "cache_creation_input_tokens": 1000,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1000
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:31:29.514Z",
+  "seconds": 189
+}

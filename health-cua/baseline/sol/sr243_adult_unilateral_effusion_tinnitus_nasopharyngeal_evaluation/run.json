@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr243_adult_unilateral_effusion_tinnitus_nasopharyngeal_evaluation",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-3f1f8d0e",
-  "started": "2026-12-17T02:26:15.602Z",
+  "branch": "hcua-v3-gui-sol-fdf1bd5f-at1717426800000",
+  "started": "2026-12-17T23:29:40.439Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:28:10.470Z",
+  "turns": 1,
+  "usage": {
+    "input_tokens": 950589,
+    "cached_input_tokens": 906021,
+    "output_tokens": 3597
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:35.058Z",
   "seconds": 115
 }

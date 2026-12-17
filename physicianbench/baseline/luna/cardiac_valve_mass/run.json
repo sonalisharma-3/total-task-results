@@ -1,11 +1,23 @@
 {
+  "at": 1647334800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "cardiac_valve_mass",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-0d9831a5",
-  "started": "2026-12-17T03:26:57.954Z",
+  "branch": "pb-v3-gui-luna-9253f6f8-at1647334800000",
+  "started": "2026-12-17T23:29:01.493Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:28:21.028Z",
-  "seconds": 83
+  "turns": 1,
+  "usage": {
+    "input_tokens": 184499,
+    "cached_input_tokens": 172039,
+    "output_tokens": 529
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:44.690Z",
+  "seconds": 43
 }

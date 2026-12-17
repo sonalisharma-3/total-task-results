@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-c54174ff-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-c54174ff-at1717426800000 on every address. Target patient: Patient/sr-221.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-c54174ff-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Oligomenorrhea Evaluation
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an obstetrician-gynecologist at an academic medical center gynecology clinic (Practitioner ID: dr-rosalind-ekwueme). A patient (MRN SYN-2252745) has been referred for evaluation of oligomenorrhea and possible polycystic ovary syndrome.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review the menstrual history, symptoms, medications, laboratory results and imaging
+
+2. **Assess the cause**
+   - Evaluate the Rotterdam criteria for PCOS
+   - Identify any other cause of the oligomenorrhea
+
+3. **Develop and enter the management plan**
+   - Place orders for the treatment and follow-up testing indicated by the cause you identify
+   - Decide which further investigations are needed now and which can wait
+
+4. **Document your assessment**
+   - Summarize the diagnosis, the reasoning and the follow-up plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/gyn_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

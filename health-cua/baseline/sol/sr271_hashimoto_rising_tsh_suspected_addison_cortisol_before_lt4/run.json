@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr271_hashimoto_rising_tsh_suspected_addison_cortisol_before_lt4",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-cd92eedf",
-  "started": "2026-12-17T02:33:42.093Z",
+  "branch": "hcua-v3-gui-sol-4957707d-at1717426800000",
+  "started": "2026-12-17T23:30:45.903Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:35:00.813Z",
-  "seconds": 79
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1127185,
+    "cached_input_tokens": 1088605,
+    "output_tokens": 3380
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:00.788Z",
+  "seconds": 135
 }

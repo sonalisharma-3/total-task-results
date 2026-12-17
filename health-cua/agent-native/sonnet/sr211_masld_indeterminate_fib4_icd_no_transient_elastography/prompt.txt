@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-93cfc8f5-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-93cfc8f5-at1717426800000 on every address. Target patient: Patient/sr-211.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-93cfc8f5-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Elevated Liver Enzymes: Fibrosis Risk Assessment
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hepatologist at an academic medical center hepatology clinic (Practitioner ID: dr-kofi-mensah). An automated lab alert has flagged persistently elevated transaminases for a patient (MRN SYN-0704431) referred for hepatology input on workup and management.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review liver tests, blood counts, imaging, prior etiologic workup, problems and notes from other services
+
+2. **Calculate fibrosis risk**
+   - Compute FIB-4 from age, AST, ALT and platelet count
+   - Interpret the score in this clinical context
+
+3. **Order the diagnostic studies**
+   - Decide which further etiologic testing, if any, is needed
+   - Order the most appropriate second-line fibrosis assessment for this patient
+
+4. **Document your assessment**
+   - Summarize the findings, the FIB-4 interpretation, the chosen test and the contingency plan
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/hepatology_assessment.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

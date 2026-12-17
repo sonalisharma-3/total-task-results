@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr283_nivolumab_total_gastrectomy_macrocytic_pancytopenia_b12",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-20c366bf",
-  "started": "2026-12-17T02:37:47.769Z",
+  "branch": "hcua-v3-gui-sol-f8fb56ff-at1717426800000",
+  "started": "2026-12-17T23:31:07.363Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:39:47.296Z",
-  "seconds": 120
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1280461,
+    "cached_input_tokens": 1231878,
+    "output_tokens": 2696
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:43.671Z",
+  "seconds": 96
 }

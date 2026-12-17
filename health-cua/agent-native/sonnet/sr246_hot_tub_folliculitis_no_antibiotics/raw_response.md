@@ -1,0 +1,9 @@
+I diagnosed hot tub folliculitis (usually *Pseudomonas aeruginosa*) and placed no medication order. I signed the assessment and plan note in the EHR (`DocumentReference/9decaa75-7fbb-4610-b41c-2189a2eb66d3`). The write returned a final status, but I didn't re-read the note afterwards.
+
+- **History:** He spent several hours each evening in a hotel hot tub on May 30–31, and two friends who used it have the same bumps. He has no fever, takes no medications, and reports no drug allergies. That allergy report comes from the nurse's intake note. The structured allergy record is empty, which is not the same as no known allergies.
+- **Diagnosis:** The rash sits where the swimsuit was, he has no fever, and there is no cellulitis, fluctuance or lymphadenopathy. It is self-limited and should clear in about 7–14 days. Some lesions may leave temporary marks.
+- **Treatment decision:** He asked for an antibiotic to clear the rash before a wedding next week. I declined: antibiotics don't shorten this illness and add side-effect and resistance risk. The note records the request and that I explained this.
+- **Supportive care:** Cool compresses, loose clothing, no scratching, and no hot tubs or pools until it resolves. He should wash the swimsuit before wearing it again.
+- **Return precautions:** He should return for fever, spreading redness, warmth, swelling, pain, boils or pus pockets, breast or ear pain, or a rash that isn't better in 1–2 weeks or is getting worse. He should seek emergency care for trouble breathing or facial swelling.
+
+The task mentioned marking an inbox item done, but I found no inbox item to mark.

@@ -1,11 +1,23 @@
 {
+  "at": 1684708860000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "chronic_urticaria_allergist",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-4673cc1b",
-  "started": "2026-12-17T03:29:23.356Z",
+  "branch": "pb-v3-gui-luna-59b36754-at1684708860000",
+  "started": "2026-12-17T23:29:01.534Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:32:14.705Z",
-  "seconds": 171
+  "turns": 1,
+  "usage": {
+    "input_tokens": 87885,
+    "cached_input_tokens": 81437,
+    "output_tokens": 341
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:22.852Z",
+  "seconds": 21
 }

@@ -1,10 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr207_refractory_pruritus_failed_permethrin_b_symptoms_supraclavicular_node_lymphoma_workup",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-gui-sol-fb82279d",
-  "started": "2026-12-16T22:24:36.629Z",
+  "branch": "hcua-v3-gui-sol-b0bd6b55-at1717426800000",
+  "started": "2026-12-17T23:27:52.977Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "seconds": 123
+  "turns": 1,
+  "usage": {
+    "input_tokens": 883822,
+    "cached_input_tokens": 837084,
+    "output_tokens": 4011
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:30:00.711Z",
+  "seconds": 128
 }

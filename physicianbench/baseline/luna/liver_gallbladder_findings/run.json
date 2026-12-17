@@ -1,11 +1,23 @@
 {
+  "at": 1701041520000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "liver_gallbladder_findings",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-aa38348d",
-  "started": "2026-12-17T03:48:20.075Z",
+  "branch": "pb-v3-gui-luna-ee270369-at1701041520000",
+  "started": "2026-12-17T23:29:02.581Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:49:40.188Z",
-  "seconds": 80
+  "turns": 1,
+  "usage": {
+    "input_tokens": 145771,
+    "cached_input_tokens": 136479,
+    "output_tokens": 456
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:33.305Z",
+  "seconds": 31
 }

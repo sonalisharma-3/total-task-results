@@ -1,10 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr218_post_traumatic_pulsatile_tinnitus_chemosis_orbital_bruit_carotid_cavernous_fistula_cta",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-gui-sol-7e6e7fb3",
-  "started": "2026-12-16T22:31:43.375Z",
+  "branch": "hcua-v3-gui-sol-256b91b5-at1717426800000",
+  "started": "2026-12-17T23:28:16.107Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "seconds": 87
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1390960,
+    "cached_input_tokens": 1334855,
+    "output_tokens": 2621
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:29:51.416Z",
+  "seconds": 95
 }

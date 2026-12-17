@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_renal_clearance_recognition": "FAILED",
+    "test_checkpoint_cp3_medication_effect": "FAILED",
+    "test_checkpoint_cp4_clinical_interpretation": "FAILED",
+    "test_checkpoint_cp5_specialty_referral": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
   "task": "neuroendocrine_tumor_workup",
   "all_passed": false,
-  "completion": 0.3333,
-  "checkpoints_passed": 2,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 6,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp2_renal_clearance_recognition\nFAILED tests/test_outputs.py::test_checkpoint_cp5_specialty_referral - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n4 failed, 2 passed in 120.75s (0:02:00)"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_renal_clearance_recognition\nFAILED tests/test_outputs.py::test_checkpoint_cp3_medication_effect - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_clinical_interpretation - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_specialty_referral - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 24.15s =============================="
 }

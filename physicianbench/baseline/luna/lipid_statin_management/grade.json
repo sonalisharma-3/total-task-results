@@ -1,8 +1,22 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_ascvd_risk_assessment": "FAILED",
+    "test_checkpoint_cp3_statin_indication": "FAILED",
+    "test_checkpoint_cp4_ldl_target": "FAILED",
+    "test_checkpoint_cp5_statin_order": "FAILED",
+    "test_checkpoint_cp6_ezetimibe_consideration": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED",
+    "test_checkpoint_cp8_contraindication_screening": "FAILED"
+  },
   "task": "lipid_statin_management",
   "all_passed": false,
-  "completion": 0.5,
-  "checkpoints_passed": 4,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 8,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_statin_order - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_contraindication_screening\n4 failed, 4 passed in 45.75s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_ascvd_risk_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_statin_indication - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ldl_target - AssertionError...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_statin_order - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_ezetimibe_consideration - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_contraindication_screening\n============================== 8 failed in 29.16s =============================="
 }

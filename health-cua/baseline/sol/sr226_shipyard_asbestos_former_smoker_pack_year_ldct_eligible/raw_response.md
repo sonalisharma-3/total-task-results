@@ -1,5 +1,10 @@
-I signed the asbestos exposure assessment and verified that it appears as final in the chart for MRN SYN-4832741. The note documents the prolonged unprotected shipyard exposure, prior calcified pleural plaques, conflicting smoking histories, and follow-up for new symptoms or abnormal imaging.
+Completed the asbestos exposure assessment for patient SYN-4832741.
 
-Baseline low-dose chest CT for lung cancer screening remains **unordered**. The EHR required a selectable catalog entry, and its search returned none. The note records the screening rationale based on the detailed history of approximately 21 pack-years and a January 2011 quit date, with a plan to confirm that history before imaging.
+**Signed orders**
 
-The physician inbox showed no patient messages to mark done.
+- Low-dose chest CT for lung cancer screening.
+- Pulmonary function testing to assess asbestos-related functional changes.
+
+The signed clinical note documents the elevated malignancy risk, occupational exposure, prior imaging, corrected smoking history, testing rationale, and contingency plan.
+
+Verified that both orders and the signed note persisted in the EHR. The inbox contained no pending items.

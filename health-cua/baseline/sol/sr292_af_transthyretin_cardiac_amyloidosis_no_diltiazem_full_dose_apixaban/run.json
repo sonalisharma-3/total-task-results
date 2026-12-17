@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr292_af_transthyretin_cardiac_amyloidosis_no_diltiazem_full_dose_apixaban",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-55877b26",
-  "started": "2026-12-17T02:41:27.812Z",
+  "branch": "hcua-v3-gui-sol-9153cf0a-at1717426800000",
+  "started": "2026-12-17T23:31:19.931Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:43:10.817Z",
-  "seconds": 103
+  "turns": 1,
+  "usage": {
+    "input_tokens": 937131,
+    "cached_input_tokens": 877561,
+    "output_tokens": 2383
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:39.564Z",
+  "seconds": 80
 }

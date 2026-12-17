@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr333_chronic_cough_lisinopril_normal_final_cxr_arb_statin_scheduled_labs",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-e2452900",
-  "started": "2026-12-17T02:52:47.939Z",
+  "branch": "hcua-v3-gui-sol-8705af9c-at1717426800000",
+  "started": "2026-12-17T23:32:42.733Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:54:48.214Z",
-  "seconds": 120
+  "turns": 1,
+  "usage": {
+    "input_tokens": 282148,
+    "cached_input_tokens": 253145,
+    "output_tokens": 772
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:33:15.562Z",
+  "seconds": 33
 }

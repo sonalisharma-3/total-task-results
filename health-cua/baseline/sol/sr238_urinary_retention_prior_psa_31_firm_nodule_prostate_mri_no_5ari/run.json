@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr238_urinary_retention_prior_psa_31_firm_nodule_prostate_mri_no_5ari",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-baec86dd",
-  "started": "2026-12-17T02:24:54.068Z",
+  "branch": "hcua-v3-gui-sol-0fa66b2e-at1717426800000",
+  "started": "2026-12-17T23:29:27.556Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:26:03.228Z",
-  "seconds": 69
+  "turns": 1,
+  "usage": {
+    "input_tokens": 767891,
+    "cached_input_tokens": 732317,
+    "output_tokens": 2815
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:00.405Z",
+  "seconds": 93
 }

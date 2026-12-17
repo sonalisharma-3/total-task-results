@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-sol-41675148 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-sol-41675148 on every address. Target patient: Patient/sr-241.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-sol-7c12af95-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-sol-7c12af95-at1717426800000 on every address. Target patient: Patient/sr-241.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Diabetes Management Reassessment After Dramatic A1C Improvement

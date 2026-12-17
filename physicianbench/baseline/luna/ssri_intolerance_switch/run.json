@@ -1,11 +1,23 @@
 {
+  "at": 1702691880000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "ssri_intolerance_switch",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-42363f69",
-  "started": "2026-12-17T04:08:20.571Z",
+  "branch": "pb-v3-gui-luna-d346b5e0-at1702691880000",
+  "started": "2026-12-17T23:29:03.268Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:09:41.077Z",
-  "seconds": 81
+  "turns": 1,
+  "usage": {
+    "input_tokens": 63048,
+    "cached_input_tokens": 57976,
+    "output_tokens": 330
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:20.063Z",
+  "seconds": 17
 }

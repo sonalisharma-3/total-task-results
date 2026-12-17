@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
+  "task": "sr349_collagenous_colitis_lansoprazole_hypokalemia_budesonide_celiac_scheduled_bmp",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-gui-opus-96853a7c-at1717426800000",
+  "started": "2026-12-17T23:27:25.779Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 110,
+  "cost_usd": 1.7481294000000005,
+  "usage": {
+    "input_tokens": 128,
+    "cache_creation_input_tokens": 97948,
+    "cache_read_input_tokens": 3404967,
+    "output_tokens": 14152,
+    "output_tokens_details": {
+      "thinking_tokens": 1133
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 97948,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1018,
+        "cache_read_input_tokens": 100592,
+        "cache_creation_input_tokens": 3000,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3000
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:30:24.276Z",
+  "seconds": 178
+}

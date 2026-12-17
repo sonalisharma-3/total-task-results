@@ -1,5 +1,11 @@
-I signed and verified the rheumatology note for Patient/sr-284. The assessment favors hydralazine-induced lupus given the inflammatory polyarthritis, pleuritis with a small effusion, homogeneous ANA, normal complements, and bland urinalysis.
+Completed the rheumatology evaluation for patient SYN-3786234.
 
-I discontinued hydralazine in the EHR and documented avoidance of rechallenge, prompt primary care coordination for blood pressure management, and reassessment in 2–4 weeks. Methotrexate and other DMARDs were deferred pending response to hydralazine withdrawal.
+- **Leading diagnosis:** Hydralazine-induced lupus.
+- **Signed order:** Serum anti-histone IgG antibody.
+- **Medication action:** Discontinued hydralazine due to suspected drug-induced lupus.
+- **Treatment:** Deferred methotrexate and other DMARDs pending reassessment after hydralazine withdrawal.
+- **Documentation:** Saved and signed the rheumatology consultation note, including the differential diagnosis, medication history and follow-up plan.
 
-**Serum anti-histone antibody remains unordered.** The EHR catalogue returned no matching test and rejected the free-text order. The signed note records the intended test. The inbox contained no patient messages to mark done.
+Verified that the laboratory order is active, hydralazine has been removed from active medications, and the note is finalized.
+
+The inbox contained no pending referral item to mark done.

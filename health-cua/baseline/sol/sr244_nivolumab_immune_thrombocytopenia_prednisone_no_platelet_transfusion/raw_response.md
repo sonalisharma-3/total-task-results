@@ -1,5 +1,11 @@
-Signed and verified the hematology eConsult note for Patient/sr-244. The assessment was **likely nivolumab-associated immune thrombocytopenia, CTCAE grade 4**, with platelets falling to 13 × 10³/µL.
+Completed the hematology eConsult for patient **SYN-6828947**.
 
-I placed the CBC order and verified that nivolumab was on hold. The note recommends same-day hospital evaluation, daily CBC monitoring initially, and permanent discontinuation of nivolumab. No prophylactic platelet transfusion was ordered given the documented petechiae and bruising without active bleeding.
+- **Diagnosis:** Probable nivolumab-induced immune thrombocytopenia, CTCAE grade 4, with platelets of 13,000/µL.
+- **Treatment ordered:** Dexamethasone 40 mg orally once daily for four days.
+- **Monitoring ordered:** STAT CBC with differential and platelet count, followed by daily monitoring.
+- **Transfusion:** Deferred in the absence of significant active bleeding.
+- **Immunotherapy:** Nivolumab placed on hold, with permanent discontinuation recommended.
 
-**Prednisone still needs an order.** The EHR formulary returned no selectable prednisone product, so I could not sign the recommended prednisone 60 mg by mouth once daily. I documented that blocker in the signed note. The Inbox Follow-ups and Requests folder was empty, so there was no item to mark done.
+The consultation note was signed and finalized. Both orders were verified in the chart, with dexamethasone awaiting pharmacy verification.
+
+The inbox contained no available eConsult item to mark done.

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr255_young_man_osteoporosis_osteomalacia_celiac_vitamin_d_first",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-8a89f712",
-  "started": "2026-12-17T02:29:54.869Z",
+  "branch": "hcua-v3-gui-sol-a8d0e64a-at1717426800000",
+  "started": "2026-12-17T23:30:01.057Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:31:31.060Z",
-  "seconds": 96
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1241987,
+    "cached_input_tokens": 1189609,
+    "output_tokens": 3679
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:32:10.308Z",
+  "seconds": 129
 }

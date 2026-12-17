@@ -1,11 +1,23 @@
 {
+  "at": 1664089200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "buprenorphine_initiation",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-109dfd38",
-  "started": "2026-12-17T03:25:23.832Z",
+  "branch": "pb-v3-gui-luna-066aa011-at1664089200000",
+  "started": "2026-12-17T23:28:59.477Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:27:02.788Z",
-  "seconds": 99
+  "turns": 1,
+  "usage": {
+    "input_tokens": 102088,
+    "cached_input_tokens": 94331,
+    "output_tokens": 402
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:29:20.352Z",
+  "seconds": 21
 }

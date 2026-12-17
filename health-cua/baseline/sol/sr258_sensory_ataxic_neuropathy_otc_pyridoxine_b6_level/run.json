@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr258_sensory_ataxic_neuropathy_otc_pyridoxine_b6_level",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-2afa8ddb",
-  "started": "2026-12-17T02:30:22.529Z",
+  "branch": "hcua-v3-gui-sol-2d1f29b2-at1717426800000",
+  "started": "2026-12-17T23:30:15.749Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:31:43.413Z",
-  "seconds": 81
+  "turns": 1,
+  "usage": {
+    "input_tokens": 762768,
+    "cached_input_tokens": 717534,
+    "output_tokens": 2052
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:27.888Z",
+  "seconds": 72
 }

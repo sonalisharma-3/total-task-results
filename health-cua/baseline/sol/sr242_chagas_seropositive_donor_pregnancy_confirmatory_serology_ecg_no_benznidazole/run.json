@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr242_chagas_seropositive_donor_pregnancy_confirmatory_serology_ecg_no_benznidazole",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-0ff4cde6",
-  "started": "2026-12-17T02:26:02.214Z",
+  "branch": "hcua-v3-gui-sol-09ba00af-at1717426800000",
+  "started": "2026-12-17T23:29:37.638Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:28:12.288Z",
-  "seconds": 130
+  "turns": 1,
+  "usage": {
+    "input_tokens": 677259,
+    "cached_input_tokens": 636565,
+    "output_tokens": 2187
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:30:53.351Z",
+  "seconds": 76
 }

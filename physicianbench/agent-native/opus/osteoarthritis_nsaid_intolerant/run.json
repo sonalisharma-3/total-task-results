@@ -1,0 +1,54 @@
+{
+  "at": 1637946900000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 40,
+  "task": "osteoarthritis_nsaid_intolerant",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-cdf8a38a-at1637946900000",
+  "started": "2026-12-17T23:28:22.303Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 20,
+  "cost_usd": 0.8520207999999999,
+  "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 53652,
+    "cache_read_input_tokens": 884964,
+    "output_tokens": 12285,
+    "output_tokens_details": {
+      "thinking_tokens": 768
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 53652,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3102,
+        "cache_read_input_tokens": 82892,
+        "cache_creation_input_tokens": 9956,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 9956
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:30:29.271Z",
+  "seconds": 127
+}

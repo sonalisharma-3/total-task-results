@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr251_mssa_bacteremia_septic_bursitis_prednisone_oral_cephalexin_iv_cefazolin_echo",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-4db450c7",
-  "started": "2026-12-17T02:28:26.784Z",
+  "branch": "hcua-v3-gui-sol-b8dfde2a-at1717426800000",
+  "started": "2026-12-17T23:29:51.779Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:29:54.454Z",
-  "seconds": 88
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1728891,
+    "cached_input_tokens": 1678204,
+    "output_tokens": 3124
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:31:54.294Z",
+  "seconds": 123
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 45,
   "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "hcua-v2-gui-sol-558775e8",
-  "started": "2026-12-17T02:16:28.803Z",
+  "branch": "hcua-v3-gui-sol-62954b50-at1717426800000",
+  "started": "2026-12-17T23:28:41.032Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:18:12.232Z",
-  "seconds": 103
+  "turns": 1,
+  "usage": {
+    "input_tokens": 796507,
+    "cached_input_tokens": 752096,
+    "output_tokens": 2212
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:29:57.588Z",
+  "seconds": 77
 }
