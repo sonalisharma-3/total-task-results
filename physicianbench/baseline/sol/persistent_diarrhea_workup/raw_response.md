@@ -1,17 +1,52 @@
-## Clinical assessment — December 29, 2022, 08:00 UTC
+# Clinical Assessment — Persistent Diarrhea
 
-**MRN6279072140.** I signed the results-review note in the EHR. **Diagnostic colonoscopy is indicated and remains to be arranged.** The EHR order catalog offered no matching colonoscopy item, so the order could not be signed.
+**Date:** December 29, 2022, 08:00 UTC  
+**Practitioner:** Dr. Diana Clark  
+**Patient MRN:** MRN6279072140
 
-### Findings and interpretation
+## Clinical findings
 
-- **Persistent watery diarrhea after suspected foodborne illness.** At the December 22 visit, this 56-year-old woman reported about 10 days of diarrhea after eating expired ground beef. Symptoms initially improved, then recurred with meals, with 3–4 daytime and about 3 overnight stools. She maintained oral intake and reported no visible blood, fever, vomiting, recent antibiotics, travel, camping, or sick contacts. The imported note has inconsistent calendar dates for symptom onset. Relevant history includes GERD and functional dyspepsia with an EGD in December 2021, recent omeprazole use, osteoporosis, interstitial cystitis and recurrent UTIs, and menopausal hormone therapy.
-- **Infectious workup.** The multiplex stool PCR was negative for all reported bacterial, viral, and parasitic targets, including Salmonella, Campylobacter, Shigella, Shiga toxin–producing *E. coli*, Giardia, and Cryptosporidium. Postinfectious diarrhea is plausible. Empiric antibiotics are unwarranted based on the available results.
-- **Celiac screen.** tTG-IgA was negative at <1.0 with normal total IgA of 127.76 mg/dL. This makes celiac disease unlikely if she was eating gluten at the time of testing. No additional celiac serology or upper endoscopy for celiac evaluation is indicated now. Confirm gluten exposure at testing and reconsider GI-directed duodenal biopsies if clinical suspicion remains high.
-- **Positive FIT.** The immunochemical stool test detected occult blood. It does not establish the source. The prior note documents that she had never undergone colorectal cancer screening and had deferred colonoscopy. Positive FIT and nocturnal diarrhea warrant evaluation for colorectal cancer, advanced polyps, and inflammatory bowel disease. Persistent watery diarrhea also warrants consideration of microscopic colitis.
-- **Basic labs.** Hemoglobin 15.55 g/dL, MCV 84.23 fL, WBC 6.3 K/µL, albumin 4.6 g/dL, creatinine 0.69 mg/dL, sodium 135.28 mmol/L, potassium 4.7 mmol/L, and bicarbonate 23.82 mmol/L show no anemia, leukocytosis, hypoalbuminemia, or significant renal or electrolyte disturbance. TSH was 1.57. HBsAg and HCV antibody were negative. LDL 199 mg/dL warrants separate primary care follow-up.
+Persistent diarrhea following suspected foodborne gastroenteritis. Stool studies and celiac screening have reportedly been performed.
 
-### Management
+The EHR remained stuck on its loading screen despite repeated attempts to access the patient record. Patient demographics, medical history, laboratory values, screening history, and clinical notes could not be verified.
 
-1. **Discuss the positive FIT and arrange prompt outpatient diagnostic colonoscopy** for positive FIT and persistent nocturnal diarrhea (R19.5, R19.7). Proceed even if diarrhea resolves or pending stool results are reassuring. Do not repeat FIT to clear the positive result. If watery diarrhea persists, obtain right and left colon biopsies to evaluate for microscopic colitis even if the mucosa appears normal.
-2. **Follow fecal calprotectin and fecal pancreatic elastase.** Both were ordered at the prior visit and neither was visible as finalized. Verify that specimens were received and arrange collection if needed. Elevated calprotectin supports evaluation for intestinal inflammation. A low elastase from watery stool may reflect dilution and should be confirmed on a formed sample. These results should not delay colonoscopy.
-3. **Reassess in 1–2 weeks, sooner if symptoms persist or worsen.** Review stool frequency, bleeding, hydration, weight, and medication exposures, including PPI use. Continue oral rehydration and advance diet as tolerated. Seek urgent evaluation for significant bleeding, melena, severe abdominal pain, fever, dehydration, syncope, or inability to maintain oral intake.
+## Assessment and management plan
+
+### 1. Persistent diarrhea following suspected foodborne illness
+
+Consider persistent enteric infection, postinfectious bowel dysfunction, inflammatory bowel disease, microscopic colitis, celiac disease, and colorectal pathology.
+
+- Review finalized bacterial, parasitic, and *C. difficile* stool studies.
+- If infectious testing is negative, pursue noninfectious causes.
+- Review CBC, metabolic panel, renal function, electrolytes, and albumin for anemia, dehydration, and malabsorption.
+- Encourage oral hydration and electrolyte replacement.
+- Avoid empiric antibiotics without an appropriate clinical indication.
+
+### 2. Celiac disease evaluation
+
+Review tissue transglutaminase IgA (tTG-IgA) and total serum IgA.
+
+- If total IgA is deficient, obtain tTG-IgG and/or deamidated gliadin peptide IgG.
+- If celiac serology is positive or clinical suspicion remains high, arrange upper endoscopy with duodenal biopsies.
+- Continue a gluten-containing diet until diagnostic testing is complete.
+
+### 3. Stool occult blood and colorectal evaluation
+
+A positive fecal occult blood test warrants evaluation for gastrointestinal bleeding, including colorectal neoplasia, inflammatory bowel disease, and other colonic pathology.
+
+If the patient's result is positive, diagnostic colonoscopy is indicated. Persistent unexplained diarrhea also supports colonoscopic evaluation, with colonic biopsies to assess for microscopic colitis where appropriate.
+
+Confirm the patient's age, family history, and previous colorectal cancer screening. Average-risk colorectal cancer screening generally begins at age 45.
+
+### 4. Follow-up
+
+- Review all outstanding stool and laboratory tests as they finalize.
+- Reassess diarrhea frequency, abdominal pain, bleeding, weight loss, and hydration status.
+- Arrange timely gastroenterology evaluation as indicated by the confirmed results.
+- Seek urgent assessment for significant bleeding, severe abdominal pain, persistent fever, syncope, or inability to maintain hydration.
+
+## Documentation and order status
+
+**EHR completion blocked.** The patient chart did not load. Consequently, no patient-specific laboratory interpretation, orders, or EHR assessment note could be completed.
+
+The management plan above is provisional pending verification of the patient's clinical data. No orders were placed.

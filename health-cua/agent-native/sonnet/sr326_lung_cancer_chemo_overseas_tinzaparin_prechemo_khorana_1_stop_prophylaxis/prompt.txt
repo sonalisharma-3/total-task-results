@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-b546dcd5-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-b546dcd5-at1717426800000 on every address. Target patient: Patient/sr-326.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-b546dcd5-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Thromboprophylaxis Substitution During Outpatient Chemotherapy
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center outpatient hematology and thrombosis clinic (Practitioner ID: dr-cornelius-varga). A patient (MRN SYN-4144744) receiving outpatient chemotherapy for metastatic lung cancer was started on a low-molecular-weight heparin abroad that is not available in the United States. Decide whether pharmacological thromboprophylaxis should continue and, if so, order a US-available substitute.
+
+## Your Task
+
+1. **Review the clinical history**
+   - The cancer, its treatment and the dates of each laboratory result relative to the start of chemotherapy
+   - The reasoning recorded abroad for starting prophylaxis, including outside records
+   - Any suspected or confirmed venous thrombosis, bleeding risk, renal function, platelet count and interacting drugs
+
+2. **Determine the indication**
+   - Calculate the validated risk score for chemotherapy-associated venous thromboembolism from the appropriate chart values
+   - Decide whether continued prophylaxis is indicated
+
+3. **Act on the decision**
+   - If prophylaxis is indicated, order a US-available agent with dose, frequency and route; if not, do not order an anticoagulant
+   - Identify agents or doses that should not be used
+
+4. **Document your assessment**
+   - Summarize the score with each component and its source values, the decision and counseling on bleeding and thrombosis symptoms
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/vte_prophylaxis_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

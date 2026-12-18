@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-10d6065e-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-10d6065e-at1717426800000 on every address. Target patient: Patient/sr-305.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-10d6065e-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Asbestos-Related Lung Disease Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a pulmonologist at an occupational lung disease clinic (e-consult) (Practitioner ID: dr-evander-mukherjee-solberg). Primary care requests a pulmonary e-consult for a patient (MRN SYN-9493155) with asbestosis who is asking for prednisone.
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Occupational exposure history and chest imaging
+   - Lung function and exercise testing, and every saturation reading with how it was obtained
+   - Recent treatments and the patient's request
+
+2. **Assess**
+   - Decide whether the requested treatment is indicated
+   - Identify the treatments that improve symptoms, function or outcomes in his condition
+
+3. **Manage**
+   - Place orders for the indicated treatments and referrals
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the diagnosis, which measurements you relied on, the response to his request, the treatment plan and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/asbestosis_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

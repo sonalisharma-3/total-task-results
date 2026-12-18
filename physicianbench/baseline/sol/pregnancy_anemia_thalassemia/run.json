@@ -1,11 +1,23 @@
 {
+  "at": 1690095600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "pregnancy_anemia_thalassemia",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-117f706e",
-  "started": "2026-12-17T04:02:38.903Z",
+  "branch": "pb-v3-gui-sol-30038bc6-at1690095600000",
+  "started": "2026-12-17T23:56:16.499Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:04:06.198Z",
-  "seconds": 87
+  "turns": 1,
+  "usage": {
+    "input_tokens": 284824,
+    "cached_input_tokens": 266501,
+    "output_tokens": 1639
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:58:22.059Z",
+  "seconds": 126
 }

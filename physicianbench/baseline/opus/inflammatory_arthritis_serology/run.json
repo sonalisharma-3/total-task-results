@@ -1,0 +1,54 @@
+{
+  "at": 1665176040000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "inflammatory_arthritis_serology",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-79bbda42-at1665176040000",
+  "started": "2026-12-17T23:47:33.194Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 10,
+  "cost_usd": 0.1181202,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 6137,
+    "cache_read_input_tokens": 64141,
+    "output_tokens": 2807,
+    "output_tokens_details": {
+      "thinking_tokens": 155
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6137,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2106,
+        "cache_read_input_tokens": 10802,
+        "cache_creation_input_tokens": 979,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 979
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:48:20.762Z",
+  "seconds": 48
+}

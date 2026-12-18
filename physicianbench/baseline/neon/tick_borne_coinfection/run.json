@@ -1,11 +1,29 @@
 {
+  "at": 1690582980000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 14,
   "task": "tick_borne_coinfection",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "pb-v2-gui-neon-20aac0bf",
-  "started": "2026-12-17T04:15:14.458Z",
+  "branch": "pb-v3-gui-neon-0d68a9fd-at1690582980000",
+  "started": "2026-12-17T23:55:49.559Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T04:19:08.151Z",
-  "seconds": 234
+  "stop": "final",
+  "turns": 75,
+  "usage": {
+    "input_tokens": 1559211,
+    "output_tokens": 9359,
+    "cached_tokens": 780790,
+    "thoughts_tokens": 10042,
+    "total_tokens": 1578612
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-18T00:03:07.436Z",
+  "seconds": 438
 }

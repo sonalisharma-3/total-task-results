@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_differential_diagnosis": "FAILED",
+    "test_checkpoint_cp3_treatment_decision": "FAILED",
+    "test_checkpoint_cp4_steroid_order": "FAILED",
+    "test_checkpoint_cp5_followup_plan": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
+  "task": "dermatology_econsult_rash",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_differential_diagnosis - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_treatment_decision - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_steroid_order - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_followup_plan - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 20.99s =============================="
+}

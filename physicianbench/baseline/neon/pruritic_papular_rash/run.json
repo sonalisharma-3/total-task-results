@@ -1,11 +1,29 @@
 {
+  "at": 1682233200000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 14,
   "task": "pruritic_papular_rash",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "pb-v2-gui-neon-3229fdc3",
-  "started": "2026-12-17T02:59:58.499Z",
+  "branch": "pb-v3-gui-neon-2b3cc231-at1682233200000",
+  "started": "2026-12-17T23:55:49.808Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:04:47.702Z",
-  "seconds": 289
+  "stop": "final",
+  "turns": 87,
+  "usage": {
+    "input_tokens": 1594785,
+    "output_tokens": 7823,
+    "cached_tokens": 847939,
+    "thoughts_tokens": 7973,
+    "total_tokens": 1610581
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-18T00:03:44.425Z",
+  "seconds": 475
 }

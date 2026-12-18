@@ -1,11 +1,23 @@
 {
+  "at": 1664780400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "asbestos_exposure",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-31f1fc66",
-  "started": "2026-12-17T03:24:37.043Z",
+  "branch": "pb-v3-gui-sol-f8dd024c-at1664780400000",
+  "started": "2026-12-17T23:51:07.139Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:26:06.338Z",
-  "seconds": 89
+  "turns": 1,
+  "usage": {
+    "input_tokens": 372073,
+    "cached_input_tokens": 343652,
+    "output_tokens": 1863
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:53:08.821Z",
+  "seconds": 122
 }

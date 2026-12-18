@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr298_gallbladder_polyp_9mm_buried_psc_cholecystectomy_overdue_mrcp",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-387e365a",
-  "started": "2026-12-17T02:43:11.173Z",
+  "branch": "hcua-v3-gui-astra-12e992ea-at1717426800000",
+  "started": "2026-12-17T23:50:46.681Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:44:48.619Z",
-  "seconds": 97
+  "turns": 1,
+  "usage": {
+    "input_tokens": 736674,
+    "cached_input_tokens": 719753,
+    "output_tokens": 2692
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:53:07.124Z",
+  "seconds": 140
 }

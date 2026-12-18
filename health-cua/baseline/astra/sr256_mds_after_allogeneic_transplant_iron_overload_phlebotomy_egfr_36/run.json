@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr256_mds_after_allogeneic_transplant_iron_overload_phlebotomy_egfr_36",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-8407f45e",
-  "started": "2026-12-17T02:30:06.014Z",
+  "branch": "hcua-v3-gui-astra-cf673de3-at1717426800000",
+  "started": "2026-12-17T23:50:46.304Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:31:42.783Z",
-  "seconds": 97
+  "turns": 1,
+  "usage": {
+    "input_tokens": 575083,
+    "cached_input_tokens": 563337,
+    "output_tokens": 2720
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:53:07.674Z",
+  "seconds": 141
 }

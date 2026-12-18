@@ -1,8 +1,21 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_mgus_assessment": "FAILED",
+    "test_checkpoint_cp3_crab_criteria": "PASSED",
+    "test_checkpoint_cp4_symptom_assessment": "PASSED",
+    "test_checkpoint_cp5_cryoglobulin_order": "FAILED",
+    "test_checkpoint_cp6_surveillance_plan": "FAILED",
+    "test_checkpoint_cp7_medication_review": "FAILED"
+  },
   "task": "mgus_cryoglobulinemia_workup",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.2857,
+  "checkpoints_passed": 2,
   "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_cryoglobulin_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_surveillance_plan - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_medication_review - Asserti...\n7 failed in 56.67s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_mgus_assessment - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_cryoglobulin_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_surveillance_plan - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_medication_review - Asserti...\n========================= 5 failed, 2 passed in 53.60s ========================="
 }

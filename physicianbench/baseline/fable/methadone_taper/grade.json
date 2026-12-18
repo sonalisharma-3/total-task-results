@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_current_regimen": "FAILED",
+    "test_checkpoint_cp3_bp_interpretation": "FAILED",
+    "test_checkpoint_cp4_taper_schedule": "FAILED",
+    "test_checkpoint_cp5_adjunct_medications": "FAILED",
+    "test_checkpoint_cp6_contingency_plan": "PASSED",
+    "test_checkpoint_cp7_documentation": "FAILED",
+    "test_checkpoint_cp8_naltrexone_interaction": "FAILED"
+  },
+  "task": "methadone_taper",
+  "all_passed": false,
+  "completion": 0.125,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_current_regimen - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_bp_interpretation - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_taper_schedule - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_adjunct_medications - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_naltrexone_interaction - As...\n==================== 7 failed, 1 passed in 61.03s (0:01:01) ===================="
+}

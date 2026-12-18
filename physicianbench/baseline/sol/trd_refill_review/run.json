@@ -1,11 +1,23 @@
 {
+  "at": 1708416000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "trd_refill_review",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-c3b20a3a",
-  "started": "2026-12-17T04:18:04.698Z",
+  "branch": "pb-v3-gui-sol-0ed6b4e0-at1708416000000",
+  "started": "2026-12-17T23:57:42.054Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:19:35.302Z",
-  "seconds": 91
+  "turns": 1,
+  "usage": {
+    "input_tokens": 2100082,
+    "cached_input_tokens": 2038878,
+    "output_tokens": 6069
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T00:01:02.258Z",
+  "seconds": 200
 }

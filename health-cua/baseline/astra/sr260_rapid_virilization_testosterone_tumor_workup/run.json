@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr260_rapid_virilization_testosterone_tumor_workup",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-99ac0695",
-  "started": "2026-12-17T02:30:55.733Z",
+  "branch": "hcua-v3-gui-astra-94cf1960-at1717426800000",
+  "started": "2026-12-17T23:50:46.349Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:32:44.784Z",
-  "seconds": 109
+  "turns": 1,
+  "usage": {
+    "input_tokens": 585082,
+    "cached_input_tokens": 571995,
+    "output_tokens": 2704
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:52:58.835Z",
+  "seconds": 132
 }

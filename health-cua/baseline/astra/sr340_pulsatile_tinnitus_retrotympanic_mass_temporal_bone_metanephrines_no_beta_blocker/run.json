@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr340_pulsatile_tinnitus_retrotympanic_mass_temporal_bone_metanephrines_no_beta_blocker",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-37c0d7e2",
-  "started": "2026-12-17T02:54:30.069Z",
+  "branch": "hcua-v3-gui-astra-0a9f5ec9-at1717426800000",
+  "started": "2026-12-17T23:50:47.746Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:56:41.230Z",
-  "seconds": 131
+  "turns": 1,
+  "usage": {
+    "input_tokens": 843768,
+    "cached_input_tokens": 819966,
+    "output_tokens": 3092
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:53:25.213Z",
+  "seconds": 157
 }

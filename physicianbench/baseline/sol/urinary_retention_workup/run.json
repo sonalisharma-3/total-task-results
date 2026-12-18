@@ -1,11 +1,23 @@
 {
+  "at": 1683615600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "urinary_retention_workup",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-7508b1fe",
-  "started": "2026-12-17T04:20:10.997Z",
+  "branch": "pb-v3-gui-sol-5438cda8-at1683615600000",
+  "started": "2026-12-17T23:57:45.575Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:21:52.394Z",
-  "seconds": 101
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1746817,
+    "cached_input_tokens": 1683160,
+    "output_tokens": 5219
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T00:00:56.617Z",
+  "seconds": 191
 }

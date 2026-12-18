@@ -1,22 +1,66 @@
-## Inflammatory arthritis serologic workup
+# Inflammatory Arthritis Serologic Workup
 
-**MRN1502275749 · 2022-10-07 at 20:54 UTC · Pre-rheumatology chart review**
+**Patient:** MRN1502275749  
+**Consultant:** Dr. Hannah Reed, Allergy and Immunology  
+**Date:** October 7, 2022, 20:54 UTC
 
-I signed the assessment in the EHR and placed CBC and CMP orders. The EHR order picker did not produce a selectable entry for the specialized tests I searched, and the attempted anti-dsDNA order did not persist. The remaining tests below are documented recommendations pending order entry.
+## Clinical assessment
 
-### Clinical assessment
+Inflammatory arthritis of undetermined etiology, pending initial rheumatology consultation.
 
-This 39-year-old woman (DOB 1982-10-22) has recurrent atraumatic left knee pain and effusions dating to 2020, initially after an upper respiratory illness. The effusion worsened in September and October 2022 despite activity modification. Sports medicine documented possible meniscal or other internal derangement, patellofemoral pain, and limb-length discrepancy. Knee MRI was planned, and sports medicine prescribed a short oral corticosteroid course on October 4. Recent notes did not document fever, rash, or other systemic symptoms.
+The EHR remained in a loading state despite repeated attempts to access the patient directory and search by MRN. Demographics, clinical notes, arthrocentesis findings and existing laboratory values could therefore not be verified.
 
-The September arthrocentesis yielded hazy yellow fluid with **7,487 nucleated cells/µL**, 57% neutrophils, 28% lymphocytes, 15% monocytes/macrophages, and 89 RBCs. No birefringent crystals or organisms were seen, and culture showed no growth at three days. The ED note reported ESR 18, CRP <0.3, peripheral WBC 7.4, and creatinine 0.55. The fluid supports local inflammatory synovitis despite normal systemic inflammatory markers. The course and fluid profile lower concern for acute bacterial arthritis, but the negative Gram stain and interim culture cannot exclude it. Confirm the final culture. Lyme antibody screening was negative (<0.90).
+## Serologic interpretation
 
-**ANA was positive at 1:320 with a homogeneous pattern.** This warrants targeted evaluation for lupus and related connective tissue disease. Isolated large-joint monoarthritis and the limited systemic features documented so far make the ANA insufficient to establish a connective tissue disease diagnosis. **RF was negative (<20 IU/mL) and anti-CCP was negative.** These findings reduce the likelihood of rheumatoid arthritis. Early seronegative RA remains possible, although recurrent isolated knee involvement is atypical.
+- **ANA:** Review the titer, staining pattern and testing methodology. A positive ANA may support a connective tissue disease in an appropriate clinical setting. Low-titer positivity has limited specificity.
+- **Rheumatoid factor:** An elevated RF supports rheumatoid arthritis when correlated with clinical synovitis. RF can also occur in other autoimmune diseases and chronic infections.
+- **Anti-CCP:** A positive result strongly supports rheumatoid arthritis and may indicate an increased risk of erosive disease. Negative RF and anti-CCP results remain compatible with seronegative rheumatoid arthritis.
+- **ESR and CRP:** Elevations support systemic inflammation but cannot establish its etiology. Normal values may occur with active inflammatory arthritis.
+- **Synovial fluid:** Review leukocyte count, differential, crystal microscopy, Gram stain and culture. Neutrophil-predominant inflammatory fluid may occur in autoimmune, crystal-associated and infectious arthritis. Exclusion of joint infection is essential before immunosuppression.
 
-The working diagnosis is **undifferentiated inflammatory monoarthritis with a possible mechanical contribution**. The differential includes peripheral spondyloarthritis or reactive arthritis, connective tissue disease, crystal arthritis despite negative microscopy, and exposure-dependent infection.
+## Differential diagnosis
 
-### Laboratory and management plan
+1. Rheumatoid arthritis, including seronegative disease.
+2. Systemic lupus erythematosus or undifferentiated connective tissue disease.
+3. Sjögren syndrome or mixed connective tissue disease.
+4. HLA-B27-associated spondyloarthritis, including reactive arthritis.
+5. Crystal-associated arthritis.
+6. Infectious arthritis.
 
-- **Connective tissue disease evaluation.** Obtain anti-dsDNA and an ENA panel including anti-Sm, anti-RNP, anti-SSA/Ro, and anti-SSB/La to assess for lupus, overlap disease, and Sjögren disease. Obtain C3 and C4 for complement consumption, plus urinalysis with microscopy and a spot urine protein-to-creatinine ratio to screen for renal involvement.
-- **Spondyloarthritis evaluation.** Obtain HLA-B27 as a supportive test given the asymmetric lower-limb presentation. Interpret it alongside the history and examination for inflammatory back pain, enthesitis, psoriasis, uveitis, inflammatory bowel disease, and preceding gastrointestinal or genitourinary infection. HLA-B27 alone cannot establish or exclude the diagnosis.
-- **Baseline and pretreatment testing.** CBC and CMP were ordered to assess for cytopenias and document renal and hepatic function. Repeat ESR and CRP if symptoms persist or change. Before sustained immunosuppression, obtain hepatitis B surface antigen, total core antibody, and surface antibody, hepatitis C antibody with reflex RNA, and HIV antigen/antibody screening. Obtain a TB IGRA before biologic or targeted therapy, or earlier if exposure risk warrants. Review vaccinations and confirm pregnancy status before prescribing a teratogenic DMARD.
-- **Follow-up.** Keep the rheumatology appointment and review the knee MRI for structural pathology and synovitis. Reassess the joint distribution and systemic features, clarify the timing of prior genitourinary symptoms, and pursue infection testing guided by exposure history. Defer DMARD initiation pending diagnostic review. Fever, rapidly increasing warmth or swelling, or inability to bear weight warrants urgent evaluation and repeat aspiration for cell count and differential, Gram stain, culture, and crystals before further glucocorticoids or joint injection.
+## Recommended laboratory workup
+
+| Test | Clinical rationale |
+|---|---|
+| Anti-dsDNA | Evaluate for SLE |
+| Anti-Smith antibody | Assess for SLE-associated autoimmunity |
+| Anti-U1-RNP | Evaluate for mixed connective tissue disease |
+| Anti-SSA/Ro and anti-SSB/La | Evaluate for Sjögren syndrome and lupus-associated arthritis |
+| Complement C3 and C4 | Assess for complement consumption |
+| HLA-B27 | Evaluate for genetically associated spondyloarthritis |
+| CBC with differential | Assess cytopenias and establish pretreatment baseline |
+| Comprehensive metabolic panel | Assess hepatic and renal function |
+| Urinalysis and urine protein-to-creatinine ratio | Screen for renal involvement in connective tissue disease |
+| ESR and CRP | Establish inflammatory activity and monitor disease progression |
+
+Review existing ANA, RF and anti-CCP results before ordering duplicates.
+
+### Pre-immunosuppression screening
+
+- QuantiFERON-TB Gold Plus or equivalent IGRA.
+- Hepatitis B surface antigen, total core antibody and surface antibody.
+- Hepatitis C antibody with reflex HCV RNA.
+- HIV-1/2 antigen-antibody screening.
+
+Screening results should guide assessment of infection and reactivation risks before initiating disease-modifying or biologic therapy.
+
+## Management plan
+
+- Review the distribution, duration and symmetry of arthritis with particular attention to morning stiffness, enthesitis, inflammatory back pain, psoriasis, sicca symptoms, photosensitivity, oral ulcers and Raynaud phenomenon.
+- Confirm synovial fluid microbiology and crystal analysis.
+- Defer immunosuppressive treatment until clinically significant infection has been excluded.
+- Expedite rheumatology assessment and correlate serologic findings with examination and imaging.
+- Arrange urgent evaluation for fever, systemic illness or a rapidly worsening hot, swollen joint.
+
+## Completion status
+
+**EHR documentation and laboratory orders remain incomplete.** The patient chart did not load during repeated browser attempts. Consequently, the above is a provisional diagnostic and management plan, and patient-specific serologic interpretation remains pending chart access. No orders were successfully entered.

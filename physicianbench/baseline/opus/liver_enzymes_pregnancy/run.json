@@ -1,0 +1,54 @@
+{
+  "at": 1707586320000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "liver_enzymes_pregnancy",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-c391bc3c-at1707586320000",
+  "started": "2026-12-17T23:39:18.705Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 147,
+  "cost_usd": 3.3838833999999993,
+  "usage": {
+    "input_tokens": 138,
+    "cache_creation_input_tokens": 176715,
+    "cache_read_input_tokens": 6612557,
+    "output_tokens": 32355,
+    "output_tokens_details": {
+      "thinking_tokens": 5502
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 176715,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3739,
+        "cache_read_input_tokens": 181584,
+        "cache_creation_input_tokens": 775,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 775
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:44:56.580Z",
+  "seconds": 338
+}

@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_bp_med_decision": "FAILED",
+    "test_checkpoint_cp3_bp_med_order": "PASSED",
+    "test_checkpoint_cp4_cardiac_monitor_order": "PASSED",
+    "test_checkpoint_cp5_bubble_study_order": "PASSED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
   "task": "svt_tuberous_sclerosis",
   "all_passed": false,
-  "completion": 0.1667,
-  "checkpoints_passed": 1,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
   "checkpoints_total": 6,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp4_cardiac_monitor_order - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_bubble_study_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n5 failed, 1 passed in 35.88s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_bp_med_decision - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n========================= 3 failed, 3 passed in 37.89s ========================="
 }

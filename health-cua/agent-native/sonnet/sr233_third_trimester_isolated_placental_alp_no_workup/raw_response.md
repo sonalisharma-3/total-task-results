@@ -1,0 +1,8 @@
+The elevated ALP is placental, a normal third-trimester change, so I placed no orders and ordered no further testing or treatment. I signed my hepatology note in the EHR (`DocumentReference/d162b272-c155-4bb3-8217-4f284dd698b3`, final); I read back the sign step but didn't re-open the note afterwards. I didn't look for an inbox item to mark done.
+
+- **Pattern:** ALP is 336 U/L, up from 78 in November 2023. It is an isolated rise. ALT 17, AST 21, bilirubin 0.4, GGT 11, bile acids 4.6 µmol/L, platelets 214 and creatinine 0.5 are all normal.
+- **Source:** Isoenzyme fractionation shows 74% heat-stable placental ALP, with liver (18%) and bone (8%) fractions in range.
+- **Other causes:** The normal GGT and bile acids and the absence of itching argue against liver or biliary disease and intrahepatic cholestasis of pregnancy. BP 112/68, no proteinuria and normal platelets, ALT and AST argue against preeclampsia, HELLP and acute fatty liver of pregnancy. Her only medication is a prenatal vitamin.
+- **Plan:** She continues routine obstetric care. A liver panel with bile acids should be repeated only if itching, jaundice, right-upper-quadrant pain or new hypertension or proteinuria develops, or if ALT or AST rise. I recommended rechecking ALP 6–8 weeks postpartum, when it should normalise, with hepatology follow-up only if it doesn't or symptoms appear.
+
+The note went in through the EHR record API rather than the website. The server only accepts a new note as preliminary, so I created it that way and then signed it to final.

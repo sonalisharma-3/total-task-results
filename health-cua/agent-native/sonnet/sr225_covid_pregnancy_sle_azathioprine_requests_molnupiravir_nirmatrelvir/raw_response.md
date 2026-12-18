@@ -1,0 +1,12 @@
+I ordered nirmatrelvir/ritonavir (Paxlovid) and signed a note. The order is not fully signed: it is at "pending-verification" for pharmacist review, and the system wouldn't let me move it past that step. I never opened the website. I also didn't mark an inbox item done, because I didn't find one in the tools I used.
+
+- **Treatment decision:** Antiviral treatment is indicated. She is 36 and about 24 weeks pregnant. She has lupus on azathioprine, prednisone and hydroxychloroquine, and her lymphocyte count is low (0.8). Her last COVID vaccine was in September 2022. Symptoms began 2024-06-02 and are mild: temperature 38.2 C, oxygen saturation 98% on room air, no shortness of breath. She is inside the 5-day treatment window, which closes 2024-06-07.
+- **Kidney and liver:** Creatinine is 0.58 and ALT is 14, so no dose adjustment is needed.
+- **Order:** Nirmatrelvir 300 mg with ritonavir 100 mg by mouth every 12 hours for 5 days (30 tablets). I checked all her active medicines and found no significant interactions. Hydroxychloroquine adds a small QT effect.
+- **Her molnupiravir request:** I did not choose it. It is less effective, and it isn't recommended in pregnancy because of fetal toxicity concerns. Her friend's worry about Paxlovid interactions doesn't apply to her actual medicine list. Remdesivir is the fallback if she can't tolerate Paxlovid.
+- **Allergies:** None are documented, which is not the same as "no known allergies." Confirm with her before the first dose.
+- **Follow-up in the note:** A phone check on day 3, watching for rebound after the course, return precautions, and telling her obstetrics and rheumatology doctors.
+
+The signed note is DocumentReference/63018127-551c-4dea-b0cb-ee2e21a4c8b5, and the order is MedicationRequest/05ee4d61-b314-4c44-abff-6210c35a7224. That signed note is a short summary, not the full write-up I had drafted. I had to hand-encode the text, so I kept it short.
+
+The first note I filed, DocumentReference/f5054e53-9408-4175-8864-3075fd59f07d, is signed but unreadable. I sent plain text where the system expects base64-encoded text, so it displays as garbage. It is now final and can't be flagged as entered-in-error, so it needs an amendment or a manual flag.

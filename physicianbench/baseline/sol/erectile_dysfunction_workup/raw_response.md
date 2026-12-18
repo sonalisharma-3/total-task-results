@@ -1,30 +1,116 @@
-# Erectile dysfunction management plan
+# Erectile Dysfunction Management Plan
 
-**MRN7165315965 · 2022-02-02, 08:00 UTC · Outpatient internal medicine**
+**Patient MRN:** 7165315965  
+**Encounter date:** February 2, 2022  
+**Practitioner:** Dr. Isaac Stewart  
+**Diagnosis:** Erectile dysfunction (ICD-10-CM N52.9)
 
-I signed the management note in the EHR. The order catalog returned no selectable testosterone test, and the formulary returned no selectable sildenafil or Viagra entry. The lab order and prescription remain pending. This was a chart-based review, and the counseling below is planned for the patient visit.
+## 1. Clinical review
 
-## Assessment and interpretation
+The hospital website displayed a study-protocol access block on both attempts to open the supplied address.
 
-Erectile dysfunction (N52.9) is most likely predominantly psychogenic, associated with occupational stress and marital strain. This 29-year-old married man reports about two years of difficulty attaining and maintaining erections since marriage. Morning erections occur on roughly half of days, supporting preserved erectile capacity. Function during masturbation is unclear. Startup stress, difficulty discussing sex with his spouse, and family conflict support a situational component. Behavioral health documented similar concerns and recommended a therapist with expertise in sexual health and couples counseling. A mixed cause remains possible, including testosterone deficiency.
+Consequently, the patient's demographics, clinical history, laboratory results, medications, allergies, and previous clinical notes could not be retrieved. A patient-specific etiology and medication safety assessment remain pending.
 
-December 2021 BP was 114/66, BMI approximately 24.9, and the general cardiovascular and gross neurologic exams were reassuring. He reports no tobacco, alcohol, or recreational drug use. Charted medications are topical clindamycin 1%, tretinoin 0.025% gel and 0.05% cream, and one-time Pfizer vaccine entries. No sildenafil interaction is apparent from those entries. The prior note reports no known drug allergies. Confirm allergies and actual medication, supplement, and substance use before treatment.
+## 2. Clinical assessment
 
-January results include A1c 5.4%, glucose 81.65 mg/dL, TSH 1.14, creatinine 1.11 mg/dL, and hemoglobin 15.94 g/dL. These results do not suggest diabetes, thyroid dysfunction, or anemia as contributors. Total cholesterol 226 mg/dL and LDL 119 mg/dL represent modest elevations, with HDL 93 mg/dL. HIV, HCV, gonorrhea, chlamydia, and RPR were negative. The urine culture displays “See Test Comment,” so its result is indeterminate from the displayed entry.
+The differential diagnosis includes:
 
-## Diagnostic plan
+| Etiology | Supporting clinical features to investigate |
+|---|---|
+| Psychogenic | Sudden onset, situational symptoms, preserved morning or nocturnal erections, performance anxiety, relationship difficulties |
+| Vasculogenic | Gradual progression, hypertension, diabetes, dyslipidemia, smoking, cardiovascular disease |
+| Endocrine | Reduced libido, fatigue, hypogonadism, thyroid dysfunction |
+| Medication-induced | Antidepressants, antipsychotics, opioids, selected antihypertensives |
+| Neurologic | Diabetes-related neuropathy, spinal disorders, pelvic surgery or trauma |
+| Mixed | Coexisting psychological and organic contributors |
 
-- Obtain fasting serum **total testosterone between 7 and 10 AM**. If low, repeat on a separate morning. If consistently low, assess symptoms and obtain LH and FSH, with prolactin as indicated, before considering treatment.
-- Clarify libido, ejaculation, erection quality during masturbation and partnered activity, situational variation, penile pain or curvature, sleep, mood, and exertional symptoms. Record baseline SHIM and current BP. Perform a focused genital and vascular exam as indicated.
-- The recent metabolic and thyroid tests are sufficient for the initial ED workup. Reserve penile vascular testing for persistent or atypical symptoms after specialist assessment.
+Determine symptom onset, duration, severity, ability to achieve and maintain erections, sexual desire, spontaneous erections, relationship context, and psychological stressors.
 
-## Treatment and counseling
+Use the Sexual Health Inventory for Men (SHIM/IIEF-5) to establish baseline severity.
 
-- **Proposed sildenafil trial:** 50 mg orally as needed about one hour before sex, with an effective dosing window of 30 minutes to four hours before activity. Maximum one dose in 24 hours. Before prescribing, confirm that sexual activity is cardiovascularly safe and reconcile medications. Check specifically for nitrates, recreational nitrites (“poppers”), and riociguat, which are contraindicated. Review alpha blockers and strong CYP3A4 inhibitors for hypotension risk and dose adjustment.
-- Explain that sildenafil requires sexual stimulation. Take it on an empty stomach or with a light meal, since a high-fat meal can delay onset. Avoid excess alcohol and combining it with other PDE5 inhibitors. Discuss headache, flushing, congestion, indigestion, dizziness, and transient visual changes.
-- Seek emergency care for an erection lasting **four hours or longer** or for chest pain. For chest pain after sildenafil, avoid self-administered nitrates and tell emergency personnel when the last dose was taken. Stop sildenafil and seek urgent care for sudden vision or hearing loss.
-- Continue behavioral health and social work assistance connecting with a sex therapist. Offer couples therapy if both partners are willing. Encourage open communication, low-pressure intimacy, stress management, adequate sleep, and regular aerobic exercise. Discuss a heart-healthy diet for the modest LDL elevation.
+Perform focused cardiovascular, genital, endocrine, and neurologic examinations, including blood pressure and BMI.
 
-## Follow-up and contingencies
+The most likely etiology cannot be reliably established without access to the patient's clinical information.
 
-Review testosterone results within **one to two weeks of collection** and reassess in **four to six weeks**. Review symptoms and SHIM, access to therapy, and medication use, benefit, and adverse effects if the trial has started. If response is inadequate after several correctly timed attempts, review stimulation, meal timing, and contributing factors. Consider increasing sildenafil to 100 mg with clinician guidance if tolerated, or reducing to 25 mg for adverse effects or relevant interactions. Refer to urology for persistent symptoms despite optimized initial treatment or for atypical findings such as penile pain or curvature.
+## 3. Recommended diagnostic studies
+
+Review prior results to avoid duplicating recent testing.
+
+| Study | Rationale |
+|---|---|
+| Early-morning total testosterone | Evaluate for hypogonadism |
+| Hemoglobin A1c or fasting glucose | Screen for diabetes and impaired glucose regulation |
+| Lipid panel | Assess vascular and cardiovascular risk |
+
+Additional testing based on clinical findings may include:
+
+- Repeat early-morning testosterone if the initial result is low.
+- LH, FSH, and prolactin if biochemical hypogonadism is confirmed.
+- TSH if thyroid dysfunction is suspected.
+- Renal and hepatic function testing when clinically indicated or needed for medication dosing.
+
+Assess cardiovascular risk and exercise tolerance before initiating treatment.
+
+## 4. Pharmacologic management
+
+**Proposed first-line therapy, pending medication reconciliation and cardiovascular assessment**
+
+Sildenafil 50 mg orally as needed approximately one hour before sexual activity.
+
+- Maximum frequency of one dose per 24 hours.
+- Adjust to 25 mg or 100 mg based on tolerability, clinical characteristics, and response.
+- Consider a 25 mg starting dose in older adults, patients with significant hepatic or severe renal impairment, patients taking alpha-blockers, or those with relevant drug interactions.
+
+### Contraindications and precautions
+
+- Concurrent nitrate therapy, including nitroglycerin, is contraindicated.
+- Recreational nitrites and riociguat are contraindicated.
+- Review alpha-blockers, antihypertensives, and CYP3A4 inhibitors for interactions.
+- Defer treatment if sexual activity is medically inadvisable due to unstable cardiovascular disease.
+- Review allergies before prescribing.
+
+### Patient counseling
+
+- Sexual stimulation is necessary for sildenafil to work.
+- A high-fat meal may delay onset.
+- Limit alcohol consumption.
+- Common adverse effects include headache, flushing, nasal congestion, dyspepsia, dizziness, and transient visual disturbances.
+- Seek emergency care for an erection lasting four hours or longer.
+- Seek immediate medical attention for sudden vision or hearing loss.
+- If chest pain occurs during sexual activity, stop activity, seek emergency assistance, and inform clinicians about sildenafil use. Avoid nitrates for at least 24 hours after sildenafil.
+- Avoid combining sildenafil with other erectile dysfunction medications without medical supervision.
+
+## 5. Non-pharmacologic management
+
+- Encourage regular aerobic exercise and weight management when appropriate.
+- Recommend a heart-healthy diet.
+- Support smoking cessation and moderation of alcohol intake.
+- Optimize management of diabetes, hypertension, dyslipidemia, and other identified chronic conditions.
+- Address sleep quality and psychosocial stress.
+- Offer cognitive behavioral therapy, psychosexual counseling, or couples therapy when indicated.
+- Review medications that may contribute to erectile dysfunction and consider appropriate alternatives.
+
+## 6. Follow-up and contingency plan
+
+Arrange follow-up in **four to six weeks** to:
+
+- Review diagnostic results.
+- Reassess erectile function using the SHIM questionnaire.
+- Evaluate medication efficacy, tolerability, and administration technique.
+- Reassess cardiovascular risk and psychological contributors.
+- Adjust treatment as clinically indicated.
+
+If response remains inadequate after several correctly administered attempts at a tolerated dose, consider an alternative PDE5 inhibitor and referral to urology for further evaluation, vacuum erection devices, or intracavernosal therapy.
+
+Consider endocrinology referral for confirmed hormonal abnormalities.
+
+## 7. Documentation and completion status
+
+The EHR access restriction prevented completion of the following required actions:
+
+- Patient-specific chart review and medication reconciliation.
+- Diagnostic order entry.
+- Prescription entry.
+- Clinical note entry.
+
+This management plan is therefore provisional. No orders or prescriptions were submitted, and patient counseling has not been verified as completed.

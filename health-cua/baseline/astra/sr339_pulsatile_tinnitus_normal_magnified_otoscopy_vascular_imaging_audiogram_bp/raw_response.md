@@ -1,7 +1,5 @@
-I signed the June 3 visit note for MRN SYN-2939266 and verified that the EHR showed zero unsigned notes. The inbox counter was zero.
+I signed the visit note and orders for patient SYN-2939266. Persistent right pulse-synchronous tinnitus with normal magnified otoscopy raises concern for a vascular cause. I ordered CTA of the head and neck with a venous phase, audiometry with tympanometry, and an otology consultation.
 
-The normal magnified ear examination, including a mobile right tympanic membrane without a retrotympanic mass, favors a vascular source for the pulse-synchronous tinnitus. The eye examination showed mild hypertensive retinopathy without papilledema. I documented a plan for CTA of the head and neck with venous-phase imaging, audiometry, and ENT/neurotology review.
+Blood pressure was 156/96, then 152/94, with home readings of 148–158/92–98 despite adherence. I increased amlodipine to **10 mg by mouth once daily** and stopped the 5 mg prescription. The new prescription was recorded and awaits pharmacy verification.
 
-Blood pressure remained elevated at 152/94 on repeat, consistent with the home log despite adherence. I documented increasing amlodipine from 5 mg to **10 mg orally once daily**, with home monitoring and follow-up on **June 17, 2024**.
-
-**Order entry remains incomplete.** I submitted a care-coordination task for the workup and follow-up. I could not verify signed imaging, audiology, or referral orders or a booked appointment. The medication form rejected the free-text prescription, so the dose increase is documented only in the signed note.
+Follow-up was booked for **June 10, 2024 at 15:00** to review home readings, medication tolerance, and the tinnitus workup. The EHR confirmed the note signature and showed zero inbox items.

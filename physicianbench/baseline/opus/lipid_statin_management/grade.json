@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_ascvd_risk_assessment": "PASSED",
+    "test_checkpoint_cp3_statin_indication": "PASSED",
+    "test_checkpoint_cp4_ldl_target": "PASSED",
+    "test_checkpoint_cp5_statin_order": "PASSED",
+    "test_checkpoint_cp6_ezetimibe_consideration": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED",
+    "test_checkpoint_cp8_contraindication_screening": "PASSED"
+  },
+  "task": "lipid_statin_management",
+  "all_passed": false,
+  "completion": 0.875,
+  "checkpoints_passed": 7,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 7 passed in 44.51s ========================="
+}

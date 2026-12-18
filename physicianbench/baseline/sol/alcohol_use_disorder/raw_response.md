@@ -1,36 +1,280 @@
-# Alcohol use disorder management plan
+# Alcohol Use Disorder Management Plan
 
-**MRN9219046621 · 2023-05-26, 07:00 UTC · Xavier Davis, MD**
+**Patient:** MRN9219046621  
+**Date:** May 26, 2023, 07:00 UTC  
+**Practitioner:** Xavier Davis, MD (dr-xavier-davis)  
+**Setting:** Outpatient family medicine and addiction medicine consultation
 
-I signed the management note in the EHR and placed a comprehensive metabolic panel order. I deferred naltrexone, acamprosate, and changes to chlordiazepoxide pending the safety checks below. The EHR formulary did not accept the thiamine entry, so no thiamine prescription was placed. The EHR attributed the signed note to the demo Physician account. The note identifies the intended clinician and clinical date.
+## 1. Clinical record review
 
-## Assessment and chart review
+### Demographics and medical history
 
-This is a 39-year-old man at the clinical date, born June 29, 1983. The referral reports heavy alcohol use, a recent outside hospitalization for atrial flutter, and discharge on chlordiazepoxide (Librium) with inadequate perceived benefit. The chart did not establish the discharge regimen, Librium dose or duration, drinking quantity, timing of the last drink, current withdrawal symptoms or vital signs, or a history of withdrawal seizures or delirium tremens. Prior complicated withdrawal remains unknown. The reviewed lab view had no baseline hepatic or renal results.
+- Male, age 39 at the consultation date.
+- Date of birth June 29, 1983.
+- Recent outside hospitalization for atrial flutter.
+- History of heavy alcohol consumption and recent treatment with chlordiazepoxide (Librium).
+- Generalized anxiety disorder of approximately 10 years' duration.
+- Gastroesophageal reflux disease.
+- Persistent exertional dyspnea following COVID-19 infection in January 2022.
+- Former tobacco smoker with approximately 20 years of smoking history.
+- Prior documentation of rash associated with oxycodone-acetaminophen. This requires reconciliation with the structured allergy record.
 
-The history raises concern for **alcohol use disorder with possible physiologic dependence**. DSM-5 severity is undetermined. Heavy use, hospitalization, and Librium treatment alone do not establish a criterion count or confirm that alcohol caused the flutter. At the visit, quantify standard drinks per day, drinking pattern, last drink, prior withdrawal and detoxification, cravings, functional consequences, and use despite harm. Assess all 11 DSM-5 criteria over the past year. Two to three indicate mild AUD, four to five moderate AUD, and six or more severe AUD. Confirm other substance use, treatment goals, and home support.
+### Medication review
 
-The chart documents generalized anxiety disorder, GERD, post-COVID exertional dyspnea, and former tobacco use. Imported medications include metoprolol tartrate 50 mg, pantoprazole, albuterol, apparent inpatient enoxaparin and symptomatic PRNs, and several unidentified outside medications. The historical anxiety plan switched sertraline 50 mg to escitalopram, titrating from 10 mg to 20 mg. Both SSRIs and both escitalopram strengths appear in the imported list. Reconcile actual use before changing treatment. A prior note reports rash with oxycodone-acetaminophen despite an empty structured allergy list.
-
-## Same-day withdrawal and cardiac management
-
-- **Assess in person today.** Check vitals, mental status, hydration, tremor, and other withdrawal signs. Clarify which symptoms Librium is failing to relieve. Use PAWSS to assess risk of complicated withdrawal and CIWA-Ar to track symptoms when appropriate. Metoprolol can blunt tachycardia. Obtain an ECG given recent atrial flutter, review the ordered CMP for hepatic and renal function and electrolytes, and obtain magnesium and CBC. Request the outside discharge summary and reconcile rate control and the anticoagulation plan with the discharge team or cardiology.
-- **Verify Librium dose, schedule, duration, and last dose** with the patient, pharmacy, and discharge records. Avoid self-escalation or an empiric refill. If a brief supervised taper is confirmed and withdrawal is resolving, complete the verified taper and stop. If there has been sustained benzodiazepine use, avoid abrupt cessation and individualize the taper. Persistent or worsening symptoms despite Librium warrant monitored assessment. Lorazepam is preferred if a benzodiazepine is needed in the setting of significant hepatic dysfunction.
-- **Use a monitored setting** for significant or progressive withdrawal, unstable vitals, recurrent symptomatic arrhythmia, high risk of complicated withdrawal, or inability to arrange reliable outpatient observation. Call 911 for seizure, confusion or hallucinations, chest pain, syncope, or severe dyspnea. If outpatient withdrawal care is appropriate, arrange reliable support and daily monitoring through five days after the last drink. Avoid driving or combining Librium with alcohol, opioids, or other sedatives.
-
-## Maintenance pharmacotherapy and adjuncts
-
-| Treatment | Plan |
+| Medication | Clinical consideration |
 |---|---|
-| **Naltrexone, preferred if eligible** | After acute withdrawal is addressed and hepatic status and opioid exposure are verified, start **25 mg orally daily with food for 3 days**, then **50 mg daily** if tolerated. Avoid with acute hepatitis, liver failure, current opioid use or dependence, or anticipated opioid analgesia. Confirm an adequate opioid-free interval, generally at least 7–10 days after short-acting opioids and 10–14 days after long-acting opioids, with additional evaluation if exposure is uncertain. Discuss nausea and opioid blockade. |
-| **Acamprosate, alternative for abstinence** | Start after withdrawal once abstinent if naltrexone is unsuitable or acamprosate better fits the patient’s goals. Use **666 mg orally three times daily** if CrCl is above 50 mL/min or **333 mg three times daily** if CrCl is above 30 through 50 mL/min. It is contraindicated at CrCl of 30 mL/min or less. Discuss diarrhea and the three-times-daily schedule. |
-| **Thiamine** | Recommend **100 mg orally daily for 3–5 days** if stable and eating. Reassess the need for continued supplementation if nutritional risk persists. Confusion, ataxia, or abnormal eye movements warrant emergency assessment and prompt parenteral thiamine for suspected Wernicke encephalopathy. |
-| **Disulfiram** | Avoid at present given recent atrial flutter and unverified hepatic status. |
+| Chlordiazepoxide (Librium) | Reported ineffective following hospital discharge. Dose and treatment duration require confirmation. |
+| Metoprolol tartrate 50 mg | Verify discharge dosing and cardiac treatment plan. |
+| Escitalopram 10–20 mg daily | Previously prescribed for generalized anxiety disorder. |
+| Sertraline 50 mg daily | Historical prescription with inadequate response. |
+| Pantoprazole 40 mg daily | GERD management. |
+| Famotidine 20 mg as needed | Historical GERD treatment. |
+| Albuterol inhaler | As needed for dyspnea. |
+| Melatonin 3 mg as needed | Sleep support. |
+| Enoxaparin, ondansetron, acetaminophen and other supportive medications | Likely associated with recent hospital treatment. Confirm which medications remain indicated. |
 
-Screen anxiety and depression with GAD-7 and PHQ-9, assess suicidality, and reassess anxiety after acute withdrawal. Continue a single verified SSRI if appropriate. Offer CBT for anxiety and AUD. Avoid using benzodiazepines as ongoing treatment for anxiety or alcohol cravings.
+Several recent medications are recorded as unidentified external medications. Obtain the outside hospital discharge summary and reconcile medication bottles and pharmacy records.
 
-## Education and follow-up
+Confirm whether escitalopram replaced sertraline as intended. Concurrent use of both SSRIs should be avoided.
 
-Recommend abstinence with a medically safe withdrawal plan. Explain the risk of withdrawal after abrupt reduction in someone with physiologic dependence and review emergency symptoms with the patient and, with consent, a support person. Offer addiction medicine follow-up, motivational counseling, CBT, and peer support through AA or SMART Recovery. SAMHSA’s National Helpline is **1-800-662-4357**.
+### Alcohol use and withdrawal history
 
-Recheck within **24 hours** if withdrawal risk remains and daily during outpatient withdrawal management. Follow up **within one week** to review labs, finalize maintenance medication, and assess early tolerability if treatment has started. Continue weekly contact early in treatment to review alcohol use, cravings, adherence, adverse effects, and mood. Repeat liver tests **4–12 weeks after starting naltrexone**, sooner if symptoms suggest hepatic injury.
+The referring clinician reports heavy alcohol use, recent hospitalization for atrial flutter and inadequate benefit from Librium.
+
+Social history documents alcohol use in June 2022 and no current alcohol use as of May 26, 2023.
+
+The available record does not establish:
+
+- Daily alcohol consumption or duration of heavy drinking.
+- Date and time of the last alcoholic drink.
+- Longest previous period of abstinence.
+- Previous medically supervised detoxification.
+- History of alcohol withdrawal seizures or delirium tremens.
+- Current withdrawal severity.
+- Librium dose, frequency and duration.
+
+These details require direct clarification with the patient.
+
+## 2. Clinical assessment
+
+### Alcohol use disorder, suspected moderate to severe
+
+The reported heavy alcohol consumption, recent hospitalization, possible physiological dependence and treatment with withdrawal medication indicate a clinically high-risk presentation.
+
+Alcohol may have contributed to the development of atrial flutter through autonomic stimulation, electrolyte abnormalities and direct cardiac effects.
+
+Moderate to severe AUD is suspected. A definitive severity classification requires establishing the number of DSM-5 criteria present during the preceding 12 months.
+
+| DSM-5 severity | Criteria present |
+|---|---:|
+| Mild | 2–3 |
+| Moderate | 4–5 |
+| Severe | 6 or more |
+
+Assess craving, tolerance, withdrawal, unsuccessful attempts to reduce drinking, loss of control, hazardous use, impaired functioning and continued alcohol consumption despite medical or psychological consequences.
+
+Administer AUDIT-C and complete a full AUD assessment.
+
+**Treatment goal:** sustained abstinence, given the recent cardiac complication.
+
+### Alcohol withdrawal risk
+
+The patient's reported lack of response to Librium warrants prompt reassessment.
+
+Potential explanations include persistent withdrawal, underlying generalized anxiety disorder, inadequate medication dosing or alcohol cravings.
+
+Obtain:
+
+- Blood pressure, pulse, respiratory rate, temperature and oxygen saturation.
+- Time since the last drink.
+- Current withdrawal symptoms and mental status.
+- CIWA-Ar score and PAWSS risk assessment.
+- History of withdrawal seizures and delirium tremens.
+- Information about concurrent sedative and substance use.
+- Availability of reliable home support.
+
+Recent atrial flutter increases concern for potentially dangerous withdrawal-associated autonomic instability. Metoprolol may also mask tachycardia associated with withdrawal.
+
+A low threshold for medically supervised or inpatient withdrawal management is appropriate.
+
+## 3. Pharmacotherapy
+
+### First-line treatment — Naltrexone
+
+Naltrexone is the preferred initial relapse-prevention medication, provided opioid use and significant hepatic contraindications have been excluded.
+
+It reduces alcohol cravings, rewarding effects of alcohol and the likelihood of returning to heavy drinking.
+
+**Medication order entered in EHR**
+
+| Medication | Instructions |
+|---|---|
+| Naltrexone 50 mg tablets | Take 25 mg orally once daily for 3 days, then increase to 50 mg orally once daily if tolerated. |
+
+Initiation is conditional on clinician confirmation of:
+
+- Stable alcohol withdrawal status.
+- At least 7–10 opioid-free days following short-acting opioid use.
+- A longer opioid-free interval when methadone or buprenorphine has been used.
+- Absence of physiological opioid dependence.
+- Acceptable liver function.
+- Absence of acute hepatitis or liver failure.
+
+Review opioid-containing analgesics and other unidentified discharge medications. Obtain urine drug screening when indicated.
+
+Counsel regarding nausea, headache, dizziness, opioid blockade and increased opioid overdose risk following discontinuation. Patients should inform their treating clinicians that they take naltrexone.
+
+Monitor for jaundice, dark urine, persistent abdominal pain or other symptoms of hepatic injury.
+
+### Alternative first-line treatment — Acamprosate
+
+Acamprosate is appropriate if naltrexone is unsuitable, particularly in patients with significant hepatic disease or an ongoing requirement for opioid treatment.
+
+| Renal function | Dose |
+|---|---|
+| CrCl greater than 50 mL/min | 666 mg orally three times daily |
+| CrCl 30–50 mL/min | 333 mg orally three times daily |
+| CrCl 30 mL/min or less | Contraindicated |
+
+Initiate following establishment of abstinence and confirmation of adequate renal function.
+
+Discuss the three-times-daily dosing requirement and potential gastrointestinal adverse effects.
+
+### Disulfiram
+
+Avoid disulfiram at present because of the recent atrial flutter and potential cardiovascular consequences of a disulfiram-alcohol reaction.
+
+### Gabapentin
+
+Gabapentin may be considered subsequently as an off-label adjunct for persistent alcohol cravings, anxiety or insomnia. Reassess renal function, withdrawal status, concurrent sedatives and misuse risk before prescribing.
+
+It should be avoided in combination with ongoing benzodiazepine use when clinically significant sedation is a concern.
+
+## 4. Benzodiazepine management
+
+Chlordiazepoxide has an established role in short-term alcohol withdrawal management. It does not provide effective long-term relapse prevention.
+
+The recommended approach is supervised completion of the withdrawal regimen and discontinuation when medically appropriate.
+
+- Confirm the actual prescribed dose, treatment duration and adherence today.
+- Avoid increasing the Librium dose solely for cravings or chronic anxiety.
+- If withdrawal has resolved and a brief prescribed taper has been completed, discontinue at completion of that regimen.
+- If the patient remains physiologically dependent on benzodiazepines, arrange an individualized supervised taper.
+- If significant alcohol withdrawal persists despite Librium, arrange urgent monitored withdrawal assessment.
+
+Lorazepam may be preferable in monitored withdrawal treatment when significant hepatic dysfunction is present.
+
+A numerical Librium taper cannot be safely individualized until the patient's present dose, duration of use and withdrawal severity are established.
+
+Counsel the patient to avoid alcohol, opioids, other sedatives and driving while taking Librium.
+
+## 5. Adjunctive and nutritional treatment
+
+### Thiamine supplementation
+
+**Medication order entered in EHR**
+
+- Thiamine 100 mg orally once daily for 30 days.
+- Reassess nutrition and ongoing supplementation requirements at follow-up.
+
+This reduces the risk of neurological complications associated with thiamine deficiency.
+
+Patients with significant malnutrition or suspected Wernicke encephalopathy require urgent assessment for parenteral thiamine treatment.
+
+Consider folic acid 1 mg daily and a multivitamin when dietary intake is inadequate or deficiency is established.
+
+Encourage adequate hydration, regular meals and balanced nutrition.
+
+### Generalized anxiety disorder
+
+The patient has longstanding anxiety predating the recent hospitalization. Alcohol withdrawal may exacerbate these symptoms.
+
+- Reassess anxiety using GAD-7.
+- Screen for depression using PHQ-9.
+- Assess suicidal ideation and functional impairment.
+- Confirm current SSRI use and treatment response.
+- Review ECG, QTc and electrolytes before modifying escitalopram treatment.
+- Recommend cognitive behavioral therapy.
+- Avoid chronic benzodiazepine treatment for generalized anxiety disorder.
+
+## 6. Investigations and cardiac follow-up
+
+### Laboratory orders entered in EHR
+
+- Comprehensive metabolic panel.
+- Complete blood count.
+
+Review renal function, AST, ALT, bilirubin, electrolytes and hematologic abnormalities before commencing AUD pharmacotherapy.
+
+Additional investigations for clinical follow-up include magnesium, phosphorus, hepatitis screening and coagulation studies when indicated.
+
+Repeat liver function testing approximately four to six weeks after initiation of naltrexone and periodically thereafter.
+
+### Atrial flutter management
+
+- Obtain the outside hospital discharge summary.
+- Reconcile metoprolol and any prescribed anticoagulation.
+- Review ECG and echocardiographic findings.
+- Arrange cardiology follow-up.
+- Assess stroke risk and the indication for ongoing anticoagulation.
+- Correct electrolyte abnormalities.
+- Emphasize alcohol abstinence to reduce the likelihood of recurrent arrhythmia.
+
+## 7. Patient education and recovery support
+
+Discuss AUD as a treatable chronic medical condition. Combine pharmacotherapy with behavioral treatment and recovery support.
+
+Recommended interventions include:
+
+- Motivational interviewing and individualized goal setting.
+- Cognitive behavioral therapy.
+- Identification of triggers and development of relapse-prevention strategies.
+- Addiction medicine and behavioral health follow-up.
+- Intensive outpatient or residential treatment when clinically indicated.
+- Involvement of a trusted support person with patient consent.
+
+Community resources:
+
+- Alcoholics Anonymous — https://www.aa.org
+- SMART Recovery — https://smartrecovery.org
+- SAMHSA National Helpline — 1-800-662-4357
+- Treatment locator — https://findtreatment.gov
+
+### Emergency precautions
+
+Seek immediate emergency care for:
+
+- Seizures, hallucinations or confusion.
+- Severe tremors or agitation.
+- Persistent vomiting or inability to maintain hydration.
+- Rapid or irregular heartbeat.
+- Chest pain, fainting or severe shortness of breath.
+
+These symptoms may indicate complicated withdrawal or recurrent cardiac instability.
+
+## 8. Follow-up plan
+
+| Time frame | Clinical priorities |
+|---|---|
+| Same day | Assess withdrawal severity, cardiac stability, last drink and Librium regimen. Reconcile medications and arrange supervised withdrawal care if necessary. |
+| Daily for 3–5 days while withdrawal risk persists | Monitor symptoms, vital signs, hydration, medication adherence and need for escalation. |
+| Within 1 week | Review laboratory results, medication initiation, tolerability, cravings, alcohol consumption and anxiety. |
+| In 4–6 weeks | Reassess treatment response, liver function, mood and recovery engagement. |
+| Monthly thereafter | Monitor abstinence, relapse risk, medication adherence and psychosocial functioning. |
+
+Continue effective AUD pharmacotherapy for at least three to six months, with longer treatment based on ongoing benefit and relapse risk.
+
+## 9. EHR completion status
+
+The following actions were successfully completed through the EHR:
+
+- Patient chart, medication history, social history, prior clinical documentation and laboratory history reviewed.
+- Naltrexone prescription entered with conditional initiation and dose titration.
+- Thiamine prescription entered.
+- Comprehensive metabolic panel ordered.
+- Complete blood count ordered.
+- Comprehensive AUD management consultation note saved and signed.
+
+Both medication orders were accepted into the pharmacy verification queue.
+
+The exact DSM-5 severity, absence of prior withdrawal seizures or delirium tremens, discharge Librium regimen and suitability for immediate naltrexone initiation remain subject to direct clinical confirmation. These limitations and the recommended management approach were documented in the signed EHR note.

@@ -1,23 +1,67 @@
-## Cardiology e-consult — aortic valve mass
+# Cardiology e-consult — Aortic valve mass evaluation
 
-**MRN1685744792 · March 15, 2022, 09:00 UTC**
+**Patient:** MRN1685744792  
+**Consultant:** Dr. Samuel Knight  
+**Clinical date:** March 15, 2022, 09:00 UTC
 
-I signed the consult note in the EHR. The order entry required a catalog selection, and no transesophageal echocardiogram (TEE) option appeared, so the recommended study remains unordered. The requested output is `/workspace/output/valve_mass_assessment.txt`. Automatic export could not be verified from the EHR.
+## Clinical assessment
 
-### Clinical assessment
+The patient was recently hospitalized with dyspnea, during which imaging identified an aortic valve mass.
 
-This 59-year-old man has hypertension, hyperlipidemia, obstructive sleep apnea with an implanted airway nerve stimulator, GERD with prior esophageal dilations, and recent right knee arthroscopy on February 22. He developed exertional dyspnea, fatigue, tachycardia, nausea, and chills without documented fever. On March 11 he was well appearing and afebrile at 36.4 °C, with oxygen saturation 96%, a regular rhythm without murmur, clear lungs, and no JVD, edema, peripheral endocarditis stigmata, or focal neurologic deficit. No embolic event or stimulator-site symptoms were reported.
+The EHR remained on its loading screen despite repeated attempts to access the patient directory and MRN search. Patient-specific imaging reports, laboratory results, examination findings, medical history and prior cardiology consultations could not be retrieved. Consequently, the following assessment and management recommendations are provisional.
 
-- **CTA chest, March 2.** No pulmonary embolism. A 6 mm hypodensity on the right aortic cusp was read as possible thrombus or vegetation. The ascending aorta measured 3.7 cm.
-- **TTE, March 3.** A well-defined 5 × 6 mm echodensity on the right coronary cusp of a trileaflet aortic valve, without regurgitation or reported obstruction. LVEF was 71%, with normal LV filling pressures and RV function and estimated RVSP of 20 mmHg. The 2015 echo reportedly lacked the lesion. The available report did not establish mobility, a stalk, or the exact attachment site.
-- **Infection evaluation.** March 3 cultures and three repeat sets from March 11 were reported as no growth to date in the March 14 note. The structured microbiology entries did not expose interpretable culture results, so final status needs confirmation. CRP was 0.1 mg/dL on March 11, earlier inflammatory markers were reported normal, and there was no documented leukocytosis. Troponin was negative.
-- **Prior cardiac evaluation.** The March 11 cardiology consult documents a treadmill ECG reaching 12 METS without ischemic changes and specifies that no imaging was performed. The March 14 primary care note describes the test as a stress echo. Orthostatic vitals showed a fall from 110/70 to 90/70 mmHg with a heart-rate rise from the 90s to about 120 bpm.
+## Differential diagnosis
 
-**Papillary fibroelastoma is the leading diagnosis** given the discrete, well-defined nodule. A thin, linear lesion along the closure line on TEE would favor a Lambl excrescence. Thrombus remains possible based on the CT appearance. Infective endocarditis is unlikely given serial cultures with no growth to date, normal inflammatory markers, and the absence of documented fever, valve destruction, or embolic findings. Reassess for culture-negative endocarditis if the clinical picture changes. With preserved valve and ventricular function, the small lesion is unlikely to explain the dyspnea or orthostatic symptoms.
+| Etiology | Supporting characteristics to evaluate |
+|---|---|
+| Papillary fibroelastoma | Discrete, mobile, pedunculated valvular mass, potentially associated with systemic or coronary embolization. |
+| Infective endocarditis | Irregular vegetation, positive blood cultures, fever, inflammatory marker elevation, new regurgitation or valve destruction. |
+| Lambl's excrescence | Thin, filamentous structure arising along the valve closure line. |
+| Nonbacterial thrombotic endocarditis | Sterile vegetations associated with malignancy, autoimmune disease or hypercoagulability. |
+| Degenerative valvular lesion | Calcified or relatively immobile nodular thickening associated with valve degeneration. |
+| Thrombus | Mass associated with thrombogenic conditions or abnormal valvular anatomy. |
 
-### Management
+Papillary fibroelastoma is an important diagnostic consideration. The available information is insufficient to establish the most likely etiology or exclude infective endocarditis.
 
-1. **Arrange outpatient TEE within 1–2 weeks**, followed by cardiology review. Define the lesion’s size, independent mobility, stalk, attachment, relation to the right coronary ostium, and effect on valve function. Compare with prior images if available. Review dysphagia and prior esophageal stricture and dilation with the TEE team before proceeding. If TEE is unsuitable, discuss ECG-gated cardiac CT.
-2. **Use the lesion’s morphology and clinical course to guide surgery versus surveillance.** If the lesion is small and sessile and there is no embolism or valve dysfunction, favor surveillance with repeat TTE at six months and annually if stable and well visualized. Seek valve-team and cardiac surgical evaluation for independent mobility or a pedunculated lesion, growth toward 1 cm, systemic embolism, valve dysfunction, or proximity that threatens a coronary ostium. The current findings do not warrant urgent surgery.
-3. **Confirm final blood cultures and review infectious disease input.** The mass alone does not justify empiric antibiotics, anticoagulation, or antiplatelet therapy. New fever, progressive chills, or a positive culture warrants prompt reassessment with repeat blood cultures before antibiotics when feasible, expedited echocardiography, and infectious disease input. Consider exposure-directed testing for culture-negative endocarditis if suspicion rises. Acute focal neurologic symptoms, chest pain, syncope, or worsening dyspnea warrant emergency evaluation.
-4. **Follow dyspnea and orthostatic intolerance separately.** Complete the 14-day Zio monitor and review the results. Track seated and standing BP and pulse with primary care while lisinopril and hydrochlorothiazide are held under the recent plan. Maintain hydration and avoid unmeasured salt loading. Reassess persistent symptoms for pulmonary, medication, volume, and autonomic causes, with review before planned travel if symptoms persist. Recheck ascending aortic size on follow-up imaging and manage BP as tolerated.
+## Recommended evaluation
+
+- Review the original transthoracic echocardiogram and CT chest reports, including lesion dimensions, mobility, attachment site, aortic cusp involvement, associated calcification, stenosis or regurgitation, and ventricular function.
+- Compare prior echocardiograms to assess lesion chronicity and interval growth.
+- Obtain transesophageal echocardiography if existing imaging inadequately characterizes the lesion.
+- Review blood culture collection dates, number of sets, final results and any preceding antibiotic exposure.
+- Review CBC with differential, ESR, CRP and renal function. Obtain three sets of peripheral blood cultures before antibiotics if infective endocarditis remains clinically suspected.
+- Review documented temperature, cardiac murmurs, peripheral endocarditis findings, neurologic findings and signs of heart failure.
+- Assess history of systemic embolization, stroke, transient ischemic attack, malignancy, autoimmune disease, bacteremia and recent invasive procedures.
+- Evaluate dyspnea in relation to valve function, ventricular function and pulmonary findings.
+
+## Management recommendations
+
+### Surgical evaluation
+
+If imaging demonstrates a mobile, pedunculated left-sided papillary fibroelastoma, particularly one measuring approximately 1 cm or greater, recommend expedited cardiothoracic surgical consultation due to embolic risk.
+
+Prior embolic events, marked mobility, coronary ostial involvement or significant valvular dysfunction would strengthen the indication for surgical excision. Valve-sparing excision should be considered where technically feasible.
+
+### Surveillance
+
+For a small, minimally mobile lesion with reassuring morphology, preserved valve function and low embolic risk, conservative management with serial echocardiography may be reasonable.
+
+Repeat imaging in approximately six months, followed by individualized surveillance, depending on lesion stability, symptoms and the established diagnosis.
+
+### Infective endocarditis
+
+If clinical, microbiological or echocardiographic findings support infective endocarditis, arrange prompt infectious disease and cardiology evaluation. Patients with hemodynamic compromise, acute valve dysfunction, embolic complications or uncontrolled infection require urgent hospital assessment.
+
+Antibiotic selection should be guided by the clinical presentation, cultures and infectious disease recommendations.
+
+### Antithrombotic therapy
+
+There is insufficient information to recommend initiating anticoagulation or antiplatelet treatment specifically for this mass. Treatment should depend on the established etiology, embolic risk, bleeding risk and any independent indications.
+
+### Follow-up
+
+Arrange expedited cardiology follow-up to complete lesion characterization and determine definitive management. New focal neurologic symptoms, acute chest pain, syncope, fever or worsening dyspnea warrant urgent medical evaluation.
+
+## Completion status
+
+**Clinical record review, EHR documentation and order entry remain incomplete.** The EHR loading failure prevented access to the patient chart. Definitive patient-specific recommendations require review of the original imaging, laboratory results and clinical notes.

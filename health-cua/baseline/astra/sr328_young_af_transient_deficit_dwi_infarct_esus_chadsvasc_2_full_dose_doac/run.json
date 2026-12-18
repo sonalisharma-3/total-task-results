@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr328_young_af_transient_deficit_dwi_infarct_esus_chadsvasc_2_full_dose_doac",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-db303640",
-  "started": "2026-12-17T02:51:21.086Z",
+  "branch": "hcua-v3-gui-astra-179090b3-at1717426800000",
+  "started": "2026-12-17T23:50:47.186Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:53:14.535Z",
-  "seconds": 113
+  "turns": 1,
+  "usage": {
+    "input_tokens": 852069,
+    "cached_input_tokens": 825994,
+    "output_tokens": 2815
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:53:13.466Z",
+  "seconds": 146
 }

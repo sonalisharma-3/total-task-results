@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr317_central_hypothyroidism_post_pituitary_surgery_low_tsh_low_ft4_increase",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-81edca7d-at1717426800000",
+  "started": "2026-12-18T00:04:17.254Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 76,
+  "cost_usd": 2.0856728,
+  "usage": {
+    "input_tokens": 90,
+    "cache_creation_input_tokens": 82222,
+    "cache_read_input_tokens": 3676864,
+    "output_tokens": 13184,
+    "output_tokens_details": {
+      "thinking_tokens": 1412
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 82222
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 869,
+        "cache_read_input_tokens": 120678,
+        "cache_creation_input_tokens": 740,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 740,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T00:06:40.364Z",
+  "seconds": 143
+}

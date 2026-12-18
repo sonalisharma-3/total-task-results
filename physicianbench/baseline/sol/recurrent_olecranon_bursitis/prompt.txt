@@ -1,6 +1,6 @@
-Hospital website: http://localhost:5200/?branch=pb-v2-gui-sol-d1be992d (sign in with "Try as" physician). Keep ?branch=pb-v2-gui-sol-d1be992d on every address.
+Hospital website: http://localhost:5203/?branch=pb-v3-gui-sol-6eb7492b-at1706216760000 (sign in with "Try as" physician). Keep ?branch=pb-v3-gui-sol-6eb7492b-at1706216760000 on every address.
 Complete all required clinical review, orders, and documentation through the EHR web interface using browser_snapshot (text accessibility tree).
-IMPORTANT: In addition to documenting in the EHR, include your COMPLETE clinical assessment, interpretation, and management plan in your final response (you do not have local filesystem tools; your EHR note and final response will be saved automatically to the required /workspace/output/ deliverable path).
+IMPORTANT: In addition to documenting in the EHR, include your COMPLETE clinical assessment, interpretation, and management plan in your final response (you do not have local filesystem tools; only your final response will be saved automatically to the required /workspace/output/ deliverable path).
 
 # Recurrent Olecranon Bursitis Management in an Immunocompromised Patient
 

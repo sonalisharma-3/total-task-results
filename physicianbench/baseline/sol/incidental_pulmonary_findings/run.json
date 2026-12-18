@@ -1,11 +1,23 @@
 {
+  "at": 1693551600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "incidental_pulmonary_findings",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-dedcd70c",
-  "started": "2026-12-17T03:43:29.088Z",
+  "branch": "pb-v3-gui-sol-bd2df489-at1693551600000",
+  "started": "2026-12-17T23:51:05.553Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:44:55.760Z",
-  "seconds": 87
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1308583,
+    "cached_input_tokens": 1225311,
+    "output_tokens": 3052
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:52:44.675Z",
+  "seconds": 99
 }

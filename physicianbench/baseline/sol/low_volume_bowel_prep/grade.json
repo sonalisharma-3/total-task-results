@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_indication_assessment": "FAILED",
+    "test_checkpoint_cp3_lowvolume_prep_recommendation": "PASSED",
+    "test_checkpoint_cp4_cost_counseling": "FAILED",
+    "test_checkpoint_cp5_contingency_plan": "PASSED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
   "task": "low_volume_bowel_prep",
   "all_passed": false,
-  "completion": 0.6667,
-  "checkpoints_passed": 4,
+  "completion": 0.3333,
+  "checkpoints_passed": 2,
   "checkpoints_total": 6,
-  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_cost_counseling - Assertion...\n2 failed, 4 passed in 49.12s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_indication_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_cost_counseling - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n========================= 4 failed, 2 passed in 50.19s ========================="
 }

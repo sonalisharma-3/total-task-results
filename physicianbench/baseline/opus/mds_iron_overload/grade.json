@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_chelation_indication": "FAILED",
+    "test_checkpoint_cp3_chelator_selection": "PASSED",
+    "test_checkpoint_cp4_deferiprone_avoidance": "PASSED",
+    "test_checkpoint_cp5_chelation_order": "PASSED",
+    "test_checkpoint_cp6_esa_assessment": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
+  "task": "mds_iron_overload",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_chelation_indication - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_esa_assessment - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 4 failed, 3 passed in 36.77s ========================="
+}

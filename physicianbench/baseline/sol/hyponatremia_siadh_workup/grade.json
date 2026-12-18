@@ -1,8 +1,21 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_siadh_criteria": "FAILED",
+    "test_checkpoint_cp3_siadh_etiology": "PASSED",
+    "test_checkpoint_cp4_management_recommendations": "PASSED",
+    "test_checkpoint_cp5_lab_orders": "FAILED",
+    "test_checkpoint_cp6_nephrology_followup": "FAILED",
+    "test_checkpoint_cp7_documentation": "PASSED"
+  },
   "task": "hyponatremia_siadh_workup",
   "all_passed": false,
-  "completion": 0.7143,
-  "checkpoints_passed": 5,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
   "checkpoints_total": 7,
-  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp2_siadh_criteria - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_nephrology_followup - Asser...\n2 failed, 5 passed in 62.69s (0:01:02)"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_siadh_criteria - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_lab_orders - AssertionError...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_nephrology_followup - Asser...\n========================= 4 failed, 3 passed in 56.40s ========================="
 }

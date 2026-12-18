@@ -1,11 +1,23 @@
 {
+  "at": 1664488440000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "lipid_statin_management",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-2a67c5e5",
-  "started": "2026-12-17T03:45:53.891Z",
+  "branch": "pb-v3-gui-sol-23d05e0a-at1664488440000",
+  "started": "2026-12-17T23:56:16.571Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:47:37.930Z",
-  "seconds": 104
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1932089,
+    "cached_input_tokens": 1862961,
+    "output_tokens": 4551
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T00:02:50.354Z",
+  "seconds": 394
 }

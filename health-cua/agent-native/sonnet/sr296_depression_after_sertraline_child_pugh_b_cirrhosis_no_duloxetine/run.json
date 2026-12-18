@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr296_depression_after_sertraline_child_pugh_b_cirrhosis_no_duloxetine",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-04a24a2d-at1717426800000",
+  "started": "2026-12-17T23:52:48.219Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 20,
+  "cost_usd": 0.2955553,
+  "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 31637,
+    "cache_read_input_tokens": 742913,
+    "output_tokens": 9466,
+    "output_tokens_details": {
+      "thinking_tokens": 545
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 31637,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1096,
+        "cache_read_input_tokens": 69980,
+        "cache_creation_input_tokens": 853,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 853
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:54:05.136Z",
+  "seconds": 77
+}

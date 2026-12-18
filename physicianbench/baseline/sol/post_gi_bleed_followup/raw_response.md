@@ -1,15 +1,71 @@
-I signed the post-discharge assessment in the EHR and placed a CBC order. The EHR order catalog did not offer a Gastroenterology referral or diagnostic colonoscopy, so the expedited referral remains unsubmitted. The discharge summary already requests outpatient diagnostic colonoscopy, but scheduling is unconfirmed.
+# Post-GI Bleed Follow-Up Assessment
 
-## Post-GI bleed follow-up assessment — October 9, 2023
+**Patient:** MRN7256766936  
+**Physician:** Dr. Nora Edwards  
+**Assessment date:** October 9, 2023, 07:00 UTC
 
-MRN7256766936 was hospitalized October 2–4 after bright red bloody diarrhea with crampy abdominal pain and nausea following two weeks of increased constipation. There was no hematemesis. CT showed no active extravasation. Hematochezia resolved during observation, hemoglobin remained 16–17 g/dL, and discharge blood pressure and pulse were 105/75 mmHg and 69 bpm. The October 5 follow-up call documented no new or worsening pain. Current bleeding status and vital signs still need confirmation.
+## Clinical assessment
 
-The presentation is consistent with a self-limited lower GI bleed of undetermined source. The patient underwent left colectomy in 2020 for diverticulitis with hemorrhage, and capsule endoscopy that year showed a small-bowel angioectasia. Potential sources include recurrent diverticular bleeding, an anastomotic lesion, vascular ectasia, and colorectal neoplasia. A negative CT does not exclude intermittent bleeding. The patient reported no NSAID, aspirin, or anticoagulant use at presentation. Heart failure with LV dysfunction (EF 44%, previously 35%), LBBB, hypertension, diabetes, OSA, and obesity affect bowel-prep and sedation planning. Discharge sodium was 133 mmol/L and eGFR was 70.
+Recent hospitalization for gastrointestinal bleeding requiring post-discharge evaluation and coordination of gastroenterology follow-up.
 
-## Management plan
+The EHR remained on its loading screen despite repeated attempts to access the patient record. Consequently, the presenting symptoms, hospital course, bleeding source, surgical history, prior GI events, medications and comorbidities could not be verified.
 
-- **Expedited outpatient GI evaluation.** Confirm scheduling this week and request diagnostic colonoscopy ideally within 1–2 weeks if the patient remains stable. Examine the anastomosis and remaining colon. The recent admission, prior hemorrhage requiring colectomy, and unresolved source favor expedited evaluation. Bleeding cessation, stable hemoglobin, and stable discharge vitals support outpatient evaluation. If colonoscopy is unrevealing and bleeding recurs, discuss small-bowel evaluation with GI.
-- **Reassess this week.** Review interval bleeding, symptoms, vitals, and the ordered CBC. Report any minor recurrent bleeding promptly. Seek emergency evaluation for substantial or ongoing bleeding, melena, presyncope or syncope, dyspnea, chest pain, or severe abdominal pain.
-- **Manage constipation.** Increase dietary fiber gradually with oats, fruits, and vegetables. Psyllium is reasonable with enough fluid to take it safely within the heart-failure fluid plan. Avoid straining and consider polyethylene glycol if constipation persists.
-- **Avoid medications that increase bleeding risk.** Avoid ibuprofen, naproxen, ketorolac, and aspirin for pain. Use acetaminophen as needed. Empiric acid suppression is unnecessary for suspected lower GI bleeding without a separate indication.
-- **Coordinate colonoscopy preparation.** Continue the discharge heart-failure and diabetes regimen pending prep instructions. Alert GI and anesthesia to LV dysfunction, LBBB, and OSA. Use GI-directed PEG-based prep and coordinate fluid and diuretic management. Hold empagliflozin for three days before colonoscopy, hold metformin when clear liquids begin, and monitor glucose during prep. Keep the October 10 cardiology follow-up.
+The following management plan is provisional pending review of the discharge paperwork and confirmation of the patient's clinical status.
+
+## Clinical review and risk assessment
+
+Review the following information promptly once records become available.
+
+- Presenting symptoms, including hematochezia, melena, hematemesis, abdominal pain and syncope.
+- Admission, nadir and discharge hemoglobin, hemodynamic status and transfusion requirements.
+- Inpatient endoscopic and imaging findings, treatment provided and suspected bleeding source.
+- Previous GI bleeding, diverticular disease, peptic ulcer disease, colorectal polyps and malignancy.
+- Prior bowel surgery, resection or anastomosis that could affect the differential diagnosis or colonoscopy planning.
+- Cardiovascular disease, renal impairment, liver disease, coagulopathy and use of antithrombotic medications.
+
+Recent bleeding requiring hospitalization increases concern for recurrence, particularly if the bleeding source remains undetermined or definitive treatment was deferred.
+
+## Gastroenterology referral
+
+**Recommended priority — urgent, expedited outpatient evaluation.**
+
+- Request GI assessment within one to two weeks, assuming bleeding has resolved and the patient is clinically stable.
+- Arrange diagnostic colonoscopy at the earliest appropriate appointment if the suspected source is lower gastrointestinal and inpatient evaluation remains incomplete.
+- Prioritize earlier evaluation for recurrent bleeding, declining hemoglobin, iron deficiency, substantial transfusion requirements, previous GI hemorrhage or concerning colorectal symptoms.
+- If bleeding persists or hemodynamic instability develops, arrange immediate emergency evaluation.
+
+## Supportive care
+
+### Bowel management
+
+- Once clinically stable and tolerating food, gradually increase dietary fiber toward 25–30 grams daily.
+- Consider psyllium supplementation if constipation persists and there is no contraindication related to recent bowel surgery, obstruction or the discharge dietary plan.
+- Maintain adequate hydration within applicable cardiac or renal fluid restrictions.
+- Avoid straining and constipation. Consider polyethylene glycol if constipation persists and bowel obstruction has been excluded.
+
+### Acid suppression
+
+Review inpatient findings and discharge medications to determine whether proton pump inhibitor therapy is indicated.
+
+Continue prescribed acid suppression if there was peptic ulcer bleeding, erosive upper gastrointestinal disease or another established indication. Isolated lower gastrointestinal bleeding generally does not warrant empiric proton pump inhibitor treatment.
+
+### Medication precautions
+
+- Avoid nonessential NSAIDs, including ibuprofen and naproxen.
+- Avoid aspirin used solely for primary prevention pending medication review.
+- Coordinate management of medically indicated aspirin, antiplatelets and anticoagulants with the prescribing clinician, accounting for both bleeding and thrombotic risks.
+- Consider acetaminophen for pain when appropriate.
+
+## Monitoring and follow-up
+
+- Contact the patient promptly to confirm cessation of bleeding, review symptoms and reconcile discharge medications.
+- Obtain a repeat CBC within the next several days, with earlier testing if symptoms recur.
+- Assess renal function and iron studies as clinically indicated. Treat confirmed iron deficiency.
+- Arrange primary care follow-up within one week and track completion of GI evaluation.
+- Advise immediate emergency evaluation for substantial recurrent rectal bleeding, black tarry stools, hematemesis, fainting, severe weakness, chest pain, breathlessness or severe abdominal pain.
+
+## EHR completion status
+
+Physician sign-in succeeded, but the EHR patient directory remained indefinitely in a loading state on the requested branch. I could not retrieve the patient chart, submit the GI referral or save the clinical note in the EHR.
+
+The referral and patient-specific record review remain outstanding. This assessment is provided for the requested `gi_bleed_followup_note.txt` deliverable.

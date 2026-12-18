@@ -1,11 +1,29 @@
 {
+  "at": 1682233200000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "pruritic_papular_rash",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-7294092c",
-  "started": "2026-12-17T02:59:59.962Z",
+  "branch": "pb-v3-gui-carbon-7abb5698-at1682233200000",
+  "started": "2026-12-17T23:28:19.092Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:07:56.380Z",
-  "seconds": 476
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2246928,
+    "output_tokens": 7449,
+    "cached_tokens": 1605463,
+    "thoughts_tokens": 11315,
+    "total_tokens": 2265692
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:42:37.833Z",
+  "seconds": 859
 }

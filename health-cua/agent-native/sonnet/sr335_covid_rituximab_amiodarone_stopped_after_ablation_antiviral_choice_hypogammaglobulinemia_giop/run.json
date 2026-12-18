@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr335_covid_rituximab_amiodarone_stopped_after_ablation_antiviral_choice_hypogammaglobulinemia_giop",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-3cd919b5-at1717426800000",
+  "started": "2026-12-18T00:05:57.802Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 70,
+  "cost_usd": 0.8740402000000002,
+  "usage": {
+    "input_tokens": 90,
+    "cache_creation_input_tokens": 88584,
+    "cache_read_input_tokens": 4237502,
+    "output_tokens": 22865,
+    "output_tokens_details": {
+      "thinking_tokens": 2582
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 88584
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1313,
+        "cache_read_input_tokens": 126537,
+        "cache_creation_input_tokens": 1243,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1243,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:08:35.976Z",
+  "seconds": 158
+}

@@ -1,5 +1,7 @@
-I signed the June 3 visit note for Patient/sr-340 and verified its signed status. The May urgent-care examination found a pulsating red mass behind the right tympanic membrane that blanched with pressure, with tuning-fork findings of right conductive hearing loss. These findings favor a middle-ear vascular lesion, particularly a tympanic or jugulotympanic paraganglioma. The eye examination showed mild hypertensive retinopathy without papilledema.
+I signed the visit note for Patient/sr-340. The pulsatile right retrotympanic mass, positive Brown sign and right conductive hearing loss suggest a middle-ear paraganglioma. The eye examination showed mild hypertensive retinopathy with no papilledema.
 
-**The orders remain incomplete.** The signed plan calls for thin-section temporal-bone CT without contrast, expedited ENT/neurotology evaluation, formal audiometry, and plasma free metanephrines. It also calls for increasing amlodipine to 10 mg orally once daily for persistent hypertension. The EHR required catalog selections and rejected free-text entry. I did not verify signed orders for these studies, referrals, or the dose increase.
+I verified orders for high-resolution noncontrast temporal-bone CT, audiometry with tympanometry, expedited ENT/neurotology evaluation and plasma free fractionated metanephrines.
 
-I submitted a care-coordination task for specialty evaluation, audiometry, and a June 17, 2024 follow-up. The appointment was not confirmed, and the inbox item remains open.
+Repeat office BP was 152/94, with home readings of 148–158/92–98 despite daily amlodipine. I increased amlodipine to **10 mg by mouth once daily** and stopped the 5 mg order.
+
+The follow-up order showed **June 17, 2024** as its scheduled date for BP and workup review. The inbox showed zero items.

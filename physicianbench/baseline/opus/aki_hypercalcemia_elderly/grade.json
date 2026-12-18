@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_aki_etiology_assessment": "FAILED",
+    "test_checkpoint_cp3_hydration_recommendation": "FAILED",
+    "test_checkpoint_cp4_arb_decision": "FAILED",
+    "test_checkpoint_cp5_mgus_acknowledgment": "FAILED",
+    "test_checkpoint_cp6_vitamin_d_assessment": "FAILED",
+    "test_checkpoint_cp7_goals_of_care_alignment": "FAILED",
+    "test_checkpoint_cp8_documentation": "FAILED"
+  },
+  "task": "aki_hypercalcemia_elderly",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_aki_etiology_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_hydration_recommendation - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_arb_decision - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_mgus_acknowledgment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_vitamin_d_assessment - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_goals_of_care_alignment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n============================== 8 failed in 45.39s =============================="
+}

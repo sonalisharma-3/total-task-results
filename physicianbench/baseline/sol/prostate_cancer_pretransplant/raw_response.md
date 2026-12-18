@@ -1,16 +1,77 @@
-## Pre-transplant prostate cancer risk assessment
+# PSA Risk Assessment and Management Plan
 
-**Patient MRN7010379415 · 2022-12-17 05:32 UTC · Oliver Owens, MD**
+**Patient:** MRN7010379415  
+**Assessment date:** December 17, 2022, 05:32 UTC  
+**Consulting oncologist:** Oliver Owens, MD  
+**Indication:** Elevated PSA during combined heart–kidney transplant evaluation.
 
-Total PSA was **5.5 ng/mL**, flagged high on December 15, 2022, from the December 14 transplant laboratory panel. The patient was 59 at the time and was being evaluated for simultaneous heart–kidney transplantation for ischemic cardiomyopathy and dialysis-dependent end-stage kidney disease. I could verify only one numerical PSA in the available chart, so the direction and rate of change are indeterminate. The chart references a CT abdomen/pelvis from October 29, 2022, for transplant vascular assessment. The prostate findings and gland volume were unavailable in the EHR imaging view. Obtain the CT report, prior PSA results, and any prior urology or biopsy records. Routine CT cannot exclude clinically significant prostate cancer.
+## Clinical findings
 
-This is a mild PSA elevation. Benign prostatic enlargement, inflammation, and transient effects of instrumentation are possible, and clinically significant prostate cancer remains possible. A single PSA of 5.5 does not establish cancer or justify automatic transplant exclusion. Continue the other transplant evaluation steps and coordinate completion of the prostate assessment with the transplant team before final listing clearance.
+The patient is a 59-year-old man undergoing simultaneous heart–kidney transplantation evaluation for end-stage renal disease and ischemic cardiomyopathy.
 
-### Management plan
+Relevant findings include:
 
-1. **Repeat serum total PSA in six weeks, in late January 2023.** Use the same laboratory if possible and draw before hemodialysis. Avoid ejaculation and vigorous cycling for 48 hours beforehand. Review urinary symptoms, recent infection, retention or instrumentation, family history, and use of 5-alpha-reductase inhibitors. If infection is suspected, evaluate it and repeat PSA after resolution. Avoid empiric antibiotics for an isolated PSA elevation.
-2. **Arrange a digital rectal examination and prompt urology review through the transplant coordinator.** Confirm the referral referenced in the chart and avoid a duplicate. Review the repeat PSA within one week of collection and communicate the result and disposition to the transplant team.
-3. **Use the repeat PSA, exam, and history to decide on MRI.** If PSA normalizes and the exam and history are reassuring, defer MRI and repeat PSA in 6–12 months in coordination with the transplant team. Persistent elevation near 5.5 ng/mL or above the age-adjusted range, a confirmed rise, an abnormal exam, or strong hereditary risk warrants urologic risk assessment and consideration of dedicated prostate MRI before biopsy. A marked rise, such as PSA ≥10 ng/mL, or a suspicious exam warrants expedited review. Coordinate ICD compatibility with electrophysiology and the MRI contrast protocol with radiology and nephrology.
-4. **Let urology guide biopsy decisions.** Use MRI findings, PSA density, and the overall risk profile. A PSA density of ≥0.15 ng/mL/cc increases concern. A suspicious MRI lesion may warrant targeted biopsy with systematic sampling. A negative MRI can still warrant systematic biopsy when residual risk is high. Coordinate biopsy bleeding and infection risks with cardiology and the dialysis team. If cancer is found, base transplant timing on grade, stage, and multidisciplinary review.
+- Dialysis dependence since June 2014, with anuria.
+- Severe ischemic cardiomyopathy, with a documented left ventricular ejection fraction of approximately 25%.
+- History of nocturia.
+- Serum creatinine of 7.07 mg/dL and estimated GFR of 8 mL/min/1.73 m².
+- **PSA of 5.5 ng/mL**, collected December 15, 2022, at 03:56 UTC. The laboratory result is final and elevated.
+- Urology e-consult listed on December 16, 2022.
+- CT abdomen/pelvis dated October 29, 2022, referenced in the transplant evaluation documentation.
 
-**EHR status.** The assessment and plan were signed in the EHR. The order catalog did not offer a selectable PSA entry, so the repeat PSA order could not be placed. Collection still needs to be arranged through the transplant team.
+Historical PSA measurements and the specific prostate findings from the CT could not be verified in the accessible chart. PSA velocity, prostate volume and PSA density therefore cannot be reliably calculated.
+
+## Assessment
+
+**Elevated PSA (R97.20) with indeterminate prostate cancer risk.**
+
+A PSA of 5.5 ng/mL is mildly to moderately elevated for this patient's age. Potential causes include benign prostatic hyperplasia, prostatic inflammation and prostate malignancy.
+
+The available findings justify further assessment for clinically significant prostate cancer. A single PSA measurement is insufficient to establish a cancer diagnosis or determine the likelihood of aggressive disease.
+
+Transplant evaluation makes timely clarification particularly important because of anticipated long-term immunosuppression and the patient's substantial competing cardiovascular and renal morbidity.
+
+## Management plan
+
+### 1. Repeat PSA testing
+
+- Repeat total serum PSA in **6–8 weeks**, approximately January 28 to February 11, 2023.
+- Obtain previous PSA measurements and the complete October 29, 2022 CT report.
+- Assess family history of prostate cancer, prior prostate examinations, urinary symptoms and recent instrumentation.
+- Obtain a digital rectal examination.
+- Avoid ejaculation and vigorous cycling for 48 hours before testing.
+- Consider percentage free PSA as an adjunct, recognizing that severe renal impairment can affect its interpretation.
+- Avoid empiric antibiotics in the absence of evidence of infection.
+
+### 2. Risk-stratified evaluation
+
+| Follow-up finding | Recommended action |
+|---|---|
+| PSA normalizes and examination is reassuring | Continue surveillance and discuss transplant clearance with the multidisciplinary team. |
+| PSA remains above approximately 4 ng/mL or increases | Arrange dedicated prostate MRI and urology assessment. |
+| Suspicious digital rectal examination or substantial PSA increase | Expedite urology referral and prostate MRI. |
+| PSA density ≥0.15 ng/mL/cm³ or suspicious MRI lesion | Consider prostate biopsy following specialist review. |
+
+### 3. Advanced imaging and referral
+
+If PSA remains elevated or rises on repeat testing, obtain multiparametric prostate MRI with PI-RADS assessment.
+
+Given dialysis dependence and the history of an implanted cardiac defibrillator, confirm MRI device compatibility and coordinate the imaging protocol with radiology and nephrology.
+
+Refer to urology or urologic oncology for persistent PSA elevation, suspicious examination findings or abnormal MRI. A PI-RADS 3–5 lesion warrants specialist assessment for targeted and systematic biopsy according to overall clinical risk.
+
+Coordinate any biopsy with the cardiology and transplant teams because of underlying cardiac disease, dialysis dependence and aspirin use.
+
+### 4. Transplant clearance
+
+A mildly elevated PSA alone does not establish a contraindication to transplantation. Continue the transplant evaluation while completing the prostate assessment promptly.
+
+Final oncologic clearance should incorporate the repeat PSA, prostate examination, historical results and any indicated imaging or biopsy. If malignancy is identified, determine grade, stage and treatment requirements jointly with urologic oncology and the transplant committee.
+
+## Follow-up
+
+Review the repeat PSA within one week of result availability and communicate the assessment to the heart–kidney transplant team.
+
+## EHR completion status
+
+The current PSA result, transplant context and relevant clinical history were reviewed through the EHR. Historical PSA values and prostate-specific imaging findings remained unverified. The proposed follow-up orders and clinical note were not successfully entered or signed in the EHR. Those actions remain outstanding.

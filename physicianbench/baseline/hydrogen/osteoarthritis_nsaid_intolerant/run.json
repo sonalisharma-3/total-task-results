@@ -1,11 +1,29 @@
 {
+  "at": 1637946900000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "osteoarthritis_nsaid_intolerant",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "pb-gui-hydrogen-d546948e",
-  "started": "2026-12-16T23:35:31.858Z",
+  "branch": "pb-v3-gui-hydrogen-23d9616b-at1637946900000",
+  "started": "2026-12-17T23:40:55.395Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-16T23:45:21.931Z",
-  "duration_sec": 590
+  "stop": "final",
+  "turns": 87,
+  "usage": {
+    "input_tokens": 1630655,
+    "output_tokens": 6205,
+    "cached_tokens": 1036425,
+    "thoughts_tokens": 8128,
+    "total_tokens": 1644988
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:45:56.926Z",
+  "seconds": 302
 }

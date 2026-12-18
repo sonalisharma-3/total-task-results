@@ -1,8 +1,22 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval",
+    "test_checkpoint_cp4_proximal_tubular_assessment"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_egfr_interpretation": "PASSED",
+    "test_checkpoint_cp3_creatinine_etiology": "PASSED",
+    "test_checkpoint_cp4_proximal_tubular_assessment": "FAILED",
+    "test_checkpoint_cp5_renal_us_order": "FAILED",
+    "test_checkpoint_cp6_prep_management": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED"
+  },
   "task": "ckd_on_prep",
   "all_passed": false,
   "completion": 0.5714,
   "checkpoints_passed": 4,
   "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_proximal_tubular_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp5_renal_us_order - AssertionE...\n3 failed, 4 passed in 35.38s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_proximal_tubular_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp5_renal_us_order - AssertionE...\n========================= 3 failed, 4 passed in 37.66s ========================="
 }

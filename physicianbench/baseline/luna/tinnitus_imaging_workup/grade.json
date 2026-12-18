@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_asymmetry_recognition": "FAILED",
+    "test_checkpoint_cp3_imaging_review": "FAILED",
+    "test_checkpoint_cp4_mri_iac_order": "FAILED",
+    "test_checkpoint_cp5_specialist_referral": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
   "task": "tinnitus_imaging_workup",
   "all_passed": false,
-  "completion": 0.6667,
-  "checkpoints_passed": 4,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 6,
-  "pytest_summary": "=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp4_mri_iac_order - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_specialist_referral - Asser...\n2 failed, 4 passed in 23.64s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_asymmetry_recognition - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_imaging_review - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_mri_iac_order - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_specialist_referral - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 14.64s =============================="
 }

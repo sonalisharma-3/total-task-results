@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr290_masld_ferritin_after_iv_iron_fib4_repeat_iron_studies",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-f6b6c116-at1717426800000",
+  "started": "2026-12-18T00:05:10.589Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 18,
+  "cost_usd": 0.2018863,
+  "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 28499,
+    "cache_read_input_tokens": 691108,
+    "output_tokens": 6148,
+    "output_tokens_details": {
+      "thinking_tokens": 560
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 28499
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 883,
+        "cache_read_input_tokens": 66802,
+        "cache_creation_input_tokens": 893,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 893,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:05:54.440Z",
+  "seconds": 44
+}

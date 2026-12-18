@@ -1,0 +1,54 @@
+{
+  "at": 1693846560000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "thyroid_antibody_workup",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-fb33bfa6-at1693846560000",
+  "started": "2026-12-17T23:47:34.556Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 10,
+  "cost_usd": 0.1077484,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 6312,
+    "cache_read_input_tokens": 65582,
+    "output_tokens": 2204,
+    "output_tokens_details": {
+      "thinking_tokens": 299
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6312,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1314,
+        "cache_read_input_tokens": 10847,
+        "cache_creation_input_tokens": 1109,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1109
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:48:14.989Z",
+  "seconds": 40
+}

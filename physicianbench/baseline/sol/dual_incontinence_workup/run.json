@@ -1,11 +1,23 @@
 {
+  "at": 1703742240000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "dual_incontinence_workup",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-6ba3bc46",
-  "started": "2026-12-17T03:34:26.562Z",
+  "branch": "pb-v3-gui-sol-386417a0-at1703742240000",
+  "started": "2026-12-17T23:56:16.393Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:35:32.605Z",
-  "seconds": 66
+  "turns": 1,
+  "usage": {
+    "input_tokens": 283011,
+    "cached_input_tokens": 266481,
+    "output_tokens": 1597
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:57:46.196Z",
+  "seconds": 90
 }

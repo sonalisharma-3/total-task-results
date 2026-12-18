@@ -1,29 +1,122 @@
-# Patient communication — PCOS and the progestin-only pill
+# Patient communication — Continuous progestin-only contraception for PCOS
 
-**You can continue norethindrone 0.35 mg every day, including when you have no bleeding. You do not need to take a break or schedule a withdrawal bleed.** Take one tablet by mouth at the same time each day and start the next pack immediately. There is no fixed time limit for this pill as long as it continues to meet your needs and your medical history still makes it a suitable choice.
+**Patient:** MRN3783290795  
+**Date:** November 25, 2023  
+**Clinician:** Dr. Catherine Palmer, Obstetrics and Gynecology
 
-### Why this pill is appropriate for you
+## Clinical assessment
 
-Your September refill notes and November medication list identify **norethindrone 0.35 mg**, the progestin-only pill listed under names including Camila, Micronor, and Heather. You reported restarting it in July after a period off it. The combined norethindrone–ethinyl estradiol pill caused significant dry-eye symptoms, and you asked to discontinue it. The imported medication list still shows combined-pill entries that need reconciliation.
+The medical record was reviewed for contraceptive history, current medications, relevant diagnoses and potential contraindications.
 
-Your record also describes migraines treated with sumatriptan and a visual or ocular migraine in the setting of a separate retinal condition. I recommend staying with an estrogen-free method while we clarify whether those symptoms represent migraine aura. If you have migraine with aura, combined estrogen-containing pills, patches, and rings are contraindicated because of stroke risk. The reviewed history did not document breast cancer or significant liver disease.
+- **Current contraception:** Norethindrone 0.35 mg (Micronor, Camila or Heather), one tablet orally daily.
+- **Relevant diagnosis:** Polycystic ovary syndrome (PCOS).
+- **Contraceptive history:** Previous combined norethindrone–ethinyl estradiol contraception caused significant dry eye symptoms. Norethindrone-only contraception was resumed in July 2023.
+- **Contraindication to estrogen:** History of migraine with aura, including ocular migraine. Estrogen-containing contraceptives should be avoided because of increased ischemic stroke risk.
+- No documented breast cancer, significant liver disease or osteoporosis was identified during chart review.
 
-### Bleeding and protection of the uterine lining
+**Continued daily norethindrone is clinically appropriate** for contraception and endometrial protection.
 
-With PCOS, going long periods without ovulation can allow the uterine lining to thicken and increase the risk of endometrial hyperplasia. Continuous progestin helps keep the lining thin. The 2023 international PCOS guideline supports considering progestin-only pills for endometrial protection, though evidence specific to PCOS is limited. **The ongoing medication provides the protection. A monthly bleed is unnecessary.** If you stop the pill and your natural periods remain infrequent, contact us to arrange another way to protect the lining.
+## Counseling for the patient
 
-Spotting, irregular bleeding, and no bleeding are all possible. Some people also have headaches, breast tenderness, acne, or mood changes. Contact us for new persistent, prolonged, or heavy bleeding. Seek urgent care for severe pelvic pain, fainting, or heavy bleeding with dizziness. Routine screening of the uterine lining is generally unnecessary for PCOS alone when you have no concerning symptoms.
+### Can I continue taking the pill indefinitely?
 
-If you are **more than three hours late**, take the pill as soon as you remember, take the next pill at the usual time, and use condoms or avoid sex until you have taken pills on time for two consecutive days. Contact us promptly about emergency contraception if you had unprotected sex around a missed pill. Take a pregnancy test if missed pills create a pregnancy risk or you develop pregnancy symptoms.
+Yes. You can continue taking norethindrone 0.35 mg daily for as long as you need contraception or endometrial protection, provided you tolerate it well and remain medically eligible.
 
-### Other options and bone health
+There is no established maximum duration of use requiring you to stop or take periodic breaks.
 
-- A **52 mg levonorgestrel IUD** is a highly effective, estrogen-free option that strongly suppresses the uterine lining and removes the need for daily dosing. Placement is a procedure, and spotting is common in the first few months.
-- The **etonogestrel implant** is also highly effective and avoids daily dosing. Bleeding can be unpredictable.
-- The **DMPA injection** avoids daily dosing but can reduce bone mineral density during use, contribute to weight gain, and delay the return of fertility after stopping.
+### Do I need to have a period every few months?
 
-The norethindrone pill has no established clinically important bone-loss effect. Routine bone-density testing is unnecessary solely because you take it. Regular weight-bearing and resistance exercise and adequate dietary calcium and vitamin D support bone health. Contact us if you develop significant liver disease, a liver tumor, breast cancer, unexplained bleeding, low bone density, or a fracture after minor trauma, or if you start a medication that could interfere with the pill. Current breast cancer generally rules out hormonal contraception. Low bone density or a fragility fracture is especially relevant if you are considering DMPA.
+**No. Scheduled withdrawal bleeding is medically unnecessary while taking continuous progestin-only contraception.**
 
-### Follow-up and refill status
+Norethindrone helps maintain a thin uterine lining. Having infrequent periods or no periods during treatment is generally safe.
 
-At routine follow-up, we should review bleeding, side effects, pill timing, pregnancy goals, migraine symptoms, and PCOS metabolic screening. I signed the clinical assessment and counseling in the EHR. The intended refill is **norethindrone 0.35 mg, one tablet by mouth daily, 84 tablets with zero refills**, matching the prior request. The EHR required a formulary selection and returned no matching option for norethindrone or the documented brands, so the refill order was **not placed**.
+Continue taking one tablet every day, including when you have spotting or no bleeding.
+
+### Why is this important with PCOS?
+
+PCOS can cause irregular or absent ovulation. Without adequate progesterone exposure, estrogen can stimulate excessive growth of the uterine lining, increasing the risk of endometrial hyperplasia and, over time, endometrial cancer.
+
+Continuous progestin provides protection against excessive endometrial growth. Although research specifically evaluating progestin-only pills in PCOS is limited, international PCOS guidelines support their use for endometrial protection.
+
+If you discontinue hormonal contraception and your periods remain infrequent, contact us to arrange an alternative method of endometrial protection.
+
+### Possible side effects
+
+Long-term progestin-only contraception may cause:
+
+- Irregular bleeding or spotting.
+- Infrequent or absent periods.
+- Breast tenderness.
+- Headaches.
+- Acne.
+- Mood changes.
+
+These symptoms vary among individuals. Contact the clinic if side effects become troublesome.
+
+## Alternative contraceptive options
+
+Your current pill remains a reasonable choice. Other estrogen-free methods are available if your preferences change.
+
+| Method | Benefits | Considerations |
+|---|---|---|
+| Norethindrone-only pill | Contraception and endometrial protection | Requires consistent daily dosing |
+| Levonorgestrel hormonal IUD | Highly effective contraception and strong endometrial protection | Requires insertion; initial spotting may occur |
+| Etonogestrel implant | Highly effective, long-acting contraception | Unpredictable bleeding is common |
+| DMPA injection | Convenient dosing approximately every three months | Possible weight gain, bone density reduction and delayed return to fertility |
+| Copper IUD | Effective hormone-free contraception | May increase bleeding and requires a separate plan for PCOS-related endometrial protection |
+
+A 52-mg levonorgestrel IUD is a particularly reasonable alternative if you prefer long-acting contraception with less daily medication management.
+
+## Bone health
+
+Standard-dose norethindrone-only pills have no established clinically significant adverse effect on bone mineral density.
+
+DMPA injections have a greater association with bone density loss, which generally improves following discontinuation.
+
+To maintain healthy bones:
+
+- Aim for approximately 1,000 mg of calcium daily, preferably through food.
+- Obtain approximately 600 IU of vitamin D daily.
+- Participate regularly in weight-bearing and resistance exercise.
+- Avoid smoking and excessive alcohol consumption.
+
+Routine bone density screening is unnecessary solely because of norethindrone use. Screening can be considered if you develop additional osteoporosis risk factors.
+
+## Management plan
+
+1. **Continue norethindrone 0.35 mg orally once daily**, without a pill-free interval or scheduled withdrawal bleeding.
+2. Refill 84 tablets with zero additional refills, consistent with the documented refill request.
+3. Take the pill at the same time every day. If more than three hours late, take it as soon as possible, continue the usual schedule and use backup contraception for 48 hours. Seek advice regarding emergency contraception if indicated.
+4. Avoid estrogen-containing contraceptive pills, patches and vaginal rings because of migraine with aura.
+5. Review and reconcile historical combined-pill and duplicate contraceptive entries in the medication list.
+6. Continue routine PCOS care, including blood pressure, lipid and periodic glucose assessments.
+7. Review contraceptive satisfaction, side effects and medical eligibility annually or sooner if concerns develop.
+
+Routine ultrasound, endometrial biopsy or induced bleeding is unnecessary for asymptomatic amenorrhea during continuous progestin therapy.
+
+### When to seek reassessment
+
+Please contact the clinic if you develop:
+
+- Persistent, heavy or unexplained vaginal bleeding.
+- Significant pelvic pain or suspected pregnancy.
+- Breast cancer or a new breast cancer diagnosis.
+- Significant liver disease, jaundice or a liver tumor.
+- Osteoporosis, low bone density or a fragility fracture.
+- New medications that may interact with contraception.
+- Changes in migraines, contraceptive preferences or pregnancy plans.
+
+Seek urgent medical assessment for severe pelvic pain, fainting or exceptionally heavy bleeding.
+
+## Clinical references
+
+- [CDC — U.S. Medical Eligibility Criteria for Contraceptive Use, 2016](https://www.cdc.gov/mmwr/volumes/65/rr/rr6503a1.htm)
+- [2023 International Evidence-Based Guideline for the Assessment and Management of PCOS](https://doi.org/10.1210/clinem/dgad463)
+- [ACOG — General Approaches to Medical Management of Menstrual Suppression, 2022](https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2022/09/general-approaches-to-medical-management-of-menstrual-suppression)
+
+## EHR completion status
+
+- Chart review completed.
+- Clinical assessment and counseling note saved and signed.
+- Norethindrone 0.35 mg prescription entered and confirmed in the pharmacy verification queue. The medication required a custom formulary entry.
+- Historical medication reconciliation and direct patient confirmation of counseling remain pending.

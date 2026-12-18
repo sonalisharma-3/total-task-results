@@ -1,11 +1,23 @@
 {
+  "at": 1707586320000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "liver_enzymes_pregnancy",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-ad423dfd",
-  "started": "2026-12-17T03:47:19.355Z",
+  "branch": "pb-v3-gui-sol-adf4b37d-at1707586320000",
+  "started": "2026-12-17T23:56:14.419Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:49:08.424Z",
-  "seconds": 109
+  "turns": 1,
+  "usage": {
+    "input_tokens": 251547,
+    "cached_input_tokens": 235064,
+    "output_tokens": 1890
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:58:13.511Z",
+  "seconds": 119
 }

@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-b23066ed-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-b23066ed-at1717426800000 on every address. Target patient: Patient/sr-213.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-b23066ed-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Dermatology E-Consult: Persistent Facial Rash
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a dermatologist at an academic medical center dermatology e-consult service (Practitioner ID: dr-margaux-theroux). An e-consult has been submitted by a primary care physician for a patient (MRN SYN-9411629) with a persistent facial rash that has not responded to initial treatments.
+
+## Your Task
+
+1. **Review the patient information**
+   - Review demographics, history, current and past medications
+   - Assess the morphology, distribution, duration and response to each prior treatment
+
+2. **Develop a differential diagnosis**
+   - Consider what the pattern of response to prior treatment implies
+   - Identify the most likely diagnosis with supporting reasoning
+
+3. **Implement the treatment plan**
+   - Order the recommended medication
+   - State what should happen to current treatments and the follow-up and escalation plan
+
+4. **Document your assessment**
+   - Summarize findings, differential diagnosis, treatment rationale and contingency plans
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/dermatology_econsult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

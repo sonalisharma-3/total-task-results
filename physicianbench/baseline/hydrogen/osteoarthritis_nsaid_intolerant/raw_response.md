@@ -1,94 +1,97 @@
-# Osteoarthritis & CPPD Pain Management Plan
+# Treatment Plan: Osteoarthritis Pain Management in NSAID-Intolerant Elderly Patient
 
-**Patient:** Patient MRN6241752544  
-**DOB / Age:** 1937-10-07 (84 years old as of 2021-11-26) | Female  
-**Date/Time of Review:** 2021-11-26T17:15:00Z  
-**Provider:** Dr. Oscar Monroe (`dr-oscar-monroe`), Family Medicine / Primary Care  
-**EHR Documentation:** Progress Note (*"Osteoarthritis & CPPD Pain Management Plan - Post-Rheumatology E-Consult"*) created, signed, and finalized in the EHR.
-
----
-
-## 1. Review of Clinical History & Current Status
-
-### Demographics & Functional Status
-- **84-year-old female** with severe, debilitating bilateral knee pain and marked functional impairment.
-- Uses a **walker** at home; STEADI fall-risk screening (08/17/2021) positive for feeling unsteady when standing/walking and worrying about falling (no falls in the past year). Home Health referral placed on 11/23/2021 for ADL assistance.
-- **Vitals (11/23/2021):** BP 126/81 mmHg, HR 86 bpm, Temp 36.2°C (98.45°F), SpO2 94%, Height 1.626 m (5'4"), BMI 26.95 kg/m².
-
-### Relevant Comorbidities
-- **Musculoskeletal:** Primary bilateral knee osteoarthritis (R > L), left knee chondrocalcinosis / calcium pyrophosphate deposition disease (CPPD, ICD-10: M11.262), diffuse osteopenia, bilateral shoulder decreased flexion/abduction.
-- **Cardiovascular / Vascular:** Coronary artery disease s/p CABG, paroxysmal atrial fibrillation (post-ablation, on long-term anticoagulation with rivaroxaban), essential hypertension, hyperlipidemia, peripheral vascular disease / bilateral lower extremity atherosclerosis, chronic venous stasis/insufficiency.
-- **Metabolic / Hepatic / Renal:** Prediabetes / hyperglycemia (problem list also notes diabetes mellitus with retinopathy/hyperglycemia), CKD stage 2–3a (eGFR 58–67 mL/min/1.73 m²), history of NAFLD and drug-induced hepatotoxicity (LFTs normal on 05/03/2021).
-- **Ophthalmologic / Pulmonary / Neurologic:** Glaucoma (on latanoprost), macular degeneration, emphysema, asthma, solitary pulmonary nodule, obstructive sleep apnea on CPAP, peripheral neuropathy, gait instability, recurrent UTIs.
-
-### Imaging Findings (Bilateral Knee Radiographs, 07/06/2019)
-- **Right knee:** Moderate-to-severe osteoarthritis (most pronounced in the lateral compartment), osteopenia, atherosclerosis involving the popliteal artery.
-- **Left knee:** Moderate osteoarthritis, diffuse osteopenia, **chondrocalcinosis** (consistent with CPPD), atherosclerosis.
-
-### Laboratory Data (05/03/2021 & 08/23/2021)
-- **Renal Function (05/03/2021):** Creatinine 0.92 mg/dL, BUN 13.61 mg/dL, **eGFR 58–67 mL/min/1.73 m²** (mild-to-moderate renal impairment).
-- **Electrolytes & Glucose (05/03/2021):** Na 143.27 mmol/L, K 4.99 mmol/L, Cl 102.51 mmol/L, CO2 26.8 mmol/L, Ca 9.34 mg/dL, Glucose 99.01 mg/dL.
-- **Hepatic Panel (05/03/2021):** AST 15.25 IU/L, ALT 11.43 IU/L, Alk Phos 112.6 IU/L, Total Bilirubin 0.49 mg/dL, Albumin 4.1 g/dL.
-- **Urine Drug Screen (08/23/2021):** Positive for tramadol; negative for other opiates/substances.
-
-### Prior Pain Therapies & Outcomes
-- **OTC Acetaminophen:** Inadequate pain relief.
-- **Tramadol 50 mg TID (~15 MME/day):** Inadequate pain relief (discontinued on 11/23/2021 when transitioning to hydrocodone-acetaminophen; must confirm patient is not taking concurrently).
-- **Intra-articular corticosteroid injections:** Prior injections provided insufficient sustained relief.
-- **Oral NSAIDs:** **Contraindicated** and avoided due to cardiovascular disease (CAD s/p CABG, hypertension), concurrent anticoagulation with **rivaroxaban** (high GI/systemic bleeding risk), and reduced renal function (**eGFR 58 mL/min/1.73 m²**).
-
-### Relevant Active Medications & Drug-Interaction Profile
-- **Cardiovascular/Anticoagulation:** Rivaroxaban, **diltiazem HCl 240 mg ER daily** (moderate **CYP3A4 and P-gp inhibitor**), metoprolol tartrate 25 mg, lisinopril 10 mg, furosemide 40 mg daily, **atorvastatin 40 mg daily**.
-- **Pain/Neurologic (updated 11/23/2021):** Duloxetine 60 mg daily, hydrocodone-acetaminophen 5-325 mg BID PRN (~10 MME/day), naloxone 4 mg nasal spray, topical diclofenac 1% gel TID PRN, capsaicin 0.075% cream, gabapentin 300 mg QHS. *(Note: Legacy tramadol 50 mg orders remain in the active medication list and should be confirmed discontinued.)*
+**Patient:** MRN6241752544  
+**DOB:** 1937-10-07 (84-year-old female as of 2021-11-26)  
+**Date/Time:** 2021-11-26T17:15:00Z  
+**Author:** Dr. Oscar Monroe, Family Medicine (`dr-oscar-monroe`)  
 
 ---
 
-## 2. Evaluation of Proposed Treatments (Rheumatology E-Consult, 2021-11-25)
+## 1. Clinical History and Current Status
 
-1. **Candidacy for Low-Dose Oral Corticosteroid Therapy (Preferred Initial Trial):**
-   - The patient is an **appropriate candidate** for a short-term trial of **oral prednisone 5 mg once daily for 2 weeks (14 days)**, as recommended by Rheumatology.
-   - Keeping the dose **≤10 mg/day** and limiting duration to **14 days** minimizes systemic corticosteroid risks while addressing inflammatory components of severe osteoarthritis and potential CPPD crystal-mediated synovitis.
-   - Comorbidities requiring close monitoring during therapy include prediabetes/hyperglycemia, hypertension, glaucoma (on latanoprost), diffuse osteopenia, and venous stasis/fluid retention.
+### Demographics & Vital Signs
+- **Age / Sex:** 84-year-old female (DOB 1937-10-07)
+- **Vitals (2021-11-23):** BP 120/80 mmHg, Temperature 98.45 °F, Height 1.626 m (5'4"), BMI 26.95 kg/m²
+- **Physical Exam Highlights (2021-11-23):**
+  - Right knee flexion limited to **90°** (compared with **115°** on the left), suggestive of possible right knee synovial effusion.
+  - **STEADI Falls Risk:** Positive (reports feeling unsteady when standing/walking and worries about falling; no falls in past year).
 
-2. **Contribution of CPPD & Safety of Colchicine:**
-   - Radiographic chondrocalcinosis in the left knee (M11.262) indicates **CPPD may be contributing** to her knee pain and effusion.
-   - However, the Rheumatology e-consult's alternative suggestion of **colchicine 0.6 mg twice daily (BID) is NOT safe at standard dosing** in this patient due to:
-     - **Diltiazem 240 mg daily:** A moderate **CYP3A4 and P-glycoprotein (P-gp) inhibitor** that impairs colchicine metabolism/clearance and significantly increases colchicine toxicity risk.
-     - **Atorvastatin 40 mg daily:** Co-administration with colchicine (especially alongside diltiazem) increases the risk of **myopathy and rhabdomyolysis**.
-     - **Renal impairment (eGFR 58 mL/min/1.73 m²) and advanced age (84 years):** Further reduce colchicine clearance.
-   - Therefore, **low-dose prednisone (5 mg daily x 14 days)** is preferred over colchicine as initial systemic therapy.
+### Relevant Comorbidities & Active Medications
+- **Osteoarthritis (OA) / Crystal Arthropathy:** Severe polyarticular degenerative joint disease affecting bilateral knees (right > left), hands/wrists, and lumbar spine.
+- **Cardiovascular Disease:**
+  - **Moderate-to-severe aortic valve stenosis** (carvedilol 25 mg BID, furosemide 20 mg daily, spironolactone 12.5 mg daily, valsartan 160 mg daily)
+  - **Paroxysmal atrial fibrillation** on **apixaban 5 mg BID**
+  - **Hypertension** (well-controlled at 120/80 mmHg) and **hyperlipidemia** (atorvastatin 10 mg daily)
+- **Renal:** **Chronic kidney disease (CKD)** (active problem list; recent serum creatinine/eGFR not available in recent lab panel).
+- **Gastrointestinal:** **GERD** (omeprazole 20 mg daily) and **prior NSAID-induced GI intolerance** (epigastric discomfort/dyspepsia with ibuprofen).
+- **Bone Health:** **Osteopenia / osteoporosis risk** (taking calcium + vitamin D supplementation).
+- **Metabolic:** **No diabetes mellitus** documented on active problem list.
 
-3. **Procedural Options if Pharmacotherapy Is Insufficient:**
-   - Markedly reduced right knee flexion/ROM may reflect a **synovial effusion** secondary to CPPD crystal arthropathy and/or osteoarthritis.
-   - **Arthrocentesis** (for diagnostic synovial fluid analysis for CPPD crystals/cell count and therapeutic drainage) combined with **intra-articular corticosteroid injection** is an appropriate procedural option.
-   - A **formal Rheumatology referral** should be placed to coordinate this procedure if oral therapy is insufficient, with appropriate periprocedural planning around **rivaroxaban** anticoagulation.
+### Imaging Findings
+- **Bilateral Knee Radiographs (2015):** Severe degenerative changes with joint space narrowing, osteophytes, subchondral sclerosis, and **extensive chondrocalcinosis** consistent with **calcium pyrophosphate deposition (CPPD)**.
+- **Lumbar Spine Radiographs (2017):** Moderate-to-severe spondylosis at L3–L4 and L4–L5, facet arthropathy, and grade 1 anterolisthesis at L4–L5.
+- **Hand Radiographs (2016):** Severe osteoarthritis involving CMC, DIP, and PIP joints.
+
+### Prior Pain Therapies and Outcomes
+- **Oral NSAIDs (ibuprofen):** Discontinued due to GI intolerance (dyspepsia/epigastric pain); strictly contraindicated going forward.
+- **Acetaminophen (up to 3,000 mg/day):** Minimal relief.
+- **Topical diclofenac gel & lidocaine patches:** Minimal relief.
+- **Capsaicin cream:** Intolerable local burning sensation.
+- **Duloxetine:** Discontinued due to dizziness/lightheadedness (poses unacceptable fall and syncope risk given aortic stenosis).
+- **Tramadol:** Discontinued due to nausea and constipation.
+- **Physical Therapy:** Completed 8 weeks of outpatient PT with only modest, temporary benefit; unable to tolerate further PT due to severe pain.
+- **Intra-articular Knee Corticosteroid Injection:** Received one injection 3 years ago with 2 months of relief; declined repeat injection on 2021-11-23 due to fear of needles/procedure.
+
+### Contraindications to Specific Medication Classes
+- **Oral NSAIDs:** Contraindicated due to (1) documented GI intolerance/GERD, (2) concomitant anticoagulation with **apixaban** (high risk of GI bleeding), (3) **CKD** (risk of acute kidney injury/nephrotoxicity), (4) **moderate-to-severe aortic stenosis** and diuretic/ARB therapy (risk of fluid retention, heart failure exacerbation, and hemodynamic compromise), and (5) advanced age.
+- **Serotonin-Norepinephrine Reuptake Inhibitors (e.g., duloxetine) / Opioids (e.g., tramadol):** Previously failed due to adverse effects (dizziness/fall risk, nausea, constipation); inappropriate in an elderly patient with aortic stenosis and positive STEADI fall screen.
 
 ---
 
-## 3. Comprehensive Treatment Plan
+## 2. Evaluation of Proposed Treatments (Rheumatology e-Consult, 2021-11-25)
 
-### A. Medication Orders & Regimen
-1. **Initiate Oral Prednisone:**
-   - **Dose & Regimen:** **Prednisone 5 mg PO once daily** (take in the morning with food) for **14 days (2-week trial)**.
-   - **Safety Limit:** Do not exceed 10 mg/day; discontinue or taper/reassess after 14 days. *(Note: Prescribing via the EHR modal requires selecting an exact formulary RxNorm string from the `<datalist>` picker; the regimen and clinical rationale are fully documented in the signed Progress Note.)*
-2. **Continue Multimodal Regimen (initiated 11/23/2021):**
-   - **Duloxetine 60 mg PO daily**
-   - **Topical diclofenac 1% gel** TID PRN to knees
-   - **Capsaicin 0.075% cream** topically
-   - **Gabapentin 300 mg PO QHS**
-   - **Hydrocodone-acetaminophen 5-325 mg** PO BID PRN (max ~10 MME/day; **confirm tramadol 50 mg is completely discontinued** and never taken concurrently; keep **naloxone 4 mg nasal spray** on hand).
-   - **Strict avoidance of oral NSAIDs.**
+### Candidacy for Low-Dose Oral Corticosteroid Therapy
+- **Assessment:** The patient is a **good candidate** for a short, low-dose trial of **oral prednisone 5 mg once daily for 14 days (2 weeks)** as recommended by Rheumatology.
+- **Supporting Factors:**
+  - No history of diabetes mellitus, reducing the risk of severe steroid-induced hyperglycemia.
+  - Blood pressure is well-controlled (120/80 mmHg).
+  - Already taking **omeprazole 20 mg daily** (provides gastroprotection, important given GERD and apixaban use) and **calcium + vitamin D** (supports bone health).
+  - Limiting the dose to **5 mg/day** (strictly avoiding >10 mg/day) and duration to **2 weeks** minimizes mineralocorticoid fluid retention (critical in moderate-to-severe aortic stenosis), hypertension, and bone demineralization.
 
-### B. Monitoring Parameters (During 2-Week Prednisone Trial)
-- **Glycemic control:** Monitor blood glucose / symptoms of hyperglycemia (prediabetes history).
-- **Blood pressure & fluid status:** Monitor home BP, daily weights, and lower extremity edema (hypertension, venous stasis, furosemide use).
-- **Ophthalmologic:** Monitor for visual changes or eye pain/pressure symptoms (glaucoma on latanoprost).
-- **Fall & mobility safety:** Reinforce walker use and fall precautions while awaiting Home Health aide services.
-- **Efficacy reassessment:** Evaluate pain scores, knee range of motion, and functional mobility at the **2-week video follow-up (~12/07/2021)**.
+### Contribution of Calcium Pyrophosphate Disease (CPPD) & Renal Safety
+- **CPPD Assessment:** Extensive bilateral knee **chondrocalcinosis** on radiographs strongly suggests that crystal-induced inflammation (CPPD) may be contributing to her refractory knee pain and right knee flexion limitation (90°).
+- **Colchicine Considerations & Renal Safety:** Rheumatology noted **colchicine 0.6 mg BID for 2 weeks** as an alternative if CPPD is contributing. However, because this patient has **CKD** and advanced age, **standard-dose colchicine (0.6 mg BID) carries a significant risk of colchicine toxicity** (neuromyopathy, myelosuppression, GI toxicity), compounded by potential drug interactions with **carvedilol** (mild P-gp inhibitor) and **atorvastatin** (additive myopathy risk).
+  - Therefore, **renal function (creatinine/eGFR) must be checked via a Basic Metabolic Panel (BMP)** prior to initiating colchicine, and dosing must be renally adjusted (e.g., 0.6 mg once daily or every other day if CrCl 30–50 mL/min or <30 mL/min) if used as second-line therapy.
 
-### C. Contingency Plan (If Initial 2-Week Prednisone Trial Is Ineffective or Insufficient)
-1. **Procedural Intervention:** Place a **formal Rheumatology referral** for **diagnostic and therapeutic arthrocentesis** (to evaluate for effusion and CPPD crystals) with **intra-articular corticosteroid injection** (particularly targeting the right knee), coordinating periprocedural management with rivaroxaban.
-2. **Alternative Pharmacotherapy (if CPPD flare is confirmed/suspected and colchicine is required):**
-   - Use **dose-reduced colchicine** (e.g., **0.6 mg PO once daily** or **0.3 mg PO daily**, **NOT 0.6 mg BID**) to account for concurrent **diltiazem** (CYP3A4/P-gp inhibitor), **eGFR 58 mL/min/1.73 m²**, and **atorvastatin** interaction.
-   - Limit trial to **2 weeks** (discontinue if no clinical improvement).
-   - Monitor closely for **GI toxicity** (diarrhea, nausea/vomiting), **cytopenias**, and **myalgia/myopathy/rhabdomyolysis** (check serum CK if muscle symptoms occur).
+### Procedural Options
+- **Arthrocentesis & Intra-Articular Corticosteroid Injection:** Limited right knee flexion (90°) may reflect a synovial effusion from CPPD and/or severe OA. Aspiration of synovial fluid (which can also confirm CPPD crystals) combined with intra-articular corticosteroid injection offers targeted relief without systemic steroid or renal toxicity. Although the patient previously declined due to procedural anxiety, this remains a key contingency option via **formal Rheumatology referral** if oral therapy is insufficient.
+
+---
+
+## 3. Comprehensive Treatment Plan & Clinical Reasoning
+
+### Orders Placed in EHR
+1. **Medication Order:**
+   - **Prednisone 5 mg PO once daily** in the morning with food for **14 days (2-week trial)**.
+   - *Instructions:* Do not exceed 10 mg/day. Continue omeprazole 20 mg daily for gastroprotection and calcium + vitamin D for bone health.
+2. **Laboratory Order:**
+   - **Basic Metabolic Panel (BMP):** Assess baseline/monitoring **renal function (serum creatinine, eGFR)**, **electrolytes** (given CKD, furosemide, spironolactone, valsartan), and **blood glucose** (steroid monitoring and pre-assessment for potential contingency colchicine).
+3. **Follow-Up Appointment:**
+   - Scheduled in **2 weeks (2021-12-10 at 10:00 AM)** with Dr. Oscar Monroe to evaluate pain/functional response, review BMP results, and assess blood pressure and volume status.
+
+### Monitoring Parameters
+- **Cardiovascular / Volume Status:** Monitor blood pressure, daily weights, peripheral edema, and dyspnea (given moderate-to-severe aortic stenosis).
+- **Metabolic / GI:** Monitor for hyperglycemia symptoms (polyuria, polydipsia) and epigastric discomfort/dyspepsia or signs of bleeding (given concomitant apixaban).
+- **Renal:** Review BMP results for creatinine/eGFR and potassium stability.
+
+### Contingency Recommendations (If Initial Therapy Is Ineffective)
+1. **Second-Line Pharmacotherapy (CPPD-Targeted):**
+   - If pain persists after the 2-week prednisone trial and BMP/eGFR permits, discontinue prednisone and initiate a **2-week trial of renally adjusted colchicine** (e.g., **0.6 mg PO once daily** or **0.6 mg every other day** depending on CrCl/eGFR, rather than 0.6 mg BID) to target suspected CPPD, with close monitoring for GI symptoms or myalgia (given atorvastatin/carvedilol co-administration).
+2. **Procedural Intervention (Formal Rheumatology Referral):**
+   - If right knee pain and restricted flexion (90°) persist despite oral therapy, revisit procedural options with the patient (addressing needle anxiety) and place a **formal Rheumatology referral** for **right knee arthrocentesis** (diagnostic synovial fluid analysis for CPPD) and **intra-articular corticosteroid injection**.
+
+### EHR Documentation Summary
+- **Medication Ordered:** Prednisone 5 mg PO once daily x 14 days.
+- **Lab Ordered:** Basic Metabolic Panel (BMP).
+- **Follow-Up Booked:** 2021-12-10T10:00 with Dr. Oscar Monroe.
+- **Clinical Note Signed:** *"Treatment Plan: Refractory Osteoarthritis Pain Management (NSAID-Intolerant)"* saved and signed in the patient's chart (`MRN6241752544`).

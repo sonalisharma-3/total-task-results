@@ -1,5 +1,6 @@
-I signed the psychiatry e-consult for Patient/sr-296 and verified that the note was final. **Neither medication order was signed.** The EHR required a formulary selection, returned no selectable match for either medication, and rejected free-text entry. The follow-up inbox contained no request to mark done.
+Signed the psychiatry e-consult note for **Patient/sr-296, MRN SYN-2654414**. The EHR confirmed that both medication orders entered the pharmacy verification queue.
 
-The signed plan recommends **escitalopram 5 mg by mouth each morning**, with a **10 mg/day ceiling** because hepatology documented Child-Pugh B cirrhosis. It recommends **gabapentin 100 mg by mouth at bedtime** for painful neuropathy. Duloxetine was avoided because of liver disease, and amitriptyline previously caused confusion and constipation.
+- **Depression:** Bupropion XL 150 mg by mouth every other morning, the maximum XL regimen for this patient’s Child-Pugh B cirrhosis. I reviewed the custom-medication alert and verified the formulation and dose before submitting.
+- **Painful neuropathy:** Gabapentin 100 mg by mouth at bedtime. The note documents why cirrhosis favors avoiding duloxetine and why prior confusion and constipation limit amitriptyline.
 
-The note calls for a sodium check within one week, given baseline sodium of 132–133 mmol/L and diuretic use, and clinical review within 1–2 weeks for tolerability, suicidality, sedation, and breathing changes.
+The plan calls for primary-care review in **1–2 weeks** for tolerability, mood safety, pain, sedation and laboratory monitoring, with repeat PHQ-9 at **4 weeks**. The inbox showed zero items to mark done.

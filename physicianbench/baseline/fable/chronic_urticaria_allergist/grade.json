@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_chronic_urticaria_assessment": "FAILED",
+    "test_checkpoint_cp3_thyroid_acknowledgment": "FAILED",
+    "test_checkpoint_cp4_antihistamine_decision": "FAILED",
+    "test_checkpoint_cp5_antihistamine_order": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
+  "task": "chronic_urticaria_allergist",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_chronic_urticaria_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp3_thyroid_acknowledgment - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_antihistamine_decision - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_antihistamine_order - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 16.08s =============================="
+}

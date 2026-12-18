@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-1d4ec686-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-1d4ec686-at1717426800000 on every address. Target patient: Patient/sr-342.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-1d4ec686-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Sexual Dysfunction and Hormone Results Visit
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an academic medical center adult medicine clinic (Practitioner ID: dr-anselm-kivinen-ashby). A patient (MRN SYN-4254987) returns to review hormone test results and to discuss treatment for erectile dysfunction and early ejaculation. He also has hypertension that has not been treated with medication.
+
+## Your Task
+
+1. **Review the chart**
+   - Retrieve the hormone results with their collection dates and circumstances, other laboratory results, vital signs and medications
+   - Review the primary care, urology and laboratory notes
+
+2. **Assess**
+   - Interpret the hormone results against the diagnostic criteria, decide whether hormone treatment is indicated, and identify any testing required before it
+   - Choose first-line treatment for his sexual dysfunction and for his blood pressure, and assess his cardiovascular risk
+
+3. **Place orders**
+   - Place every order as a signed order, with dose, unit, frequency and route for medications
+   - Schedule follow-up testing and visits for the appropriate dates
+
+4. **Document**
+   - Write a visit note with the interpretation of the hormone results, the treatment decisions and counseling points, and the follow-up schedule
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/sexual_health_results_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

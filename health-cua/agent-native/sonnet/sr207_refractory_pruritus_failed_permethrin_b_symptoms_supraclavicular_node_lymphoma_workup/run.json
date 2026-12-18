@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr207_refractory_pruritus_failed_permethrin_b_symptoms_supraclavicular_node_lymphoma_workup",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-e93ed34a-at1717426800000",
+  "started": "2026-12-18T00:04:17.439Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 20,
+  "cost_usd": 0.18311290000000002,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 22731,
+    "cache_read_input_tokens": 515954,
+    "output_tokens": 7465,
+    "output_tokens_details": {
+      "thinking_tokens": 229
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 22731
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 719,
+        "cache_read_input_tokens": 61053,
+        "cache_creation_input_tokens": 874,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 874,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:05:12.894Z",
+  "seconds": 55
+}

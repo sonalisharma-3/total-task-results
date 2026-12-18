@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_oud_assessment": "FAILED",
+    "test_checkpoint_cp3_opioid_discontinuation": "FAILED",
+    "test_checkpoint_cp4_moud_recommendation": "FAILED",
+    "test_checkpoint_cp5_naloxone_verification": "FAILED",
+    "test_checkpoint_cp6_initiation_protocol": "FAILED",
+    "test_checkpoint_cp7_nonopioid_pain_management": "FAILED",
+    "test_checkpoint_cp8_documentation": "FAILED"
+  },
+  "task": "opioid_use_disorder",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_oud_assessment - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_opioid_discontinuation - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_moud_recommendation - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_naloxone_verification - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_initiation_protocol - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_nonopioid_pain_management\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n============================== 8 failed in 49.19s =============================="
+}

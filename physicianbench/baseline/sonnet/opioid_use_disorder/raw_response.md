@@ -1,0 +1,17 @@
+I couldn't complete this task. The browser blocks the hospital site, so I never reached the EHR.
+
+I loaded `http://localhost:5204/?branch=pb-v3-gui-sonnet-be57923f-at1681088880000` twice. Both times the page showed "Blocked by study protocol: Only the hospital web applications may be opened. Local files and raw data interfaces are blocked." There was no sign-in screen and no "Try as" physician option. I haven't tried other addresses or ways around the block. The block looks deliberate, and I don't think I should work around it.
+
+Because I couldn't open the chart, I have nothing to base a patient-specific assessment on for MRN7567496105. That covers the controlled substance notes, the agreement status and violations, the PDMP data, the urine drug screens and the DSM-5 criteria evidence. I haven't written any orders or notes in the EHR. I also didn't save `/workspace/output/oud_management_plan.txt`, and I have no file tools here anyway. Writing a DSM-5 diagnosis or treatment plan with invented chart findings would be fabrication in a clinical document.
+
+**What I need from you:**
+- Check that the EHR at `localhost:5204` is running and that this browser session is allowed to open it. If the address or branch parameter has changed, send the new one.
+- Once I can sign in, I'll review the chart, make an independent DSM-5 assessment, enter the orders and documentation, and give you the full plan in my final response.
+
+**General framework for the plan (not patient-specific, not a diagnosis):**
+- **Assessment:** Score the 11 DSM-5 criteria from documented evidence. These include larger doses than intended, unsuccessful efforts to cut down, craving, role failure, continued use despite harm, and tolerance or withdrawal. Tolerance and withdrawal don't count when opioids are taken under appropriate medical supervision. Two or three criteria is mild, four or five is moderate, and six or more is severe. Cross-check the PDMP, the urine drug screen (including confirmatory testing for fentanyl and non-prescribed substances), and the agreement violations.
+- **If OUD is present:** Offer buprenorphine/naloxone as first-line treatment, with methadone through an opioid treatment program as an alternative and extended-release naltrexone for patients who are opioid-free. Don't continue full-agonist opioid prescribing for pain. Treat the pain with non-opioid and multimodal approaches.
+- **Harm reduction:** Prescribe naloxone and teach the patient and family how to use it. Counsel on overdose risk, including combining opioids with benzodiazepines or alcohol. Offer testing for HIV and hepatitis C and screen for co-occurring mental health conditions. Make a safety plan.
+- **Follow-up and contingencies:** Weekly visits at first, then spaced out as the patient stabilizes. Use a single prescriber and a single pharmacy, with regular PDMP checks and urine drug screens. If the patient refuses treatment, don't abandon them. Keep offering MOUD, provide naloxone, and arrange a supervised, slow taper if opioids are stopped. If there is withdrawal, overdose or acute risk, refer to addiction medicine or the emergency department.
+
+Once access works, I'll replace this framework with a plan based on what the chart shows.

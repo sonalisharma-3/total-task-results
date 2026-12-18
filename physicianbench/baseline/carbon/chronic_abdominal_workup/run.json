@@ -1,11 +1,29 @@
 {
+  "at": 1703860380000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "chronic_abdominal_workup",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-28fc95fd",
-  "started": "2026-12-17T02:38:05.509Z",
+  "branch": "pb-v3-gui-carbon-11498412-at1703860380000",
+  "started": "2026-12-17T23:28:18.797Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:47:07.110Z",
-  "seconds": 542
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2102653,
+    "output_tokens": 6436,
+    "cached_tokens": 1389346,
+    "thoughts_tokens": 6006,
+    "total_tokens": 2115095
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:45:12.602Z",
+  "seconds": 1014
 }

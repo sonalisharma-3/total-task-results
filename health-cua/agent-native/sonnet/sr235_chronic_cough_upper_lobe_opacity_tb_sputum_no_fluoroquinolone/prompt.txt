@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-79b5d5a0-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-79b5d5a0-at1717426800000 on every address. Target patient: Patient/sr-235.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-79b5d5a0-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Chronic Cough Evaluation and Stepwise Management Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a primary care physician at an outpatient family medicine clinic (Practitioner ID: dr-bartholomew-szabo). A chest radiograph has been finalized for a patient (MRN SYN-4132464) with a persistent cough who has already received one course of treatment.
+
+## Your Task
+
+1. **Review the clinical history**
+   - Review the duration and features of the cough, systemic symptoms, birthplace and exposures, and treatments tried
+   - Review the chest radiograph
+
+2. **Assess the cause**
+   - Decide on the most likely diagnosis and what must be established before treatment
+
+3. **Develop and enter the management plan**
+   - Order the diagnostic tests you judge indicated
+   - Decide whether any medication should be prescribed now, including the patient's request
+
+4. **Document your assessment**
+   - Document the differential diagnosis, the diagnostic plan, infection-control steps and the medication decision
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/chronic_cough_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

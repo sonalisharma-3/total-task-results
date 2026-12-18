@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr336_covid_rituximab_amiodarone_active_no_ritonavir_simvastatin_cap_hypogammaglobulinemia_giop",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-f0758a05",
-  "started": "2026-12-17T02:53:22.271Z",
+  "branch": "hcua-v3-gui-astra-da3027ff-at1717426800000",
+  "started": "2026-12-17T23:50:47.482Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:56:28.022Z",
-  "seconds": 186
+  "turns": 1,
+  "usage": {
+    "input_tokens": 680078,
+    "cached_input_tokens": 656903,
+    "output_tokens": 3362
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:53:24.871Z",
+  "seconds": 157
 }

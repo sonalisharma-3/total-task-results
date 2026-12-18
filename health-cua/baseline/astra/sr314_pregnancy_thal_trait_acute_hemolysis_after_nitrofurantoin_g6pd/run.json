@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr314_pregnancy_thal_trait_acute_hemolysis_after_nitrofurantoin_g6pd",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-68cf96d0",
-  "started": "2026-12-17T02:47:23.089Z",
+  "branch": "hcua-v3-gui-astra-8f512d32-at1717426800000",
+  "started": "2026-12-17T23:50:46.964Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:49:28.572Z",
-  "seconds": 125
+  "turns": 1,
+  "usage": {
+    "input_tokens": 688648,
+    "cached_input_tokens": 671785,
+    "output_tokens": 2977
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:53:14.952Z",
+  "seconds": 148
 }

@@ -1,0 +1,54 @@
+{
+  "at": 1648882800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "neuroendocrine_tumor_workup",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-c51dd2a2-at1648882800000",
+  "started": "2026-12-17T23:48:32.297Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 12,
+  "cost_usd": 0.1287296,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 6860,
+    "cache_read_input_tokens": 89888,
+    "output_tokens": 2790,
+    "output_tokens_details": {
+      "thinking_tokens": 198
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6860,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1968,
+        "cache_read_input_tokens": 12190,
+        "cache_creation_input_tokens": 314,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 314
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:49:05.898Z",
+  "seconds": 34
+}

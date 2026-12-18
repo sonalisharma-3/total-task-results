@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr347_bullous_pemphigoid_sitagliptin_wife_applies_creams_superpotent_topical_biopsy",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "hcua-v3-an-opus-329cbd82-at1717426800000",
+  "started": "2026-12-17T23:50:46.395Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 37,
+  "cost_usd": 1.4077427999999998,
+  "usage": {
+    "input_tokens": 50,
+    "cache_creation_input_tokens": 76031,
+    "cache_read_input_tokens": 1826674,
+    "output_tokens": 21698,
+    "output_tokens_details": {
+      "thinking_tokens": 1604
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 76031,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1118,
+        "cache_read_input_tokens": 112830,
+        "cache_creation_input_tokens": 2397,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2397
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:53:51.815Z",
+  "seconds": 185
+}

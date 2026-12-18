@@ -1,11 +1,23 @@
 {
+  "at": 1674374400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "mgus_in_ckd",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-43cd95c4",
-  "started": "2026-12-17T03:52:26.899Z",
+  "branch": "pb-v3-gui-sol-0dd93dd5-at1674374400000",
+  "started": "2026-12-17T23:56:16.064Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:54:08.248Z",
-  "seconds": 101
+  "turns": 1,
+  "usage": {
+    "input_tokens": 873638,
+    "cached_input_tokens": 833283,
+    "output_tokens": 3073
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:58:23.848Z",
+  "seconds": 128
 }

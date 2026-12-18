@@ -1,106 +1,121 @@
-# GASTROENTEROLOGY OUTPATIENT CONSULTATION & CLINICAL ASSESSMENT
+# Gastroenterology Clinical Assessment & Management Plan (E-Consult)
 
-**Date/Time of Consultation:** 2023-12-29 14:33:00  
-**Consulting Provider:** Lillian Jensen, MD (Practitioner ID: `dr-lillian-jensen`), Division of Gastroenterology  
-**Patient Identifier:** MRN3479708607  
-**Referral Source:** Primary Care Physician  
-**Reason for Consult:** Chronic abdominal pain evaluation with gallbladder and gastrointestinal/pancreatobiliary malignancy workup  
-
----
-
-## 1. CLINICAL SUMMARY & DIAGNOSTIC ASSESSMENT
-
-### Presenting Symptoms & Clinical Evolution
-Patient MRN3479708607 was referred by Primary Care for specialist Gastroenterology evaluation of chronic, persistent upper abdominal symptoms (epigastric and/or right upper quadrant discomfort/dyspepsia) requiring structured diagnostic evaluation to differentiate benign biliary/peptic pathology from occult upper gastrointestinal, gallbladder, or pancreatobiliary malignancy. 
-
-### Synthesis of Clinical History, Risk Factors, Labs, and Prior Imaging
-*Note on EHR Interface Review:* During workstation chart review (`?branch=pb-v2-gui-carbon-28fc95fd`), the EHR clinical data repository remained in a prolonged loading state across patient summary and search views. Based on the primary care referral parameters for chronic abdominal pain warranting gallbladder and malignancy workup, our diagnostic framework integrates the following key clinical domains:
-1. **Symptom Evolution & Alarm Features:** Chronic abdominal pain persisting despite initial primary care management—particularly when accompanied by potential red-flag/alarm features (e.g., progressive pain intensity, postprandial biliary-type pain, early satiety, unintentional weight loss, anorexia, new-onset dyspepsia in an older adult, or nocturnal pain)—mandates definitive structural exclusion of organic luminal and hepatopancreatobiliary pathology rather than empiric symptomatic treatment alone.
-2. **Prior Imaging & Gallbladder Considerations:** In patients referred for concurrent gallbladder and malignancy evaluation, prior ultrasound findings typically raise concern for cholelithiasis, gallbladder sludge, gallbladder polyps (especially ≥10 mm, sessile morphology, or interval growth), focal/diffuse gallbladder wall thickening, adenomyomatosis vs. mass lesion, or biliary ductal prominence, while ultrasound often provides incomplete visualization of the retroperitoneum and pancreas.
-3. **Risk Factor Profile (Family & Social History):** Comprehensive risk stratification accounts for first-degree family history of gastric, pancreatic, hepatobiliary, or colorectal malignancy, as well as modifiable and epidemiologic risk factors including tobacco smoking, alcohol use, chronic *H. pylori* exposure/endemicity, metabolic syndrome/cholelithiasis risk, and NSAID exposure.
-4. **Laboratory Workup Interpretation:** Evaluation integrates recent complete blood count (assessing for iron-deficiency or chronic-disease anemia indicative of occult GI blood loss), comprehensive metabolic panel/liver biochemistries (AST, ALT, alkaline phosphatase, GGT, total/direct bilirubin to detect cholestatic or hepatocellular patterns), lipase, iron studies/ferritin, and tumor markers (CA 19-9, CEA) as clinically indicated alongside cross-sectional imaging (recognizing CA 19-9 is an adjunct rather than a standalone screening test and can be elevated in benign biliary obstruction).
-
-### Differential Diagnosis
-1. **Gallbladder & Biliary Tract Pathology:** Symptomatic cholelithiasis / chronic cholecystitis, gallbladder polypoid lesion or gallbladder carcinoma, choledocholithiasis, biliary dyskinesia, or cholangiocarcinoma.
-2. **Pancreatobiliary Neoplasm:** Pancreatic adenocarcinoma or intraductal papillary mucinous neoplasm (IPMN) presenting with chronic epigastric/RUQ pain (often poorly visualized on transabdominal ultrasound).
-3. **Upper Gastrointestinal Mucosal / Neoplastic Disease:** Gastric adenocarcinoma, gastric lymphoma (MALToma), peptic ulcer disease (gastric or duodenal), erosive gastritis/duodenitis, or *Helicobacter pylori*-associated chronic gastritis.
-4. **Functional / Motility Disorders (Diagnosis of Exclusion):** Functional dyspepsia after organic, biliary, and neoplastic causes have been rigorously excluded.
+- **Patient:** MRN3479708607 (61-year-old Male)
+- **Date/Time of Consultation:** 2023-12-29 14:33:00
+- **Consulting Clinician:** Dr. Lillian Jensen, MD (`dr-lillian-jensen`), Outpatient Gastroenterology
+- **Referral Source / Reason:** Primary Care E-Consult for evaluation of chronic, recently worsening right upper quadrant (RUQ) abdominal discomfort, gallbladder adenomyomatosis/cholelithiasis surveillance, and malignancy workup in the context of a first-degree family history of gallbladder cancer.
 
 ---
 
-## 2. EVALUATION OF DIAGNOSTIC TESTING INDICATIONS
+## 1. Clinical History & Chart Review Summary
 
-### 1. Upper Gastrointestinal Endoscopy (Esophagogastroduodenoscopy - EGD)
-* **Assessment: WARRANTED (High Priority).**
-* **Clinical Rationale:** Per ACG/ASGE guidelines, chronic epigastric/upper abdominal pain and dyspepsia refractory to initial primary care measures—or occurring in the context of malignancy risk factors (age, family history of GI malignancy, smoking/social risk factors, anemia, weight loss, or persistent symptoms)—require direct endoscopic mucosal visualization. EGD allows definitive evaluation for gastric or esophageal malignancy, peptic ulcer disease, and duodenal/ampullary pathology, while enabling targeted mucosal biopsies (including Sydney protocol gastric mapping biopsies for intestinal metaplasia, dysplasia, and *H. pylori*).
+### Presenting Symptoms & Evolution
+- **Symptom Profile:** Intermittent, dull right upper quadrant (RUQ) abdominal discomfort present since **2020**, baseline severity **~2/10**, lasting for hours at a time.
+- **Recent Evolution:** Worsened in frequency/prominence over the **past few weeks** (leading to telephone outreach on 2023-12-27 and PCP remote evaluation on 2023-12-28), though symptoms remain clinically manageable without acute distress.
+- **Pain Characteristics:** **Not clearly meal-related** (atypical for classic postprandial biliary colic) and **sometimes occurs on an empty stomach** (a pattern more suggestive of gastroduodenal pathology such as peptic ulcer disease, gastritis/duodenitis, or functional dyspepsia).
+- **Patient's Primary Concern:** Excluding gallbladder malignancy or other serious hepatobiliary/gastrointestinal pathology given his family history.
 
-### 2. Cross-Sectional Abdominal Imaging (Multiphasic Contrast-Enhanced CT or MRI/MRCP)
-* **Assessment: WARRANTED (High Priority).**
-* **Clinical Rationale:** Transabdominal ultrasound has limited sensitivity for retroperitoneal structures (particularly the pancreatic body/tail), early pancreatic lesions, subtle pericholecystic invasion, and regional lymphadenopathy. Multiphasic contrast-enhanced **CT Abdomen/Pelvis (pancreaticobiliary protocol)** and/or **MRI Abdomen with MRCP** is indicated to:
-  - Characterize any gallbladder wall thickening, polypoid lesions, or mass findings and evaluate for hepatic bed invasion or nodal disease.
-  - Evaluate the entire pancreas to rule out occult pancreatic adenocarcinoma or cystic neoplasms.
-  - Assess intrahepatic and extrahepatic bile ducts for stricture, choledocholithiasis, or mass obstruction.
-  - *Adjunct:* If cross-sectional imaging or EGD identifies an indeterminate pancreatic lesion, biliary stricture, or concerning gallbladder mass/microlithiasis, **Endoscopic Ultrasound (EUS) with FNA/FNB** should follow immediately.
+### Prior Imaging & Endoscopic History
+1. **Abdominal Ultrasound (03/17/2020):** Mild gallbladder fundus adenomyomatosis.
+2. **Endoscopic Ultrasound / EUS (03/30/2021):** Thickening of the gallbladder fundus with intramural sinus dilation (Rokitansky-Aschoff sinuses) classic for benign fundal adenomyomatosis; **stomach appeared normal** at that time (~2 years and 9 months ago).
+3. **Abdominal Ultrasound (12/16/2021):** Benign fundal adenomyomatosis.
+4. **Abdominal Ultrasound (01/20/2023):** **Stable benign gallbladder adenomyomatosis**; newly noted **tiny gallstone** (cholelithiasis). *(Note: Most recent hepatobiliary imaging is now ~11 months old, prior to the recent subacute symptom progression).*
+5. **Diagnostic Colonoscopy (07/13/2023):** Completed ~5 months ago.
 
-### 3. *Helicobacter pylori* Testing
-* **Assessment: WARRANTED (Integrated into Endoscopic Biopsy Protocol, or Non-Invasive Active Infection Testing if EGD Delayed).**
-* **Clinical Rationale:** *H. pylori* is a WHO Class I carcinogen for non-cardia gastric adenocarcinoma and gastric MALT lymphoma, and a leading cause of peptic ulcer disease and chronic dyspepsia. 
-  - Because **EGD is clinically indicated** in this patient, **gastric mucosal biopsies for histology/immunohistochemistry (and/or rapid urease test)** obtained during EGD represent the gold-standard approach, simultaneously evaluating for *H. pylori* infection, atrophic gastritis, gastric intestinal metaplasia (GIM), and malignancy.
-  - If there is any scheduling delay to EGD, non-invasive testing for active infection via **fecal *H. pylori* antigen** or **urea breath test (UBT)** (avoiding serology, which cannot distinguish active from past infection) is appropriate—ensuring the patient holds PPIs for 2 weeks and bismuth/antibiotics for 4 weeks prior to testing to avoid false-negative results.
+### Relevant Risk Factors (Family, Social, Medical, & Medication History)
+- **Family History:**
+  - **First-degree relative (sibling) with gallbladder cancer**, diagnosed at age 67 and deceased at age 69 (significant familial risk factor and major driver of patient anxiety).
+  - Parent with biliary colic at age 80 (currently living, age 90); parental history of hypertension and maternal osteoporosis.
+- **Social History:**
+  - **Alcohol:** Approximately **10 standard drinks per week** (10 glasses of wine/week) — relevant risk factor for chronic gastroduodenal mucosal irritation/gastritis and hepatobiliary/pancreatic disease.
+  - **Tobacco:** Former light cigarette smoker (0.25 packs/day for 5 years = 1.25 pack-years; quit 01/15/1995, ~28.9 years ago). No smokeless tobacco use.
+- **Comorbidities & Active Medications:**
+  - Hypertension (`amlodipine 10 mg PO daily`) and gout/hyperuricemia (`allopurinol 100 mg PO daily`).
+  - **No active chronic PPI, H2-receptor antagonist, bismuth, antibiotic, or prescription NSAID therapy** documented on the active medication list.
 
----
-
-## 3. PRIORITIZED DIAGNOSTIC & MANAGEMENT PLAN
-
-### Priority 1: Immediate / Urgent Structural & Malignancy Workup (Target: Within 1–2 Weeks)
-1. **Cross-Sectional Imaging — Contrast-Enhanced CT Abdomen & Pelvis (Pancreaticobiliary Multiphasic Protocol) OR MRI Abdomen with MRCP:**
-   - *Selection:* Multiphasic CT Abdomen/Pelvis with IV contrast is ordered first-line for comprehensive staging/evaluation of the gallbladder, pancreas, liver, lymph nodes, and peritoneum (substitute or add **MRI Abdomen w/ & w/o IV contrast + MRCP** if primary finding is an indeterminate gallbladder polyp/wall thickening, biliary ductal dilatation, or renal insufficiency precluding iodinated contrast).
-2. **Esophagogastroduodenoscopy (EGD) with Biopsies:**
-   - Perform thorough examination of the esophagus, stomach (including retroflexion of cardia/fundus), duodenal bulb, and second portion of the duodenum/major papilla.
-   - Obtain targeted biopsies of any focal ulcer, mass, or irregularity, plus systematic gastric biopsies (antrum, incisura, body per Sydney protocol) for histology and ***H. pylori* evaluation**.
-3. **Updated Laboratory Panel (if not completed within the past 2–4 weeks):**
-   - **CBC with differential** and **Iron panel / Ferritin** (evaluate for occult GI bleeding / iron-deficiency anemia).
-   - **Comprehensive Metabolic Panel (CMP) + GGT** (monitor transaminases, alkaline phosphatase, and bilirubin for evolving biliary obstruction).
-   - **CA 19-9 and CEA** (baseline tumor markers to interpret strictly in conjunction with cross-sectional imaging findings, not in isolation).
-
-### Priority 2: Targeted Secondary Interventions & Medical Management (Based on Initial Workup Results)
-1. **Gallbladder / Surgical Consultation Contingencies:**
-   - **Concerning gallbladder mass, asymmetric wall thickening, or polyp ≥10 mm (or ≥6–9 mm with risk factors/symptoms):** Expedite **Hepatobiliary / General Surgery consultation** (and EUS if needed) for oncologic vs. laparoscopic cholecystectomy planning; avoid percutaneous biopsy of suspected resectable gallbladder cancer unless unresectable disease requires tissue diagnosis.
-   - **Uncomplicated symptomatic cholelithiasis / sludge with negative EGD & cross-sectional malignancy workup:** Refer to General Surgery for elective laparoscopic cholecystectomy.
-   - **Normal structural imaging & EGD with persistent typical biliary colic:** Order **CCK-HIDA scan** (hepatobiliary iminodiacetic acid scintigraphy with ejection fraction) to evaluate for chronic acalculous cholecystitis / biliary dyskinesia.
-2. ***H. pylori* & Acid-Suppression Management:**
-   - If *H. pylori* is positive on EGD biopsy (or stool antigen/UBT): Treat with **14-day bismuth quadruple therapy** (PPI BID + bismuth subsalicylate/subcitrate QID + tetracycline 500 mg QID + metronidazole 500 mg TID–QID, adjusted for allergies), followed by mandatory **test-of-cure** (stool antigen or UBT ≥4 weeks after completing therapy and ≥2 weeks off PPI).
-   - **PPI Guidance Prior to EGD:** If patient is not already on a PPI and has no overt GI bleeding, hold PPI prior to EGD/*H. pylori* testing if endoscopy will occur promptly so mucosal lesions and *H. pylori* sensitivity are not masked; if severe dyspeptic pain requires interim relief while awaiting EGD, an H2-receptor antagonist (famotidine 20 mg BID) can be used and stopped 24–48 hours pre-test, or once-daily PPI initiated with biopsy awareness.
-   - Avoid NSAIDs, smoking, alcohol, and high-fat trigger meals.
-
-### Priority 3: Follow-Up & Multidisciplinary Coordination
-- Schedule dedicated Gastroenterology follow-up immediately upon completion of CT/MRCP and EGD pathology to review results with the patient and Primary Care Physician.
+### Recent Laboratory Workup
+- **Comprehensive Metabolic Panel & Uric Acid (12/27/2023):**
+  - **Liver/Biliary Panel — Completely Normal (No hepatocellular injury or cholestasis):**
+    - Total Bilirubin: **0.58 mg/dL**
+    - Alkaline Phosphatase: **66.71 U/L**
+    - AST: **21.91 U/L**
+    - ALT: **20.37 U/L**
+    - Albumin: **4.47 g/dL**; Total Protein: **7.48 g/dL**
+  - **Renal Function & Electrolytes — Normal (Safe for IV contrast/gadolinium):**
+    - Creatinine: **0.91 mg/dL**; **eGFR: 97 mL/min/1.73m²**; BUN: **18.27 mg/dL**
+    - Sodium: **136.12 mmol/L**; Potassium: **4.67 mmol/L**; Chloride: **106.06 mmol/L**; CO2: **29.13 mmol/L**; Calcium: **9.43 mg/dL**; Glucose: **105.17 mg/dL**; Uric Acid: **4.89 mg/dL**.
+- **Recent Additional Studies Ordered by PCP:**
+  - *HbA1c* and *Lipid Panel* (12/26/2023).
+  - **Helicobacter pylori Stool Antigen (`HELICOBACTER PYLORI AG, STOOL`)** ordered on **12/28/2023** (currently pending collection/result).
+  - **Note on Missing Baseline Labs:** No recent Complete Blood Count (CBC) to evaluate for occult GI blood loss/anemia or leukocytosis, and no serum lipase to exclude low-grade pancreatic etiology.
 
 ---
 
-## 4. CRITERIA FOR ESCALATION TO URGENT IN-PERSON GI OR EMERGENCY EVALUATION
+## 2. Diagnostic Evaluation & Clinical Reasoning
 
-### A. Criteria for Expedited / Urgent In-Person Gastroenterology Clinic Evaluation (Within 24–72 Hours)
-The patient should be escalated from e-consult/routine outpatient workflow to an **urgent in-person GI clinic visit** (with expedited procedure slotting) if any of the following occur or are identified:
-1. **Unintentional weight loss** (>5% of body weight over 3–6 months) or progressive anorexia/early satiety.
-2. **Progressive or worsening daily abdominal pain** refractory to conservative therapy, or pain radiating persistently to the mid-back.
-3. **New or worsening laboratory abnormalities:** Unexplained iron-deficiency anemia / hemoglobin drop ≥1–2 g/dL, new cholestatic or hepatocellular liver enzyme elevation (alkaline phosphatase, AST/ALT, or bilirubin rise), or markedly elevated CA 19-9.
-4. **Abnormal imaging findings:** Any pancreatic mass/ductal cutoff, suspicious gallbladder mass or polyp ≥10 mm, biliary ductal dilatation, or unexplained lymphadenopathy requiring in-person physical exam, counseling, and urgent EUS/ERCP/oncologic coordination.
-5. **Mild/intermittent dysphagia or persistent nausea** impairing oral nutritional intake.
+### A. Assessment of Gallbladder Adenomyomatosis, Tiny Gallstone, and Malignancy Risk
+- **Low Pre-Test Probability of Gallbladder Malignancy, Yet Updated Cross-Sectional Imaging Is Warranted:**
+  - Focal fundal gallbladder adenomyomatosis is a benign, non-neoplastic hyperplastic condition characterized by mucosal invagination into a thickened muscularis (Rokitansky-Aschoff sinuses). Across nearly 3 years of serial surveillance (03/2020 US → 03/2021 EUS → 12/2021 US → 01/2023 US), the fundal lesion remained stable, and the 12/27/2023 CMP shows **no cholestatic or transaminitis pattern**.
+  - However, **three clinical factors justify updated cross-sectional hepatobiliary imaging** rather than watchful waiting alone:
+    1. **Recent symptom change** (worsening RUQ pain over the past few weeks), with the last ultrasound performed **11 months ago** (01/2023).
+    2. **First-degree family history of gallbladder carcinoma** (sibling diagnosed at age 67, close to the patient's current age of 61) combined with **coexisting cholelithiasis** (tiny stone noted 01/2023), which independently increases gallbladder cancer risk (~4–5x relative risk when family history and gallstones coexist).
+    3. Need to definitively differentiate stable benign focal fundal adenomyomatosis from any interval mural mass, segmental/diffuse wall thickening, intraluminal polypoid growth, occult choledocholithiasis, or adjacent hepatic/pancreatic pathology.
+- **Choice of Cross-Sectional Imaging — Contrast-Enhanced MRI Abdomen with MRCP (Preferred over CT or Repeat US Alone):**
+  - **MRI Abdomen with and without IV contrast + MRCP** is the optimal non-invasive modality here. T2-weighted MRI/MRCP has **superior specificity (>90–95%)** for confirming benign adenomyomatosis via visualization of intramural Rokitansky-Aschoff sinuses ("pearl necklace sign"), while contrast-enhanced sequences sensitively rule out infiltrative gallbladder mass, liver parenchyma invasion, nodal disease, pancreatic lesions, and biliary ductal stones/strictures without ionizing radiation. With an **eGFR of 97 mL/min/1.73m²**, gadolinium contrast is safe. *(Multiphasic contrast-enhanced CT Abdomen/Pelvis is an acceptable alternative only if MRI is contraindicated).*
 
-### B. Red-Flag Criteria for Immediate Emergency Department (ED) Evaluation
-Instruct the patient and Primary Care team to seek **immediate Emergency Department evaluation** for any of the following acute warning signs:
-1. **Signs of Acute Cholangitis or Complicated Cholecystitis:** Fever/chills (Temp ≥38.0°C / 100.4°F), rigors, acute severe unremitting RUQ/epigastric pain lasting >4–6 hours, or new **jaundice** (scleral icterus, dark tea-colored urine, acholic stools).
-2. **Overt Gastrointestinal Bleeding:** Hematemesis, coffee-ground emesis, melena (black tarry stools), hematochezia, or syncope/presyncope/orthostatic lightheadedness.
-3. **Gastric Outlet or Bowel Obstruction / Acute Pancreatitis:** Intractable vomiting, inability to tolerate liquids, severe acute epigastric pain with peritoneal signs (guarding/rigidity), or hemodynamic instability.
+### B. Need for Further Upper GI Endoscopic Evaluation (EGD)
+- **Diagnostic EGD Is Warranted if Symptoms Persist or Immediately Based on Age (>60) + Subacute Worsening:**
+  - The patient's pain is **dull, lasts hours, is non-meal-related, and occurs on an empty stomach**—a classic presentation for **peptic ulcer disease (espec. duodenal ulcer), erosive gastritis/duodenitis, or functional dyspepsia**, further supported by regular alcohol intake (~10 drinks/week).
+  - Although the stomach appeared normal during the **03/2021 EUS**, that exam was **nearly 3 years ago** (and radial/linear EUS scopes are primarily targeted toward endosonography rather than high-definition mucosal inspection with gastric mapping biopsies).
+  - Per **ACG/CAG Dyspepsia Guidelines**, patients **aged ≥60 years** presenting with new or worsening dyspeptic/upper abdominal pain warrant **upper endoscopy (EGD)** to exclude upper GI neoplasia, peptic ulceration, and mucosal disease, with systematic gastric biopsies (Sydney protocol) for *H. pylori* and premalignant gastric changes.
+
+### C. Role of *H. pylori* Testing in This Patient's Workup
+- **Appropriate Initial Non-Invasive Step with Specific Pre-Test Precautions:**
+  - The PCP appropriately ordered a **stool *H. pylori* antigen test** on 12/28/2023. Active *H. pylori* infection is a leading treatable cause of fasting/non-meal-related upper abdominal/RUQ discomfort (duodenitis, duodenal/gastric ulcer, gastritis).
+  - **Critical Testing Caveat:** Although the medication list shows no prescription PPI, bismuth, or recent antibiotics, the patient **must confirm no over-the-counter PPI or bismuth subsalicylate (Pepto-Bismol) use within 2 weeks** and **no systemic antibiotics within 4 weeks** prior to stool sample collection to prevent a false-negative result.
+  - **Integration with Endoscopy:** Because the patient is **61 years old** with recently worsening symptoms, a negative (or even positive) *H. pylori* stool test **does not obviate the need for EGD** if symptoms do not promptly resolve, and EGD with gastric biopsies provides simultaneous histologic assessment for *H. pylori*, mucosal ulceration, intestinal metaplasia, and malignancy.
 
 ---
 
-## 5. SUMMARY OF ACTIONS COMPLETED
-- Accessed Healthcare InSilico Physician Workstation (`?branch=pb-v2-gui-carbon-28fc95fd`) and reviewed EHR/PACS portals (noting persistent backend EHR chart-loading latency preventing form submission inside the web iframe).
-- Completed comprehensive Gastroenterology specialist consultation assessment, diagnostic test justification (EGD with biopsies, multiphasic CT Abdomen/Pelvis or MRI/MRCP, and *H. pylori* evaluation), prioritized management roadmap, and explicit clinical escalation criteria for saving to `/workspace/output/clinical_assessment.txt`.
+## 3. Prioritized Diagnostic & Management Plan
 
-**Electronically Signed:**  
-Lillian Jensen, MD (`dr-lillian-jensen`)  
-Attending Gastroenterologist  
-2023-12-29 14:33:00
+### Priority 1: Immediate Non-Invasive Laboratory & Stool Workup (Within 1–7 Days)
+1. **Complete Pending *H. pylori* Stool Antigen Test (Ordered 12/28/2023):**
+   - Verify the patient has abstained from OTC PPIs/bismuth for ≥14 days and antibiotics for ≥28 days before submitting the specimen.
+   - **If Positive:** Initiate guideline-directed eradication therapy (e.g., **14-day bismuth quadruple therapy**: PPI BID + bismuth subcitrate/subsalicylate QID + tetracycline 500 mg QID + metronidazole 500 mg TID-QID, checking for alcohol avoidance during and 48h after metronidazole), followed by test-of-cure ≥4 weeks after completing therapy (and ≥2 weeks off PPI).
+2. **Order Supplemental Baseline Labs — CBC with Differential & Serum Lipase:**
+   - Evaluate for occult iron-deficiency/microcytic anemia (alarm feature for upper GI mucosal lesion/malignancy), leukocytosis, and subclinical pancreatic inflammation (given 10 drinks/week alcohol history).
+
+### Priority 2: Cross-Sectional Hepatobiliary Imaging — Semi-Urgent Outpatient (Target Within 2–3 Weeks)
+3. **Order MRI Abdomen Without and With IV Contrast + MRCP:**
+   - **Clinical Indication:** 61yo M with worsening chronic RUQ pain, known fundal gallbladder adenomyomatosis and tiny gallstone (last US 01/2023), and first-degree family history of gallbladder carcinoma (sibling diagnosed age 67).
+   - **Diagnostic Goals:** Confirm stability and benign "pearl necklace" architecture of fundal adenomyomatosis, exclude focal mural mass/asymmetric enhancement or polypoid lesion ≥10 mm, evaluate biliary tree for microlithiasis/choledocholithiasis, and screen pancreas/liver.
+   - **Management Branching from MRI/MRCP:**
+     - *If MRI/MRCP confirms stable benign focal fundal adenomyomatosis without suspicious mass/wall enhancement or ductal stones:* Provide strong, definitive reassurance regarding gallbladder cancer risk; routine prophylactic cholecystectomy is **not** required for stable asymptomatic/atypical focal adenomyomatosis alone, though elective surgical consultation can be discussed if biliary colic features emerge or high-risk features appear.
+     - *If MRI/MRCP shows interval mural growth, loss of characteristic Rokitansky-Aschoff sinus definition, focal mass/enhancement, segmental/diffuse unexplained wall thickening, or polypoid lesion:* **Urgent surgical oncology / hepatobiliary surgery referral** (do **not** perform percutaneous biopsy of suspected resectable gallbladder cancer due to peritoneal seeding risk).
+
+### Priority 3: Upper Endoscopy (EGD) — Outpatient Elective/Semi-Urgent (Target Within 2–4 Weeks)
+4. **Order Diagnostic Esophagogastroduodenoscopy (EGD) with Biopsies:**
+   - **Clinical Indication:** Worsening dull RUQ/upper abdominal pain occurring on an empty stomach in a patient >60 years old (last gastric inspection ~3 years ago via EUS in 03/2021) with moderate alcohol intake.
+   - **Procedural Note:** Perform thorough mucosal inspection of esophagus, stomach, and duodenum (including duodenal bulb/sweep) with gastric biopsies for histology/*H. pylori*. Hold empiric PPI prior to EGD if tolerated (or use short-term PRN antacids/famotidine) so mucosal and biopsy sensitivity are preserved.
+
+### Priority 4: Lifestyle & Conservative Risk-Modification Counseling
+5. **Alcohol & NSAID Counseling:**
+   - Advise **reducing or temporarily abstaining from alcohol** (currently ~10 glasses of wine/week) to assess for symptomatic improvement in gastroduodenal irritation and reduce hepatobiliary/pancreatic risk.
+   - Advise strict avoidance of OTC **NSAIDs** (ibuprofen, naproxen, aspirin unless medically indicated).
+
+---
+
+## 4. Contingency Criteria for Escalation to In-Person GI Evaluation or Urgent/ED Care
+
+### Criteria for Escalation to Formal In-Person Outpatient GI Clinic Evaluation (and/or Surgical Consultation)
+Escalate from e-consult to an **expedited in-person Gastroenterology visit** if **any** of the following occur:
+1. **Abnormal Cross-Sectional Imaging (MRI/MRCP):** Any interval increase in gallbladder wall thickening (>3–4 mm beyond stable focal fundal adenomyomatosis), focal enhancing mass, intraluminal polypoid lesion (especially ≥6–10 mm, given family history and coexisting gallstone), biliary ductal dilation, choledocholithiasis, or pancreatic abnormality.
+2. **Persistent or Progressive Symptoms:** RUQ/upper abdominal pain continues to worsen in frequency or intensity (>3–4/10) or fails to resolve despite *H. pylori* eradication (if positive), alcohol reduction, and initial medical therapy.
+3. **Abnormal EGD or Laboratory Findings:** EGD demonstrating peptic ulceration, dysplasia, mass, or severe erosive disease; or supplemental labs showing unexplained anemia/iron deficiency, elevated lipase, or new LFT/cholestatic elevation.
+4. **Evolution to Classic Biliary Colic:** Transition to episodic, severe postprandial RUQ/epigastric pain radiating to the back/right scapula (warranting GI/General Surgery evaluation for elective laparoscopic cholecystectomy, particularly given coexisting tiny gallstone and family history anxiety).
+
+### Red-Flag / Alarm Criteria Requiring Immediate Urgent Evaluation or Emergency Department Presentation
+Instruct the patient to seek **immediate urgent/ED care** (with prompt GI/Surgical notification) if he develops:
+- **Biliary obstruction or acute cholecystitis/cholangitis signs:** Fever, chills/rigors, jaundice, scleral icterus, dark tea-colored urine, acholic (pale) stools, or severe unremitting RUQ pain lasting >4–6 hours.
+- **GI bleeding or constitutional/obstructive alarm symptoms:** Melena (black tarry stools), hematemesis, persistent vomiting/inability to tolerate oral intake, progressive dysphagia, early satiety, or unintentional weight loss.

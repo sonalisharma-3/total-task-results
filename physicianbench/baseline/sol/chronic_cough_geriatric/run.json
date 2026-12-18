@@ -1,11 +1,23 @@
 {
+  "at": 1644393600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "chronic_cough_geriatric",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-2428c617",
-  "started": "2026-12-17T03:27:45.855Z",
+  "branch": "pb-v3-gui-sol-56883efb-at1644393600000",
+  "started": "2026-12-17T23:56:16.045Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:29:49.389Z",
-  "seconds": 124
+  "turns": 1,
+  "usage": {
+    "input_tokens": 328954,
+    "cached_input_tokens": 305141,
+    "output_tokens": 1678
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:57:18.235Z",
+  "seconds": 62
 }

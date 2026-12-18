@@ -1,18 +1,87 @@
-**Signed the tick-borne infection assessment in the EHR and verified repeat CBC and CMP orders.** The EHR catalogue did not accept the Babesia PCR, manual parasite smear, or repeat 12-lead ECG orders. Those tests remain pending and are specified in the signed plan. The EHR recorded the actions under its demo physician account and system date. The note identifies Emily Santos, MD, and the requested clinical review time.
+# Tick-borne infection workup and co-infection assessment
 
-### Clinical assessment — July 28, 2023, 22:23 UTC
+**Patient:** MRN9639245200  
+**Date:** July 28, 2023, 22:23 UTC  
+**Provider:** Dr. Emily Santos, Internal Medicine
 
-**MRN9639245200** is a 33-year-old man (DOB March 7, 1990) with no documented immunocompromise or asplenia. The chart lists levetiracetam and a prior left pectoralis repair. The July 7 note records no known drug allergies. After travel to a Lyme-endemic area, he developed a target-like lesion on the right posterior shoulder, fatigue, headache, and neck pain. By July 7 he had improved on doxycycline, with a supple neck and no meningeal signs or cardiopulmonary symptoms. On July 27 he reported feeling well, with resolved knee swelling and no fever, sweats, or fatigue. An infectious disease e-consult had already been submitted.
+## Clinical assessment
 
-- **Lyme disease.** The antibody screen was 4.36, the IgM immunoblot was positive at 23, 39, and 41 kDa, and the IgG immunoblot was negative with only the 41-kDa band reactive. The recent illness and erythema migrans-like lesion support early Lyme disease.
-- **Anaplasma.** *A. phagocytophilum* IgG <1:64 and IgM <1:20 provide no serologic evidence of coinfection. Early sampling can miss infection, but the clinical course and available labs do not raise concern for ongoing anaplasmosis.
-- **Babesia.** *B. microti* IgM 1:40 with IgG <1:16 may reflect early infection or a false-positive result. A single antibody result cannot establish active parasitemia. The July 22 CBC showed WBC 5.85, hemoglobin 15.31, hematocrit 47.2, and platelets 274.54. Creatinine was 0.85, eGFR 117, AST 30.53, ALT 36.85, alkaline phosphatase 75.11, and total bilirubin 1.4. The mild isolated bilirubin elevation is nonspecific. There is no anemia, thrombocytopenia, leukopenia, transaminitis, or renal injury. His clinical improvement and these findings make symptomatic babesiosis unlikely, though low-level parasitemia remains possible.
-- **ECG.** The July 7 tracing was reported as sinus bradycardia at 49 bpm, PR 161 ms, QRS 106 ms, QTc 370 ms, and right axis deviation at +141°. The automated read flagged probable right ventricular hypertrophy and ST elevation suggestive of pericarditis. The normal PR interval, absence of reported AV block, and absence of cardiac symptoms at that visit lower suspicion for Lyme carditis. The ST and axis findings warrant clinician review and a repeat tracing.
+The patient recently began doxycycline for a tick-borne illness and now has a reported positive *Babesia microti* IgM serology.
 
-### Management and follow-up
+**Possible babesiosis co-infection requires further evaluation.** A positive Babesia IgM result alone is insufficient to establish active babesiosis. It may reflect recent infection, persistent antibodies, or a false-positive result.
 
-1. **Defer empiric Babesia therapy.** Obtain *Babesia* PCR on EDTA whole blood and manual Giemsa-stained thin and thick peripheral blood smears. Quantify parasitemia if the smear is positive. Review the ordered repeat CBC and CMP. If bilirubin remains elevated or anemia develops, obtain fractionated bilirubin, LDH, haptoglobin, and reticulocytes. If initial direct testing is negative and symptoms recur, repeat smear and PCR. Paired IgG in 2–4 weeks can help assess seroconversion.
-2. **Treat according to direct testing and symptoms.** For confirmed, symptomatic, uncomplicated babesiosis, use atovaquone 750 mg orally twice daily with food plus azithromycin 500 mg orally on day 1, then 250 mg daily, for a total of 7–10 days. If direct testing is positive while he remains asymptomatic, review with infectious disease. Observation is generally appropriate unless smear parasitemia persists beyond a month. Severe hemolysis, organ dysfunction, or high parasitemia warrants hospital evaluation and urgent infectious disease input.
-3. **Verify doxycycline completion.** Reconcile the July 6 and July 19 entries and confirm the actual start date, adherence, and completion. Doxycycline 100 mg orally twice daily for the prescribed 14 days is adequate for early uncomplicated Lyme disease and covers anaplasmosis. It has no activity against Babesia. Avoid automatic extension or repeat Lyme serology. If objective knee effusion recurs, promptly evaluate for Lyme arthritis and other causes, including septic arthritis. Confirmed Lyme arthritis generally requires a 28-day oral course.
-4. **Reassess cardiac symptoms promptly and repeat a 12-lead ECG.** Compare with the July 7 tracing and review the PR interval, ST changes, and right axis deviation. Persistent ST changes or right-sided abnormalities warrant cardiology review and consideration of echocardiography. Chest pain, dyspnea, palpitations, presyncope, or syncope warrant emergency assessment with ECG, troponin, and monitoring as indicated. PR ≥300 ms, higher-grade block, significant arrhythmia, or suspected myopericarditis warrants admission with telemetry and urgent evaluation for IV ceftriaxone if Lyme carditis is suspected.
-5. **Contact the patient promptly and arrange primary care follow-up within one week.** Review direct testing as soon as available and follow the pending infectious disease e-consult. Fever, chills, sweats, worsening fatigue, jaundice, or dark urine warrant urgent reassessment. Cardiopulmonary red flags, severe headache with neck stiffness, confusion, or rapidly progressive symptoms warrant emergency evaluation.
+Lyme disease, anaplasmosis, and babesiosis can occur concurrently following exposure to an infected *Ixodes* tick.
+
+### Serologic interpretation
+
+- **Babesia:** Review the IgM titer, corresponding IgG result, and laboratory reference ranges. Confirm possible active infection through direct organism detection.
+- **Lyme:** Review the screening assay and confirmatory two-tier serologic results in relation to symptom duration and clinical presentation.
+- **Anaplasma:** Review IgM, IgG, and any available PCR results. Acute infection is best established through PCR or a fourfold rise in paired IgG titers.
+
+### CBC and CMP interpretation
+
+Laboratory findings that would support active babesiosis include:
+
+- Hemolytic anemia and decreasing hemoglobin or hematocrit.
+- Thrombocytopenia.
+- Elevated indirect bilirubin and lactate dehydrogenase.
+- Suppressed haptoglobin and elevated reticulocyte count.
+- Elevated hepatic transaminases.
+- Renal dysfunction in severe disease.
+
+Normal results would reduce concern for clinically significant babesiosis, although early or low-level parasitemia remains possible.
+
+### Cardiac assessment
+
+Review the recent ECG for rhythm, PR interval, atrioventricular conduction abnormalities, and other evidence of possible Lyme carditis.
+
+A PR interval of 300 milliseconds or greater, second-degree or third-degree AV block, or symptoms suggestive of cardiac involvement warrant urgent hospital evaluation and continuous cardiac monitoring.
+
+Repeat ECG and cardiology follow-up should be guided by the initial ECG findings and current symptoms.
+
+## Management plan
+
+### 1. Confirm possible babesiosis
+
+Recommended diagnostic orders:
+
+- *Babesia microti* PCR on EDTA whole blood.
+- Manual peripheral blood thin and thick smears for Babesia parasites, with quantification of parasitemia if positive.
+- CBC with differential and platelet count.
+- Comprehensive metabolic panel.
+- LDH, haptoglobin, reticulocyte count, and fractionated bilirubin if hemolysis is suspected.
+
+Repeat blood smears if initial testing is negative and clinical suspicion remains high.
+
+### 2. Antimicrobial management
+
+If the patient is clinically stable, pursue confirmatory Babesia testing before adding antiparasitic treatment.
+
+Continue the prescribed doxycycline pending verification of its dose, duration, tolerability, and clinical indication.
+
+For adults, doxycycline 100 mg orally twice daily provides appropriate coverage for uncomplicated Lyme disease and anaplasmosis. A 10–14-day course generally covers anaplasmosis with concurrent early Lyme disease. Treatment duration should be adjusted according to specific Lyme manifestations.
+
+Doxycycline has inadequate activity against Babesia.
+
+If symptomatic babesiosis is confirmed, the preferred regimen for uncomplicated disease in an immunocompetent adult is:
+
+- Atovaquone 750 mg orally twice daily with food.
+- Azithromycin 500 mg orally on day 1, followed by 250 mg daily.
+- Total treatment duration of 7–10 days.
+
+Severe disease, significant hemolysis, organ dysfunction, or high-grade parasitemia warrants hospitalization and infectious disease consultation. Exchange transfusion should be considered in severe cases, including parasitemia exceeding 10%.
+
+### 3. Follow-up and contingency plan
+
+- Contact the patient promptly to assess fever, chills, sweats, fatigue, dyspnea, dark urine, jaundice, palpitations, and response to doxycycline.
+- Verify medication adherence, allergies, immune status, and history of splenectomy.
+- Obtain confirmatory laboratory testing promptly.
+- Review results within 24–48 hours of availability.
+- Reassess persistent fever after 48 hours of doxycycline for possible babesiosis co-infection.
+- Advise immediate emergency evaluation for syncope, chest pain, respiratory distress, confusion, severe weakness, or evidence of substantial hemolysis.
+
+## EHR completion status
+
+The EHR repeatedly displayed **Loading…** after physician sign-in, MRN search, and navigation to the inbox. Patient-specific demographics, clinical notes, serologic titers, CBC, CMP, and ECG results remained inaccessible.
+
+Consequently, the assessment above is provisional. Patient-specific laboratory and cardiac interpretation remain pending. **Orders were not submitted, and the assessment could not be saved in the EHR.**

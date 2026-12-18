@@ -1,11 +1,23 @@
 {
+  "at": 1674720000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "pulsatile_tinnitus_workup",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-a7613de5",
-  "started": "2026-12-17T04:05:14.952Z",
+  "branch": "pb-v3-gui-sol-a9c88e9b-at1674720000000",
+  "started": "2026-12-17T23:57:48.051Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:06:30.434Z",
-  "seconds": 75
+  "turns": 1,
+  "usage": {
+    "input_tokens": 294076,
+    "cached_input_tokens": 274472,
+    "output_tokens": 1811
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:59:27.680Z",
+  "seconds": 100
 }

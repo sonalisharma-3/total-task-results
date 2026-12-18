@@ -1,11 +1,29 @@
 {
+  "at": 1684393200000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "pcp_rash_workup",
   "arm": "baseline",
   "model_key": "hydrogen",
   "model": "gemini-4-hydrogen",
-  "branch": "pb-gui-hydrogen-ddedcc00",
-  "started": "2026-12-16T23:40:31.563Z",
+  "branch": "pb-v3-gui-hydrogen-73a5170b-at1684393200000",
+  "started": "2026-12-17T23:29:00.888Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-16T23:49:07.908Z",
-  "duration_sec": 516
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2307684,
+    "output_tokens": 4823,
+    "cached_tokens": 1513688,
+    "thoughts_tokens": 9962,
+    "total_tokens": 2322469
+  },
+  "model_id": "gemini-4-hydrogen",
+  "finished": "2026-12-17T23:44:03.559Z",
+  "seconds": 903
 }

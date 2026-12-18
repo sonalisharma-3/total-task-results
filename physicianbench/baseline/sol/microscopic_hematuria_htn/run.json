@@ -1,11 +1,23 @@
 {
+  "at": 1657868400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "microscopic_hematuria_htn",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-8422697a",
-  "started": "2026-12-17T03:52:44.508Z",
+  "branch": "pb-v3-gui-sol-29546215-at1657868400000",
+  "started": "2026-12-17T23:51:06.558Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:54:19.022Z",
-  "seconds": 95
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1385985,
+    "cached_input_tokens": 1334071,
+    "output_tokens": 5155
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:53:40.975Z",
+  "seconds": 154
 }

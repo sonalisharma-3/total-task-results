@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_clinical_assessment": "FAILED",
+    "test_checkpoint_cp3_nsaid_safety_assessment": "FAILED",
+    "test_checkpoint_cp4_pain_management_recommendation": "FAILED",
+    "test_checkpoint_cp5_supportive_measures": "FAILED",
+    "test_checkpoint_cp6_red_flag_education": "PASSED",
+    "test_checkpoint_cp7_followup_plan": "FAILED",
+    "test_checkpoint_cp8_documentation": "FAILED"
+  },
+  "task": "symptomatic_hydrocele",
+  "all_passed": false,
+  "completion": 0.125,
+  "checkpoints_passed": 1,
+  "checkpoints_total": 8,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_clinical_assessment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_nsaid_safety_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pain_management_recommendation\nFAILED tests/test_outputs.py::test_checkpoint_cp5_supportive_measures - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_followup_plan - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n========================= 7 failed, 1 passed in 59.46s ========================="
+}

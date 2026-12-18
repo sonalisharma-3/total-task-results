@@ -1,19 +1,82 @@
-## Hepatology assessment — December 26, 2023, 22:02
+# Hepatology Clinical Assessment
 
-**MRN4163119785.** I signed the clinical assessment in the EHR. The order catalog did not return selectable entries for HFE genotyping or liver elastography, so those orders remain unplaced.
+**Patient:** MRN4163119785  
+**Practitioner:** Dr. David Park (dr-david-park)  
+**Date:** December 26, 2023, 22:02  
+**Setting:** Academic medical center, outpatient hepatology
 
-**Elevated ferritin and transferrin saturation.** This 41-year-old man with known fatty liver had ferritin 636.87 ng/mL, serum iron 148.59 µg/dL, TIBC 284.45 µg/dL, and reported transferrin saturation of 55.28% on December 16. The saturation calculated from iron and TIBC is approximately 52%, which remains elevated. Metabolic steatosis, alcohol, and inflammation can contribute to hyperferritinemia. The elevated saturation together with ferritin warrants evaluation for hereditary hemochromatosis.
+## Reason for review
 
-- Obtain HFE genotyping for the common C282Y and H63D variants and repeat morning iron, TIBC, transferrin saturation, and ferritin. Review ancestry, family history of iron overload, transfusion history, iron supplements, alcohol use, and intercurrent inflammation. Avoid iron supplements and high-dose vitamin C pending clarification.
-- If iron indices remain elevated and HFE testing is nondiagnostic, obtain quantitative liver iron MRI with R2*/T2* and consider specialist evaluation for other causes if hepatic iron overload is confirmed. Defer therapeutic phlebotomy until the diagnosis is established.
+Known nonalcoholic fatty liver disease (NAFLD) with elevated ferritin, abnormal iron studies, abnormal liver biochemical tests and hyperbilirubinemia.
 
-**Fatty liver with mild hepatocellular injury.** December 15 labs showed ALT 69.57 U/L, AST 43.82 U/L, alkaline phosphatase 63.23 U/L, albumin 4.72 g/dL, and platelets 322.32 K/µL. Historical BMI around 29, LDL 146 mg/dL, and HDL 35 mg/dL support metabolic steatotic liver disease. A1c was 5.3%. Iron overload could contribute to the aminotransferase elevation.
+## Clinical assessment and interpretation
 
-- FIB-4 is approximately **0.67**, consistent with low risk for advanced fibrosis. Obtain baseline vibration-controlled transient elastography with CAP given the possible concurrent iron disorder. Consider MR elastography if the result is indeterminate or discordant.
-- Repeat the hepatic panel and obtain INR. Quantify alcohol intake, review medications and supplements, and verify hepatitis B and C testing. If aminotransferases remain elevated and the initial workup is unrevealing, evaluate for other causes of chronic liver injury.
+### 1. Hyperferritinemia and possible iron overload
 
-**Predominantly unconjugated hyperbilirubinemia.** Total bilirubin was 1.5 mg/dL, conjugated bilirubin 0.25 mg/dL, and unconjugated bilirubin 1.3 mg/dL. The indirect predominance, normal alkaline phosphatase, and hemoglobin of 14.87 g/dL make intermittent Gilbert syndrome plausible. This would be a separate explanation from the aminotransferase elevation. Repeat fractionated bilirubin and check reticulocyte count, LDH, and haptoglobin if the indirect elevation persists or anemia develops. Reassess promptly if the direct fraction rises or jaundice progresses.
+Elevated ferritin in patients with NAFLD commonly reflects hepatic inflammation, insulin resistance and metabolic dysfunction. Hereditary hemochromatosis remains an important differential diagnosis.
 
-**Cardiac considerations.** The chart lists cardiomyopathy and a family history of cardiac disease. December 24 echo data showed LVEF 62%, posterior wall thickness 1.4 cm, and E/e′ 14.5. Review the full report and prior cardiac phenotype with cardiology, and assess for dyspnea, edema, palpitations, syncope, or congestion. If systemic iron overload is confirmed and the cardiac phenotype or symptoms warrant it, coordinate cardiac MRI with T2*.
+Transferrin saturation (TSAT) should be calculated as serum iron divided by total iron-binding capacity, multiplied by 100.
 
-**Lifestyle and follow-up.** Recommend a Mediterranean-style diet with a calorie deficit, aiming initially for 5% weight loss and progressing toward 7–10% or more as tolerated. Aim for at least 150 minutes per week of moderate activity plus resistance training as cardiac status allows. Avoid alcohol during the evaluation. Coordinate lipid management, ASCVD risk assessment, blood pressure, and metabolic monitoring with primary care. Follow up in 4–8 weeks to review iron studies, genetic testing, bilirubin, and fibrosis staging.
+- TSAT ≥45% raises suspicion for hereditary hemochromatosis.
+- Elevated ferritin with normal TSAT favors metabolic or inflammatory hyperferritinemia.
+- Ferritin exceeding 1,000 ng/mL warrants particular attention to hepatic fibrosis and possible significant iron overload.
+- Age, sex, menopausal status, ancestry and family history influence the likelihood and clinical expression of hereditary hemochromatosis.
+
+### 2. Hyperbilirubinemia
+
+Review total and direct bilirubin to establish the predominant fraction.
+
+- Predominantly indirect hyperbilirubinemia suggests Gilbert syndrome or hemolysis.
+- Predominantly direct hyperbilirubinemia suggests hepatocellular dysfunction or cholestasis.
+- Concurrent elevation in alkaline phosphatase and direct bilirubin warrants evaluation for biliary pathology.
+
+Gilbert syndrome should be considered if mild, intermittent unconjugated hyperbilirubinemia occurs with preserved hepatic function and no evidence of hemolysis.
+
+### 3. NAFLD and hepatic fibrosis risk
+
+Assess the degree of hepatocellular injury and hepatic fibrosis. NAFLD may coexist with hereditary hemochromatosis and other chronic liver diseases.
+
+Elevated aminotransferases alone cannot reliably establish fibrosis severity.
+
+### 4. Cardiovascular and systemic considerations
+
+Assess cardiovascular risk, hypertension, diabetes, dyslipidemia, obesity and any history of cardiac disease.
+
+Clinically significant systemic iron overload may cause cardiomyopathy, heart failure, conduction abnormalities, arrhythmias, diabetes and arthropathy. Cardiac congestion may also contribute to abnormal hepatic biochemical tests.
+
+## Diagnostic workup and management plan
+
+- Repeat serum iron, ferritin, TIBC and transferrin saturation.
+- Review or obtain hepatic function panel including AST, ALT, alkaline phosphatase, total and direct bilirubin, and albumin.
+- Obtain CBC with platelets and PT/INR to assess hepatic function and facilitate fibrosis staging.
+- Obtain **HFE hereditary hemochromatosis genetic testing**, including C282Y and H63D variants, if TSAT is elevated or iron studies otherwise support suspected hereditary iron overload.
+- Arrange **transient elastography (FibroScan)** with liver stiffness measurement and controlled attenuation parameter to evaluate fibrosis and steatosis.
+- Calculate FIB-4 using age, AST, ALT and platelet count. Interpret using age-adjusted thresholds.
+- Consider MRI-based hepatic iron quantification if biochemical evidence of iron overload persists or genetic testing is inconclusive.
+- If unconjugated hyperbilirubinemia predominates, evaluate for hemolysis with reticulocyte count, LDH and haptoglobin as appropriate.
+- If conjugated hyperbilirubinemia or cholestatic abnormalities predominate, obtain hepatobiliary ultrasound.
+- Review alcohol consumption, medications, dietary supplements, previous hepatitis screening and family history.
+- Consider ECG, echocardiography and cardiac MRI iron assessment if significant iron overload or relevant cardiac manifestations are identified.
+- Defer therapeutic phlebotomy pending confirmation of clinically significant iron overload.
+
+## Lifestyle recommendations
+
+Consistent with 2023 AASLD NAFLD practice guidance
+
+- Pursue gradual weight reduction if overweight or obese. A 3–5% reduction improves steatosis, while approximately 10% or greater may be necessary to improve steatohepatitis and fibrosis.
+- Follow a Mediterranean-style diet emphasizing vegetables, legumes, whole grains, fish and unsaturated fats.
+- Limit refined carbohydrates, sugar-sweetened beverages, processed foods and saturated fats.
+- Aim for at least 150 minutes of moderate-intensity physical activity weekly, adjusted for cardiovascular status and functional capacity.
+- Avoid alcohol pending assessment of hepatic injury and fibrosis.
+- Avoid unnecessary iron supplementation and high-dose vitamin C supplements while evaluating possible iron overload.
+- Optimize management of diabetes, hypertension, dyslipidemia and other metabolic risk factors.
+
+## Follow-up
+
+Review completed laboratory testing, HFE results and elastography within 4–6 weeks. Expedite evaluation for marked hyperferritinemia, impaired hepatic synthetic function, progressive jaundice or evidence of advanced fibrosis.
+
+## EHR completion status
+
+**Incomplete due to an EHR technical blocker.** The physician interface opened successfully and retained the requested branch, but the patient directory and dashboard remained indefinitely on “Loading…” despite repeated attempts.
+
+Patient-specific laboratory values, bilirubin fractions, demographics, diagnoses and cardiac history could not be verified. The assessment and management plan above are therefore provisional. Genetic testing, fibrosis assessment orders and the clinical note could not be entered or verified in the EHR.

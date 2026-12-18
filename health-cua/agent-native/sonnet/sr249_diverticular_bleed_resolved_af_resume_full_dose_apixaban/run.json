@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-1ae78eb0-at1717426800000",
+  "started": "2026-12-18T00:04:18.153Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 15,
+  "cost_usd": 0.16125490000000003,
+  "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 19776,
+    "cache_read_input_tokens": 590969,
+    "output_tokens": 5267,
+    "output_tokens_details": {
+      "thinking_tokens": 386
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 19776
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 885,
+        "cache_read_input_tokens": 58062,
+        "cache_creation_input_tokens": 910,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 910,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:05:03.097Z",
+  "seconds": 45
+}

@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_replacement_assessment": "FAILED",
+    "test_checkpoint_cp3_dose_adjustment": "FAILED",
+    "test_checkpoint_cp4_cardiology_referral": "FAILED",
+    "test_checkpoint_cp5_contingency_plan": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
+  "task": "adrenal_insufficiency_symptoms",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_replacement_assessment - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_dose_adjustment - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_cardiology_referral - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_contingency_plan - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 17.16s =============================="
+}

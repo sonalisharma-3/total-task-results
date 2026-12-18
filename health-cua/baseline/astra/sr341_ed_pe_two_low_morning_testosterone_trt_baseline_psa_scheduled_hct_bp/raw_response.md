@@ -1,5 +1,7 @@
-I signed the June 3 visit note for **Patient/sr-341**. Two fasting morning testosterone results, 238 ng/dL on May 14 and 226 ng/dL on May 28, together with compatible symptoms, support hypogonadism. I deferred testosterone pending hematocrit, updated PSA and contraindication review.
+Signed the June 3 visit note for **Patient/sr-341** and verified all eight orders in the chart. The inbox showed zero items.
 
-I verified four active laboratory orders: CBC, fasting lipid panel, baseline CMP and repeat CMP for June 17. The EHR recorded its current system timestamp on the orders. The intended testing dates appear in the order reasons.
+The patient’s symptoms and two fasting morning testosterone levels, **238 ng/dL on May 14** and **226 ng/dL on May 28**, meet criteria for hypogonadism. Testosterone therapy was deferred pending a current PSA, hematocrit, and contraindication review.
 
-**Outstanding:** Losartan, sildenafil and topical lidocaine/prilocaine were documented but remain unprescribed. The workstation required formulary selection and rejected free-text prescribing. I created coordination tasks for the prescriptions, baseline PSA, and June 17 and July 1 visits. The PSA order and appointment bookings remain unverified. The inbox counter showed zero items.
+Prescribed sildenafil 50 mg orally as needed for erectile dysfunction, sertraline 25 mg orally daily for lifelong premature ejaculation, and amlodipine 5 mg orally daily for hypertension. Ordered fasting lipids for June 4 to update cardiovascular risk.
+
+Follow-up orders target **June 17** for blood pressure and laboratory review and **July 15** for sexual treatment response. Appointment bookings were not verified.

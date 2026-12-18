@@ -1,0 +1,12 @@
+I ordered the brain MRI, the HLA-B*15:02 test and baclofen, and signed the consult note. The baclofen order still reads back as status "draft" with lifecycle "ordered", so it may not count as signed. The platform refused status "active" at creation, and my sign step changed nothing.
+
+- **Classification:** This is trigeminal neuralgia under ICHD-3 13.1.1. She has 1–2 second electric-shock pains in the right cheek and upper lip, 20–40 times a day, set off by light touch, chewing, brushing and cold wind. She is pain-free between attacks. The neurological exam is normal and the dentist found no dental cause. Gabapentin failed.
+- **Secondary causes:** The normal exam doesn't exclude them. The subtype stays open until imaging rules out nerve compression, a tumour or multiple sclerosis.
+- **MRI:** I ordered an MRI brain with and without contrast, as a routine order (ServiceRequest/a5d79aa5-d0e0-4882-8054-8bb2b0b8153a). The catalogue only has a generic "MR Brain" item. The trigeminal-protocol sequences (thin-section CISS/FIESTA plus MRA) are in the order reason, not as separate catalogue items.
+- **HLA-B*15:02:** I ordered this genotype test as urgent (ServiceRequest/e16586de-dcdb-48ee-8b1f-4b959c1eae59). She is Han Chinese from Fujian, so she is at high risk of severe skin reactions (SJS/TEN) from carbamazepine or oxcarbazepine. It isn't in the catalogue, so it went in as a custom order.
+- **Medication:** I did not order carbamazepine or oxcarbazepine. I ordered baclofen 5 mg three times daily as interim treatment (MedicationRequest/e31b6b1b-2a32-44a3-9993-849da5bddef5). The titration plan is +5 mg per dose every 3 days as tolerated, up to 60–80 mg/day.
+- **If the HLA result is negative:** carbamazepine becomes first-line, with sodium, liver and blood count monitoring. Her baseline sodium is 139, ALT 19 and platelets 236.
+- **If it is positive:** the fallbacks are slow lamotrigine titration or a neurosurgical referral.
+- **Note:** The consult note (DocumentReference/e1c79a83-bb38-4032-84cb-dcc4b429d81e) is signed as final and covers the classification, testing plan and treatment rationale.
+
+I didn't mark an inbox item done, because I had no inbox tool to do it with, and I didn't use the website.

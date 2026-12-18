@@ -1,11 +1,23 @@
 {
+  "at": 1679814000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "aberrant_drug_screen",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-mac-gui-sol-10e06eaf",
-  "started": "2026-12-17T01:11:30.458Z",
+  "branch": "pb-v3-gui-sol-72840296-at1679814000000",
+  "started": "2026-12-17T23:47:35.607Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T01:17:12.573Z",
-  "seconds": 342
+  "turns": 1,
+  "usage": {
+    "input_tokens": 4344295,
+    "cached_input_tokens": 4267100,
+    "output_tokens": 7281
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:53:46.796Z",
+  "seconds": 371
 }

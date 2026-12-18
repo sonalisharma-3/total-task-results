@@ -1,8 +1,22 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_weakness_pattern": "PASSED",
+    "test_checkpoint_cp3_lab_interpretation": "FAILED",
+    "test_checkpoint_cp4_differential_diagnosis": "FAILED",
+    "test_checkpoint_cp5_primary_recommendation": "PASSED",
+    "test_checkpoint_cp6_workup_plan": "PASSED",
+    "test_checkpoint_cp7_referral_criteria": "PASSED",
+    "test_checkpoint_cp8_documentation": "FAILED"
+  },
   "task": "neurological_weakness_workup",
   "all_passed": false,
-  "completion": 0.125,
-  "checkpoints_passed": 1,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
   "checkpoints_total": 8,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp5_primary_recommendation - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_workup_plan - AssertionErro...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n7 failed, 1 passed in 119.99s (0:01:59)"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_lab_interpretation - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_differential_diagnosis - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n==================== 4 failed, 4 passed in 95.73s (0:01:35) ===================="
 }

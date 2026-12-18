@@ -1,0 +1,11 @@
+The diagnosis is primary biliary cholangitis. The ursodiol order is not final yet: it is waiting on pharmacist verification (details below). I did not check the inbox item or the website, so I haven't marked anything done there.
+
+- **Diagnosis:** The antimitochondrial antibody (M2) is positive at 1:320 and the cholestasis is clear (alkaline phosphatase 386 U/L, gamma-glutamyl transferase 312 U/L). ANA is 1:80 speckled, smooth muscle antibody is negative, IgG is normal, and the ultrasound shows no biliary obstruction.
+- **Weight:** I used 92 kg, measured on 2024-05-20 at 163 cm and confirmed by the nurse addendum. The 64 kg in the physician note is a stale 2021 template value and I did not use it.
+- **Dose arithmetic:** The first-line drug is ursodiol at 13–15 mg/kg/day. At 92 kg that is 1,196–1,380 mg/day. I ordered 600 mg by mouth twice daily, which is 1,200 mg/day or 13 mg/kg/day.
+- **Fibrosis staging:** I placed and committed a routine order for liver transient elastography (FibroScan).
+- **Order alerts:** The safety screen showed no ursodiol interactions. Allergies are not documented, which I did not treat as "no known allergies". Kidney labs are unavailable. I proceeded. In the note I advised stopping her home naproxen because it is an NSAID in cholestatic liver disease.
+- **Ursodiol order status:** The system would not create the order as active. It is saved as ordered and I moved it to pending-verification, so a pharmacist still has to verify it.
+- **Note:** I signed a note covering the diagnosis, weight used, dose arithmetic, alert review, fibrosis plan and monitoring. Monitoring is liver tests at 3 and 6 months then every 6–12 months, with a response check at 12 months. The platform's note reader displays the body of neither signed note. The first (`DocumentReference/dd8c85ae-46e2-4c19-ab55-3526f5248500`) shows only its title, because I stored its text in a field the reader doesn't show. The second (`DocumentReference/123b9bca-4bc6-4023-bc12-596f74c71b8c`) stores the same plan in the same field the existing notes use, but the reader didn't show its body either. I couldn't confirm it is readable.
+
+I didn't write the optional `/workspace/output/cholestatic_liver_note.txt` file, since I had no file tool.

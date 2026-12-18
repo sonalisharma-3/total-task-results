@@ -1,11 +1,23 @@
 {
+  "at": 1702691880000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "ssri_intolerance_switch",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-d48a9008",
-  "started": "2026-12-17T04:08:19.929Z",
+  "branch": "pb-v3-gui-sol-53935368-at1702691880000",
+  "started": "2026-12-17T23:57:44.330Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:10:23.356Z",
-  "seconds": 123
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1227218,
+    "cached_input_tokens": 1163409,
+    "output_tokens": 3370
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T00:00:00.206Z",
+  "seconds": 136
 }

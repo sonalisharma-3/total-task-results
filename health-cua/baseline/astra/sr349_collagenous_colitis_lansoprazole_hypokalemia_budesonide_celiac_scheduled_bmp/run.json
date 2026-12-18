@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr349_collagenous_colitis_lansoprazole_hypokalemia_budesonide_celiac_scheduled_bmp",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-955da592",
-  "started": "2026-12-17T02:57:19.818Z",
+  "branch": "hcua-v3-gui-astra-4f273be9-at1717426800000",
+  "started": "2026-12-17T23:52:28.077Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:59:24.201Z",
-  "seconds": 124
+  "turns": 1,
+  "usage": {
+    "input_tokens": 945453,
+    "cached_input_tokens": 923837,
+    "output_tokens": 3316
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:55:32.633Z",
+  "seconds": 185
 }

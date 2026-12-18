@@ -1,11 +1,23 @@
 {
+  "at": 1707656340000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "travel_parasitic_infection",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-f3a3d6a2",
-  "started": "2026-12-17T04:16:27.782Z",
+  "branch": "pb-v3-gui-sol-d48d12b3-at1707656340000",
+  "started": "2026-12-17T23:56:16.878Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:17:50.411Z",
-  "seconds": 83
+  "turns": 1,
+  "usage": {
+    "input_tokens": 259744,
+    "cached_input_tokens": 242551,
+    "output_tokens": 1997
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:58:33.175Z",
+  "seconds": 136
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1660114800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "oral_contraceptive_switch",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-8db28972",
-  "started": "2026-12-17T03:56:35.755Z",
+  "branch": "pb-v3-gui-luna-ac954a81-at1660114800000",
+  "started": "2026-12-17T23:41:56.187Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:59:20.879Z",
-  "seconds": 165
+  "turns": 1,
+  "usage": {
+    "input_tokens": 107221,
+    "cached_input_tokens": 89719,
+    "output_tokens": 590
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:42:27.293Z",
+  "seconds": 31
 }

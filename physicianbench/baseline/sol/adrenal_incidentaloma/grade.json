@@ -1,8 +1,21 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_pheochromocytoma_screening": "FAILED",
+    "test_checkpoint_cp3_cushing_screening": "FAILED",
+    "test_checkpoint_cp4_hyperaldosteronism_screening": "FAILED",
+    "test_checkpoint_cp5_adrenal_imaging": "FAILED",
+    "test_checkpoint_cp6_contingency_reasoning": "PASSED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
   "task": "adrenal_incidentaloma",
   "all_passed": false,
-  "completion": 0.2857,
-  "checkpoints_passed": 2,
+  "completion": 0.1429,
+  "checkpoints_passed": 1,
   "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_cushing_screening - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_hyperaldosteronism_screening\nFAILED tests/test_outputs.py::test_checkpoint_cp5_adrenal_imaging - Assertion...\n5 failed, 2 passed in 25.99s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_pheochromocytoma_screening\nFAILED tests/test_outputs.py::test_checkpoint_cp3_cushing_screening - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_hyperaldosteronism_screening\nFAILED tests/test_outputs.py::test_checkpoint_cp5_adrenal_imaging - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 6 failed, 1 passed in 23.19s ========================="
 }

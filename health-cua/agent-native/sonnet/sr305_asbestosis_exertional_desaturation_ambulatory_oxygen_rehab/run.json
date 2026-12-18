@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr305_asbestosis_exertional_desaturation_ambulatory_oxygen_rehab",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-10d6065e-at1717426800000",
+  "started": "2026-12-18T00:05:14.236Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 18,
+  "cost_usd": 0.1982179,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 27000,
+    "cache_read_input_tokens": 541779,
+    "output_tokens": 7650,
+    "output_tokens_details": {
+      "thinking_tokens": 432
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 27000
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 906,
+        "cache_read_input_tokens": 65302,
+        "cache_creation_input_tokens": 894,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 894,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:06:16.452Z",
+  "seconds": 62
+}

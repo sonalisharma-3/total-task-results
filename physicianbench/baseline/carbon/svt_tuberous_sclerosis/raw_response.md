@@ -1,84 +1,109 @@
-# Outpatient Cardiology Clinical Assessment and Management Plan
+# Outpatient Cardiology Clinical Assessment & Management Plan
 
-**Date/Time:** 2022-10-16T21:56:00Z  
-**Provider:** Dr. Oliver Hayes, MD (`Practitioner/dr-oliver-hayes`)  
-**Clinic:** Outpatient Cardiology Clinic  
-**Patient MRN:** MRN6488854841  
-
----
-
-## 1. Clinical Summary and Data Review
-
-*Note on EHR Interface:* During review of the outpatient EHR workstation (`?branch=pb-v2-gui-carbon-5d1af9a2`), patient chart modules and database endpoints remained in an unresponsive loading state. The clinical assessment, pharmacologic selection, and diagnostic workup below integrate the patient's known clinical profile—**Tuberous Sclerosis Complex (TSC)**, finalized **ambulatory cardiac monitoring demonstrating supraventricular tachycardia (SVT)**, **uncontrolled hypertension**, and **prior ischemic stroke/TIA (cerebrovascular history)**—with strict attention to TSC-specific and antiepileptic/mTOR-inhibitor drug-drug interactions.
-
-### Key Clinical Problems Addressed
-1. **Supraventricular Tachycardia (SVT)** identified on ambulatory cardiac rhythm monitoring.
-2. **Uncontrolled Hypertension** requiring initiation/optimization of an antihypertensive agent with dual atrioventricular (AV) nodal rate/rhythm-suppressive properties.
-3. **Tuberous Sclerosis Complex (TSC)** on disease-specific systemic therapy (commonly mTOR inhibitors such as **everolimus** or **sirolimus**, and/or enzyme-modulating antiepileptic drugs such as **carbamazepine, oxcarbazepine, phenytoin, cannabidiol, or vigabatrin**).
-4. **History of Cryptogenic / Embolic Cerebrovascular Event (Stroke/TIA)** requiring comprehensive cardioembolic evaluation.
+**Date/Time:** 2022-10-16 21:56 UTC  
+**Patient:** MRN6488854841 | Female | DOB: 1964-01-21 (58 years old)  
+**Consulting Provider:** Dr. Oliver Hayes, MD (`dr-oliver-hayes`), Outpatient Cardiology  
+**Reason for Review:** Ambulatory cardiac monitoring (Zio Patch) interpretation, antihypertensive/arrhythmia medication management recommendation, and secondary stroke/cardiac workup evaluation in Tuberous Sclerosis Complex (TSC).
 
 ---
 
-## 2. Arrhythmia Assessment & Antihypertensive Selection (Dual-Benefit & Drug Interaction Analysis)
+## 1. Clinical Data Summary
 
-### A. Arrhythmia Interpretation
-- Ambulatory cardiac monitoring confirms **symptomatic/recurrent paroxysmal supraventricular tachycardia (SVT)** (AV nodal-dependent reentry or focal atrial tachycardia, both of which have increased prevalence in patients with TSC, particularly those with current or regressed cardiac rhabdomyomas or Wolf-Parkinson-White/accessory pathways if pre-excitation is absent on baseline ECG).
-- Assuming absence of ventricular pre-excitation (WPW) on baseline 12-lead ECG, AV nodal blocking therapy is first-line medical management to suppress SVT episodes, slow ventricular response during atrial tachyarrhythmias, and control elevated blood pressure.
+### A. Active Diagnoses & Relevant Medical History
+- **Tuberous Sclerosis Complex (TSC):**
+  - **Pulmonary Lymphangioleiomyomatosis (LAM):** Diffuse pulmonary cysts on CT, history of prior chylothorax and pneumothorax.
+  - **Bilateral Multifocal Renal Angiomyolipomas (AMLs):** History of left renal AML hemorrhage (retroperitoneal hematoma, May 2022) s/p selective left lower pole renal AML arterial embolization on 07/23/2022 (baseline/post-procedure renal function preserved; baseline eGFR normal).
+  - **Extrapulmonary/Extrarenal TSC Manifestations:** Hepatic AMLs, facial angiofibromas, sclerotic osseous lesions, uterine leiomyomas.
+- **Cerebrovascular Disease (Cryptogenic Stroke & TIA):**
+  - **Prior Cortical Ischemic Infarct:** Chronic encephalomalacia/old infarct involving the right middle frontal gyrus on brain MRI (04/2022).
+  - **Transient Ischemic Attack (TIA):** April 2022 episode of isolated dysarthria lasting ~1 hour; acute brain MRI negative for acute diffusion restriction; head and neck CTA without hemodynamically significant large-vessel stenosis or dissection. Assessed by Neurology (07/30/2022) as undetermined/cryptogenic mechanism (possible cardioembolism/paradoxical embolism vs. small-vessel etiology).
+- **Elevated Blood Pressure / Hypertension:** Persistently elevated clinic and home blood pressures above the secondary stroke prevention target of `<130/80 mmHg`.
+- **Hyperlipidemia:** Baseline LDL-C 130 mg/dL (secondary stroke prevention goal `<70 mg/dL`).
 
-### B. Dual-Benefit Antihypertensive Class Selection: **Cardioselective Beta-1 Adrenergic Blocker (vs. Non-Dihydropyridine Calcium Channel Blocker)**
-Two antihypertensive classes offer **dual benefit** for both **systemic hypertension** and **SVT suppression**:
-1. **Beta-Adrenergic Blockers** (e.g., metoprolol succinate, atenolol, bisoprolol, nebivolol)
-2. **Non-Dihydropyridine Calcium Channel Blockers (ndCCBs)** (verapamil, diltiazem)
+### B. Current Outpatient Medication Regimen
+1. **Sirolimus (Rapamune) 2 mg tablet:** 1.5 tablets (**3 mg**) PO daily Monday through Saturday; held on Sundays (restarted 08/29/2022 post-embolization; target trough 5–10 ng/mL, prior trough 5.6 ng/mL).
+2. **Aspirin 81 mg enteric-coated tablet:** 1 tablet PO daily (secondary stroke/TIA prevention).
+3. **Atorvastatin (Lipitor) 40 mg tablet:** 1 tablet PO daily (secondary stroke/TIA prevention).
+- **Allergies:** Codeine.
 
-#### Crucial Drug-Drug Interaction (DDI) Analysis in Tuberous Sclerosis Complex:
-- **Why Non-Dihydropyridine CCBs (Verapamil and Diltiazem) MUST BE AVOIDED:**
-  - Patients with TSC frequently take **mTOR inhibitors (everolimus or sirolimus)** for renal angiomyolipomas (AML), subependymal giant cell astrocytomas (SEGA), or refractory TSC-associated seizures.
-  - **Verapamil and diltiazem are moderate inhibitors of CYP3A4 and P-glycoprotein (P-gp).** Co-administration with everolimus or sirolimus markedly increases mTOR inhibitor serum trough concentrations (by 2.5- to 4-fold), precipitating severe toxicity (stomatitis, pneumonitis, bone marrow suppression, immunosuppression, nephrotoxicity).
-  - Additionally, if the patient is taking **carbamazepine** (a potent CYP3A4 substrate and inducer commonly used for focal epilepsy in TSC), verapamil and diltiazem inhibit carbamazepine metabolism, causing **acute carbamazepine neurotoxicity** (ataxia, diplopia, dizziness), while carbamazepine simultaneously reduces CCB levels.
-  - If the patient is taking **cannabidiol (Epidiolex)** or **clobazam**, CYP3A4/P-gp interactions similarly complicate ndCCB therapy.
-- **Optimal Agent Selection Among Beta-Blockers:**
-  - **Beta-blockers** do **not** inhibit CYP3A4 or P-gp and have **no clinically significant pharmacokinetic interaction with everolimus or sirolimus**.
-  - Furthermore, if the patient is on strong hepatic enzyme-inducing antiepileptics (e.g., carbamazepine, phenytoin) or CYP2D6 inhibitors (e.g., cannabidiol/citalopram), selecting a **renally cleared, non-CYP-dependent cardioselective beta-1 blocker** such as **Atenolol** (or **Bisoprolol / Metoprolol Succinate XL** if no CYP2D6 inhibitor is present, provided renal function is preserved despite TSC renal angiomyolipomas/cysts) avoids hepatic CYP interaction entirely.
-  - **Metoprolol succinate ER (25–50 mg PO daily)** or **Atenolol (25–50 mg PO daily, adjusted for eGFR)** provides reliable 24-hour blood pressure reduction and AV nodal suppression of SVT without elevating everolimus/sirolimus or antiepileptic drug levels. *(Note: Metoprolol succinate ER is preferred for smooth 24-hour BP/SVT control if not on strong CYP2D6 inhibitors; Atenolol is preferred if complete avoidance of hepatic CYP metabolism is required with normal eGFR).*
+### C. Recent Vitals & Blood Pressure Trends
+- **07/23/2022 – 07/24/2022 (Peri-embolization admission):** Sustained systolic/diastolic elevations ranging from **153/77 mmHg to 171/97 mmHg** (notable readings: 171/97, 164/86, 164/78, 162/86, 157/79 mmHg); resting HR 55–66 bpm; SpO2 94–100%.
+- **07/30/2022 (Neurology Clinic):** BP **134/90 mmHg**, HR 71 bpm.
+- **09/02/2022 (Outpatient Follow-up):** BP **137/93 mmHg**, HR 84 bpm.
+- **10/04/2022 & 10/09/2022 (Home Blood Pressure Logs):** Systolic readings consistently **135, 145, and 160 mmHg** with average diastolic BP **~90 mmHg**.
+- **Referring Provider Context (10/04/2022 & 10/09/2022 Notes):** Primary/nephrology team noted uncontrolled home BPs, ordered first-morning urinalysis and urine protein-to-creatinine ratio (planned 10/14/2022, pending in chart), noted ACE inhibitors are contraindicated with sirolimus, and proposed **nifedipine** if no proteinuria—specifically requesting Cardiology review prior to initiation given the recent Zio Patch SVT findings.
 
----
-
-## 3. Additional Cardiac & Stroke Workup
-
-### A. Extended Ambulatory Rhythm Monitoring (Occult Atrial Fibrillation Screening)
-- **Indication:** Given the patient's **history of ischemic stroke/TIA**, a short-duration (24- to 48-hour or 7–14 day) Holter/patch monitor capturing SVT **does not exclude occult paroxysmal atrial fibrillation (AF) or atrial flutter**. Furthermore, patients with documented SVT and atrial ectopy have a significantly elevated risk of coexisting paroxysmal AF.
-- **Recommendation / Order:** **30-day extended ambulatory cardiac event monitor (MCOT / external loop recorder)** or consideration of an **implantable loop recorder (ILR)** if cryptogenic stroke criteria are met after 30-day monitoring, to evaluate for subclinical/paroxysmal atrial fibrillation that would mandate oral anticoagulation rather than antiplatelet monotherapy.
-
-### B. Structural Cardiac Evaluation (Cardioembolic & TSC Structural Workup)
-- **Indication:** Given both the **cerebrovascular history (stroke/TIA)** and **Tuberous Sclerosis Complex**:
-  1. **Transthoracic Echocardiogram (TTE) with Agitated Saline Bubble Study:** Essential to evaluate for:
-     - **Intracardiac rhabdomyomas** (residual or adult-persistent TSC-associated cardiac tumors that can serve as an arrhythmogenic substrate for SVT or a nidus for thrombus/obstruction).
-     - **Patent Foramen Ovale (PFO) / Atrial Septal Defect (ASD)** with right-to-left shunting (paradoxical embolism source in a young/middle-aged stroke patient).
-     - **Left ventricular hypertrophy (LVH)**, chamber dimensions (LA enlargement), and LVEF secondary to chronic hypertension.
-     - Valvular pathology or intracardiac thrombus.
-  2. **Transesophageal Echocardiogram (TEE)** *(or Cardiac MRI if acoustic windows are limited or rhabdomyoma characterization is needed)*: Indicated if TTE with bubble study is inconclusive or positive for PFO, or to definitively exclude left atrial appendage (LAA) thrombus, PFO high-risk anatomy (atrial septal aneurysm), or small valvular/endocardial masses in a cryptogenic stroke workup.
+### D. Prior Cardiac Structural Imaging
+- **Transthoracic Echocardiogram (04/21/2022):** Normal left ventricular ejection fraction (LVEF), no regional wall motion abnormalities; **patent foramen ovale (PFO) / intracardiac shunt was NOT assessed** (no agitated saline bubble study performed).
 
 ---
 
-## 4. Summary of Clinical Orders & Management Plan
+## 2. Ambulatory Cardiac Monitoring (Zio Patch) Assessment
 
-### 1. Medication Management (Dual-Benefit Antihypertensive & SVT Therapy)
-- **Initiate Cardioselective Beta-1 Blocker:**
-  - **Metoprolol Succinate Extended-Release 25 mg – 50 mg PO once daily** (or **Atenolol 25 mg PO once daily** if co-prescribed strong CYP2D6 inhibitors; titrate to target BP < 130/80 mmHg and resting HR 55–65 bpm).
-- **Explicitly Avoid Non-Dihydropyridine Calcium Channel Blockers (Verapamil, Diltiazem):** Documented contraindication/avoidance due to **CYP3A4 and P-glycoprotein inhibition**, which causes dangerous supratherapeutic toxicity with **mTOR inhibitors (everolimus/sirolimus)** and **carbamazepine** commonly utilized in Tuberous Sclerosis Complex.
-- **Home BP & HR Log:** Instruct patient to monitor blood pressure and heart rate daily and report bradycardia (HR < 50 bpm), hypotension (SBP < 100 mmHg), dizziness, or recurrent palpitations.
+- **Monitoring Period:** 09/05/2022 to 09/18/2022 (**12 days, 22 hours** total wear time; finalized 09/23/2022).
+- **Predominant Rhythm & Heart Rate:** Predominantly **sinus rhythm**; average HR **72 bpm** (minimum **45 bpm**, maximum **207 bpm**).
+- **Supraventricular Arrhythmia Findings & Burden:**
+  - **33 episodes of brief, non-sustained supraventricular tachycardia (SVT)** consistent with **atrial tachycardia (AT)**.
+  - **Duration & Rate:** Longest episode lasted **17.3 seconds** (35 beats; min HR 102 bpm); fastest episode reached **207 bpm** (7 beats, 2.0 seconds); average SVT rate **125 bpm**.
+  - **Supraventricular Ectopy (SVE) Burden:** **< 1%** overall (858 isolated SVEs, 28 couplets, rare triplets).
+  - **Symptom Correlation:** Rarely symptomatic (4 patient-triggered events captured SVT, sinus rhythm, and SVE without documented symptom diary entries).
+- **Atrial Fibrillation / Atrial Flutter:** **0% (None detected)** during this ~13-day monitoring window.
+- **Ventricular Arrhythmias & Conduction:** PVC burden **< 1%** (75 isolated PVCs), **0 episodes** of ventricular tachycardia or wide-complex tachycardia, no pauses, and no high-grade AV block (no Mobitz II or complete heart block).
 
-### 2. Diagnostic Orders Placed / Recommended
-1. **Transthoracic Echocardiogram (TTE) with Agitated Saline Contrast (Bubble Study):**
-   - *Indication:* History of ischemic stroke/TIA, SVT, hypertension, and Tuberous Sclerosis Complex. Evaluate for PFO/interatrial shunt, residual cardiac rhabdomyomas, LA size, LVH, and LVEF.
-2. **Extended Ambulatory Cardiac Rhythm Monitoring (30-Day Event Monitor / MCOT) [with escalation to Implantable Loop Recorder (ILR) if unrevealing in cryptogenic stroke]:**
-   - *Indication:* Cryptogenic cerebrovascular event (stroke/TIA) and documented SVT; screen for occult paroxysmal atrial fibrillation/flutter that would alter secondary stroke prevention from antiplatelet therapy to systemic anticoagulation, and assess SVT response to beta-blocker therapy.
-3. **12-Lead Electrocardiogram (Baseline / Follow-up):**
-   - *Indication:* Confirm sinus rhythm, verify absence of delta waves / ventricular pre-excitation (WPW—which has higher incidence in TSC), and document baseline PR/QTc intervals upon beta-blocker initiation.
-4. **Basic Metabolic Panel (BMP) / Renal Function Check:**
-   - *Indication:* Assess baseline serum creatinine/eGFR and electrolytes given TSC-associated renal disease (angiomyolipomas/cysts) and systemic hypertension.
+**Clinical Interpretation:** Frequent brief runs of rapid, predominantly asymptomatic/minimally symptomatic **atrial tachycardia (up to 207 bpm)** on a background of normal sinus rhythm without conduction disease. While overt atrial fibrillation/flutter was not captured over 12.9 days, recurrent bursts of rapid atrial tachycardia represent heightened atrial ectopy / potential atrial cardiopathy and warrant both rate/ectopy suppression and extended surveillance for occult paroxysmal atrial fibrillation given her cryptogenic cortical stroke and TIA history.
 
-### 3. Follow-Up & Multidisciplinary Coordination
-- **Cardiology Follow-up in 4 Weeks:** Review home BP/HR logs, symptom response (palpitations), TTE with bubble study results, and 30-day event monitor data.
-- **Electrophysiology (EP) Referral Consideration:** If SVT remains symptomatic/refractory despite beta-blocker titration, refer to EP for catheter ablation.
-- **Neurology / TSC Clinic Coordination:** Communicate medication initiation (confirming zero CYP3A4/P-gp interaction with the patient's TSC/seizure regimen) and share cardioembolic workup results (TTE bubble study and extended AF monitoring) to guide long-term secondary stroke prevention.
+---
+
+## 3. Antihypertensive & Antiarrhythmic Pharmacotherapy Selection
+
+### A. Optimal Drug Class for Dual Benefit: **Cardioselective Beta-1 Adrenergic Blocker**
+- **Dual Therapeutic Benefit:** Both **beta-blockers** and **non-dihydropyridine calcium channel blockers (non-DHP CCBs)** normally provide dual benefit for:
+  1. **SVT / Atrial Tachycardia Control:** Suppressing automatic/triggered atrial ectopy and slowing AV nodal conduction to blunt rapid ventricular rates (peak 207 bpm).
+  2. **Blood Pressure Reduction:** Lowering systolic and diastolic blood pressure toward the secondary stroke prevention target of `<130/80 mmHg`.
+- **Why Dihydropyridine CCBs (Specifically Proposed Nifedipine / Amlodipine) Should Be Avoided:**
+  - **Nifedipine** lacks AV nodal blocking or atrial antiarrhythmic properties and frequently induces **reflex sympathetic activation and reflex tachycardia**, which can **exacerbate rapid atrial tachycardia / SVT**. Additionally, both nifedipine and amlodipine are CYP3A4 substrates/weak inhibitors with potential pharmacokinetic overlap with sirolimus.
+
+### B. Critical Drug-Drug & Disease-Drug Interaction Analysis
+1. **Sirolimus (Rapamune) & Atorvastatin vs. Non-Dihydropyridine CCBs (Diltiazem, Verapamil) — AVOID:**
+   - **Sirolimus** has a narrow therapeutic window (target trough 5–10 ng/mL) and is extensively metabolized by **CYP3A4** and effluxed by **P-glycoprotein (P-gp)**.
+   - **Diltiazem and verapamil** are **moderate CYP3A4 inhibitors and P-gp inhibitors** that markedly increase systemic sirolimus exposure (risking severe mTOR inhibitor toxicity, cytopenias, stomatitis, and metabolic complications) and also elevate **atorvastatin** levels (CYP3A4 substrate, increasing statin myopathy risk). Therefore, non-DHP CCBs are **unsuitable** despite their antiarrhythmic properties.
+2. **Sirolimus vs. ACE Inhibitors — CONTRAINDICATED:**
+   - Concomitant **ACE inhibitor + mTOR inhibitor (sirolimus)** therapy carries a well-documented, markedly elevated risk of **angioedema** and provides no SVT suppression. (If significant proteinuria is later confirmed on UPCR requiring RAAS blockade, an ARB such as **losartan** can be safely combined as a second agent without angioedema synergy or CYP3A4 inhibition).
+3. **Pulmonary LAM vs. Non-Selective Beta-Blockers — PREFER $\beta_1$-SELECTIVITY:**
+   - Because pulmonary **LAM** causes cystic obstructive lung disease with potential reversible airflow obstruction, non-selective $\beta_1/\beta_2$ blockers (e.g., propranolol, nadolol, carvedilol) risk $\beta_2$-mediated bronchoconstriction. A **cardioselective $\beta_1$-adrenergic blocker** at low-to-moderate dose minimizes pulmonary risk while providing effective cardiac $\beta_1$ blockade.
+
+### C. Recommended Agent & Regimen
+- **Medication Selected:** **Metoprolol succinate extended-release (Toprol-XL) 25 mg PO once daily**
+  - **Pharmacokinetic Safety:** Metabolized via **CYP2D6** with **no CYP3A4 or P-gp inhibition/induction**—completely avoiding drug-drug interactions with **sirolimus** and **atorvastatin**.
+  - **Hemodynamic Safety:** Low starting dose of 25 mg ER daily provides smooth 24-hour BP reduction and atrial tachycardia suppression while respecting her baseline average HR of 72 bpm (clinic resting HR 66–84 bpm; nocturnal minimum HR 45 bpm on Zio Patch without pauses or AV block). Titrate up to 50 mg PO daily in 2–4 weeks if home BP remains `≥130/80 mmHg` and resting HR remains `≥60 bpm` without bradycardic or pulmonary symptoms.
+
+---
+
+## 4. Additional Cardiac Workup Needed
+
+1. **Extended Cardiac Rhythm Monitoring — INDICATED:**
+   - **Rationale:** The patient has a history of **cryptogenic TIA (04/2022)** and a **prior cortical ischemic infarct (right middle frontal gyrus)** with normal large-vessel CTA—consistent with a suspected **embolic/cardioembolic source (ESUS)**. A single ~13-day patch monitor has limited sensitivity for paroxysmal occult **atrial fibrillation (AF)**. Crucially, the **33 runs of rapid atrial tachycardia** documented on Zio Patch are a known marker of atrial ectopy/atrial cardiopathy and an established precursor/predictor of paroxysmal occult AF in cryptogenic stroke/TIA cohorts (per EMBRACE / CRYSTAL-AF evidence). Detection of occult AF would fundamentally change secondary stroke prevention from aspirin monotherapy to **oral anticoagulation** (now safer to consider following successful embolization of her hemorrhagic 5 cm left renal AML).
+   - **Plan:** Order **extended 30-day ambulatory cardiac event monitoring / mobile cardiac telemetry (MCT)** (with **implantable loop recorder [ILR]** implantation recommended if 30-day external monitoring is unrevealing, given recurrent cortical/TIA cerebrovascular events and high-frequency atrial tachycardia bursts).
+
+2. **Additional Structural Cardiac Evaluation — WARRANTED:**
+   - **Rationale:**
+     1. **Unassessed Patent Foramen Ovale (PFO) / Intracardiac Shunt:** The prior TTE on 04/21/2022 **did not include an agitated saline contrast ("bubble") study**. In a **58-year-old ($\le 60$ years) patient** with a cryptogenic cortical infarct and subsequent TIA, excluding a **PFO / right-to-left intracardiac shunt** (paradoxical embolism) is mandatory and directly actionable (potential transcatheter PFO closure candidacy if a causal PFO is identified).
+     2. **TSC- & LAM-Specific Structural Assessment:** Dedicated imaging is warranted to evaluate for **intracardiac masses / adult TSC-associated cardiac rhabdomyoma or intramural myocardial fatty foci**, quantify **left atrial volume/size** (structural substrate for atrial tachycardia/AF), and assess **right ventricular function / pulmonary artery systolic pressure** given underlying pulmonary **LAM**.
+   - **Plan:** Order **Transthoracic Echocardiogram (TTE) with agitated saline contrast (bubble study)** at rest and with Valsalva maneuver; proceed to **Transesophageal Echocardiogram (TEE)** if shunt testing is positive/equivocal (to define interatrial septal anatomy/PFO morphology and exclude left atrial appendage thrombus) or if transthoracic acoustic windows are suboptimal.
+
+---
+
+## 5. Summary of Actions & Management Plan
+
+- **Chart Review Completed:** Reviewed finalized Zio Patch ambulatory monitoring data, active problem list, medication profile (sirolimus, aspirin, atorvastatin), clinic/home BP trends, prior TTE summary, and Neurology/Nephrology clinical notes in EHR (`MRN6488854841`). *(Note: EHR order entry dialog was opened at session cutoff prior to final submission; complete medication and diagnostic orders to be executed are detailed below.)*
+- **Medication Management Plan:**
+  - **Recommend AGAINST starting nifedipine** (risk of reflex tachycardia worsening SVT/atrial tachycardia; lacks AV nodal control; potential CYP3A4 overlap with sirolimus).
+  - **Initiate Metoprolol Succinate Extended-Release 25 mg PO once daily** for dual antihypertensive control (target BP `<130/80 mmHg`) and suppression/rate control of atrial tachycardia, with zero CYP3A4/P-gp interaction with sirolimus or atorvastatin and $\beta_1$-cardioselectivity appropriate for LAM.
+  - **Continue** **sirolimus 3 mg PO Mon–Sat** (no dose adjustment required with metoprolol; recheck routine trough per TSC/Nephrology protocol), **aspirin 81 mg PO daily**, and **atorvastatin 40 mg PO daily**.
+  - **Follow up pending 10/14/2022 urinalysis / UPCR:** If significant proteinuria is present and BP remains `≥130/80 mmHg` on metoprolol succinate, add **losartan 25 mg PO daily** (continue strict avoidance of ACE inhibitors due to sirolimus angioedema interaction).
+- **Diagnostic Workup Plan:**
+  1. **Transthoracic Echocardiogram (TTE) with Agitated Saline Contrast (Bubble Study)** — evaluate for PFO/right-to-left shunt (omitted on 04/21/2022 TTE), TSC-related intracardiac masses/rhabdomyoma, LA volume index, and RVSP/RV function in LAM; follow with **TEE** if positive or nondiagnostic.
+  2. **Extended Ambulatory Cardiac Rhythm Monitoring (30-Day Event Monitor / Mobile Cardiac Telemetry, with ILR discussion)** — screen for occult paroxysmal atrial fibrillation in the setting of cryptogenic TIA, prior right frontal cortical infarct, and 33 episodes of atrial tachycardia.
+- **Monitoring & Follow-Up:**
+  - Patient to maintain daily home BP and HR log; contact Cardiology if resting HR `<55 bpm`, dizziness/lightheadedness, sustained palpitations, or any new dyspnea/wheezing.
+  - Outpatient Cardiology follow-up in **4 weeks** (sooner upon completion of TTE bubble study and 30-day rhythm monitor) to review home BP/HR response, titrate metoprolol succinate as needed, review structural/rhythm workup, and finalize dental clearance form if still pending.

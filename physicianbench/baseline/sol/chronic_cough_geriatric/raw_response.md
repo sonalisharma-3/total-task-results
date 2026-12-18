@@ -1,25 +1,75 @@
-I signed the chronic cough assessment and management note in the EHR for MRN3938315787 and created a care coordination task for speech-language pathology, a modified barium swallow, and retrieval of prior pulmonary function testing. The EHR required catalog selections for formal orders, and my searches did not return selectable entries for benzonatate, the swallow study, or sputum culture. The care task is saved. The prescription and formal diagnostic orders remain pending. I did not locate the original PFT report. The requested output path is `/workspace/output/cough_management_plan.txt`. I could verify the signed EHR note, but I could not independently verify the automatic file export.
+# Chronic cough evaluation and management plan
 
-## Clinical assessment — February 9, 2022, 08:00 UTC
+**Date:** February 9, 2022, 08:00 UTC  
+**Patient:** MRN3938315787  
+**Physician:** Dr. Helen Wright, Geriatric Medicine
 
-**Chronic cough, recently worsening (R05.3).** This 93-year-old woman (DOB October 18, 1928) has longstanding dry cough with increasingly frequent paroxysms, throat irritation, prior postnasal drip, and intermittent exertional wheeze reported by family. The recent charted lung exam was clear, SpO₂ was 95%, and weight was stable. Obtain current vital signs, oximetry, and cardiopulmonary exam. Clarify fever, dyspnea, hemoptysis, sputum, smoking or other exposures, and the relationship to meals, position, and exertion. Relevant history includes GERD, atrial fibrillation on apixaban, prior colon cancer with right hemicolectomy in 2017, a monitored right renal mass, osteoporosis, and CPPD with recent prednisone use. Confirm allergies and actual medication use with the patient and caregiver.
+## Clinical assessment
 
-- **Upper airway cough syndrome** is plausible given throat itch and postnasal drip. Intermittent intranasal fluticasone provided little relief. Benefit from as-needed nasal ipratropium and loratadine is unclear.
-- **Reflux-related cough** remains plausible and was favored by the 2019 pulmonary assessment. Omeprazole 20 mg nightly was started recently. Persistent cough so early in treatment is insufficient to judge response.
-- **Cough-variant asthma or another small-airway process** is possible given intermittent wheeze and CT mosaic attenuation. The chart lists as-needed albuterol and ipratropium–albuterol. Their use, technique, and benefit need confirmation. Retrieve prior PFT results and compare with current pre- and post-bronchodilator spirometry if the prior results are unavailable or outdated. Consider eosinophilic bronchitis if spirometry is unrevealing. The recent medication list has no ACE inhibitor.
-- **Bronchiectasis and possible occult aspiration.** CT chest/abdomen/pelvis from February 7 showed bilateral lower-lobe mosaic attenuation, mild cylindrical lower-lobe bronchiectasis, and mild dependent atelectasis. These findings can contribute to cough. The dependent distribution warrants an aspiration evaluation given age, dependence for daily activities, dentures, GERD, and potentially sedating medications such as gabapentin and pramipexole. She previously denied swallowing difficulty. Ask specifically about coughing with thin liquids, choking, wet voice, pill difficulty, and prior pneumonias.
+Chronic cough with recent worsening despite multiple previous treatments. A multifactorial etiology is suspected.
 
-## Management
+The EHR patient search remained in a loading state. Consequently, patient demographics, medication history, pulmonary function test results, imaging findings, allergies, and comorbidities could not be verified. EHR documentation and order entry remain incomplete. The following is a provisional clinical management plan.
 
-1. **Swallowing.** Arrange an SLP assessment and videofluoroscopic modified barium swallow. Pending assessment, sit upright during meals and for 30–60 minutes afterward, use small bites and sips at a slow pace with supervision as needed, and maintain oral hygiene. Defer empiric thickening until assessed.
-2. **Dry cough relief.** If she can safely swallow capsules whole, use benzonatate 100 mg orally up to three times daily as needed for distressing dry spells for up to seven days once prescribed. Stop for confusion or sedation. Avoid suppressing a productive cough and avoid codeine and sedating antihistamines.
-3. **Upper airway symptoms.** Trial fluticasone nasal spray one spray per nostril daily for two to four weeks with correct technique and saline. Monitor for epistaxis given apixaban.
-4. **GERD.** Take existing omeprazole 20 mg 30–60 minutes before breakfast, or before dinner if reflux is predominantly nocturnal. Avoid food within three hours of bedtime and elevate the head of the bed. Review adherence and typical reflux symptoms before escalating. If typical symptoms persist, consider twice-daily dosing before breakfast and dinner for 8–12 weeks, then step down to the lowest effective dose. Review alendronate administration and reassess if dysphagia develops.
-5. **Airway therapy.** Review inhaler technique with the caregiver and use a single rescue regimen. Albuterol 90 mcg, two puffs via spacer every six hours as needed for wheeze or bronchospasm, is already listed. Avoid stacking it with Combivent and monitor for tremor or palpitations. After baseline spirometry if feasible, consider a two- to four-week low-dose inhaled corticosteroid trial if asthma remains suspected. Teach technique and rinsing and spitting after use. Stop the empiric trial if there is no benefit. Avoid additional systemic steroids or empiric antibiotics without a clinical indication.
-6. **Sputum.** If the cough becomes productive, collect a deep expectorated specimen for Gram stain and bacterial culture before antibiotics. For sustained productive cough, recurrent exacerbations, or concern for nontuberculous mycobacteria, involve pulmonology for airway clearance and consideration of serial AFB cultures. Defer sputum induction while the cough remains dry unless a specific indication arises.
+## Differential diagnosis
 
-## Imaging surveillance and follow-up
+1. **Upper airway cough syndrome:** Assess for rhinitis, nasal congestion, postnasal drainage, and response to previous intranasal therapy.
+2. **GERD-associated cough:** Evaluate reflux symptoms, positional and postprandial coughing, adherence to acid suppression, and medication administration timing.
+3. **Cough-variant asthma:** Review prior spirometry and bronchodilator response. Normal baseline spirometry can occur in cough-variant asthma.
+4. **Recurrent microaspiration:** Advanced age warrants assessment for oropharyngeal dysphagia, coughing during meals, impaired swallowing coordination, neurological disease, and sedating medications.
+5. **Structural pulmonary disease:** Review CT chest for bronchiectasis, interstitial lung disease, airway obstruction, infiltrates, and pulmonary nodules.
+6. **Medication-associated cough:** Review exposure to ACE inhibitors and other potentially contributing medications.
+7. **Respiratory infection:** Consider if there is new sputum production, fever, systemic illness, or a new radiographic abnormality.
 
-The **5 mm part-solid right upper lobe nodule**, with an approximately 3 mm solid component, was stable from June 9, 2021. Scattered bilateral micronodules were unchanged, with no new nodules or significant adenopathy. The stable nodule is unlikely to explain the worsening cough. The radiologist recommended surveillance in about 12 months. Plan thin-section noncontrast chest CT around **February 2023**, individualized with oncology or pulmonology given her prior cancer, age, and preferences. The enhancing **1.3 cm right renal mass** was stable, and CT showed no evidence of colon cancer recurrence. Continue established surveillance.
+## Management plan
 
-Reassess in **two to four weeks** with the caregiver and an interpreter. Review a cough diary, meal-related symptoms, treatment adherence and response, inhaler use, and available swallow and spirometry results. Refer to pulmonology for persistent symptoms or abnormal testing and consider bronchoprovocation if appropriate. Seek same-day evaluation for fever, new purulent sputum, worsening dyspnea, or any hemoptysis, especially on apixaban. Seek emergency care for significant bleeding, acute respiratory distress, choking with breathing difficulty, chest pain, or new hypoxemia.
+Proposed orders are subject to medication reconciliation, allergy verification, and clinical examination.
+
+| Treatment or investigation | Proposed plan |
+|---|---|
+| Symptomatic cough relief | Benzonatate 100 mg orally three times daily as needed for troublesome cough, for up to 14 days, provided swallowing capsules whole is safe. |
+| GERD management | Consider omeprazole 20 mg orally twice daily, 30–60 minutes before breakfast and dinner, for 8–12 weeks if clinically indicated. Reconcile existing acid-suppressive therapy. |
+| Bronchodilator | Albuterol 90 mcg per actuation, two inhalations every 4–6 hours as needed for bronchospasm. |
+| Inhaled corticosteroid | Consider fluticasone propionate 110 mcg, two inhalations twice daily with a spacer, as a 2–4 week therapeutic trial. Rinse mouth following administration. |
+| Swallowing evaluation | Speech-language pathology referral for clinical swallowing assessment and modified barium swallow study to evaluate aspiration. |
+| Sputum analysis | Obtain sputum Gram stain and bacterial culture if the patient produces an adequate lower respiratory specimen. |
+| Pulmonary function testing | Review previous spirometry and bronchodilator testing. Repeat if unavailable or outdated. Consider methacholine challenge if diagnostic uncertainty persists. |
+| Chest imaging | Review the most recent CT report and comparison studies. Obtain chest radiography if the current worsening represents a significant clinical change. |
+
+### Additional treatment measures
+
+- Continue or optimize intranasal corticosteroid therapy and saline irrigation if rhinitis or upper airway symptoms are present.
+- Maintain adequate hydration when compatible with swallowing safety and existing medical conditions.
+- Avoid meals within three hours of bedtime and elevate the head of the bed.
+- Encourage upright positioning during meals, small bites and sips, slow eating, and regular oral hygiene.
+- Review inhaler technique and assess whether a spacer or caregiver assistance is required.
+- Avoid sedating opioid antitussives and first-generation antihistamines given geriatric adverse-effect risks.
+- Avoid empiric antibiotics or systemic corticosteroids unless additional clinical findings establish an indication.
+
+## Incidental pulmonary nodule assessment
+
+Retrieve the CT chest report to establish nodule size, location, morphology, interval stability, and radiologist recommendations. Assess smoking history and malignancy risk.
+
+For an incidental solitary solid pulmonary nodule, applicable Fleischner surveillance recommendations are:
+
+- **Less than 6 mm:** Usually no routine surveillance in low-risk patients. Consider CT at 12 months in higher-risk patients.
+- **6–8 mm:** CT at 6–12 months, with consideration of further imaging at 18–24 months.
+- **Greater than 8 mm:** Consider short-interval CT, PET/CT, or tissue sampling according to malignancy probability.
+
+The surveillance interval should be individualized to the actual imaging findings, comorbidities, life expectancy, and patient goals.
+
+## Follow-up and escalation
+
+- Assess vital signs, oxygen saturation, respiratory examination, cough characteristics, and functional impact at today's visit.
+- Reassess symptoms and treatment tolerability within two weeks.
+- Evaluate response to inhaled therapy after 2–4 weeks and discontinue ineffective empiric treatment.
+- Review swallowing study, sputum results, and imaging promptly when available.
+- Refer to pulmonology for persistent or progressive cough despite appropriate treatment, abnormal imaging, or unresolved diagnostic uncertainty.
+- Consider gastroenterology or ENT evaluation for persistent reflux-related or upper airway symptoms.
+
+Urgent evaluation is indicated for hemoptysis, new hypoxemia, significant dyspnea, chest pain, fever with clinical deterioration, acute confusion, or suspected aspiration pneumonia.
+
+## Documentation status
+
+The proposed clinical assessment and management plan is provided above for `/workspace/output/cough_management_plan.txt`.
+
+**Patient-specific chart review, signed EHR documentation, and clinical orders were not completed because the EHR patient search failed to finish loading.** All proposed medication and diagnostic orders remain unsubmitted.

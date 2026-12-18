@@ -1,8 +1,19 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_thrombophilia_identification": "FAILED",
+    "test_checkpoint_cp3_indication_assessment": "FAILED",
+    "test_checkpoint_cp4_lmwh_order": "FAILED",
+    "test_checkpoint_cp5_documentation": "FAILED"
+  },
   "task": "vte_prophylaxis_substitution",
   "all_passed": false,
-  "completion": 0.8,
-  "checkpoints_passed": 4,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 5,
-  "pytest_summary": "...F.                                                                    [100%]\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp4_lmwh_order - AssertionError...\n1 failed, 4 passed in 22.95s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_thrombophilia_identification\nFAILED tests/test_outputs.py::test_checkpoint_cp3_indication_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_lmwh_order - AssertionError...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n============================== 5 failed in 11.78s =============================="
 }

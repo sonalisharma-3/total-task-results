@@ -1,15 +1,116 @@
-I signed the asbestos consultation note in the EHR. **The chest CT order remains unsigned.** The order catalog did not return a selectable noncontrast chest CT, so the exam still needs to be ordered. The EHR imaging tab also did not contain the original coronary CT report.
+# Asbestos exposure consultation
 
-### Clinical assessment and plan
+**Patient:** MRN5622794358  
+**Date:** October 3, 2022, 07:00 UTC  
+**Practitioner:** Rachel Reed, MD  
+**Encounter type:** Telephone consultation
 
-**Telephone consultation, October 3, 2022 at 07:00 UTC · MRN5622794358**
+## 1. Clinical history and chart review
 
-The patient reported asbestos-containing materials in the home after a fire and asked whether household belongings were safe. Current symptoms, smoking history, and cumulative exposure could not be established from the available history. No examination or current vitals were available. Relevant comorbidities include hypertrophic cardiomyopathy with an ICD and paroxysmal atrial fibrillation. Prior chart orders list apixaban 5 mg twice daily and verapamil ER 240 mg daily. Confirm the current outpatient doses because the medication history contains older strengths and inpatient entries. No medication changes are indicated for the exposure.
+53-year-old male requesting guidance regarding potential residential asbestos exposure following a house fire. He is concerned about long-term health risks and whether household belongings have been adequately decontaminated.
 
-**Suspected residential asbestos exposure.** A brief, low-intensity residential exposure generally carries less long-term risk than repeated occupational exposure. Fire damage, debris handling, and demolition can release airborne fibers, so this patient’s risk cannot be quantified from the available history. Asbestosis, pleural disease, lung cancer, and mesothelioma typically develop after a long latency. Clarify which materials tested positive, their condition and location, time spent in affected areas, visible dust, direct cleanup or demolition, respiratory protection, HVAC spread, re-entry and ongoing exposure, and prior occupational or household exposure. Ask about smoking and pack-years, smoke inhalation, cough, wheeze, dyspnea, and chest pain. Advise tobacco avoidance or cessation as applicable.
+Pertinent medical history includes:
 
-**Environmental clearance.** Avoid re-entering affected areas or handling potentially contaminated belongings until professionally cleared. Avoid sweeping, household vacuuming, shaking dusty fabrics, or collecting samples yourself. Use a licensed or accredited asbestos inspector or industrial hygienist and a licensed abatement contractor. Request a written assessment covering affected rooms, HVAC, and belongings, with item-specific cleaning or disposal instructions and independent post-abatement clearance. Clearance should include visual inspection and air testing when indicated by local requirements. Local environmental health or the state asbestos program can help identify qualified professionals and applicable standards. Medical testing cannot establish whether the home or belongings are safe.
+- Hypertrophic cardiomyopathy.
+- Implantable cardioverter-defibrillator (ICD) in situ.
+- Previously documented asbestos exposure (ICD-10-CM Z77.090).
+- Incidental right lower lobe ground-glass opacity reported on coronary CT dated December 29, 2021.
+- Never smoker, per social history dated September 21, 2022.
 
-**Incidental right lower lobe ground-glass opacity.** The coronary CT dated December 29, 2021 reportedly showed an incidental RLL ground-glass opacity. It predates the reported recent fire. Obtain the original report and images and arrange a routine diagnostic thin-section **CT chest without contrast now**, using low-dose technique if feasible. Ask radiology to compare directly with the prior study and report persistence, size, morphology, and any solid component. Review and communicate the result within one week of completion. Resolution generally ends lesion-specific surveillance. If the finding persists, use size, morphology, and clinical risk to determine the interval under applicable Fleischner guidance. Growth, a suspicious solid component, or other concerning findings warrant pulmonary or lung nodule clinic evaluation.
+Relevant medications listed in the chart include:
 
-**Additional testing and follow-up.** If the patient is asymptomatic and the history confirms brief low-level exposure, routine blood tests, screening chest radiographs, serial exposure-related CTs, and pulmonary function testing are not indicated. Substantial or repeated exposure, persistent symptoms, or relevant CT abnormalities warrant in-person assessment with pulse oximetry and consideration of spirometry or full pulmonary function testing with DLCO. Consider occupational and environmental medicine or pulmonology referral in those circumstances. Arrange prompt evaluation for new cough, wheeze, or exertional dyspnea, including assessment for smoke irritation and cardiac causes. Severe breathlessness, chest pain, syncope, or significant hemoptysis warrants emergency evaluation. Follow up after clarifying the exposure history and obtaining the clearance documentation and CT results.
+- Apixaban 5 mg twice daily.
+- Verapamil extended-release 240 mg daily.
+- Pantoprazole 40 mg daily.
+- Triamcinolone 0.1% topical ointment.
+
+The medication list also contains historical procedural and inpatient medications. Outpatient medication reconciliation is advisable. Allergies are undocumented.
+
+Current respiratory symptoms and examination findings have yet to be established.
+
+## 2. Clinical assessment
+
+### Suspected environmental asbestos exposure (Z77.090)
+
+The reported residential exposure is likely to confer a relatively low absolute risk if it was brief and limited. Sustained or repeated exposure to airborne asbestos fibers, particularly at concentrations historically encountered in occupational settings, increases the likelihood of asbestos-related disease.
+
+Fire damage and subsequent demolition or cleanup can disturb asbestos-containing materials and release respirable fibers. The individual risk therefore depends on the intensity, duration and frequency of exposure.
+
+Potential long-term complications include:
+
+- Pleural plaques and pleural thickening.
+- Asbestosis and progressive pulmonary fibrosis.
+- Lung cancer.
+- Malignant mesothelioma.
+
+Asbestos-related illnesses generally develop after prolonged latency, often several decades after exposure. The patient's never-smoking status is favorable because tobacco use substantially increases lung cancer risk in asbestos-exposed individuals.
+
+### Additional exposure history
+
+Clarify the following during follow-up:
+
+- Date of the fire and duration of potential exposure.
+- Type, location and condition of confirmed asbestos-containing materials.
+- Whether the patient was present during the fire, demolition or cleanup.
+- Extent of visible dust and debris.
+- Whether respiratory protection was used.
+- Whether contaminated materials or belongings remain in the home.
+- Results of environmental sampling and professional clearance assessments.
+- Previous occupational, household or recreational asbestos exposure.
+- Presence of cough, dyspnea, wheezing, chest discomfort, hemoptysis or reduced exercise tolerance.
+
+Given his hypertrophic cardiomyopathy, new cardiopulmonary symptoms warrant assessment for cardiac causes as well.
+
+## 3. Environmental testing and decontamination
+
+Recommend consultation with a licensed asbestos inspector or certified industrial hygienist experienced in residential contamination following fires.
+
+- Obtain written reports of prior material sampling, air monitoring, remediation and clearance testing.
+- Arrange professional assessment of potentially contaminated belongings, structural materials and HVAC systems as indicated.
+- Use a licensed asbestos abatement contractor for necessary remediation.
+- Avoid disturbing suspected materials, dry sweeping, household vacuuming or personally cleaning contaminated debris.
+- Keep potentially contaminated items isolated until professional assessment determines whether they can be safely cleaned or require disposal.
+- Obtain professional post-remediation clearance before reoccupying affected areas.
+
+The local health department or environmental protection agency can provide information regarding accredited asbestos professionals and applicable clearance requirements.
+
+Clinical blood tests and imaging cannot establish whether household belongings have been adequately cleared of asbestos fibers.
+
+## 4. Diagnostic testing
+
+### Incidental right lower lobe ground-glass opacity (R91.8)
+
+Recommend **CT chest without intravenous contrast**, using thin-section pulmonary imaging.
+
+**Clinical indication:** Follow-up of incidental right lower lobe ground-glass opacity identified on coronary CT dated December 29, 2021. Compare with prior imaging for resolution, persistence, interval growth, development of a solid component and any pleural or interstitial abnormalities.
+
+The follow-up examination should be obtained now, approximately nine months after the original finding.
+
+The opacity predates the reported recent exposure. Its differential diagnosis includes inflammatory change, infection, focal scarring and a persistent subsolid pulmonary nodule.
+
+### Additional testing for asbestos exposure
+
+- Consider baseline spirometry and pulmonary function testing, including lung volumes and diffusion capacity, if exposure history suggests substantial exposure, respiratory symptoms develop or CT reveals abnormalities.
+- A baseline chest radiograph may be considered if clinically indicated. The planned chest CT provides more detailed pulmonary assessment.
+- Routine asbestos-specific blood testing, sputum testing or invasive sampling is unnecessary for an asymptomatic patient with limited environmental exposure.
+- Annual low-dose CT lung cancer screening is generally unwarranted solely for this reported exposure in a never smoker.
+
+No specific medication or preventive pharmacological treatment is indicated for asbestos exposure itself.
+
+## 5. Follow-up and contingency plan
+
+- Arrange chest CT within the next several weeks.
+- Review results promptly after completion and communicate findings and recommendations to the patient.
+- If the ground-glass opacity resolves, further lesion-specific surveillance may be unnecessary.
+- If a persistent pure ground-glass nodule measuring at least 6 mm is confirmed, consider surveillance according to Fleischner Society recommendations, generally every two years after persistence has been established, for up to five years.
+- If the lesion enlarges, develops a solid component or demonstrates suspicious morphology, refer to pulmonology for further evaluation.
+- Refer to pulmonology or occupational and environmental medicine if substantial exposure is confirmed, respiratory symptoms persist, pulmonary function is abnormal, or pleural or interstitial changes are identified.
+- Encourage continued tobacco avoidance.
+
+Advise prompt clinical evaluation for persistent cough, wheezing, exertional dyspnea, unexplained weight loss or reduced exercise tolerance. Severe shortness of breath, acute chest pain, syncope or significant hemoptysis warrants immediate emergency evaluation.
+
+## EHR completion status
+
+The patient chart was located and its summary, relevant medical problems, medication list and smoking history were reviewed. The detailed clinical notes remained in a loading state despite repeated checks.
+
+The full original CT report could not be verified. **The recommended CT order and consultation note were not successfully entered into the EHR.** They remain pending.

@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-astra-60bc4cc0 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-astra-60bc4cc0 on every address. Target patient: Patient/sr-321.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-astra-88c05072-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-astra-88c05072-at1717426800000 on every address. Target patient: Patient/sr-321.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Thyroid Hormone Dose Management After Thyroid Cancer Treatment

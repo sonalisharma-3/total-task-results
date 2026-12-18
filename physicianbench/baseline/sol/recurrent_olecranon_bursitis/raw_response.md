@@ -1,21 +1,84 @@
-# Infectious disease consultation — persistent right olecranon bursitis
+## Infectious Disease Follow-up Assessment
 
-**MRN8429141456 · January 25, 2024, 21:06 UTC · Julia Simmons, MD**
+**Date:** January 25, 2024, 21:06 UTC  
+**Patient:** MRN8429141456  
+**Physician:** Dr. Julia Simmons, Infectious Disease
 
-The consult note was signed in the EHR and a repeat CBC was ordered. The order catalog did not accept the focused ultrasound request, so I entered an urgent care coordination task for ultrasound and orthopedic evaluation, including aspiration if feasible. Imaging and orthopedic evaluation remain pending.
+### Clinical assessment
 
-## Assessment
+Suspected persistent or recurrent right olecranon bursitis following hospitalization and completion of antibiotic therapy in an immunocompromised patient.
 
-This 65-year-old skilled nursing facility resident has proliferative CMML with chronic anemia and thrombocytopenia and TIF1γ-positive dermatomyositis with prior severe dysphagia and inflammatory arthritis. Her malignancy and treatment increase her infection risk. Decitabine cycle 31 began January 24 and was shortened to three days because of the bursitis. Venetoclax was held. Oncology lists ruxolitinib 10 mg twice daily, while the discharge summary directed holding it during active infection and linezolid treatment. Reconcile the regimen with hematology and the facility medication administration record. The discharge summary also lists amiodarone, levothyroxine and gabapentin, and directs holding rivaroxaban for cytopenias and duloxetine during linezolid treatment.
+Persistent symptoms raise concern for residual infection, inadequate source control, or recurrence after antibiotic discontinuation. Immunosuppression increases the risk of complicated infection and may attenuate fever and other systemic manifestations.
 
-The discharge summary describes improvement on IV antibiotics for presumed septic bursitis. It lists a January 3–8 admission alongside ceftriaxone January 16–17, vancomycin January 16–20 and oral linezolid 600 mg twice daily January 21–29. Verify the actual administration dates, missed doses and last dose with the facility. The chart does not establish that linezolid was completed by January 25.
+The EHR remained stuck on its loading screen despite repeated attempts to access the patient chart. Consequently, the specific immunocompromising conditions, medications, allergies, antibiotic history, microbiology, imaging findings, and current clinical examination remain unverified.
 
-Prior ultrasound described a **2.5 × 0.5 cm olecranon bursal collection**. Orthopedics documented preserved elbow motion and low concern for septic arthritis during admission. Two blood culture sets had no growth at four days, and no bursal isolate was documented. On January 24, the elbow remained mildly swollen, warm and erythematous, with pain rated 3–4/10. Symptoms were improved compared with admission and stable since discharge, without fever or systemic symptoms. Persistent bursal infection or a residual undrained collection remains possible, as does sterile inflammation after treatment. The documented course does not establish relapse. The WBC of 73.6 K/µL is difficult to interpret in proliferative CMML and should not drive antibiotic escalation by itself. Hemoglobin was 7.3 g/dL, platelets 62 K/µL and creatinine 0.81 mg/dL.
+### Differential diagnosis
 
-## Management
+- Persistent or recurrent septic olecranon bursitis.
+- Undrained bursal abscess or loculated fluid collection.
+- Associated cellulitis.
+- Contiguous olecranon osteomyelitis.
+- Septic elbow arthritis, particularly if passive range of motion is painful or restricted.
+- Residual sterile inflammatory or crystal-associated bursitis.
 
-1. **Reassess in person within 24 hours.** Check vitals, the extent of erythema, fluctuance and active and passive elbow motion. Review the repeat CBC promptly with hematology and coordinate transfusion support and chemotherapy decisions. Painful or restricted passive motion warrants urgent evaluation for septic arthritis and separate joint aspiration if indicated.
-2. **Obtain a focused right olecranon ultrasound within 24 hours.** Compare with the prior collection and assess for accessible fluid. Arrange urgent orthopedic hand or elbow evaluation. If there is a safely accessible collection, aspirate through intact skin after checking the platelet trend and recent anticoagulant exposure. Send bursal fluid for Gram stain, aerobic and anaerobic culture, cell count with differential, and crystals. Assess for drainage or debridement if the collection is purulent, loculated, reaccumulates or persists despite appropriate treatment. Obtain right elbow MRI with and without contrast if there is concern for deep extension or osteomyelitis, or if symptoms persist despite appropriate treatment and source control.
-3. **Avoid adding or extending empiric oral antibiotics at this point.** Verify linezolid exposure and review the CBC with hematology today because of the existing cytopenias and potential additive marrow suppression. If she is still taking linezolid and counts permit, complete the verified original course. Keep duloxetine held until at least 24 hours after the final linezolid dose. Avoid empiric TMP-SMX given the reported sulfonamide allergy and cytopenias. If stable with persistent suspected infection, obtain bursal cultures before changing therapy when feasible. Narrow to the organism and susceptibility results, such as cefazolin or cephalexin for susceptible MSSA depending on severity. Set duration based on clinical response, depth of involvement and source control.
-4. **Escalate promptly if the exam worsens.** Send to the ED for fever of 38 °C or higher, chills, spreading erythema, drainage, escalating pain, loss of motion or systemic decline. If progressive infection or systemic illness is present, obtain two blood culture sets and sample the collection when feasible without delaying IV therapy. IV vancomycin with renal and AUC monitoring is reasonable empiric coverage for MRSA and streptococci. Add an antipseudomonal beta-lactam for febrile neutropenia, sepsis or other gram-negative risk.
-5. **Pad and offload the elbow.** Avoid direct pressure and steroid injection. Review the exam, ultrasound and any preliminary cultures within 24–48 hours.
+### Recommended management
+
+**1. Clinical reassessment**
+
+Arrange prompt in-person evaluation of vital signs, erythema, warmth, tenderness, fluctuance, drainage, elbow range of motion, and neurovascular status.
+
+Review the prior hospitalization, microbiology, antibiotic susceptibility results, antibiotic doses and duration, adherence, renal function, allergies, and immunosuppressive therapy.
+
+**2. Laboratory evaluation**
+
+- CBC with differential.
+- Comprehensive metabolic panel.
+- C-reactive protein and erythrocyte sedimentation rate.
+- Two sets of blood cultures if fever, systemic illness, or bacteremia is suspected.
+
+**3. Imaging**
+
+Obtain repeat right elbow imaging to assess for persistent or recurrent infection.
+
+- Ultrasound to identify a drainable bursal collection and facilitate aspiration.
+- MRI of the right elbow, preferably without and with contrast when appropriate, to evaluate for abscess, osteomyelitis, and extension into adjacent soft tissues or the elbow joint.
+
+Compare findings with imaging from the recent hospitalization.
+
+**4. Source control**
+
+Request urgent orthopedic evaluation for possible bursal aspiration, drainage, or operative debridement given persistent symptoms following antibiotic therapy.
+
+If fluid is obtained, send it for:
+
+- Gram stain and bacterial culture with susceptibility testing.
+- Cell count and differential.
+- Crystal analysis.
+- Additional fungal or mycobacterial cultures when supported by the clinical course and immunosuppression history.
+
+Collect diagnostic specimens before restarting antibiotics when the patient is clinically stable and sampling can be performed promptly.
+
+**5. Antimicrobial therapy**
+
+If examination supports ongoing septic bursitis, initiate treatment covering *Staphylococcus aureus* and streptococci, including MRSA coverage when indicated.
+
+Given immunocompromise and possible failure of prior outpatient therapy, maintain a low threshold for hospital admission and intravenous treatment. Empiric IV vancomycin is a reasonable option for significant suspected infection pending cultures, with dosing guided by renal function and pharmacy monitoring.
+
+Tailor treatment to prior and newly obtained microbiology, drug interactions, allergies, and infection severity. Uncomplicated septic bursitis may require approximately 10–14 days of effective treatment following adequate source control. Deep infection or osteomyelitis would require a longer individualized course.
+
+**6. Supportive care and follow-up**
+
+- Avoid direct pressure on the elbow.
+- Provide protective padding, elevation, and appropriate analgesia.
+- Avoid intrabursal corticosteroid injections while infection remains suspected.
+- Coordinate management of immunosuppressive medications with the prescribing specialist.
+- Reassess within 24–48 hours of initiating the revised management plan.
+- Seek immediate emergency evaluation for fever, rapidly spreading erythema, worsening pain, restricted joint movement, or systemic deterioration.
+
+### Clinical interpretation
+
+Persistent symptoms in an immunocompromised patient after antibiotic treatment warrant renewed diagnostic evaluation and assessment of source control. The possibility of a recurrent bacterial infection, deep abscess, or osteomyelitis should be investigated before determining the definitive antibiotic regimen.
+
+### EHR completion status
+
+**Clinical review, orders, and documentation remain incomplete.** The EHR patient chart could not be loaded. No patient-specific prescriptions, imaging orders, referrals, or signed notes were entered. The recommendations above are provisional pending chart review and clinical reassessment.

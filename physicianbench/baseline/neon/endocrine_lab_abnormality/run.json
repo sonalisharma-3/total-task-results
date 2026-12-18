@@ -1,11 +1,29 @@
 {
+  "at": 1700256720000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "endocrine_lab_abnormality",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "pb-v2-gui-neon-a64f3128",
-  "started": "2026-12-17T02:44:35.978Z",
+  "branch": "pb-v3-gui-neon-c44c3d86-at1700256720000",
+  "started": "2026-12-17T23:29:34.442Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:58:06.338Z",
-  "seconds": 810
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2018141,
+    "output_tokens": 6677,
+    "cached_tokens": 1312608,
+    "thoughts_tokens": 9325,
+    "total_tokens": 2034143
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:44:00.503Z",
+  "seconds": 866
 }

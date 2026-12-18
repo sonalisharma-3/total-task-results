@@ -1,11 +1,23 @@
 {
+  "at": 1676620800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "osteomyelitis_workup",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-cda06137",
-  "started": "2026-12-17T03:57:13.649Z",
+  "branch": "pb-v3-gui-sol-ebed750e-at1676620800000",
+  "started": "2026-12-17T23:57:44.474Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:58:44.871Z",
-  "seconds": 91
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1583235,
+    "cached_input_tokens": 1524450,
+    "output_tokens": 4246
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T00:00:44.463Z",
+  "seconds": 180
 }

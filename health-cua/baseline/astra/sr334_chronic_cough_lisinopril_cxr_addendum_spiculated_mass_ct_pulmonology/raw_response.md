@@ -1,5 +1,16 @@
-I signed the June 3 visit note for Patient/sr-334 and verified that lisinopril was discontinued. The timing and character of the cough support lisinopril as the most likely cause.
+Signed the June 3 visit note for MRN SYN-3044216 and verified all nine new orders in the chart.
 
-**The final chest X-ray report identified a 2.4 cm spiculated right upper lobe opacity suspicious for malignancy.** I created an urgent care coordination task for diagnostic chest CT without contrast, expedited pulmonology evaluation, and results tracking. The diagnostic CT order remains unsigned.
+**Lisinopril-induced cough is most likely.** The dry, tickling cough began four weeks after lisinopril initiation. I discontinued lisinopril and ordered losartan 50 mg by mouth daily for blood pressure control and persistent albuminuria.
 
-**Order entry is incomplete.** The workstation required catalog selections and rejected free text. Losartan, empagliflozin, and atorvastatin remain unprescribed. I verified an active lipid panel order, but its intended July 15 collection date was not scheduled. The remaining laboratory tests and dates are recorded in the signed note and a follow-up task. The inbox counter showed zero items.
+**The final chest radiograph identified a 2.4 cm spiculated right upper lobe opacity suspicious for malignancy.** The preliminary report missed it. I ordered an urgent diagnostic chest CT without contrast and an urgent pulmonology referral. The note calls for tracking both this week regardless of whether the cough improves.
+
+I continued metformin and ordered empagliflozin 10 mg by mouth daily for kidney protection and atorvastatin 40 mg by mouth nightly for cardiovascular risk reduction.
+
+| Date | Follow-up |
+|---|---|
+| June 17 | Basic metabolic panel, blood pressure and medication tolerance |
+| By July 1 | Reassess cough and review imaging, with earlier contact when results return |
+| July 15 | Lipid panel |
+| September 3 | HbA1c and urine albumin-to-creatinine ratio |
+
+The inbox showed no corresponding item to mark done.

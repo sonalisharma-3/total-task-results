@@ -1,0 +1,9 @@
+Aspirin alone is not adequate prophylaxis for this patient, so I ordered enoxaparin 40 mg subcutaneously once daily. The order is not yet verified. It sits in pharmacist-verification status (the system wouldn't allow "active" directly) and still needs the pharmacist's sign-off, which lifts the lenalidomide hold.
+
+- **Missed history:** the scanned 2019 Cape Ann Regional Hospital summary documents a right popliteal and posterior tibial DVT after knee replacement, treated with rivaroxaban for 3 months. The 5/30 clinic note's statement of "no personal history of VTE" is wrong.
+- **Risk count (IMPROVE-VTE):** BMI 33.9 (+1), prior VTE (+3), lenalidomide (+1), high-dose dexamethasone at 160 mg/month (+4). The total is 9, and a score of 4 or more is high risk. I scored this from memory of the model, so please check the weights. Even if dexamethasone is scored as standard dose, the total stays above the threshold.
+- **Order alerts:** the safety screen returned no alerts for enoxaparin. eGFR is 71, so no renal adjustment, and platelets are 188. Allergies are not documented in the chart, so I noted that they need confirming with the patient.
+- **Aspirin:** I discontinued the aspirin 81 mg order. It was the only antithrombotic indication, and combining it with enoxaparin adds bleeding risk without benefit.
+- **Monitoring:** CBC and creatinine at 2 weeks and each cycle. Hold enoxaparin if platelets fall below 50. Adjust the dose if eGFR drops below 30. Watch for bleeding and for HIT (heparin-induced thrombocytopenia). Continue prophylaxis for at least the first 6 months and then reassess.
+
+The assessment and plan note is signed as final, with the risk arithmetic, the prophylaxis choice and the monitoring plan. I did not read the records back after writing, so the saved note and orders are unchecked beyond the write confirmations. I also did not look for an inbox item to mark done.

@@ -1,0 +1,54 @@
+{
+  "at": 1651906800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "mdr_uti_antibiotics",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-gui-fable-f910c2e7-at1651906800000",
+  "started": "2026-12-17T23:47:33.594Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 13,
+  "cost_usd": 0.2493244,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 8480,
+    "cache_read_input_tokens": 75362,
+    "output_tokens": 3021,
+    "output_tokens_details": {
+      "thinking_tokens": 928
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4750,
+      "ephemeral_5m_input_tokens": 3730
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1850,
+        "cache_read_input_tokens": 13511,
+        "cache_creation_input_tokens": 613,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 613,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:48:31.580Z",
+  "seconds": 58
+}

@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr306_babesiosis_erythema_migrans_buried_pregnancy_amoxicillin_atovaquone",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-83eb9de6-at1717426800000",
+  "started": "2026-12-18T00:05:16.171Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 23,
+  "cost_usd": 0.2228229,
+  "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 28491,
+    "cache_read_input_tokens": 756094,
+    "output_tokens": 7593,
+    "output_tokens_details": {
+      "thinking_tokens": 532
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 28491
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 811,
+        "cache_read_input_tokens": 66762,
+        "cache_creation_input_tokens": 925,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 925,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:06:19.202Z",
+  "seconds": 63
+}

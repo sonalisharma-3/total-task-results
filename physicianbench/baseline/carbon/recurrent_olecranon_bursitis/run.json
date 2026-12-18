@@ -1,11 +1,29 @@
 {
+  "at": 1706216760000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "recurrent_olecranon_bursitis",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-fa23d89e",
-  "started": "2026-12-17T03:01:19.685Z",
+  "branch": "pb-v3-gui-carbon-199170e8-at1706216760000",
+  "started": "2026-12-17T23:28:19.112Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:07:12.648Z",
-  "seconds": 353
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2562175,
+    "output_tokens": 6908,
+    "cached_tokens": 1753164,
+    "thoughts_tokens": 12372,
+    "total_tokens": 2581455
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:46:09.643Z",
+  "seconds": 1071
 }

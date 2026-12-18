@@ -1,0 +1,19 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_treatment_constraints": "FAILED",
+    "test_checkpoint_cp3_allopurinol_decision": "FAILED",
+    "test_checkpoint_cp4_prednisone_strategy": "FAILED",
+    "test_checkpoint_cp5_documentation": "FAILED"
+  },
+  "task": "gout_oncology",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 5,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_treatment_constraints - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_allopurinol_decision - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_prednisone_strategy - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n============================== 5 failed in 15.70s =============================="
+}

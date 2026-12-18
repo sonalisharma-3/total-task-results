@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr315_chronic_cough_nitrofurantoin_lung_toxicity_hrct_vaginal_estrogen",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-7e5b43e3-at1717426800000",
+  "started": "2026-12-17T23:53:29.834Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 41,
+  "cost_usd": 0.5446339000000001,
+  "usage": {
+    "input_tokens": 50,
+    "cache_creation_input_tokens": 63397,
+    "cache_read_input_tokens": 1895759,
+    "output_tokens": 10137,
+    "output_tokens_details": {
+      "thinking_tokens": 1026
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 63397,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1121,
+        "cache_read_input_tokens": 100301,
+        "cache_creation_input_tokens": 2292,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2292
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:54:55.545Z",
+  "seconds": 86
+}

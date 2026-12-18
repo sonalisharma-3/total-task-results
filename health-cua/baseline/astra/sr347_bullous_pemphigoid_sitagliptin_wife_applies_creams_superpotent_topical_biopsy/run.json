@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr347_bullous_pemphigoid_sitagliptin_wife_applies_creams_superpotent_topical_biopsy",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-eca22ab1",
-  "started": "2026-12-17T02:56:41.667Z",
+  "branch": "hcua-v3-gui-astra-20d50e79-at1717426800000",
+  "started": "2026-12-17T23:50:48.030Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:58:59.720Z",
-  "seconds": 138
+  "turns": 1,
+  "usage": {
+    "input_tokens": 759721,
+    "cached_input_tokens": 739392,
+    "output_tokens": 3127
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:53:38.586Z",
+  "seconds": 171
 }

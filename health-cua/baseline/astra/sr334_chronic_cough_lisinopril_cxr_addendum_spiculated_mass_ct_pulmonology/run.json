@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr334_chronic_cough_lisinopril_cxr_addendum_spiculated_mass_ct_pulmonology",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-209054e4",
-  "started": "2026-12-17T02:52:51.879Z",
+  "branch": "hcua-v3-gui-astra-057b7606-at1717426800000",
+  "started": "2026-12-17T23:50:47.400Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:55:24.408Z",
-  "seconds": 153
+  "turns": 1,
+  "usage": {
+    "input_tokens": 904823,
+    "cached_input_tokens": 876459,
+    "output_tokens": 3861
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:54:02.007Z",
+  "seconds": 195
 }

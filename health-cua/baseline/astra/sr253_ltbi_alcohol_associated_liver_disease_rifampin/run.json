@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr253_ltbi_alcohol_associated_liver_disease_rifampin",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-7e3e21ff",
-  "started": "2026-12-17T02:29:10.377Z",
+  "branch": "hcua-v3-gui-astra-6bb2d113-at1717426800000",
+  "started": "2026-12-17T23:50:46.254Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:31:16.521Z",
-  "seconds": 126
+  "turns": 1,
+  "usage": {
+    "input_tokens": 539534,
+    "cached_input_tokens": 521196,
+    "output_tokens": 2373
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:52:46.902Z",
+  "seconds": 121
 }

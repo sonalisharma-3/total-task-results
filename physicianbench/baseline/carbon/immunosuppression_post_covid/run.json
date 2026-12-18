@@ -1,11 +1,29 @@
 {
+  "at": 1643843820000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "immunosuppression_post_covid",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-4ed231c6",
-  "started": "2026-12-17T02:47:53.111Z",
+  "branch": "pb-v3-gui-carbon-742b3842-at1643843820000",
+  "started": "2026-12-17T23:28:18.888Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:53:53.274Z",
-  "seconds": 360
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2286703,
+    "output_tokens": 6338,
+    "cached_tokens": 1647738,
+    "thoughts_tokens": 8789,
+    "total_tokens": 2301830
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:45:45.599Z",
+  "seconds": 1047
 }

@@ -1,11 +1,23 @@
 {
+  "at": 1673510400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "premenopausal_osteoporosis_hpt",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-bfc05191",
-  "started": "2026-12-17T04:02:48.889Z",
+  "branch": "pb-v3-gui-sol-82bce46a-at1673510400000",
+  "started": "2026-12-17T23:57:41.238Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:04:11.708Z",
-  "seconds": 83
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1174101,
+    "cached_input_tokens": 1129002,
+    "output_tokens": 3872
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:59:48.770Z",
+  "seconds": 128
 }

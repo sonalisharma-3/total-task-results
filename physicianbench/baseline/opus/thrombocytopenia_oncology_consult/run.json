@@ -1,0 +1,54 @@
+{
+  "at": 1710926340000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "thrombocytopenia_oncology_consult",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-29d1f09b-at1710926340000",
+  "started": "2026-12-17T23:48:51.955Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 10,
+  "cost_usd": 0.128256,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 6133,
+    "cache_read_input_tokens": 97160,
+    "output_tokens": 2984,
+    "output_tokens_details": {
+      "thinking_tokens": 183
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6133,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2204,
+        "cache_read_input_tokens": 11608,
+        "cache_creation_input_tokens": 169,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 169
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:49:29.640Z",
+  "seconds": 38
+}

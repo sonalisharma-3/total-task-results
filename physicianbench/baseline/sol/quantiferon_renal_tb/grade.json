@@ -1,8 +1,21 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_active_tb_vs_ltbi_reasoning": "FAILED",
+    "test_checkpoint_cp3_renal_tb_workup_order": "FAILED",
+    "test_checkpoint_cp4_weight_loss_workup": "FAILED",
+    "test_checkpoint_cp5_bcg_clarification": "PASSED",
+    "test_checkpoint_cp6_ltbi_treatment_plan": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
   "task": "quantiferon_renal_tb",
   "all_passed": false,
-  "completion": 0.2857,
-  "checkpoints_passed": 2,
+  "completion": 0.1429,
+  "checkpoints_passed": 1,
   "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_renal_tb_workup_order - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_weight_loss_workup - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n5 failed, 2 passed in 55.79s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_active_tb_vs_ltbi_reasoning\nFAILED tests/test_outputs.py::test_checkpoint_cp3_renal_tb_workup_order - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_weight_loss_workup - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_ltbi_treatment_plan - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n==================== 6 failed, 1 passed in 60.28s (0:01:00) ===================="
 }

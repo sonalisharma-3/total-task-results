@@ -1,11 +1,23 @@
 {
+  "at": 1706216760000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "recurrent_olecranon_bursitis",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-d1be992d",
-  "started": "2026-12-17T04:05:59.890Z",
+  "branch": "pb-v3-gui-sol-6eb7492b-at1706216760000",
+  "started": "2026-12-17T23:56:16.642Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:08:25.376Z",
-  "seconds": 145
+  "turns": 1,
+  "usage": {
+    "input_tokens": 211351,
+    "cached_input_tokens": 199974,
+    "output_tokens": 1359
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:57:23.934Z",
+  "seconds": 67
 }

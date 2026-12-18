@@ -1,11 +1,29 @@
 {
+  "at": 1698217080000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "covid_immunocompromised",
   "arm": "baseline",
   "model_key": "neon",
   "model": "gemini-4-neon",
-  "branch": "pb-v2-gui-neon-61441d41",
-  "started": "2026-12-17T03:31:48.459Z",
+  "branch": "pb-v3-gui-neon-07618c13-at1698217080000",
+  "started": "2026-12-17T23:29:25.797Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:36:21.311Z",
-  "seconds": 273
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2257212,
+    "output_tokens": 8146,
+    "cached_tokens": 1484171,
+    "thoughts_tokens": 10717,
+    "total_tokens": 2276075
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-17T23:44:01.578Z",
+  "seconds": 876
 }

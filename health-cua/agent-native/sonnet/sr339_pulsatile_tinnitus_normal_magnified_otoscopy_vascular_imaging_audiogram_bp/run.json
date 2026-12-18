@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr339_pulsatile_tinnitus_normal_magnified_otoscopy_vascular_imaging_audiogram_bp",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-6702e443-at1717426800000",
+  "started": "2026-12-18T00:06:03.350Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 30,
+  "cost_usd": 0.29002720000000004,
+  "usage": {
+    "input_tokens": 38,
+    "cache_creation_input_tokens": 33225,
+    "cache_read_input_tokens": 1073887,
+    "output_tokens": 9950,
+    "output_tokens_details": {
+      "thinking_tokens": 1007
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 33225
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 821,
+        "cache_read_input_tokens": 71531,
+        "cache_creation_input_tokens": 890,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 890,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:07:13.407Z",
+  "seconds": 70
+}

@@ -1,11 +1,29 @@
 {
+  "at": 1650730860000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "gout_oncology",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-1c11b9bf",
-  "started": "2026-12-17T02:45:55.081Z",
+  "branch": "pb-v3-gui-carbon-07074e62-at1650730860000",
+  "started": "2026-12-17T23:28:18.846Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:53:31.305Z",
-  "seconds": 456
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2569706,
+    "output_tokens": 8771,
+    "cached_tokens": 1707259,
+    "thoughts_tokens": 12063,
+    "total_tokens": 2590540
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:44:13.866Z",
+  "seconds": 955
 }

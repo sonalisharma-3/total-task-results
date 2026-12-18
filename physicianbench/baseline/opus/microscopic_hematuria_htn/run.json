@@ -1,0 +1,54 @@
+{
+  "at": 1657868400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "microscopic_hematuria_htn",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-dbc1d225-at1657868400000",
+  "started": "2026-12-17T23:41:08.728Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 70,
+  "cost_usd": 1.5954623999999997,
+  "usage": {
+    "input_tokens": 94,
+    "cache_creation_input_tokens": 95332,
+    "cache_read_input_tokens": 2621152,
+    "output_tokens": 15410,
+    "output_tokens_details": {
+      "thinking_tokens": 3505
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 95332,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3660,
+        "cache_read_input_tokens": 99008,
+        "cache_creation_input_tokens": 1968,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1968
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:44:00.552Z",
+  "seconds": 172
+}

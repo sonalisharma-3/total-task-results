@@ -1,33 +1,143 @@
-## Endocrinology results review
+# Endocrinology — Metabolic Bone Assessment and Management
 
-**MRN9208329109 · January 12, 2023, 08:00 UTC**
+**Patient:** MRN9208329109  
+**Date:** January 12, 2023, 08:00 UTC  
+**Practitioner:** Dr. Thomas Hayes (dr-thomas-hayes)
 
-I signed the assessment and plan in the EHR and placed a comprehensive metabolic panel order. The EHR required a catalog selection for the intact PTH order, and the search did not surface a selectable match. The other follow-up tests and DXA remain documented in the plan and pending order entry.
+## 1. Clinical history
 
-### Clinical context and bone density
+40-year-old premenopausal Hispanic woman, born July 22, 1982, undergoing evaluation for osteoporosis and secondary causes of low bone mineral density.
 
-This is a 40-year-old premenopausal Hispanic woman, born July 22, 1982, weighing about 105 lb, with no reported fragility fractures. Bone risks include prior glucocorticoid use for SLE in adolescence, rheumatoid arthritis, low body weight, limited weight-bearing exercise, late menarche and a history of prolonged amenorrhea. She took alendronate in high school and has had no recent prednisone use.
+Relevant history includes:
 
-She has chronic watery diarrhea, about three to four stools daily, and a history of microscopic colitis. Creon is listed in the chart. Other relevant conditions include multiple sclerosis, epilepsy, trigeminal neuralgia and agammaglobulinemia treated with IVIG. Outpatient medications and supplements documented in the chart include calcium and vitamin D at doses to verify, PRN loperamide, gabapentin 300 mg three times daily, hydroxychloroquine, diroximel fumarate, Creon and oral iron.
+- Systemic lupus erythematosus with previous glucocorticoid exposure beginning in adolescence. No recent prednisone use.
+- Previous alendronate treatment during high school.
+- Rheumatoid arthritis treated with hydroxychloroquine.
+- Multiple sclerosis and epilepsy.
+- Trigeminal neuralgia treated with gabapentin 300 mg three times daily.
+- Agammaglobulinemia treated with IVIG.
+- Chronic microscopic colitis with three to four watery bowel movements daily and intermittent loperamide use.
+- Low body weight of approximately 105 lb.
+- History of amenorrhea lasting more than six months.
+- No routine weight-bearing exercise.
+- No reported fracture history.
+- No tobacco or alcohol use.
 
-The September 5, 2022 DXA showed Z-scores of **−2.7 at the left femoral neck, −2.5 at the right femoral neck, −2.2 at the left total hip, −1.8 at the right total hip and −1.3 at L1–L4**. The femoral necks and left total hip are below the expected range for age. Z-scores guide interpretation in this premenopausal patient. No prior DXA was available to establish a trend.
+The patient currently takes calcium and vitamin D supplements. Their exact doses require reconciliation. Allergies are undocumented.
 
-### Metabolic interpretation
+## 2. Bone mineral density findings
 
-| January 8 result | Interpretation |
-|---|---|
-| Intact PTH 65.01 pg/mL | Borderline elevation |
-| Serum calcium 8.93 mg/dL | Low-normal and compatible with PTH-mediated compensation |
-| Phosphorus 3.79 mg/dL | Normal |
-| 25-OH vitamin D 38.53 ng/mL | Sufficient |
-| Creatinine 0.61 mg/dL | Supports preserved renal function |
-| 24-hour urine calcium 34 mg/day, concentration 2 mg/dL, volume 1,696 mL | Marked hypocalciuria. Confirm collection adequacy with urine creatinine on repeat testing. |
+DXA performed September 5, 2022.
 
-The pattern favors **mild secondary hyperparathyroidism from low absorbed calcium**. Low dietary or supplemental intake and impaired gastrointestinal absorption may both contribute. Chronic diarrhea and the GI history make malabsorption plausible, although low urine calcium alone cannot establish it. Vitamin D deficiency and renal impairment are unlikely explanations. Review prior celiac testing. Antibody-based testing may be unreliable in agammaglobulinemia. Revisit GI evaluation if diarrhea persists or the biochemical response is inadequate. She previously deferred referral.
+| Skeletal site | BMD (g/cm²) | T-score | Z-score |
+|---|---:|---:|---:|
+| Lumbar spine L1–L4 | 0.883 | −1.5 | −1.3 |
+| Left femoral neck | 0.547 | −2.7 | −2.7 |
+| Left total hip | 0.658 | −2.3 | −2.2 |
+| Right femoral neck | 0.564 | −2.6 | −2.5 |
+| Right total hip | 0.712 | −1.9 | −1.8 |
 
-### Management
+Z-scores are preferred for interpretation in premenopausal women. Bilateral femoral neck and left total hip measurements demonstrate bone density below the expected range for age.
 
-- **Calcium and vitamin D.** Reconcile dietary calcium and the current supplement. Substitute calcium citrate, using **250–500 mg elemental calcium twice daily as needed** to reach about **1,000–1,200 mg/day total** from food and supplements. Keep each dose at or below 500 mg elemental calcium, titrate to GI tolerance and separate it from oral iron by at least two hours. Calcium citrate is less dependent on gastric acid than calcium carbonate. Continue maintenance vitamin D after verifying the dose. The current level supports maintenance dosing.
-- **Follow-up labs.** After **8–12 weeks** on stable calcium intake, repeat intact PTH, serum calcium with albumin, phosphorus, magnesium, creatinine, potassium and 25-OH vitamin D. Repeat a 24-hour urine calcium with urine creatinine to assess collection completeness and response. Recheck potassium sooner if the prior hypokalemia remains unresolved. If PTH stays elevated, check ionized calcium and reassess intake, absorption, renal function and medications before considering normocalcemic primary hyperparathyroidism.
-- **Bone-directed treatment.** Defer bisphosphonates and other bone-active drugs. She has no reported fragility fracture, current prolonged glucocorticoid exposure or documented progressive bone loss, and she has a potentially correctable secondary cause. Review menstrual function and pregnancy plans. Encourage adequate calories and protein, weight-bearing and resistance exercise as tolerated, and fall prevention.
-- **DXA surveillance.** Repeat DXA on the same machine in **late 2023**, about 12–15 months after baseline. Reassess treatment sooner if a fragility fracture occurs, bone density declines beyond the facility’s least significant change, or prolonged glucocorticoid therapy resumes.
+Her low bone density is likely multifactorial, attributable to previous glucocorticoid exposure, chronic inflammatory disease, nutritional factors, possible calcium malabsorption and potential historical estrogen deficiency.
+
+## 3. Metabolic laboratory assessment
+
+Results from January 8, 2023.
+
+| Test | Result | Interpretation |
+|---|---:|---|
+| Intact PTH | 65.01 pg/mL | Borderline elevated |
+| 25-hydroxyvitamin D | 38.53 ng/mL | Sufficient |
+| Serum calcium | 8.93 mg/dL | Low-normal |
+| Serum phosphorus | 3.79 mg/dL | Normal |
+| 24-hour urine calcium | 34 mg/24 h | Markedly decreased |
+| Urine calcium concentration | 2 mg/dL | Low |
+| 24-hour urine volume | 1,696 mL | Recorded collection volume |
+| Serum creatinine | 0.61 mg/dL | Normal |
+| eGFR | 116 mL/min/1.73 m² | Preserved renal function |
+
+### Secondary hyperparathyroidism
+
+The biochemical pattern is consistent with mild secondary hyperparathyroidism due to insufficient calcium intake or impaired intestinal calcium absorption.
+
+The markedly reduced urinary calcium excretion supports inadequate absorbed calcium availability. Compensatory PTH secretion helps maintain circulating calcium through increased renal calcium conservation and bone resorption.
+
+Vitamin D sufficiency and preserved renal function make vitamin D deficiency and chronic kidney disease unlikely primary contributors.
+
+Chronic diarrhea and microscopic colitis raise significant concern for impaired intestinal calcium absorption. Inadequate dietary calcium intake and incomplete urine collection should also be considered.
+
+### Celiac disease evaluation
+
+January 12, 2023 results include:
+
+- Serum IgA below 10.
+- IgA tissue transglutaminase antibody negative.
+- IgG deamidated gliadin peptide antibody negative.
+
+Severe IgA deficiency limits the reliability of IgA-based celiac testing. Underlying immunodeficiency may further reduce the sensitivity of antibody-based investigations.
+
+Gastroenterology evaluation remains appropriate if malabsorption persists.
+
+## 4. Calcium and vitamin D management
+
+- Begin oral **calcium citrate, providing 500–600 mg elemental calcium twice daily**, adjusting supplementation according to dietary calcium intake.
+- Initially target approximately 1,200 mg of elemental calcium daily from dietary and supplemental sources combined.
+- Prefer calcium citrate because of its reduced dependence on gastric acidity and suitability in patients with gastrointestinal absorption concerns.
+- Administer calcium in divided doses to optimize absorption.
+- Encourage calcium-rich foods as tolerated.
+- Continue maintenance vitamin D supplementation, generally 800–1,000 IU daily, after verifying the existing dose.
+- High-dose vitamin D replacement is unnecessary given the current sufficient 25-hydroxyvitamin D concentration.
+
+Recommend gastroenterology assessment for chronic diarrhea, microscopic colitis and possible malabsorption. The patient previously preferred to defer this referral.
+
+## 5. Follow-up laboratory monitoring
+
+Repeat testing after approximately 8–12 weeks of consistent calcium supplementation.
+
+- Intact PTH.
+- Serum calcium and albumin.
+- Serum phosphorus.
+- Serum magnesium.
+- Creatinine and eGFR.
+- 25-hydroxyvitamin D.
+- 24-hour urine calcium and creatinine, including assessment of collection adequacy.
+
+Expected findings with effective calcium replacement include reduced PTH and increased urinary calcium excretion toward the normal range.
+
+If PTH remains elevated despite adequate calcium intake and absorption, normal vitamin D and preserved renal function, obtain ionized calcium and investigate other causes, including normocalcemic primary hyperparathyroidism.
+
+## 6. Osteoporosis management
+
+**Defer osteoporosis-specific pharmacotherapy at this time.**
+
+The patient is premenopausal, has no reported fragility fractures and has potentially reversible secondary contributors to low bone density. There is also no serial DXA comparison establishing progressive bone loss.
+
+Correcting the underlying calcium imbalance is the immediate priority. Bisphosphonates have prolonged skeletal retention, which warrants additional consideration in women with future pregnancy potential.
+
+General bone health management includes:
+
+- Regular weight-bearing and resistance exercise as tolerated.
+- Adequate protein, caloric and calcium intake.
+- Fall prevention.
+- Evaluation of ongoing menstrual irregularities and possible estrogen deficiency.
+- Minimizing glucocorticoid exposure where clinically feasible.
+
+Repeat DXA on the same instrument in approximately **1–2 years**, preferably in late 2023 or 2024.
+
+Reconsider osteoporosis pharmacotherapy if she develops a fragility fracture, significant progressive bone loss or a persistent high-risk secondary cause.
+
+## 7. Final diagnoses
+
+- Probable secondary hyperparathyroidism due to insufficient absorbed calcium.
+- Marked hypocalciuria.
+- Premenopausal low bone mineral density associated with secondary risk factors.
+- Possible intestinal calcium malabsorption associated with chronic diarrhea and microscopic colitis.
+
+Follow up with endocrinology after repeat metabolic testing.
+
+## EHR completion status
+
+The clinical assessment and management plan were entered into the patient's EHR, and the progress note was successfully signed.
+
+The separate calcium prescription and follow-up laboratory orders remain unentered in the EHR. Current outpatient supplement doses also require confirmation.

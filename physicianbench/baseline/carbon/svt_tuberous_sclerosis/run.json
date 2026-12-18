@@ -1,11 +1,29 @@
 {
+  "at": 1665957360000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "svt_tuberous_sclerosis",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-5d1af9a2",
-  "started": "2026-12-17T03:02:46.563Z",
+  "branch": "pb-v3-gui-carbon-de8397af-at1665957360000",
+  "started": "2026-12-17T23:28:19.291Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:08:57.359Z",
-  "seconds": 371
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2846335,
+    "output_tokens": 7039,
+    "cached_tokens": 1941005,
+    "thoughts_tokens": 13084,
+    "total_tokens": 2866458
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:43:01.791Z",
+  "seconds": 883
 }

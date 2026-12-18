@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 30,
+  "task": "sr213_steroid_induced_perioral_dermatitis_econsult",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-b23066ed-at1717426800000",
+  "started": "2026-12-18T00:04:17.531Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 32,
+  "cost_usd": 0.3822814,
+  "usage": {
+    "input_tokens": 52,
+    "cache_creation_input_tokens": 37843,
+    "cache_read_input_tokens": 1455899,
+    "output_tokens": 14198,
+    "output_tokens_details": {
+      "thinking_tokens": 6698
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 37843
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 765,
+        "cache_read_input_tokens": 74774,
+        "cache_creation_input_tokens": 2265,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 2265,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:06:03.031Z",
+  "seconds": 106
+}

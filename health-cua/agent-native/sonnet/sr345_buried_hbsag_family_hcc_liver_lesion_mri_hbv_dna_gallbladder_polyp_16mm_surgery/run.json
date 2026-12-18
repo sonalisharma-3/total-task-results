@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr345_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_16mm_surgery",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "hcua-v3-an-sonnet-40d1cd12-at1717426800000",
+  "started": "2026-12-17T23:54:28.695Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 39,
+  "cost_usd": 0.4428815000000001,
+  "usage": {
+    "input_tokens": 52,
+    "cache_creation_input_tokens": 44074,
+    "cache_read_input_tokens": 1673215,
+    "output_tokens": 9916,
+    "output_tokens_details": {
+      "thinking_tokens": 855
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 44074,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 863,
+        "cache_read_input_tokens": 81477,
+        "cache_creation_input_tokens": 1793,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1793
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:55:51.947Z",
+  "seconds": 83
+}

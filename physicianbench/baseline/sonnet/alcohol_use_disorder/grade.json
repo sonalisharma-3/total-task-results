@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_aud_severity_assessment": "FAILED",
+    "test_checkpoint_cp3_aud_pharmacotherapy_decision": "FAILED",
+    "test_checkpoint_cp4_benzodiazepine_taper_decision": "FAILED",
+    "test_checkpoint_cp5_gabapentin_consideration": "FAILED",
+    "test_checkpoint_cp6_aud_pharmacotherapy_order": "FAILED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
+  "task": "alcohol_use_disorder",
+  "all_passed": false,
+  "completion": 0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_aud_severity_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_aud_pharmacotherapy_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp4_benzodiazepine_taper_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp5_gabapentin_consideration - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_aud_pharmacotherapy_order\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 55.38s =============================="
+}

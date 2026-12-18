@@ -1,17 +1,92 @@
-## GI e-consult assessment
+# Gastroenterology Consultation — Dual Incontinence Workup
 
-**MRN9963334018 · 2023-12-28 05:44 · Laura Davis, MD (dr-laura-davis)**
+**Patient MRN:** MRN9963334018  
+**Consultant:** Dr. Laura Davis, Gastroenterology  
+**Date:** December 28, 2023, 05:44
 
-I reviewed the PCP note and signed the GI assessment in the EHR. No new orders were placed. The order composer required a catalog selection and returned no match for fecal calprotectin. The additional testing and pelvic floor referral remain recommendations in the signed note.
+## 1. Clinical assessment
 
-**History and interpretation.** This 39-year-old man has dual incontinence, with bowel symptoms predominating. Over approximately one year, fecal urgency and intermittent leakage have become more frequent, with little warning and repeated near misses. He had an accident during a car ride and one episode of passive leakage during sleep five days before the PCP visit. Stools are often loose. Urinary leakage is infrequent, urge-related, and usually small volume. Night shifts disrupt his bathroom routine. Meals are mostly home-cooked and often include granola, cereal, and soups. He reported no rectal bleeding, current abdominal pain, or recent trauma. The PCP documented a benign abdominal exam and grossly intact neurologic function. An anorectal exam was not documented.
+The primary care referral concerns progressive bowel symptoms requiring gastroenterology evaluation. Concurrent fecal and urinary incontinence raises suspicion for pelvic floor dysfunction, potentially exacerbated by abnormal stool consistency, altered intestinal motility or malabsorption.
 
-Loose stool likely contributes to urgency and leakage. Passive leakage and concurrent urinary urgency also warrant evaluation for pelvic floor or anal sphincter dysfunction. Evaluate inflammatory, infectious, and malabsorptive causes of chronic loose stools before assigning a functional diagnosis.
+The EHR remained in a loading state despite repeated attempts to access the patient chart. Consequently, the precise symptom duration, urinary symptoms, occupational history, prior investigations and pending orders could not be independently verified.
 
-**Existing workup.** The PCP documented a future celiac screen, CMP, CBC with differential, microscopic urinalysis, GI e-consult, and a screening colonoscopy plan. Their pending status could not be verified in the chart order view. Confirm scheduling and specimen collection with primary care, review the results, and avoid duplicate orders. Continue eating gluten until celiac testing is complete and verify that the screen includes tTG-IgA and total IgA.
+At the consultation, clarify the following:
 
-**Additional diagnostic workup.** Obtain fecal calprotectin and Giardia antigen or PCR. Review medications, supplements, exposures, and family history. If greasy stools, weight loss, or nutritional abnormalities emerge, check fecal elastase on a formed stool sample. If the initial evaluation is unrevealing, consider testing for bile acid diarrhea. Consider glucose hydrogen/methane breath testing if persistent symptoms include bloating or gas, or if risk factors for small intestinal bacterial overgrowth emerge. Coordinate the existing colonoscopy plan as a diagnostic evaluation if diarrhea persists or inflammatory markers are elevated. Obtain right and left colon biopsies to assess for microscopic colitis even if the mucosa appears normal.
+- Onset, duration, frequency and progression of fecal and urinary leakage.
+- Stool frequency, Bristol stool type, urgency, passive leakage and nocturnal symptoms.
+- Whether incontinence occurs with formed stools or predominantly with diarrhea.
+- Urinary urgency, frequency, stress-related leakage and possible retention.
+- Occupational demands, physical exertion, prolonged sitting, bathroom accessibility and habitual postponement of defecation.
+- Dietary triggers, medication use, previous pelvic surgery, obstetric history where applicable and neurological symptoms.
+- Alarm features including rectal bleeding, unintended weight loss and persistent abdominal pain.
 
-**Pelvic floor and bladder evaluation.** Arrange a perianal and digital rectal exam to assess for impaction, resting tone, squeeze, and sensation, along with a focused sacral neurologic exam. The dual symptoms warrant pelvic floor evaluation and consideration of pelvic floor physical therapy with biofeedback. Consider anorectal manometry with balloon expulsion testing if symptoms persist or the exam is abnormal. Consider urology if urinary urgency or leakage persists after urinalysis and bladder training.
+## 2. Differential diagnosis
 
-**Conservative management and follow-up.** Start low-dose soluble psyllium and increase gradually with water as tolerated. Track stool form, accidents, meals, and shift timing. Reduce excess caffeine, greasy meals, and sugar alcohols if they trigger symptoms. Trial lactose reduction if dairy correlates with symptoms. Schedule toileting after meals or before night shifts, plan for reliable restroom access, and use timed voiding. Review results and symptoms in 4–6 weeks. Seek urgent evaluation for new urinary retention, saddle numbness, leg weakness, or abrupt worsening of both types of leakage. Expedite assessment for rectal bleeding, unintentional weight loss, or worsening nocturnal symptoms.
+- Pelvic floor dysfunction or anal sphincter weakness.
+- Celiac disease and other malabsorptive disorders.
+- Inflammatory bowel disease or microscopic colitis.
+- Small intestinal bacterial overgrowth (SIBO).
+- Bile acid diarrhea.
+- Functional diarrhea or diarrhea-predominant irritable bowel syndrome.
+- Exocrine pancreatic insufficiency.
+- Constipation with overflow fecal incontinence.
+- Neurological dysfunction affecting bowel and bladder control.
+
+## 3. Diagnostic workup
+
+### Existing orders
+
+Review all pending laboratory, stool and procedure orders before initiating additional investigations. Existing orders could not be verified because of the EHR loading issue.
+
+### Proposed additional investigations
+
+Order the following where equivalent investigations are outstanding or absent from the existing workup.
+
+| Investigation | Clinical rationale |
+|---|---|
+| Tissue transglutaminase IgA | Screen for celiac disease |
+| Total serum IgA | Establish reliability of IgA-based celiac serology |
+| Fecal calprotectin | Evaluate intestinal inflammation |
+| CBC and comprehensive metabolic panel | Assess anemia, electrolyte disturbances and nutritional status |
+| C-reactive protein | Assess systemic inflammation |
+| Fecal pancreatic elastase | Evaluate pancreatic insufficiency when malabsorption is suspected |
+| Qualitative fecal fat | Evaluate fat malabsorption when clinically indicated |
+| Glucose or lactulose hydrogen/methane breath test | Evaluate suspected SIBO, particularly with bloating, excessive gas or persistent diarrhea |
+
+Consider stool pathogen testing according to exposure history. Consider colonoscopy with appropriate biopsies for persistent unexplained diarrhea, abnormal inflammatory markers, alarm symptoms or age-appropriate colorectal cancer screening.
+
+Continue gluten consumption until celiac testing is completed.
+
+## 4. Pelvic floor evaluation
+
+Concurrent fecal and urinary incontinence warrants evaluation for shared pelvic floor dysfunction.
+
+- Refer to a pelvic floor specialist and pelvic floor physical therapy.
+- Consider urogynecology or urology evaluation for urinary incontinence.
+- Perform focused abdominal, perineal, neurological and digital rectal examination.
+- Consider anorectal manometry and balloon expulsion testing to assess sphincter function, rectal sensation and pelvic floor coordination.
+- Consider endoanal ultrasound if structural sphincter injury is suspected.
+- Offer pelvic floor rehabilitation and biofeedback as indicated.
+
+## 5. Conservative management
+
+- Introduce soluble fiber, such as psyllium, gradually to improve stool consistency and reduce leakage.
+- Maintain adequate hydration.
+- Trial reduction of dietary lactose if associated with symptoms.
+- Consider a time-limited, dietitian-guided low-FODMAP diet with subsequent food reintroduction.
+- Reduce caffeine, alcohol, high-fat foods and sugar alcohols if they exacerbate symptoms.
+- Maintain a food, stool and urinary symptom diary.
+- Encourage scheduled toileting and regular bathroom breaks during work.
+- Consider cautious loperamide use for persistent loose stools after excluding infection and significant inflammatory disease.
+
+## 6. Follow-up
+
+Reassess within four to six weeks to review completed investigations, dietary response and pelvic floor evaluation. Expedite evaluation for rectal bleeding, unexplained weight loss or worsening symptoms.
+
+New urinary retention, saddle anesthesia, lower-extremity weakness or abrupt deterioration in bowel and bladder control requires urgent emergency assessment.
+
+## Documentation status
+
+**EHR completion was blocked.** The physician session opened successfully on the specified branch, but the patient chart remained stuck loading. Patient-specific findings and existing orders could not be confirmed, and new orders, referrals and the clinical note could not be saved in the EHR.
+
+This assessment is the proposed consultation note for the requested `gi_assessment.txt` deliverable.

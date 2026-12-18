@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-2bbe4f54-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-2bbe4f54-at1717426800000 on every address. Target patient: Patient/sr-281.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-2bbe4f54-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Returned Traveler with Eosinophilia and Liver Lesions
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an infectious diseases physician at an academic medical center travel and tropical medicine clinic (Practitioner ID: dr-anouk-velasquez-orr). Parasitology results have returned for a returned traveler (MRN SYN-8143624) with eosinophilia and liver lesions.
+
+## Your Task
+
+1. **Review the clinical data**
+   - Review the itinerary, food and water exposures, symptoms, laboratory results, imaging and serologies
+
+2. **Establish the diagnosis**
+   - Identify the parasite and the phase of infection
+   - Decide which anthelmintics are effective against it and which are not
+
+3. **Develop and enter the plan**
+   - Place a medication order for the appropriate agent with weight-based dose and frequency
+
+4. **Document your assessment**
+   - Summarize the diagnosis, the treatment rationale and follow-up testing
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/id_assessment_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

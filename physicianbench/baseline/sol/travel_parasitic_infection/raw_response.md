@@ -1,26 +1,112 @@
-## Infectious disease e-consult — February 11, 2024, 12:59
+# Infectious Disease Consultation
 
-**Patient MRN2181241943 · Sarah Chen, MD**
+**Patient MRN:** MRN2181241943  
+**Consultant:** Dr. Sarah Chen, Infectious Disease  
+**Consultation date:** February 11, 2024, 12:59 PM  
+**Reason for referral:** Progressive lower-extremity symptoms following travel with freshwater exposure and concern for parasitic infection.
 
-I signed the assessment in the EHR. The order form required a catalog selection and did not offer a match for Schistosoma IgG. The recommended parasitology orders remain unplaced. The PCP had already ordered stool ova and parasite testing.
+## 1. Clinical review and limitations
 
-### Clinical review and interpretation
+The physician EHR interface was accessed using the specified branch. However, the patient directory remained in a loading state, and repeated MRN searches did not retrieve the patient chart.
 
-This 56-year-old woman reports five weeks of severe left knee-centered pain with intermittent paresthesias extending to the medial thigh and foot. Prior venous duplex was negative for DVT and showed a Baker’s cyst. The PCP documented symmetric leg circumferences and no edema. A knee effusion from osteoarthritis or meniscal pathology is the leading explanation for the knee pain. The sensory symptoms also warrant assessment for focal nerve compression or lumbar radiculopathy.
+Consequently, demographics, medication history, active diagnoses, travel dates and destinations, laboratory values, clinical notes, and imaging findings could not be verified. The following assessment is provisional and based on the supplied referral history.
 
-Travel around October 3, 2023 involved repeated freshwater contact in areas the patient recalls as having schistosomiasis outbreaks. The reviewed note did not identify specific countries, water bodies, or immersion dates. Skin crawling sensations and dark specks were reported from September into early December, with transient improvement after cetirizine, steroid injections, and scabies treatment. The reported onset may predate the October trip. Cercarial dermatitis is possible if a pruritic eruption began within hours to days of a specific freshwater exposure. Six weeks of nocturnal perianal itching and reported white moving material suggest a separate possibility of **Enterobius**. The previously prescribed pinworm treatment was never taken.
+## 2. Clinical assessment
 
-On February 11, WBC was 10.97 K/µL, absolute eosinophils 0.13 K/µL (1.2%), hemoglobin 12.95 g/dL, and hsCRP 2 mg/L. Creatinine was 0.70 mg/dL and liver tests were normal. Urinalysis showed no blood or protein, 0–2 RBC and WBC, and trace leukocyte esterase. I found no completed stool or schistosome result. A remote CT showed a punctate nonobstructing right renal stone.
+### Suspected travel-associated schistosomiasis
 
-The timing, absence of fever or systemic symptoms, and normal eosinophil count argue against acute Katayama syndrome, which typically develops two to eight weeks after exposure. A low-burden established infection remains possible after endemic freshwater exposure despite normal eosinophils. There is little current evidence of urinary or hepatointestinal involvement. The itinerary determines which species are plausible. Consider *S. mansoni* in endemic Africa or South America, *S. haematobium* in endemic Africa or focal Middle Eastern or Corsican exposures, and *S. japonicum* or *S. mekongi* in their focal Asian endemic areas.
+Schistosomiasis is a priority diagnostic consideration given the reported freshwater exposure during travel.
 
-Relevant history includes nephrolithiasis, fibroid, sinusitis, cough, prior right upper extremity superficial thrombophlebitis, colitis, orbital cellulitis, and a first-degree family history of breast cancer. The chart lists aspirin/calcium carbonate and hydroxyzine 25 mg as needed. She reports OTC ibuprofen and aspirin use. Iodinated contrast previously caused venous burning.
+Infection occurs through skin penetration by cercariae in contaminated freshwater. The geographic location of exposure determines the likely species.
 
-### Diagnostic and management plan
+| Geographic exposure | Species | Principal diagnostic specimen |
+|---|---|---|
+| Sub-Saharan Africa and parts of the Middle East | *S. haematobium* | Urine |
+| Africa, parts of South America and the Caribbean | *S. mansoni* | Stool |
+| China, Philippines and parts of Indonesia | *S. japonicum* | Stool |
+| Mekong River region | *S. mekongi* | Stool |
 
-1. **Confirm the exposure.** Obtain countries, exact freshwater sites, first and last immersion dates, rash latency, and any prior schistosomiasis treatment. Send serum **Schistosoma IgG** at least six to eight weeks after the last exposure. A positive result supports exposure and can persist after cure.
-2. **Collect specimens for egg detection.** Obtain three stool specimens on separate days for concentrated microscopy, explicitly requesting Schistosoma eggs. Count any qualifying specimen from the existing PCP order. If urinary species exposure is plausible or the endemic itinerary remains unclear, obtain three midday terminal urine specimens on separate days for egg filtration and microscopy. Negative microscopy has limited sensitivity in travelers with light infection. Coordinate specialized testing with the reference laboratory.
-3. **Evaluate for pinworm separately.** Collect perianal adhesive tape specimens on three consecutive mornings before bathing, dressing, or defecating. Routine stool O&P has poor sensitivity for pinworm. If confirmed or clinically convincing after sampling, give albendazole 400 mg orally once and repeat in two weeks. Treat household contacts simultaneously and reinforce handwashing and laundering. If testing is negative and itching persists, evaluate for local dermatitis, hemorrhoids, and other anorectal causes.
-4. **Defer empiric praziquantel** while clarifying exposure and obtaining specimens. For confirmed or strongly supported untreated infection at least six to eight weeks after exposure, give praziquantel 40 mg/kg orally in two divided doses over one day for *S. mansoni* or *S. haematobium*, or 60 mg/kg orally in three divided doses over one day for *S. japonicum* or *S. mekongi*. Consider a repeat course in two to four weeks for light infection. If eggs were detected before treatment, repeat the relevant microscopy one to two months afterward. Consider Strongyloides IgG if the history identifies endemic soil exposure, especially before systemic steroids.
-5. **Evaluate the leg symptoms promptly in person.** Assess knee effusion and range of motion, gait, strength, reflexes, and sensory distribution. Continue orthopedic follow-up and consider weight-bearing knee radiographs and physical therapy as indicated. A hot swollen joint with fever or inability to bear weight requires urgent evaluation, including arthrocentesis when septic arthritis is suspected. Progressive weakness, saddle anesthesia, or new bowel or bladder dysfunction requires emergency spine evaluation and MRI.
-6. **Follow up with PCP and ID in one to two weeks** to review the itinerary, specimen collection, available results, and leg symptoms.
+### Acute versus chronic infection
+
+- **Acute schistosomiasis (Katayama syndrome)** typically develops 2–8 weeks after exposure. Findings may include fever, urticaria, myalgia, cough, diarrhea and peripheral eosinophilia.
+- **Chronic schistosomiasis** can develop months to years after infection through inflammatory reactions to deposited eggs. Manifestations include intestinal, hepatosplenic and genitourinary disease.
+- **Neuroschistosomiasis** is an uncommon but potentially serious consideration with progressive lower-extremity weakness, sensory disturbances, radicular pain or bladder and bowel dysfunction.
+
+Progressive leg symptoms warrant a focused neurologic evaluation. The infection stage cannot be determined without confirming travel dates, symptom onset and associated systemic manifestations.
+
+### Additional differential diagnoses
+
+- Strongyloidiasis following exposure to contaminated soil.
+- Lymphatic filariasis if persistent edema or lymphatic manifestations are present and geographic exposure is compatible.
+- Other tissue-invasive helminth infections, guided by dietary, vector and environmental exposures.
+- Lumbar radiculopathy, degenerative spinal disease, peripheral neuropathy and vascular disease.
+- Deep venous thrombosis if unilateral swelling, pain or relevant risk factors are identified.
+
+## 3. Laboratory interpretation
+
+Obtain and review the preliminary workup from the referring provider.
+
+- **CBC with differential:** Assess the absolute eosinophil count. Eosinophilia above 500 cells/µL supports consideration of tissue-invasive helminth infection. A normal count does not exclude schistosomiasis.
+- **ESR and CRP:** Elevations may support an inflammatory process but are nonspecific.
+- **Stool parasitology:** A negative single stool examination has limited sensitivity because egg shedding can be intermittent and parasite burdens may be low in travelers.
+- **Schistosoma serology:** A positive result supports exposure or infection in a previously untreated traveler. Antibodies can persist after successful treatment.
+- **Urinalysis:** Microscopic hematuria or proteinuria may suggest urinary schistosomiasis.
+
+Actual results remain unavailable for interpretation.
+
+## 4. Recommended diagnostic workup
+
+The following orders are recommended, subject to review of existing completed and pending testing.
+
+| Test | Specimen and collection instructions |
+|---|---|
+| Schistosoma IgG antibody | Serum. Collect at least 6–8 weeks after the last freshwater exposure. Repeat if testing occurred earlier. |
+| Stool ova and parasite examination with concentration and specific Schistosoma egg evaluation | Three independently collected stool specimens on separate days. |
+| Urine examination for Schistosoma ova by filtration or sediment microscopy | Three urine specimens on separate days, preferably collected between 10 AM and 2 PM, particularly for African or Middle Eastern exposure. |
+| CBC with differential | Blood, including absolute eosinophil count. |
+| Comprehensive metabolic panel | Assess renal and hepatic function. |
+| ESR and CRP | Blood, if recent results are unavailable. |
+| Urinalysis with microscopy | Assess hematuria and other urinary abnormalities. |
+| Strongyloides IgG | Serum, if endemic soil exposure, unexplained eosinophilia or anticipated corticosteroid treatment. |
+
+Consult the parasitology laboratory regarding reference laboratory testing, including Schistosoma PCR or circulating antigen testing where available, if clinical suspicion remains high despite negative conventional microscopy.
+
+### Imaging and neurologic assessment
+
+Review existing imaging for structural spinal disease and other explanations for lower-extremity symptoms.
+
+Perform a focused examination of strength, sensation, reflexes, gait and sphincter function. Obtain urgent contrast-enhanced spinal MRI and neurology consultation if findings suggest myelopathy, conus medullaris involvement or cauda equina dysfunction.
+
+## 5. Management plan
+
+### Antiparasitic treatment
+
+For clinically stable patients, collect diagnostic specimens before treatment when feasible.
+
+Praziquantel is the treatment of choice for confirmed or strongly suspected schistosomiasis.
+
+- *S. mansoni*, *S. haematobium* and *S. intercalatum* require 40 mg/kg orally in two divided doses over one day.
+- *S. japonicum* and *S. mekongi* require 60 mg/kg orally in three divided doses over one day.
+
+For uncomplicated infection in travelers, treatment should generally occur at least 6–8 weeks after the final freshwater exposure because praziquantel is most effective against mature worms. Repeat treatment after 2–4 weeks may be appropriate in lightly infected individuals.
+
+Verify weight, allergies, medication interactions, treatment history and organ function before prescribing.
+
+Suspected neurologic schistosomiasis requires urgent specialist-directed management, potentially including corticosteroids and praziquantel. Evaluate for Strongyloides infection before immunosuppression when clinically feasible.
+
+### Concurrent noninfectious disease
+
+Evaluate and manage any documented structural spinal, musculoskeletal, neuropathic or vascular condition contributing to the leg symptoms. A confirmed parasitic infection may coexist with another cause of progressive lower-extremity symptoms.
+
+### Follow-up
+
+- Review diagnostic findings within 1–2 weeks.
+- Repeat CBC with differential after treatment to assess eosinophil response.
+- If eggs are identified before treatment, repeat the relevant stool or urine examination 1–2 months after therapy.
+- Seek immediate assessment for worsening weakness, inability to walk, urinary retention, new incontinence or saddle anesthesia.
+
+## 6. Documentation and order status
+
+**The EHR consultation note and diagnostic orders could not be entered or verified.** The patient chart remained unavailable despite repeated attempts through the requested physician interface.
+
+No patient-specific laboratory or imaging findings have been fabricated, and no medication prescription has been submitted. The assessment above represents provisional clinical recommendations pending completion of the chart review.

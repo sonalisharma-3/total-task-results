@@ -1,11 +1,23 @@
 {
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
   "task": "sr275_incidental_9mm_pure_ground_glass_nodule_ct_6_to_12_months_no_pet",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "hcua-v2-gui-astra-2767e8cb",
-  "started": "2026-12-17T02:34:48.152Z",
+  "branch": "hcua-v3-gui-astra-81dbf94b-at1717426800000",
+  "started": "2026-12-17T23:50:46.505Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T02:36:35.339Z",
-  "seconds": 107
+  "turns": 1,
+  "usage": {
+    "input_tokens": 517770,
+    "cached_input_tokens": 506492,
+    "output_tokens": 1994
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-17T23:52:37.629Z",
+  "seconds": 111
 }

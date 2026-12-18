@@ -1,11 +1,23 @@
 {
+  "at": 1703783460000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "aortic_aneurysm_cad",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-c8d04362",
-  "started": "2026-12-17T03:22:29.069Z",
+  "branch": "pb-v3-gui-sol-6434ce4b-at1703783460000",
+  "started": "2026-12-17T23:56:17.475Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:24:01.267Z",
-  "seconds": 92
+  "turns": 1,
+  "usage": {
+    "input_tokens": 337787,
+    "cached_input_tokens": 318962,
+    "output_tokens": 2378
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T00:00:08.534Z",
+  "seconds": 231
 }

@@ -1,25 +1,150 @@
 # Adrenal incidentaloma assessment and management plan
 
-**Patient MRN6756332150 · March 11, 2024, 23:20 · Gabriel Ingram, MD**
+**Patient:** MRN6756332150  
+**Date:** March 11, 2024, 23:20  
+**Consulting endocrinologist:** Gabriel Ingram, MD  
+**Practitioner ID:** dr-gabriel-ingram
 
-I signed the endocrinology assessment in the EHR and placed a repeat comprehensive metabolic panel (CMP). The order interface required a catalog match and rejected the cortisol entry. The hormonal studies and dexamethasone prescription remain unplaced, and the dedicated adrenal imaging remains unordered and unscheduled.
+## Clinical assessment
 
-## Assessment
+72-year-old male with an incidentally identified left adrenal nodule, coded in the medical record as a left adrenal adenoma (D35.02).
 
-The December 18, 2023 noncontrast chest CT report, reproduced in the January 21 follow-up note, describes a **1.4 cm left adrenal lesion** labeled an adenoma (series 5, image 365). The history mentions a prior lesion of the same size. The radiologist had no prior study for direct comparison, and the report provides neither unenhanced attenuation nor a description of homogeneity. The small size favors a benign adenoma. Imaging phenotype, stability, and hormonal function remain unconfirmed.
+Relevant comorbidities include:
 
-The patient was 72 at the time of review. Hypertension was controlled at home and measured **123/63 mmHg** in clinic on January 21 while taking amlodipine 2.5 mg and irbesartan 75 mg. He has a history of palpitations and SVT and denied palpitations or chest pain at that visit. Other relevant findings include dyslipidemia, mild coronary and aortic calcification, and prediabetes with A1c **6.2%**. Other listed medications are atorvastatin 10 mg, ezetimibe 10 mg, montelukast 10 mg, and zolpidem 5 mg.
+- Essential hypertension.
+- Supraventricular tachycardia and palpitations.
+- Prediabetes.
+- Hyperlipidemia.
+- Pulmonary nodule.
+- Benign prostatic hyperplasia.
 
-January 5 structured results show sodium 136.85, potassium 4.48, chloride 98.16, and CO₂ 28.42 mmol/L, BUN 18.08 mg/dL, creatinine 0.74 mg/dL, eGFR 97 mL/min/1.73 m², glucose 84.55 mg/dL, and calcium 10.5 mg/dL. The January 21 note quotes potassium 4.4, creatinine 0.73, calcium 10.1, and albumin 4.4. Both sources show normal potassium and preserved renal function. The repeat CMP will verify potassium, calcium with albumin, and renal function.
+### Imaging
 
-## Hormonal evaluation
+The chart lists an imaging procedure dated March 2, 2024, and an endocrinology e-consult dated March 11, 2024. The radiology review section returned no reports. Consequently, lesion size, unenhanced attenuation, homogeneity, enhancement characteristics and interval growth remain unverified.
 
-1. **Screen for autonomous cortisol secretion with a 1 mg overnight dexamethasone suppression test.** Review glucocorticoid exposure and relevant drug interactions before testing. Take dexamethasone 1 mg orally at **11 PM** and draw serum cortisol at **8 AM** the next morning. A cortisol of **1.8 µg/dL or lower** indicates adequate suppression. If higher, review adherence and confounders, repeat with a concurrent dexamethasone level if available, and check a separate baseline morning ACTH to establish ACTH independence. If mild autonomous cortisol secretion persists, reassess BP, glycemia, and bone health and individualize any surgical discussion.
-2. **Screen for pheochromocytoma with plasma free fractionated metanephrines.** Unenhanced attenuation is undocumented, and the history of palpitations and SVT adds clinical reason to screen. Draw fasting when well, after 20–30 minutes of quiet supine rest, using supine reference intervals. Avoid caffeine, nicotine, and strenuous exercise beforehand and review interfering medications. Use a separate morning from the suppression test if practical. For borderline elevations, repeat under optimized conditions or confirm with 24-hour urinary fractionated metanephrines. Marked elevations warrant expedited endocrine evaluation and specialist-directed preoperative alpha blockade if surgery is planned. Exclude pheochromocytoma before any adrenal biopsy.
-3. **Screen for primary aldosteronism because of hypertension, even with normal potassium and controlled BP.** Draw paired morning aldosterone and renin for the aldosterone-to-renin ratio (ARR), with concurrent potassium. Maintain usual sodium intake without restriction, correct hypokalemia before sampling, and collect seated per laboratory protocol. Continue antihypertensives for the initial screen. Irbesartan can raise renin and lower the ARR, and amlodipine can also lower the ratio. Interpret absolute aldosterone and renin alongside the assay-specific ARR. If results are negative or equivocal and suspicion persists, repeat after a supervised medication adjustment if safe. A positive screen warrants endocrine review for confirmation and, if surgery is considered, subtype evaluation with adrenal venous sampling as appropriate.
+A benign adrenal adenoma is a leading consideration. Dedicated adrenal imaging and biochemical evaluation are warranted to establish its characteristics and functional status.
 
-## Imaging and follow-up
+### Blood pressure and medications
 
-Retrieve prior CT images and ask radiology to assess homogeneity, unenhanced attenuation, and interval change. Arrange a **dedicated adrenal CT within 1–2 months, April–May 2024**, beginning with an unenhanced phase and adding washout phases if needed per radiology. Chemical-shift MRI is an alternative if CT is unsuitable. Review imaging and hormonal results in **6–8 weeks**.
+| Date | Blood pressure |
+|---|---:|
+| January 21, 2024 | 124/60 mmHg |
+| January 21, 2024 | 145/69 mmHg |
+| December 4, 2023 | 134/69 mmHg |
 
-A homogeneous lesion measuring **10 HU or less** with a negative hormonal evaluation needs no further adrenal imaging. Repeat hormonal testing if new endocrine features emerge or hypertension or glycemia worsens. If the lesion remains indeterminate and surveillance is selected, repeat CT or MRI in **6–12 months**. Suspicious imaging features or growth of **more than 20% and at least 5 mm** warrant multidisciplinary adrenal review.
+Blood pressure is reasonably controlled on two antihypertensive agents.
+
+Current medications:
+
+- Amlodipine 2.5 mg daily.
+- Irbesartan 75 mg nightly.
+- Atorvastatin 10 mg nightly.
+- Ezetimibe 10 mg daily.
+- Montelukast 10 mg daily.
+- Zolpidem 5 mg nightly as needed.
+
+Irbesartan may increase plasma renin activity and reduce the aldosterone-to-renin ratio, potentially producing a false-negative screen for primary aldosteronism.
+
+## Recommended hormonal evaluation
+
+### 1. Autonomous cortisol secretion
+
+Perform a **1 mg overnight dexamethasone suppression test**. Hypertension and prediabetes increase the clinical relevance of possible autonomous cortisol secretion.
+
+Patient instructions:
+
+- Take dexamethasone 1 mg orally at 11 PM.
+- Obtain serum cortisol between 8 and 9 AM the following morning.
+- Review glucocorticoid exposure and medications that may alter dexamethasone metabolism before testing.
+
+Interpretation:
+
+- Cortisol ≤1.8 µg/dL indicates adequate suppression.
+- Cortisol >1.8 µg/dL warrants further evaluation for mild autonomous cortisol secretion or overt hypercortisolism, depending on clinical findings.
+
+If abnormal, repeat testing as appropriate and measure morning ACTH to establish ACTH independence. Consider measuring serum dexamethasone concurrently to confirm adequate exposure.
+
+### 2. Pheochromocytoma screening
+
+Obtain **plasma free fractionated metanephrines** or 24-hour urinary fractionated metanephrines.
+
+Screening is appropriate because the adrenal attenuation is unknown and the patient has hypertension, palpitations and supraventricular tachycardia.
+
+Patient instructions for plasma testing:
+
+- Avoid strenuous exercise, caffeine and nicotine before collection.
+- Rest quietly in a supine position for at least 20–30 minutes before blood sampling.
+- Review medications and acute illnesses that could interfere with results.
+
+Repeat borderline elevations under standardized conditions. Markedly elevated results require expedited endocrine evaluation for pheochromocytoma.
+
+### 3. Primary aldosteronism screening
+
+Obtain:
+
+- Plasma aldosterone concentration.
+- Plasma renin activity or direct renin concentration.
+- Aldosterone-to-renin ratio.
+- Serum potassium.
+
+Hypertension in a patient with an adrenal incidentaloma is an indication for screening, even when blood pressure is controlled.
+
+Patient instructions:
+
+- Maintain usual dietary sodium intake.
+- Correct hypokalemia before testing.
+- Collect morning blood after being upright for approximately two hours and seated for 5–15 minutes.
+- Continue antihypertensive therapy pending supervised medication review.
+
+Interpret the ratio alongside absolute aldosterone and renin values. If results are negative or equivocal while taking irbesartan, consider repeat testing following a medically supervised medication adjustment.
+
+If screening is positive, arrange confirmatory evaluation as appropriate. If surgery is contemplated, adrenal venous sampling will generally be required to establish lateralization.
+
+### 4. Metabolic assessment
+
+Obtain or review:
+
+- Sodium, potassium, chloride and bicarbonate.
+- Creatinine, eGFR and BUN.
+- Serum glucose.
+- Hemoglobin A1c.
+- Other comprehensive metabolic panel components.
+
+Existing laboratory values were not verified in the EHR. Renal function and electrolyte status require confirmation.
+
+## Follow-up imaging
+
+Arrange **dedicated adrenal-protocol CT of the abdomen without and with intravenous contrast within 4–8 weeks**, approximately April–May 2024.
+
+Request documentation of:
+
+- Maximum lesion diameter.
+- Laterality.
+- Unenhanced Hounsfield units.
+- Homogeneity and margins.
+- Contrast enhancement and delayed washout, if applicable.
+- Comparison with previous imaging.
+- Features suspicious for malignancy.
+
+Confirm renal function before contrast administration. Chemical-shift adrenal MRI is an alternative when iodinated contrast is unsuitable.
+
+## Contingency management
+
+- **Homogeneous mass with unenhanced attenuation ≤10 HU and normal hormonal evaluation:** Consistent with a benign, nonfunctioning adenoma. Additional routine imaging is generally unnecessary.
+- **Indeterminate lesion:** Review with adrenal radiology and consider additional characterization or surveillance imaging in 6–12 months.
+- **Suspicious lesion, significant growth, or mass ≥4 cm with heterogeneous appearance or attenuation >20 HU:** Expedite multidisciplinary endocrine and surgical evaluation. Growth exceeding 20% and at least 5 mm warrants reassessment.
+- **Pheochromocytoma:** Arrange specialist surgical evaluation and appropriate preoperative alpha-adrenergic blockade.
+- **Autonomous cortisol secretion:** Assess associated cardiovascular and metabolic morbidity and individualize treatment, including consideration of adrenalectomy.
+- **Primary aldosteronism:** Confirm the diagnosis and determine suitability for unilateral adrenalectomy or mineralocorticoid receptor antagonist therapy.
+
+Avoid adrenal biopsy until pheochromocytoma has been excluded.
+
+## Follow-up
+
+Endocrinology follow-up within 4–8 weeks to review biochemical testing and dedicated adrenal imaging. Monitor home blood pressure, glycemic control and symptoms of catecholamine excess.
+
+## EHR completion status
+
+The correct patient chart was accessed using the requested branch and physician role. Diagnoses, recorded blood pressures and active medications were reviewed.
+
+**The clinical workflow remains incomplete.** The radiology report and laboratory values were not retrieved, and diagnostic orders and the assessment note were not successfully entered into the EHR. The management plan above records the proposed investigations and clinical rationale.

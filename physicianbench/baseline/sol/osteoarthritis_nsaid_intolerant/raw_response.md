@@ -1,15 +1,130 @@
-I signed the treatment plan in the EHR for **MRN6241752544**. The prescribing interface required a selectable formulary entry and returned none for prednisone, so the prescription was not placed. Colchicine was deferred for medication and renal safety review.
+# Treatment Plan – Bilateral Knee Osteoarthritis
 
-## Clinical assessment — November 26, 2021, 17:15 UTC
+**Patient:** MRN6241752544  
+**Date:** November 26, 2021, 17:15 UTC  
+**Physician:** Dr. Oscar Monroe  
+**Practitioner ID:** dr-oscar-monroe
 
-This 84-year-old woman has disabling bilateral knee osteoarthritis, worse on the right, with crepitus, markedly reduced flexion and walker dependence. Acetaminophen, tramadol 50 mg three times daily and prior intra-articular corticosteroid injections provided inadequate relief. July 2019 radiographs showed moderate left knee OA with chondrocalcinosis, moderate-to-severe right knee OA greatest in the lateral compartment, bilateral osteopenia and vascular calcification. Chondrocalcinosis raises the possibility of superimposed calcium pyrophosphate deposition disease (CPPD). The marked loss of right knee flexion could reflect an effusion from OA or CPPD. Crystal arthritis remains unconfirmed.
+## Clinical assessment
 
-Avoid systemic NSAIDs given coronary artery disease with prior CABG, hypertension, rivaroxaban for atrial fibrillation and reduced renal reserve. On May 3, 2021, creatinine was 0.92 mg/dL and eGFR was 58 mL/min/1.73 m². The structured allergy list was blank. Verify allergies and reconcile the active medication list before starting therapy.
+The patient is an 84-year-old woman with advanced bilateral knee osteoarthritis (M17.0) and debilitating chronic joint pain. Her recent examination demonstrated markedly reduced active and passive range of motion, particularly right knee flexion.
+
+Previous treatments have provided inadequate relief.
+
+- Tramadol 50 mg three times daily (15 MME/day).
+- Over-the-counter acetaminophen.
+- Intra-articular corticosteroid injections.
+
+The November 24 treatment plan included topical diclofenac, capsaicin cream, duloxetine 60 mg daily, discontinuation of tramadol, and initiation of hydrocodone-acetaminophen 5/325 mg twice daily as needed.
+
+Relevant comorbidities include paroxysmal atrial fibrillation requiring anticoagulation, cardiovascular disease, hypertension, peripheral neuropathy, pulmonary emphysema, obstructive sleep apnea on CPAP, and hyperlipidemia.
+
+Oral NSAIDs should be avoided because of cardiovascular, bleeding, and renal risks.
+
+## Clinical findings
+
+| Parameter | Result |
+|---|---:|
+| Blood pressure, November 23 | 120/80 mmHg |
+| Temperature, November 23 | 98.45°F |
+| Serum creatinine, May 3 | 0.92 mg/dL |
+| Reported eGFR | 58–67 mL/min/1.73 m² |
+| BUN | 13.61 mg/dL |
+| Serum glucose | 99.01 mg/dL |
+
+Renal function is mildly reduced. Repeat renal function testing is appropriate before initiating medications with significant renal clearance or toxicity.
+
+The allergy record is incomplete and should be verified.
+
+### Imaging interpretation and possible CPPD
+
+The 2019 knee radiographs demonstrate calcium pyrophosphate deposition according to the rheumatology consultation. This raises suspicion for concomitant calcium pyrophosphate deposition disease (CPPD) contributing to otherwise advanced degenerative osteoarthritis.
+
+Restricted right knee flexion may indicate an effusion caused by crystal-associated inflammation or degenerative changes. Synovial fluid examination would help establish the diagnosis.
 
 ## Management plan
 
-- **Prednisone trial.** The finalized November 25 rheumatology e-consult supports prednisone **5 mg orally each morning with food for 14 days**, then stop without taper or refill. Confirm there is no active infection or acutely hot, swollen joint before starting. Prediabetes, hypertension, glaucoma, osteopenia and recurrent UTIs favor limiting exposure. Avoid chronic prednisone or dose escalation. The consultant advised against prolonged doses above 10 mg/day.
-- **Monitoring and follow-up.** Reassess in two weeks for improvement in pain, flexion, walking and daily activities. Monitor glucose, blood pressure, edema, sleep and mood, visual symptoms, infection and bleeding. Fever, a hot swollen joint, new inability to bear weight, black stools or vomiting blood warrant urgent evaluation.
-- **Existing pain and mobility measures.** Continue topical diclofenac if tolerated, capsaicin and duloxetine 60 mg daily. Use existing hydrocodone/acetaminophen 5/325 mg up to twice daily as needed only if it improves function. Avoid tramadol overlap, excess acetaminophen and sedatives. Monitor sedation, falls and respiratory depression given gait instability, OSA and emphysema. Continue walker use, home health support, fall precautions and gentle range-of-motion exercises.
-- **If relief is inadequate.** Reexamine the right knee for effusion. If present, arrange formal rheumatology evaluation for aspiration with cell count, crystal analysis, Gram stain and culture as clinically indicated. Consider intra-articular corticosteroid once infection is excluded. Coordinate periprocedural rivaroxaban management with the clinician performing the procedure.
-- **Colchicine contingency.** Rheumatology suggested 0.6 mg twice daily for 14 days if CPPD contributes, with discontinuation if there is no benefit. Before using it, update renal function, estimate creatinine clearance, review hepatic function given the history of fatty liver and drug-induced hepatotoxicity, and reconcile medications. Listed diltiazem can increase colchicine exposure, and atorvastatin adds myotoxicity risk. Obtain pharmacist or rheumatologist review of dose and suitability. If used, monitor for diarrhea, vomiting, muscle pain and weakness.
+### 1. Prednisone trial
+
+The finalized rheumatology e-consult of November 25 supports a short trial of low-dose oral prednisone.
+
+Given severe symptoms, inadequate response to conventional analgesics, and contraindications to oral NSAIDs, the patient is a reasonable candidate for this treatment.
+
+**Medication ordered in the EHR**
+
+| Prescription | Details |
+|---|---|
+| Medication | Prednisone 5 mg |
+| Route | Oral |
+| Frequency | Once daily in the morning with food |
+| Duration | 14 days |
+| Quantity | 14 tablets |
+| Refills | None |
+
+Discontinue after 14 days. A taper is generally unnecessary following this short, low-dose course.
+
+Avoid prolonged corticosteroid treatment exceeding 10 mg daily. Any extension requires reassessment of clinical benefit and adverse-effect risk.
+
+### 2. Monitoring and follow-up
+
+Reassess within two weeks, approximately December 10, 2021.
+
+Monitor:
+
+- Pain severity and analgesic requirements.
+- Knee range of motion, ambulation and activities of daily living.
+- Blood pressure and blood glucose.
+- Fluid retention, peripheral edema and worsening dyspnea.
+- Sleep disturbance, mood changes and confusion.
+- Infection, gastrointestinal discomfort and bleeding.
+
+Stop prednisone if there is significant intolerance or inadequate therapeutic benefit. If beneficial, reassess the risks of continued treatment, including osteoporosis, infection, hyperglycemia and ocular complications.
+
+### 3. Alternative treatment for suspected CPPD
+
+Rheumatology recommended considering **colchicine 0.6 mg orally twice daily for two weeks**, particularly if CPP crystal-associated inflammation contributes to the pain.
+
+This regimen requires additional safety review because:
+
+- Renal function is mildly impaired.
+- Diltiazem can increase colchicine exposure through CYP3A4 and P-glycoprotein inhibition.
+- Concurrent atorvastatin increases the risk of myopathy.
+- Advanced age increases susceptibility to medication toxicity.
+
+If prednisone is ineffective, repeat renal function testing and reconcile medications. Consult pharmacy or rheumatology regarding a reduced colchicine regimen, such as 0.6 mg once daily or lower, depending on renal function and drug interactions.
+
+If prescribed, reassess after two weeks and discontinue for inadequate benefit. Monitor for diarrhea, vomiting, muscle pain, weakness and hematologic toxicity.
+
+Colchicine is deferred pending this reassessment.
+
+### 4. Procedural management
+
+If significant pain, restricted motion or suspected effusion persists, initiate a formal rheumatology referral for:
+
+- Right knee arthrocentesis.
+- Synovial fluid cell count, crystal analysis, Gram stain and culture.
+- Intra-articular corticosteroid injection after infection has been excluded.
+
+Review anticoagulation and procedural bleeding considerations before intervention.
+
+Fever, acute joint warmth or swelling, rapidly worsening pain, or inability to bear weight warrants urgent evaluation.
+
+### 5. Supportive and existing pain management
+
+- Continue topical diclofenac and capsaicin as tolerated.
+- Continue duloxetine 60 mg daily.
+- Continue hydrocodone-acetaminophen 5/325 mg twice daily as needed under the existing controlled-substance agreement.
+- Avoid concurrent tramadol and hydrocodone.
+- Limit total acetaminophen from all sources to 3,000 mg daily.
+- Monitor sedation, constipation, falls and respiratory depression, particularly given OSA, emphysema and gabapentin exposure.
+- Maintain access to naloxone.
+- Continue home health support, appropriate physical therapy, assistive devices and fall-prevention measures.
+
+## EHR completion
+
+- Reviewed the patient’s chart, recent assessment, laboratory results and finalized rheumatology recommendation.
+- Ordered prednisone 5 mg orally daily for 14 days. The EHR confirmed placement in the pharmacy verification queue.
+- Saved and signed the clinical treatment plan note.
+- Documented colchicine and rheumatology procedural referral as conditional options if the initial treatment is insufficient.
+
+The imaging interpretation is based on the finalized specialist consultation. No new physical examination was performed during this chart review.

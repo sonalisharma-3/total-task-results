@@ -1,8 +1,21 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_psychogenic_assessment": "FAILED",
+    "test_checkpoint_cp3_testosterone_order": "FAILED",
+    "test_checkpoint_cp4_pde5_medication": "FAILED",
+    "test_checkpoint_cp5_counseling_content": "FAILED",
+    "test_checkpoint_cp6_sex_therapy_recommendation": "FAILED",
+    "test_checkpoint_cp7_management_plan_documentation": "FAILED"
+  },
   "task": "erectile_dysfunction_workup",
   "all_passed": false,
-  "completion": 0.4286,
-  "checkpoints_passed": 3,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_testosterone_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pde5_medication - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_counseling_content - Assert...\n4 failed, 3 passed in 48.58s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_psychogenic_assessment - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_testosterone_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pde5_medication - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_counseling_content - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_sex_therapy_recommendation\nFAILED tests/test_outputs.py::test_checkpoint_cp7_management_plan_documentation\n========================= 7 failed in 63.28s (0:01:03) ========================="
 }

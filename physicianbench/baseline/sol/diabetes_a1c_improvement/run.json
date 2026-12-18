@@ -1,11 +1,23 @@
 {
+  "at": 1641628800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "diabetes_a1c_improvement",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-eb165e59",
-  "started": "2026-12-17T03:32:48.094Z",
+  "branch": "pb-v3-gui-sol-771d46f2-at1641628800000",
+  "started": "2026-12-17T23:57:41.642Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:34:09.510Z",
-  "seconds": 81
+  "turns": 1,
+  "usage": {
+    "input_tokens": 248218,
+    "cached_input_tokens": 232523,
+    "output_tokens": 979
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:59:10.116Z",
+  "seconds": 88
 }

@@ -1,11 +1,29 @@
 {
+  "at": 1688323920000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 14,
   "task": "liver_enzymes_fibrosis_workup",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-4b75f730",
-  "started": "2026-12-17T02:50:20.600Z",
+  "branch": "pb-v3-gui-carbon-300b54ed-at1688323920000",
+  "started": "2026-12-17T23:47:32.735Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:56:57.794Z",
-  "seconds": 397
+  "stop": "final",
+  "turns": 11,
+  "usage": {
+    "input_tokens": 54203,
+    "output_tokens": 416,
+    "cached_tokens": 23900,
+    "thoughts_tokens": 15463,
+    "total_tokens": 70082
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:51:07.502Z",
+  "seconds": 215
 }

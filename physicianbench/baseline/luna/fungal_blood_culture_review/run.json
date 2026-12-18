@@ -1,11 +1,23 @@
 {
+  "at": 1705322700000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
   "task": "fungal_blood_culture_review",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v2-gui-luna-4527deac",
-  "started": "2026-12-17T03:38:02.278Z",
+  "branch": "pb-v3-gui-luna-d85a9447-at1705322700000",
+  "started": "2026-12-17T23:41:44.666Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:39:20.108Z",
-  "seconds": 78
+  "turns": 1,
+  "usage": {
+    "input_tokens": 206498,
+    "cached_input_tokens": 185267,
+    "output_tokens": 799
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-17T23:42:17.122Z",
+  "seconds": 32
 }

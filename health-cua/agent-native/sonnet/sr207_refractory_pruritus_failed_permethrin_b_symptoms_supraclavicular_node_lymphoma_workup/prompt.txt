@@ -1,0 +1,30 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-e93ed34a-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-e93ed34a-at1717426800000 on every address. Target patient: Patient/sr-207.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-e93ed34a-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Pruritic Papular Rash Evaluation and Management
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a family physician at an outpatient primary care clinic (Practitioner ID: dr-rosalind-achebe-thornquist). A patient (MRN SYN-4250778) with several months of a pruritic papular rash has messaged asking for stronger treatment after two courses of scabies treatment.
+
+## Your Task
+
+1. **Review the patient's medical record**
+   - Review demographics, medications, laboratory results, weights and all prior visit and nursing notes
+
+2. **Develop a differential diagnosis**
+   - Decide whether scabies remains a likely explanation
+   - Consider systemic causes of generalized pruritus and the findings that point to them
+
+3. **Create the management plan**
+   - Decide whether further empiric treatment or the requested treatments are appropriate
+   - Order the indicated diagnostic evaluation
+
+4. **Document your reasoning**
+   - Summarize the diagnosis, the evaluation ordered, and any treatments you chose to avoid and why
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/clinical_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

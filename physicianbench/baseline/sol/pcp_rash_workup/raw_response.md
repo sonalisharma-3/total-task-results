@@ -1,20 +1,84 @@
-## Outpatient rash evaluation — May 18, 2023, 07:00 UTC
+# Clinical Assessment and Treatment Plan
 
-**MRN7497220934 · Michael Torres, MD (`dr-michael-torres`)**
+**Encounter date:** May 18, 2023, 07:00 UTC  
+**Patient:** MRN7497220934  
+**Physician:** Dr. Michael Torres  
+**Chief complaint:** Rash on posterior neck and chest.
 
-The encounter note was signed in the EHR. The prescription remains unplaced because the EHR formulary search returned no matching topical steroid and the order form rejected free text.
+## History and record review
 
-### Assessment
+The patient is a 58-year-old woman, born July 7, 1964, presenting with localized inflammatory skin lesions.
 
-**Suspected localized contact dermatitis, allergic or irritant (L25.9).** The well-demarcated, erythematous, edematous plaques on the posterior neck and chest favor a contact pattern. Ask about new fragrances, hair products, jewelry, clothing, and detergents, and clarify onset, itch, and how long individual plaques last. Migratory plaques that resolve within 24 hours would favor urticaria. Vitals, mucosal findings, and exposure and medication timelines were unavailable.
+Relevant medical history includes bipolar I disorder, osteoporosis, hypertension, hyperlipidemia, chronic migraine, gastroesophageal reflux disease and overactive bladder. She has never smoked and reports alcohol use.
 
-The patient is a 58-year-old woman at the encounter date (DOB July 7, 1964). Chart history includes bipolar I disorder, osteoporosis, hypertension, dyslipidemia, migraine, GERD, overactive bladder, and shift-work sleep disorder. The allergy list has no entries. Verify allergies directly.
+**Medications reviewed**
 
-Reviewed medication entries for lamotrigine ER, armodafinil, bupropion XL, oxybutynin, olmesartan, amlodipine, rosuvastatin, pantoprazole, vitamin D, diclofenac, eletriptan, prochlorperazine, hydrocodone/acetaminophen, and respiratory treatment entries for azithromycin, albuterol, prednisone, and codeine/guaifenesin. Reconcile duplicate entries and confirm actual use, especially recent starts, restarts, or dose increases.
+The chart lists the following medications as active, including duplicate entries and previous acute-treatment prescriptions.
 
-### Management
+- Bupropion XL 300 mg and 150 mg
+- Lamotrigine ER 200 mg
+- Oxybutynin XL 15 mg
+- Amlodipine 5 mg
+- Olmesartan 40 mg
+- Rosuvastatin 5 mg
+- Pantoprazole 40 mg
+- Prochlorperazine 10 mg
+- Diclofenac 50 mg
+- Eletriptan 40 mg
+- Armodafinil 250 mg
+- Vitamin D3
+- Hydrocodone-acetaminophen 10/325 mg
+- Azithromycin, albuterol, prednisone and codeine-guaifenesin prescribed previously
 
-- **Assess for a drug eruption today.** Verify current lamotrigine and armodafinil use and examine for rash spread, skin pain, dusky lesions, blistering, fever, facial edema, and oral, ocular, or genital involvement. If either drug is current and the rash cannot clearly be attributed to another cause, arrange urgent assessment before the next dose and coordinate medication management with the prescriber.
-- **If the assessment supports localized contact dermatitis**, use hydrocortisone 2.5% cream in a thin layer on the affected posterior neck and chest twice daily for up to seven days. Stop sooner if clear. OTC hydrocortisone 1% cream is an alternative with the same instructions given the EHR ordering barrier. Avoid eyes, mucosa, broken skin, and occlusive dressings. Low potency is appropriate for the neck. The localized distribution favors topical therapy, and bipolar disorder, osteoporosis, and hypertension further weigh against systemic corticosteroids.
-- Remove suspected triggers and use cool compresses and a bland, fragrance-free emollient. Routine testing is unnecessary if the rash follows a typical course and improves. Reassess within one week, sooner if worsening or spreading. Consider dermatology referral and patch testing for persistent or recurrent disease.
-- Seek emergency care for breathing difficulty, tongue or throat swelling, or rash accompanied by fever, skin pain, blistering, peeling, or mucosal sores.
+Confirm actual current use, recent medication changes and completion of previous acute treatments.
+
+**Drug allergies:** No allergies documented in the EHR. Confirm directly with the patient.
+
+## Physical examination
+
+Well-demarcated, erythematous, edematous plaques involving the posterior neck and chest.
+
+Current vital signs, lesion duration, associated symptoms and potential contact exposures require confirmation.
+
+## Clinical assessment
+
+**Most likely diagnosis:** Localized allergic contact dermatitis, suspected (ICD-10-CM L23.9).
+
+The sharply demarcated, erythematous and edematous plaques suggest an inflammatory reaction to an external allergen. The distribution is consistent with possible exposure to fragrances, cosmetics, hair-care products, jewelry, clothing or detergents.
+
+The differential includes irritant contact dermatitis, urticaria, medication-induced eruption and other inflammatory dermatoses. Transient individual lesions resolving within 24 hours would favor urticaria.
+
+Lamotrigine and armodafinil warrant particular attention because of their association with potentially severe cutaneous adverse reactions. Establish medication initiation, interruption, restart and dose-change dates. Examine for mucosal involvement, blistering, skin tenderness, facial edema and systemic symptoms before proceeding with routine dermatitis treatment.
+
+## Treatment plan
+
+Provided the assessment confirms uncomplicated localized contact dermatitis:
+
+**Triamcinolone acetonide 0.025% cream**
+
+- Apply a thin layer topically to affected posterior neck and chest plaques twice daily for seven days.
+- Dispense 30 g.
+- Zero refills.
+- Discontinue once inflammation resolves.
+- Avoid the eyes, face, mucous membranes, broken skin and occlusive dressings.
+
+A lower-potency topical corticosteroid is appropriate given the involvement of the neck. Localized treatment also limits systemic corticosteroid exposure, which is particularly relevant given the patient's bipolar disorder, osteoporosis and hypertension.
+
+Additional measures include:
+
+- Discontinue suspected irritants and contact allergens.
+- Use fragrance-free skin-care products and bland emollients.
+- Apply cool compresses as needed.
+- Avoid scratching and excessive heat.
+
+Routine systemic corticosteroids and laboratory testing are unnecessary for uncomplicated localized contact dermatitis.
+
+## Follow-up
+
+Reassess within one week, or within 48–72 hours if symptoms worsen. If symptoms persist despite treatment and allergen avoidance, reconsider the diagnosis and consider dermatology referral and patch testing.
+
+Seek immediate medical evaluation for rapidly spreading rash, fever, skin pain, blistering, peeling, oral or ocular lesions, or facial swelling. Emergency evaluation is indicated for difficulty breathing or throat swelling. If medication hypersensitivity is suspected, urgently evaluate the implicated medication and determine appropriate discontinuation under medical supervision.
+
+## EHR completion status
+
+The patient’s demographics, medication list, relevant history and allergy status were reviewed successfully. The prescription interface was opened, but the medication order and clinical note were not submitted. The prescription above represents the proposed treatment plan.

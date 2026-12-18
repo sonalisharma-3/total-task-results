@@ -1,0 +1,54 @@
+{
+  "at": 1708416000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 20,
+  "task": "trd_refill_review",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-gui-fable-75dbf654-at1708416000000",
+  "started": "2026-12-17T23:40:30.666Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 124,
+  "cost_usd": 3.441296199999999,
+  "usage": {
+    "input_tokens": 124,
+    "cache_creation_input_tokens": 148398,
+    "cache_read_input_tokens": 5443791,
+    "output_tokens": 20969,
+    "output_tokens_details": {
+      "thinking_tokens": 3469
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4801,
+      "ephemeral_5m_input_tokens": 143597
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3002,
+        "cache_read_input_tokens": 151034,
+        "cache_creation_input_tokens": 3008,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 3008,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:44:53.604Z",
+  "seconds": 263
+}

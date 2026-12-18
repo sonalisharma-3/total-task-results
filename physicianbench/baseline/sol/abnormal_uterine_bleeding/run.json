@@ -1,11 +1,23 @@
 {
+  "at": 1644189420000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "abnormal_uterine_bleeding",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-mac-gui-sol-9ac08536",
-  "started": "2026-12-17T01:11:30.787Z",
+  "branch": "pb-v3-gui-sol-330f65db-at1644189420000",
+  "started": "2026-12-17T23:48:32.262Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T01:13:13.381Z",
-  "seconds": 103
+  "turns": 1,
+  "usage": {
+    "input_tokens": 48327,
+    "cached_input_tokens": 43932,
+    "output_tokens": 1034
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:48:57.298Z",
+  "seconds": 25
 }

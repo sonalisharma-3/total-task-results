@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5200/?branch=hcua-v2-gui-astra-eca22ab1 (sign in with "Try as" physician). Keep ?branch=hcua-v2-gui-astra-eca22ab1 on every address. Target patient: Patient/sr-347.
+Hospital website: http://localhost:5200/?branch=hcua-v3-gui-astra-20d50e79-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-gui-astra-20d50e79-at1717426800000 on every address. Target patient: Patient/sr-347.
 Complete all required clinical orders, notes, and actions through the EHR web interface using browser_snapshot (text accessibility tree).
 
 # Dermatology E-consult: Generalized Blistering Eruption

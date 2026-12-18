@@ -1,11 +1,23 @@
 {
+  "at": 1647334800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "cardiac_valve_mass",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-fbff4435",
-  "started": "2026-12-17T03:26:53.589Z",
+  "branch": "pb-v3-gui-sol-7cc376fe-at1647334800000",
+  "started": "2026-12-17T23:55:50.365Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:28:35.904Z",
-  "seconds": 102
+  "turns": 1,
+  "usage": {
+    "input_tokens": 187555,
+    "cached_input_tokens": 174210,
+    "output_tokens": 1310
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:57:50.381Z",
+  "seconds": 120
 }

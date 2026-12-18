@@ -1,11 +1,23 @@
 {
+  "at": 1694035320000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "thyroid_function_workup",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-26679156",
-  "started": "2026-12-17T04:13:11.006Z",
+  "branch": "pb-v3-gui-sol-d1137b12-at1694035320000",
+  "started": "2026-12-17T23:56:18.077Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T04:14:47.279Z",
-  "seconds": 96
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1810975,
+    "cached_input_tokens": 1750112,
+    "output_tokens": 4969
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:59:53.910Z",
+  "seconds": 216
 }

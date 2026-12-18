@@ -1,0 +1,54 @@
+{
+  "at": 1682987640000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "diabetes_in_cirrhosis",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-4d271ffa-at1682987640000",
+  "started": "2026-12-17T23:47:32.951Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 12,
+  "cost_usd": 0.141326,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 7197,
+    "cache_read_input_tokens": 100850,
+    "output_tokens": 3175,
+    "output_tokens_details": {
+      "thinking_tokens": 259
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7197,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2213,
+        "cache_read_input_tokens": 12530,
+        "cache_creation_input_tokens": 311,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 311
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-17T23:48:24.135Z",
+  "seconds": 51
+}

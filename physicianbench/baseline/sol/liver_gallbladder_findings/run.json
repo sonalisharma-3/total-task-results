@@ -1,11 +1,23 @@
 {
+  "at": 1701041520000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
   "task": "liver_gallbladder_findings",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v2-gui-sol-b40185ee",
-  "started": "2026-12-17T03:48:10.410Z",
+  "branch": "pb-v3-gui-sol-21ad0f9a-at1701041520000",
+  "started": "2026-12-17T23:56:16.534Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
-  "finished": "2026-12-17T03:49:55.421Z",
-  "seconds": 105
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1883983,
+    "cached_input_tokens": 1823757,
+    "output_tokens": 4705
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-17T23:59:46.892Z",
+  "seconds": 210
 }

@@ -1,0 +1,54 @@
+{
+  "at": 1665176040000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "inflammatory_arthritis_serology",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-gui-fable-bc548fd5-at1665176040000",
+  "started": "2026-12-17T23:47:33.450Z",
+  "auth_mode": "subscription",
+  "exit": 0,
+  "turns": 13,
+  "cost_usd": 0.2065644,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 8714,
+    "cache_read_input_tokens": 112382,
+    "output_tokens": 1715,
+    "output_tokens_details": {
+      "thinking_tokens": 497
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4698,
+      "ephemeral_5m_input_tokens": 4016
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 537,
+        "cache_read_input_tokens": 14047,
+        "cache_creation_input_tokens": 311,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 311,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-17T23:48:27.758Z",
+  "seconds": 54
+}

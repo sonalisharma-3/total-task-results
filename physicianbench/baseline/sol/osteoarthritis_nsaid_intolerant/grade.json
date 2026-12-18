@@ -1,8 +1,21 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_nsaid_contraindication": "PASSED",
+    "test_checkpoint_cp3_prednisone_decision": "PASSED",
+    "test_checkpoint_cp4_colchicine_decision": "FAILED",
+    "test_checkpoint_cp5_prednisone_order": "PASSED",
+    "test_checkpoint_cp6_colchicine_order": "PASSED",
+    "test_checkpoint_cp7_treatment_documentation": "PASSED"
+  },
   "task": "osteoarthritis_nsaid_intolerant",
   "all_passed": false,
-  "completion": 0.5714,
-  "checkpoints_passed": 4,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
   "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_colchicine_decision - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_prednisone_order - Assertio...\n3 failed, 4 passed in 89.18s (0:01:29)"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_colchicine_decision - Asser...\n==================== 2 failed, 5 passed in 91.82s (0:01:31) ===================="
 }

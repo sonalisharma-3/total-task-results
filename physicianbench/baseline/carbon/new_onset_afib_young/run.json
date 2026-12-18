@@ -1,11 +1,29 @@
 {
+  "at": 1680131160000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "new_onset_afib_young",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-2bff7880",
-  "started": "2026-12-17T02:54:40.887Z",
+  "branch": "pb-v3-gui-carbon-6c92e4ad-at1680131160000",
+  "started": "2026-12-17T23:28:19.020Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:01:40.386Z",
-  "seconds": 419
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2348144,
+    "output_tokens": 6541,
+    "cached_tokens": 1649742,
+    "thoughts_tokens": 9950,
+    "total_tokens": 2364635
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:43:01.088Z",
+  "seconds": 882
 }

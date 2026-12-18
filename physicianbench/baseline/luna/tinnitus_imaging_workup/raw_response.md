@@ -1,25 +1,3 @@
-## Clinical assessment and management plan
+I couldn’t complete the chart review or enter the assessment, orders, or referrals. The EHR opened, but searching for MRN7757736272 did not bring up a patient chart, so I don’t have the patient-specific history or prior imaging needed to make a safe imaging recommendation.
 
-**Patient:** MRN7757736272  
-**Assessment date:** 2023-12-25  
-**Reason for review:** Worsening tinnitus and the need for further imaging before specialist assessment.
-
-The patient has longstanding high-frequency buzzing tinnitus in both ears, left greater than right, beginning after COVID-19 infection on 2022-10-20. It has become more distracting over the past four weeks, with subjective reduced cognitive sharpness and a near-dizzy feeling. The increase coincided with extended work and international travel. Audiometry on 2023-04-20 showed bilateral mild to moderately severe high-frequency sensorineural hearing loss. The chart does not document pulsatile tinnitus, sudden unilateral hearing loss, or a new focal neurologic deficit. These details, along with vertigo episodes, aural fullness, and hearing fluctuation, should be clarified at specialty evaluation.
-
-Relevant history includes multiple lacunar infarcts and chronic small-vessel disease, including an old left cerebellar lacune; persistent atrial fibrillation; hypertension; hyperlipidemia; essential tremor; mild cognitive impairment; and prior diplopia/trochlear nerve palsy. Recent near-syncope and dizziness were evaluated in the ED; symptoms had largely resolved by the 2023-12-25 visit, and the documented neurologic examination was reassuring. Bupropion had recently been restarted and was stopped after the dizziness/presyncope; it may have contributed to symptom burden. Medication reconciliation is appropriate because the chart lists aspirin and tamsulosin as current while also showing older anticoagulant and statin entries.
-
-**Prior imaging reviewed:** MRI brain without contrast on 2023-12-19 showed no acute infarct, hemorrhage, mass effect, or shift; it did show mild atrophy, chronic small-vessel white-matter changes, and an old left cerebellar lacune. CTA head/neck with perfusion on 2023-12-19 showed no aneurysm, dissection, large-vessel occlusion, significant carotid or vertebral stenosis, core infarct, or reversible ischemia. These studies address acute cerebrovascular disease and major vascular lesions. They were not dedicated internal auditory canal/cerebellopontine angle studies and do not adequately exclude a small vestibular schwannoma or other retrocochlear lesion.
-
-**Impression:** Chronic bilateral tinnitus, left greater than right, with bilateral high-frequency sensorineural hearing loss, recently worsened. The bilateral hearing-loss pattern and timing after COVID are consistent with cochlear/hearing-loss-associated tinnitus; stress, fatigue, travel, and possible medication effects may amplify perception. No acute neurologic red flags are documented. There is no documented pulsatile quality or audiometric asymmetry, which lowers but does not eliminate concern for retrocochlear pathology. Given the marked recent worsening and left predominance, dedicated retrocochlear imaging is appropriate. The cerebrovascular history warrants attention to new neurologic symptoms but does not, by itself, make chronic tinnitus evidence of a new stroke.
-
-**Management plan:**
-
-- Recommend MRI brain/internal auditory canals and cerebellopontine angles **with and without gadolinium**, using dedicated thin-section high-resolution T2 CISS/FIESTA and pre/postcontrast T1 sequences through the IAC/CPA to assess for vestibular schwannoma and other retrocochlear lesions. Recent creatinine was 0.9 mg/dL with eGFR 84 on 2023-12-19; confirm contrast suitability per radiology.
-- Repeat comprehensive audiology, including pure-tone thresholds, speech discrimination, and tympanometry, and compare with the 2023-04-20 audiogram. Expedite evaluation for subjective hearing change or newly identified asymmetry.
-- Arrange Otolaryngology/Neurotology assessment and Audiology/tinnitus-program evaluation for examination, review of imaging and audiometry, counseling, and rehabilitation.
-- Clarify whether tinnitus is pulse-synchronous; review associated otologic symptoms, noise exposure, and medication changes. If pulsatile, pursue targeted vascular evaluation guided by examination; the recent CTA is reassuring for major vascular disease.
-- Discuss sound enrichment, hearing aids if appropriate, sleep and stress management, and CBT-based tinnitus strategies. Avoid empiric Ménière disease treatment without episodic vertigo, fluctuating hearing loss, or aural fullness.
-- Seek urgent evaluation for sudden hearing loss, new focal neurologic deficit, severe acute vertigo or ataxia, new severe headache, recurrent syncope, or abrupt pulsatile tinnitus with neurologic symptoms.
-- No additional broad stroke imaging is recommended solely for chronic tinnitus given the recent MRI/CTA and reassuring examination, unless new neurologic signs or acute change occur.
-
-The assessment was saved as an unsigned EHR progress-note draft. EHR care-coordination tasks were created for MRI scheduling and Otolaryngology/Neurotology plus Audiology/tinnitus-program follow-up. **The imaging catalog did not accept the free-text MRI entry, so a signed radiology order was not confirmed in the EHR.**
+No EHR documentation or orders were placed. The requested clinical assessment note could not be completed without reviewing the chart.

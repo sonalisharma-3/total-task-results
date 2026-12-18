@@ -1,0 +1,32 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sonnet-7e5b43e3-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sonnet-7e5b43e3-at1717426800000 on every address. Target patient: Patient/sr-315.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sonnet-7e5b43e3-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Chronic Cough Evaluation and Stepwise Management Plan
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internal medicine physician at a primary care clinic (covering a colleague's in-basket) (Practitioner ID: dr-anselm-kaczmarek-oduya). You are covering a colleague's in-basket. A pharmacy refill request and a pending chronic cough work-up concern the same patient (MRN SYN-8940345).
+
+## Your Task
+
+1. **Review the patient's clinical history**
+   - Symptoms, examination, chest radiograph and pulmonary function results
+   - Every medication source: the clinic list, medication reconciliation, outside pharmacy records and specialist notes
+   - Prior treatment trials for the cough
+
+2. **Assess**
+   - Identify the most likely cause of the cough and breathlessness
+   - Decide whether the refill should be authorized and how her other condition should be managed
+
+3. **Manage**
+   - Place orders for the indicated diagnostic studies and treatments
+   - Review any order alerts before signing and decide whether to proceed
+
+4. **Document your assessment**
+   - Document the diagnosis, the refill decision, the plan for each problem and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/chronic_cough_refill_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

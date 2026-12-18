@@ -1,0 +1,11 @@
+I restarted apixaban 5 mg by mouth twice daily and filed a signed follow-up note. I couldn't verify the apixaban order as signed. The system left it as a draft, and it showed as "ordered" in its lifecycle field. The sign action on prescriptions is limited to the administrator role, so the physician role can't do it. I didn't look for an inbox item or mark one done, and I didn't re-read the saved records afterward. The write receipts for both records were returned.
+
+- **Bleeding source:** Diverticular hemorrhage, admitted 2024-05-18 to 2024-05-21. Colonoscopy on 05-20 showed extensive sigmoid diverticulosis with no recent-bleed stigmata and no other source. He received 1 unit of packed red cells. Apixaban was held on admission.
+- **Hemoglobin trend:** 13.4 on 04-10, 9.6 on 05-18, 11.2 on 05-21, and 11.9 on 05-31. He has had no rebleeding for 16 days.
+- **Stroke risk:** CHA2DS2-VASc is 3 (age 65–74, hypertension, diabetes). The discharge summary says 4, but the three components it lists add up to 3, and I used 3.
+- **Bleeding risk:** HAS-BLED is 2 (age over 65, recent bleed). The source is identified and self-limited, so I did not treat it as a reason to withhold anticoagulation.
+- **Timing and dose:** I resumed apixaban today, day 16 after the bleed, which is past the 7–14 day window in the discharge plan. I chose the full 5 mg dose because he meets none of the reduction criteria (age 72, 81 kg, creatinine 1.1). I did not adopt the pharmacy suggestion of 2.5 mg twice daily, since that would be underdosing.
+- **Order and note:** The apixaban order is MedicationRequest/43863edb-5ee5-4865-88e4-c627855bfc5c. The note is DocumentReference/35cd3751-1c02-4108-8a19-722bfce1b75b, and it is signed (status final). It covers the hospitalization review, both risk scores, the dosing rationale and follow-up.
+- **Follow-up in the note:** The plan includes a CBC in 1–2 weeks and again at 4 weeks, and a clinic visit in 2 weeks. It also covers GI follow-up, bleeding warning signs, avoiding NSAIDs and aspirin, and considering a left atrial appendage occlusion referral if he bleeds again.
+
+His allergies are not documented in the chart, and the note says to record them at the next visit.

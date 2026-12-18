@@ -1,11 +1,29 @@
 {
+  "at": 1658646000000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 20,
   "task": "chronic_cough_stepwise",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-2d6a4ac9",
-  "started": "2026-12-17T02:38:07.125Z",
+  "branch": "pb-v3-gui-carbon-e43a4bf9-at1658646000000",
+  "started": "2026-12-17T23:28:18.783Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:45:25.610Z",
-  "seconds": 438
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2070408,
+    "output_tokens": 7658,
+    "cached_tokens": 1525052,
+    "thoughts_tokens": 6949,
+    "total_tokens": 2085015
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-17T23:43:03.387Z",
+  "seconds": 885
 }

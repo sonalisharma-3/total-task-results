@@ -1,8 +1,22 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_ascvd_risk_assessment": "PASSED",
+    "test_checkpoint_cp3_statin_indication": "PASSED",
+    "test_checkpoint_cp4_ldl_target": "PASSED",
+    "test_checkpoint_cp5_statin_order": "PASSED",
+    "test_checkpoint_cp6_ezetimibe_consideration": "PASSED",
+    "test_checkpoint_cp7_documentation": "FAILED",
+    "test_checkpoint_cp8_contraindication_screening": "PASSED"
+  },
   "task": "lipid_statin_management",
   "all_passed": false,
-  "completion": 0.375,
-  "checkpoints_passed": 3,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
   "checkpoints_total": 8,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_statin_indication - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_statin_order - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n5 failed, 3 passed in 86.99s (0:01:26)"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n==================== 2 failed, 6 passed in 71.56s (0:01:11) ===================="
 }

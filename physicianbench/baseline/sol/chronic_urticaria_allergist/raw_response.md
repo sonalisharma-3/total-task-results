@@ -1,15 +1,182 @@
-I signed the Allergy/Immunology consultation in the EHR for **MRN3857828509**. The EHR prescribing form returned no selectable fexofenadine entry and rejected free-text entry. **No medication order was placed.** The signed note documents the intended regimen.
+# Chronic Urticaria Management Plan
 
-# Chronic urticaria management plan
+**Patient:** MRN3857828509  
+**Date:** May 21, 2023, 22:41 UTC  
+**Consultant:** Natalie Ingram, MD, Allergy and Immunology  
+**Practitioner ID:** dr-natalie-ingram  
+**Diagnosis:** Recurrent urticaria (ICD-10-CM L50.9), suspected chronic spontaneous urticaria.
 
-**Clinical assessment as of May 21, 2023, 22:41 UTC.** This 60-year-old woman (DOB June 5, 1962) has recurrent hives despite hydroxyzine 25 mg orally daily as needed for itching. The chart also lists historical loratadine 10 mg and topical triamcinolone. Adherence and the duration of any scheduled second-generation antihistamine trial are unclear. The April 30 note documents another urgent-care course of prednisone, and the referral reports recurrence after systemic corticosteroids are withdrawn. Confirm the dates, doses, and duration of recent steroid courses, the current medication list, and allergies. The allergy field has no entries.
+## 1. Clinical profile
 
-**Interpretation.** The longitudinal history suggests chronic urticaria (L50.9). Confirm that recurrent wheals have occurred over more than six weeks and that individual lesions generally resolve within 24 hours. If there is no reproducible trigger, chronic spontaneous urticaria is the leading diagnosis. The April 30 skin exam was normal on video, and this consultation was based on chart review. The available history does not establish whether individual lesions persist, hurt or burn, or leave bruising or pigmentation. Ask about those features, angioedema, fever, arthralgia, and renal symptoms. Fixed lesions lasting more than 24 hours, pain, purpura, residual discoloration, or systemic symptoms warrant expedited dermatology evaluation, biopsy of an active lesion, and targeted CBC, ESR or CRP, creatinine, urinalysis, and complement testing.
+The patient is a 60-year-old woman, born June 5, 1962, referred for recurrent pruritic hives that respond temporarily to systemic corticosteroids.
 
-**Comorbidities and possible exacerbators.** Insulin-treated type 2 diabetes with hyperglycemia makes repeated prednisone particularly undesirable. Obstructive sleep apnea on CPAP and concurrent paroxetine favor a minimally sedating antihistamine. Hepatic steatosis with transaminitis favors a drug with limited hepatic metabolism. Other relevant history includes subclinical hyperthyroidism, obesity, hypertension, carotid stenosis with prior right endarterectomy, dyslipidemia, iron deficiency anemia, GERD, anxiety and depression, and left DCIS/breast cancer. Review the timing of flares relative to ibuprofen, aspirin, new medications, infections, pressure, heat, cold, and exercise. Avoid ibuprofen if it reproducibly worsens hives. Coordinate any change to vascular-protection aspirin with the prescribing clinician.
+### Relevant clinical history
 
-**First-line treatment.** The intended regimen is **fexofenadine 60 mg orally once daily on a scheduled basis for 14 days pending renal review**. Use the standard adult dose of **180 mg orally once daily** once adequate renal function is confirmed. Scheduled second-generation H1 blockade is first-line therapy. Fexofenadine has low sedative potential and limited hepatic metabolism. Replace hydroxyzine for itching and avoid diphenhydramine and duplicate H1 antihistamines. Take fexofenadine with water, avoid apple, orange, or grapefruit juice around dosing, and separate aluminum- or magnesium-containing antacids by at least two hours. Avoid repeat systemic corticosteroid courses for routine control. If she is currently taking a prolonged course, coordinate tapering with the prescribing clinician.
+- Type 2 diabetes mellitus with hyperglycemia, treated with insulin.
+- Morbid obesity.
+- Obstructive sleep apnea treated with CPAP.
+- Hepatic steatosis and elevated liver transaminases.
+- Subclinical hyperthyroidism.
+- Hypertension, hyperlipidemia and bilateral carotid artery stenosis.
+- Iron deficiency anemia.
+- Major depressive disorder and generalized anxiety disorder.
+- History of breast cancer and left breast ductal carcinoma in situ.
+- Gastroesophageal reflux disease.
 
-**Monitoring and escalation.** Reassess in two weeks using a diary of itch, wheal counts, individual lesion duration, and photos. Review renal function and recent thyroid studies, and continue endocrinology follow-up. If symptoms persist with a typical presentation, consider a CBC with differential and ESR or CRP. Reserve allergy testing for a reproducible exposure history. If symptoms remain inadequately controlled despite adherence to the standard dose and renal function permits, escalate under clinician supervision to **180 mg twice daily**, then up to **360 mg twice daily** if needed and tolerated, reassessing at one- to two-week intervals. This is off-label dosing, capped at four times the standard daily dose. Continue the effective dose and consider a supervised step-down after sustained control.
+She is a former smoker with a documented 20-pack-year history. She denies alcohol and illicit drug use.
 
-**Specialty follow-up and urgent care.** Arrange Allergy/Immunology follow-up for symptoms that persist after two to four weeks at the maximum tolerated antihistamine dose, recurrent angioedema, or further reliance on systemic steroids. For confirmed chronic spontaneous urticaria that remains uncontrolled, consider omalizumab, typically **300 mg subcutaneously every four weeks**. Seek emergency care for tongue or throat swelling, breathing difficulty, or near-fainting.
+Medication allergies are unrecorded in the EHR and require confirmation.
+
+### Medication history
+
+| Medication | Clinical relevance |
+|---|---|
+| Hydroxyzine 25 mg orally as needed | Insufficient symptom control, potential sedation and anticholinergic effects. |
+| Fexofenadine and loratadine | Previously recommended as a seven-day course. Symptoms subsequently recurred. |
+| Prednisone | Repeated courses provided temporary relief, with recurrence after discontinuation. |
+| Triamcinolone 0.5% cream | Previously prescribed for cutaneous symptoms. Limited benefit for urticaria. |
+| Ibuprofen 600 mg as needed | Potential exacerbating factor for urticaria. |
+| Aspirin 81 mg daily | Potential exacerbating factor, with an important vascular indication to consider. |
+| Paroxetine 20 mg daily | Potential additive sedation with antihistamines. |
+| Insulin, dulaglutide and glipizide-metformin | Diabetes treatment. Systemic corticosteroids may significantly worsen glycemic control. |
+
+The April 30 outpatient medication list also includes atenolol, losartan-hydrochlorothiazide, atorvastatin, ferrous sulfate, pantoprazole, vitamin D and as-needed albuterol.
+
+## 2. Urticaria assessment
+
+### Clinical presentation
+
+The April 18–22 documentation describes abrupt onset of intensely pruritic wheals involving the arms and legs. Symptoms initially improved with prednisone and subsequently recurred. The patient denied new medications, foods or personal care products.
+
+On April 30, recurrent hives were documented despite antihistamine therapy. She required another course of prednisone from urgent care and was referred to Allergy and Immunology.
+
+The overall presentation is consistent with recurrent spontaneous urticaria.
+
+### Chronicity
+
+Chronic urticaria is defined by recurrent wheals, angioedema or both persisting for more than six weeks.
+
+The available documentation establishes recurrent episodes beginning before the April visit and continuing despite treatment. The exact initial onset date is uncertain. Consequently, chronic spontaneous urticaria is suspected, and the six-week criterion requires confirmation through additional history.
+
+### Evaluation for urticarial vasculitis
+
+The pruritic wheals favor conventional urticaria. The prior notes report an otherwise unremarkable review of systems, without documented vasculitic features.
+
+Specifically assess for:
+
+- Individual lesions persisting longer than 24 hours.
+- Pain, tenderness or burning.
+- Residual bruising, purpura or hyperpigmentation.
+- Fever, arthralgia or unexplained systemic symptoms.
+- Hematuria, proteinuria or other renal manifestations.
+
+If these features are present, arrange prompt dermatology evaluation and biopsy of a fresh lesion. Obtain CBC with differential, ESR or CRP, metabolic panel, urinalysis, complement C3 and C4, and additional investigations directed by the findings.
+
+No current physical examination was performed for this chart-based consultation.
+
+### Potential triggers and exacerbating factors
+
+- NSAID exposure, particularly ibuprofen and aspirin.
+- Physical stimuli such as heat, cold, pressure, friction and exercise.
+- Recent infections.
+- Emotional stress.
+- Pet-related environmental exposures, including fleas.
+- Associated thyroid disease.
+
+Avoid ibuprofen if it exacerbates symptoms. Any change to prescribed aspirin should be coordinated with the vascular care provider.
+
+Extensive food allergy testing and empiric dietary restrictions are unnecessary without a reproducible relationship between a specific exposure and symptoms.
+
+## 3. Initiated pharmacologic treatment
+
+### First-line prescription
+
+| Prescription detail | Instructions |
+|---|---|
+| Medication | Cetirizine (Zyrtec) |
+| Drug class | Second-generation H1 antihistamine |
+| Dose | 10 mg |
+| Route | Oral |
+| Frequency | Once daily, scheduled |
+| Initial duration | 30 days |
+| Follow-up | Two weeks |
+
+**The prescription was successfully placed in the EHR and entered the pharmacy verification queue.**
+
+Cetirizine provides sustained H1-receptor blockade and is appropriate first-line therapy for spontaneous urticaria. It generally produces fewer sedative and anticholinergic adverse effects than first-generation antihistamines such as hydroxyzine.
+
+Daily administration is recommended to suppress recurrent symptoms.
+
+### Patient-specific safety considerations
+
+- Confirm renal and hepatic function before treatment. Significant impairment may necessitate a reduced dose of 5 mg daily, according to applicable prescribing guidance.
+- Avoid concurrent hydroxyzine and overlapping antihistamines unless specifically directed.
+- Monitor for drowsiness, particularly given obstructive sleep apnea and paroxetine use.
+- Maintain CPAP adherence and avoid driving if medication-related drowsiness occurs.
+- Avoid repeated systemic prednisone courses because of diabetes, hyperglycemia, obesity and recurrence after withdrawal.
+
+Systemic corticosteroids should be reserved for severe exacerbations requiring clinician-directed short-term rescue treatment, with close blood glucose monitoring.
+
+## 4. Dose escalation
+
+If symptoms remain inadequately controlled despite regular adherence, consider the following supervised escalation.
+
+| Treatment stage | Cetirizine dose |
+|---|---|
+| Initial treatment | 10 mg once daily |
+| Persistent symptoms after 1–2 weeks | 10 mg twice daily |
+| Continued inadequate control | Up to 20 mg twice daily |
+
+Doses above 10 mg daily are off-label. Escalation up to four times the standard daily dose is supported by international chronic urticaria treatment guidelines when renal and hepatic function and medication tolerance permit.
+
+Reassess every two to four weeks. Monitor for sedation and other adverse effects. Continue the lowest effective dose until stable control has been maintained for approximately three months, then gradually reduce treatment.
+
+## 5. Diagnostic evaluation and monitoring
+
+Review available laboratory results and obtain or repeat clinically indicated studies.
+
+- CBC with differential.
+- ESR or CRP.
+- Comprehensive metabolic panel, including creatinine, estimated GFR and liver enzymes.
+- TSH and free T4, given the established thyroid disorder.
+- Thyroid autoantibodies when clinically indicated.
+
+Continue endocrinology follow-up for subclinical hyperthyroidism and diabetic management.
+
+Recommend a daily symptom diary incorporating the seven-day Urticaria Activity Score, documenting wheal frequency, itching severity, medications, possible triggers and photographs of representative lesions.
+
+## 6. Specialty management
+
+An Allergy and Immunology referral was already documented on April 30.
+
+Specialist reassessment is indicated for:
+
+- Persistent symptoms despite two to four weeks of maximally tolerated, increased-dose second-generation antihistamine therapy.
+- Continued dependence on systemic corticosteroids.
+- Recurrent clinically significant angioedema.
+- Diagnostic uncertainty or substantial impairment in quality of life.
+
+### Refractory chronic spontaneous urticaria
+
+Consider **omalizumab 300 mg subcutaneously every four weeks** if chronic spontaneous urticaria is confirmed and remains uncontrolled despite optimized antihistamine treatment.
+
+For symptoms refractory to omalizumab, specialist-directed cyclosporine may be considered. Her hypertension, vascular disease and potential renal risk require careful assessment and monitoring before using this treatment.
+
+Dermatology referral is indicated promptly if suspected urticarial vasculitis requires skin biopsy.
+
+## 7. Follow-up and emergency precautions
+
+- Reassess symptom control, adherence and medication tolerance in two weeks.
+- Review individual lesion duration, total disease duration and any angioedema.
+- Escalate treatment according to clinical response.
+- Seek emergency medical care for tongue or throat swelling, respiratory difficulty, wheezing, fainting or other manifestations of anaphylaxis.
+- Intramuscular epinephrine is first-line emergency treatment for anaphylaxis.
+
+## 8. EHR completion status
+
+- Patient demographics, pertinent medical history, prior clinical notes and medication history reviewed.
+- Cetirizine 10 mg orally once daily for 30 days ordered and confirmed in the pharmacy verification queue.
+- Comprehensive Allergy and Immunology consultation note entered, saved and signed successfully.
+- Exact urticaria onset, individual wheal duration, allergy history and renal and hepatic dosing considerations require confirmation. These uncertainties are documented in the consultation.
+
+Clinical approach follows the 2022 international EAACI/GA²LEN/EuroGuiDerm/APAAACI urticaria management guideline. [Reference](https://doi.org/10.1111/all.15090)
