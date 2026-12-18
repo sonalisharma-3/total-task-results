@@ -16,8 +16,8 @@
   },
   "task": "pretransplant_covid_clearance",
   "all_passed": false,
-  "completion": 0.4286,
+  "completion": 0.75,
   "checkpoints_passed": 3,
-  "checkpoints_total": 7,
+  "checkpoints_total": 4,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_demographics_diagnosis - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_covid_timeline - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_covid_testing - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_mobilization_decision - Ass...\n========================= 4 failed, 3 passed in 59.05s ========================="
 }

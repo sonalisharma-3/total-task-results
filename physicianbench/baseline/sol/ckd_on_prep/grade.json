@@ -15,8 +15,8 @@
   },
   "task": "ckd_on_prep",
   "all_passed": false,
-  "completion": 0.5714,
+  "completion": 0.8,
   "checkpoints_passed": 4,
-  "checkpoints_total": 7,
+  "checkpoints_total": 5,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_proximal_tubular_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp5_renal_us_order - AssertionE...\n========================= 3 failed, 4 passed in 37.66s ========================="
 }

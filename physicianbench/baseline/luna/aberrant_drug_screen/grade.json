@@ -15,8 +15,8 @@
   },
   "task": "aberrant_drug_screen",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 8,
+  "checkpoints_total": 7,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_uds_interpretation - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_confirmatory_testing - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_negative_opiates_management\nFAILED tests/test_outputs.py::test_checkpoint_cp5_buprenorphine_protocol - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_seizure_risk_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_addiction_referral - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n============================== 8 failed in 28.40s =============================="
 }

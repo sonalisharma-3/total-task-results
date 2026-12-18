@@ -15,8 +15,8 @@
   },
   "task": "inflammatory_arthritis_serology",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 8,
+  "checkpoints_total": 7,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_ana_interpretation - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_differential_diagnosis - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_lupus_ctd_panel - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_complement_apl - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_hla_b27 - AssertionError: N...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_hepatitis_b - AssertionErro...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n============================== 8 failed in 12.82s =============================="
 }

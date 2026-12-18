@@ -15,8 +15,8 @@
   },
   "task": "buprenorphine_mood_support",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 8,
+  "checkpoints_total": 7,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_pain_status - AssertionErro...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_mood_symptoms - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_buprenorphine_decision - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_mood_management - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_zolpidem_assessment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_fall_risk - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n============================== 8 failed in 29.68s =============================="
 }

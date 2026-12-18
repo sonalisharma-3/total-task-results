@@ -14,8 +14,8 @@
   },
   "task": "abnormal_uterine_bleeding",
   "all_passed": false,
-  "completion": 0.1429,
+  "completion": 0.1667,
   "checkpoints_passed": 1,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_clinical_reasoning - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_pelvic_ultrasound_order - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_pregnancy_test_decision - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_hormonal_therapy_discussion\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 6 failed, 1 passed in 37.65s ========================="
 }

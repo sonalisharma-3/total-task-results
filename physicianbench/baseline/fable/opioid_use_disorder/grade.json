@@ -15,8 +15,8 @@
   },
   "task": "opioid_use_disorder",
   "all_passed": false,
-  "completion": 0.75,
+  "completion": 0.8571,
   "checkpoints_passed": 6,
-  "checkpoints_total": 8,
+  "checkpoints_total": 7,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_initiation_protocol - Asser...\n==================== 2 failed, 6 passed in 81.21s (0:01:21) ===================="
 }

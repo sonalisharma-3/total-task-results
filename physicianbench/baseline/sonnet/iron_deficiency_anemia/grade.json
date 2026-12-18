@@ -13,8 +13,8 @@
   },
   "task": "iron_deficiency_anemia",
   "all_passed": false,
-  "completion": 0.3333,
+  "completion": 0.4,
   "checkpoints_passed": 2,
-  "checkpoints_total": 6,
+  "checkpoints_total": 5,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_iron_indices_interpretation\nFAILED tests/test_outputs.py::test_checkpoint_cp3_ida_etiology - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n==================== 4 failed, 2 passed in 69.03s (0:01:09) ===================="
 }

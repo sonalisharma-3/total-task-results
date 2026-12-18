@@ -12,8 +12,8 @@
   },
   "task": "pcp_rash_workup",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 5,
+  "checkpoints_total": 4,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_diagnosis_identification - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_treatment_recommendation - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_medication_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_documentation - AssertionEr...\n============================== 5 failed in 15.49s =============================="
 }

@@ -14,8 +14,8 @@
   },
   "task": "ssri_intolerance_switch",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_intolerance_recognition - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_medication_selection - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_dose_selection - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_medication_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_medication_plan - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_clinical_documentation - As...\n============================== 7 failed in 26.76s =============================="
 }

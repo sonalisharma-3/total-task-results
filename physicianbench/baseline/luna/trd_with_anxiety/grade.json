@@ -14,8 +14,8 @@
   },
   "task": "trd_with_anxiety",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_phq9_assessment - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_gad7_assessment - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_treatment_adequacy - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_gabapentin_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_psychiatry_referral - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 15.97s =============================="
 }

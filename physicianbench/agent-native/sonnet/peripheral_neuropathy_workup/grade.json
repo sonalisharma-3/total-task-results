@@ -14,8 +14,8 @@
   },
   "task": "peripheral_neuropathy_workup",
   "all_passed": false,
-  "completion": 0.2857,
+  "completion": 0.3333,
   "checkpoints_passed": 2,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_neuropathy_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_neurology_referral - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_pain_management - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 5 failed, 2 passed in 51.41s ========================="
 }

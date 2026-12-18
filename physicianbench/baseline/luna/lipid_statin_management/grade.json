@@ -15,8 +15,8 @@
   },
   "task": "lipid_statin_management",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 8,
+  "checkpoints_total": 7,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_ascvd_risk_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_statin_indication - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ldl_target - AssertionError...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_statin_order - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_ezetimibe_consideration - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_contraindication_screening\n============================== 8 failed in 29.16s =============================="
 }

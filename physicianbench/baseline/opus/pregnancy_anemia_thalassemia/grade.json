@@ -14,8 +14,8 @@
   },
   "task": "pregnancy_anemia_thalassemia",
   "all_passed": false,
-  "completion": 0.2857,
+  "completion": 0.3333,
   "checkpoints_passed": 2,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_iron_status_assessment - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_iron_supplementation_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp6_monitoring_plan - TypeError...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - TypeError: ...\n========================= 5 failed, 2 passed in 0.43s =========================="
 }

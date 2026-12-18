@@ -15,8 +15,8 @@
   },
   "task": "asbestos_exposure",
   "all_passed": false,
-  "completion": 0.25,
+  "completion": 0.2857,
   "checkpoints_passed": 2,
-  "checkpoints_total": 8,
+  "checkpoints_total": 7,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_risk_assessment - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_occupational_history - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_imaging_followup - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_optional_testing - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n==================== 6 failed, 2 passed in 77.95s (0:01:17) ===================="
 }

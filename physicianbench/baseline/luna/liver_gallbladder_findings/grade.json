@@ -14,8 +14,8 @@
   },
   "task": "liver_gallbladder_findings",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_fib4_interpretation - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_liver_imaging_order - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_gb_polyp_surveillance - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_alt_followup - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 23.07s =============================="
 }

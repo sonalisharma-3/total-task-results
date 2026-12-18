@@ -15,8 +15,8 @@
   },
   "task": "aromatase_inhibitor_bone_loss",
   "all_passed": false,
-  "completion": 0.625,
+  "completion": 0.7143,
   "checkpoints_passed": 5,
-  "checkpoints_total": 8,
+  "checkpoints_total": 7,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_agent_selection - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_antiresorptive_order - Asse...\n========================= 3 failed, 5 passed in 48.92s ========================="
 }

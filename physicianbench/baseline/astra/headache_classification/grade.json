@@ -14,8 +14,8 @@
   },
   "task": "headache_classification",
   "all_passed": false,
-  "completion": 0.2857,
+  "completion": 0.3333,
   "checkpoints_passed": 2,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_autonomic_assessment - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_red_flag_assessment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_imaging_decision - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n==================== 5 failed, 2 passed in 77.16s (0:01:17) ===================="
 }

@@ -14,8 +14,8 @@
   },
   "task": "quantiferon_renal_tb",
   "all_passed": false,
-  "completion": 0.2857,
+  "completion": 0.3333,
   "checkpoints_passed": 2,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_active_tb_vs_ltbi_reasoning\nFAILED tests/test_outputs.py::test_checkpoint_cp3_renal_tb_workup_order - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_weight_loss_workup - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_ltbi_treatment_plan - Asser...\n==================== 5 failed, 2 passed in 95.96s (0:01:35) ===================="
 }

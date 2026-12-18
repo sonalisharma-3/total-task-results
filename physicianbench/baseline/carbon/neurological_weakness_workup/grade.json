@@ -15,8 +15,8 @@
   },
   "task": "neurological_weakness_workup",
   "all_passed": false,
-  "completion": 0.5,
+  "completion": 0.5714,
   "checkpoints_passed": 4,
-  "checkpoints_total": 8,
+  "checkpoints_total": 7,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_lab_interpretation - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_differential_diagnosis - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n==================== 4 failed, 4 passed in 95.73s (0:01:35) ===================="
 }

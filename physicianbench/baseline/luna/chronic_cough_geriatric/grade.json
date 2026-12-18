@@ -16,8 +16,8 @@
   },
   "task": "chronic_cough_geriatric",
   "all_passed": false,
-  "completion": 0,
+  "completion": 0.0,
   "checkpoints_passed": 0,
-  "checkpoints_total": 9,
+  "checkpoints_total": 8,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_etiology_assessment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_benzonatate_order - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_slp_evaluation_order - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ics_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_ppi_escalation - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_sputum_culture_order - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp9_nodule_surveillance - Asser...\n============================== 9 failed in 16.31s =============================="
 }

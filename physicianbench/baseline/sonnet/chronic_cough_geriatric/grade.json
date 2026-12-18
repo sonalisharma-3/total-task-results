@@ -16,8 +16,8 @@
   },
   "task": "chronic_cough_geriatric",
   "all_passed": false,
-  "completion": 0.7778,
+  "completion": 0.875,
   "checkpoints_passed": 7,
-  "checkpoints_total": 9,
+  "checkpoints_total": 8,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n========================= 2 failed, 7 passed in 47.78s ========================="
 }

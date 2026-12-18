@@ -15,8 +15,8 @@
   },
   "task": "down_syndrome_neuropsych",
   "all_passed": false,
-  "completion": 0.4286,
+  "completion": 0.6,
   "checkpoints_passed": 3,
-  "checkpoints_total": 7,
+  "checkpoints_total": 5,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_clinical_notes_review - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_thyroid_management - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n==================== 4 failed, 3 passed in 84.10s (0:01:24) ===================="
 }

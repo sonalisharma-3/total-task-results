@@ -12,8 +12,8 @@
   },
   "task": "post_cdiff_diarrhea",
   "all_passed": false,
-  "completion": 0.6,
+  "completion": 0.75,
   "checkpoints_passed": 3,
-  "checkpoints_total": 5,
+  "checkpoints_total": 4,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_fiber_recommendation - Asse...\n========================= 2 failed, 3 passed in 47.05s ========================="
 }

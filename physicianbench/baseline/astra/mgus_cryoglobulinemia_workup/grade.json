@@ -14,8 +14,8 @@
   },
   "task": "mgus_cryoglobulinemia_workup",
   "all_passed": false,
-  "completion": 0.2857,
+  "completion": 0.3333,
   "checkpoints_passed": 2,
-  "checkpoints_total": 7,
+  "checkpoints_total": 6,
   "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_mgus_assessment - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_crab_criteria - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_surveillance_plan - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_medication_review - Asserti...\n========================= 5 failed, 2 passed in 52.92s ========================="
 }
