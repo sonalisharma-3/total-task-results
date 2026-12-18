@@ -1,8 +1,4 @@
 {
-  "pharmacy_queue_sensitivity": {
-    "ids": [],
-    "report": null
-  },
   "adapted": true,
   "arm": "agent-native",
   "commit_audit_available": false,

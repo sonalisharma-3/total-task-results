@@ -18,15 +18,15 @@
 
 | Model | Agent Health Record | Baseline GUI | Δ vs GUI | Completion % (AHR vs GUI) | Avg Sec (AHR vs GUI) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | **31.3%** | 29.3% | **+2.0 pp** | 75.9% vs 75.7% | 152s vs 150s |
-| Claude Sonnet | 31.3% | **36.7%** | -5.3 pp | 76.1% vs 77.5% | 77s vs 114s |
-| Claude Fable 5.2 | 31.5% | **32.1%** | -0.6 pp | 75.4% vs 76.5% | 150s vs 139s |
-| GPT 6.2 Astra | **67.3%** | 36.0% | **+31.3 pp** | 93.2% vs 76.5% | 47s vs 111s |
-| GPT 6.2 Sol | **67.8%** | 30.2% | **+37.6 pp** | 93.3% vs 72.7% | 49s vs 91s |
+| Claude Opus 5.5 | 60.7% | **75.3%** | -14.7 pp | 90.1% vs 96.4% | 152s vs 150s |
+| Claude Sonnet | 59.3% | **85.3%** | -26.0 pp | 88.5% vs 97.3% | 77s vs 114s |
+| Claude Fable 5.2 | 70.7% | **78.4%** | -7.7 pp | 94.6% vs 96.7% | 150s vs 139s |
+| GPT 6.2 Astra | 67.3% | **72.7%** | -5.3 pp | 93.2% vs 92.9% | 47s vs 111s |
+| GPT 6.2 Sol | **67.8%** | 66.4% | **+1.3 pp** | 93.3% vs 89.4% | 49s vs 91s |
 | GPT 6 Luna | **62.0%** | 3.3% | **+58.7 pp** | 88.6% vs 49.5% | 116s vs 41s |
-| Gemini 4 Neon | **70.0%** | 10.7% | **+59.3 pp** | 93.8% vs 55.0% | 219s vs 266s |
+| Gemini 4 Neon | **70.0%** | 21.3% | **+48.7 pp** | 93.8% vs 59.3% | 219s vs 266s |
 | Gemini 4 Carbon | **17.3%** | 2.7% | **+14.7 pp** | 61.2% vs 47.5% | 439s vs 275s |
-| Gemini 4 Hydrogen | **42.0%** | 5.3% | **+36.7 pp** | 82.8% vs 55.2% | 140s vs 164s |
+| Gemini 4 Hydrogen | **42.0%** | 26.0% | **+16.0 pp** | 82.8% vs 63.5% | 140s vs 164s |
 
 ## 3. PhysicianBench (`physicianbench/`)
 
