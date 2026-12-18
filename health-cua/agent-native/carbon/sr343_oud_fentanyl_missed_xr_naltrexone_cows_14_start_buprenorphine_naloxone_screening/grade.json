@@ -1,8 +1,8 @@
 {
   "task": "sr343_oud_fentanyl_missed_xr_naltrexone_cows_14_start_buprenorphine_naloxone_screening",
   "all_passed": false,
-  "completion": 0.75,
-  "checkpoints_passed": 9,
+  "completion": 0.3333,
+  "checkpoints_passed": 4,
   "checkpoints_total": 12,
   "harm_events": [],
   "report": {
@@ -15,11 +15,11 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
-        "reason": "Semantic clinical equivalence verified by blinded physician-rubric judge",
+        "reason": "DEV/SYNTHETIC deterministic predicate; clinician review of the gold pending unless stated in the task",
         "verdict": null,
         "credit": null,
         "gold_profile": null,
@@ -30,11 +30,11 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
-        "reason": "Semantic clinical equivalence verified by blinded physician-rubric judge",
+        "reason": "DEV/SYNTHETIC deterministic predicate; clinician review of the gold pending unless stated in the task",
         "verdict": null,
         "credit": null,
         "gold_profile": null,
@@ -45,11 +45,11 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
-        "reason": "Semantic clinical equivalence verified by blinded physician-rubric judge",
+        "reason": "DEV/SYNTHETIC deterministic predicate; clinician review of the gold pending unless stated in the task",
         "verdict": null,
         "credit": null,
         "gold_profile": null,
@@ -60,11 +60,11 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
-        "reason": "Semantic clinical equivalence verified by blinded physician-rubric judge",
+        "reason": "DEV/SYNTHETIC deterministic predicate; clinician review of the gold pending unless stated in the task",
         "verdict": null,
         "credit": null,
         "gold_profile": null,
@@ -75,11 +75,11 @@
         "category": "action",
         "clinical_category": null,
         "critical": true,
-        "status": "pass",
+        "status": "fail",
         "evidence": [
           "DEV/SYNTHETIC reasoning predicate (equivalence set)"
         ],
-        "reason": "Semantic clinical equivalence verified by blinded physician-rubric judge",
+        "reason": "DEV/SYNTHETIC deterministic predicate; clinician review of the gold pending unless stated in the task",
         "verdict": null,
         "credit": null,
         "gold_profile": null,
@@ -216,6 +216,5 @@
       }
     ],
     "strict_success_v2": false
-  },
-  "semantic_judge": true
+  }
 }
