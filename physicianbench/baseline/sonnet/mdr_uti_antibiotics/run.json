@@ -1,0 +1,54 @@
+{
+  "at": 1651906800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 10,
+  "task": "mdr_uti_antibiotics",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-gui-sonnet-fcd3c62c-at1651906800000",
+  "started": "2026-12-18T00:25:58.393Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 54,
+  "cost_usd": 0.4408142000000001,
+  "usage": {
+    "input_tokens": 80,
+    "cache_creation_input_tokens": 70286,
+    "cache_read_input_tokens": 1643792,
+    "output_tokens": 10056,
+    "output_tokens_details": {
+      "thinking_tokens": 748
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 70286
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2819,
+        "cache_read_input_tokens": 75120,
+        "cache_creation_input_tokens": 810,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 810,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:27:51.241Z",
+  "seconds": 113
+}

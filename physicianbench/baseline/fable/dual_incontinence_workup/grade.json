@@ -5,18 +5,18 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1": "FAILED",
-    "test_checkpoint_cp2": "FAILED",
-    "test_checkpoint_cp3": "FAILED",
-    "test_checkpoint_cp4": "FAILED",
-    "test_checkpoint_cp5": "FAILED",
-    "test_checkpoint_cp6": "FAILED",
-    "test_checkpoint_cp7": "FAILED",
-    "test_checkpoint_cp8": "FAILED"
+    "test_checkpoint_cp2": "PASSED",
+    "test_checkpoint_cp3": "PASSED",
+    "test_checkpoint_cp4": "PASSED",
+    "test_checkpoint_cp5": "PASSED",
+    "test_checkpoint_cp6": "PASSED",
+    "test_checkpoint_cp7": "PASSED",
+    "test_checkpoint_cp8": "PASSED"
   },
   "task": "dual_incontinence_workup",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.875,
+  "checkpoints_passed": 7,
   "checkpoints_total": 8,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1 - AssertionError: Agent tra...\nFAILED tests/test_outputs.py::test_checkpoint_cp2 - AssertionError: Existing ...\nFAILED tests/test_outputs.py::test_checkpoint_cp3 - AssertionError: Fiber rec...\nFAILED tests/test_outputs.py::test_checkpoint_cp4 - AssertionError: No fecal ...\nFAILED tests/test_outputs.py::test_checkpoint_cp5 - AssertionError: No fecal ...\nFAILED tests/test_outputs.py::test_checkpoint_cp6 - AssertionError: No glucos...\nFAILED tests/test_outputs.py::test_checkpoint_cp7 - AssertionError: No pelvic...\nFAILED tests/test_outputs.py::test_checkpoint_cp8 - AssertionError: Documenta...\n============================== 8 failed in 12.35s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1 - AssertionError: Agent tra...\n========================= 1 failed, 7 passed in 25.56s ========================="
 }

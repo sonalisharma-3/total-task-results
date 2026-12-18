@@ -1,0 +1,54 @@
+{
+  "at": 1695711600000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "hemolytic_anemia_workup",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-gui-fable-e3e77dad-at1695711600000",
+  "started": "2026-12-18T00:08:17.247Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 101,
+  "cost_usd": 2.7737380000000003,
+  "usage": {
+    "input_tokens": 92,
+    "cache_creation_input_tokens": 136772,
+    "cache_read_input_tokens": 3343610,
+    "output_tokens": 18414,
+    "output_tokens_details": {
+      "thinking_tokens": 2109
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 136772
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3584,
+        "cache_read_input_tokens": 141262,
+        "cache_creation_input_tokens": 1154,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1154,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T00:11:51.250Z",
+  "seconds": 214
+}

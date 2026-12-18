@@ -1,11 +1,29 @@
 {
+  "at": 1674720000000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 14,
   "task": "pulsatile_tinnitus_workup",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-1f1107a9",
-  "started": "2026-12-17T03:00:33.538Z",
+  "branch": "pb-v3-gui-carbon-2ba879ae-at1674720000000",
+  "started": "2026-12-17T23:55:48.087Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:06:33.862Z",
-  "seconds": 360
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2590995,
+    "output_tokens": 8029,
+    "cached_tokens": 1619767,
+    "thoughts_tokens": 12517,
+    "total_tokens": 2611541
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T00:09:55.514Z",
+  "seconds": 847
 }

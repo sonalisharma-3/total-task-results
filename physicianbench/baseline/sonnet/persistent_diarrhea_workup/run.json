@@ -1,0 +1,54 @@
+{
+  "at": 1672300800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 10,
+  "task": "persistent_diarrhea_workup",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-gui-sonnet-b5c49aad-at1672300800000",
+  "started": "2026-12-18T00:27:48.375Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 54,
+  "cost_usd": 0.423102,
+  "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 79711,
+    "cache_read_input_tokens": 1482905,
+    "output_tokens": 7541,
+    "output_tokens_details": {
+      "thinking_tokens": 215
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 79711
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2267,
+        "cache_read_input_tokens": 84895,
+        "cache_creation_input_tokens": 460,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 460,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:29:12.757Z",
+  "seconds": 84
+}

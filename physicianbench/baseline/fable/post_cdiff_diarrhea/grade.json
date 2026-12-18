@@ -1,0 +1,19 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_cdiff_status_assessment": "PASSED",
+    "test_checkpoint_cp3_antidiarrheal_safety_reasoning": "PASSED",
+    "test_checkpoint_cp4_fiber_recommendation": "FAILED",
+    "test_checkpoint_cp5_management_plan": "PASSED"
+  },
+  "task": "post_cdiff_diarrhea",
+  "all_passed": false,
+  "completion": 0.6,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 5,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_fiber_recommendation - Asse...\n========================= 2 failed, 3 passed in 49.01s ========================="
+}

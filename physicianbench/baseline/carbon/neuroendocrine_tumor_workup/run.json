@@ -1,11 +1,29 @@
 {
+  "at": 1648882800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 14,
   "task": "neuroendocrine_tumor_workup",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-fd72e45c",
-  "started": "2026-12-17T02:54:25.004Z",
+  "branch": "pb-v3-gui-carbon-550ba103-at1648882800000",
+  "started": "2026-12-17T23:55:47.843Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:00:39.342Z",
-  "seconds": 374
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2837504,
+    "output_tokens": 6852,
+    "cached_tokens": 1746931,
+    "thoughts_tokens": 12871,
+    "total_tokens": 2857227
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T00:11:07.108Z",
+  "seconds": 919
 }

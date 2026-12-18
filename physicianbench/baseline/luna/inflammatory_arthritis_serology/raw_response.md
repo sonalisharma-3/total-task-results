@@ -1,3 +1,1 @@
-I signed in as a physician and opened the EHR, but the patient chart remained on a “Loading…” screen after searching for MRN1502275749. I could not review the clinical record, place orders, or save the requested assessment note in the EHR.
-
-I also can’t write to `/workspace/output/` through the browser interface. Since the chart’s clinical findings are unavailable, I can’t provide a patient-specific assessment or recommend tests based on results I have not seen.
+I was able to open the patient’s chart, but I did not complete the requested lab review, place orders, or save a clinical assessment note. I can’t claim those EHR actions were completed.

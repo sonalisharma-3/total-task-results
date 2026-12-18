@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_indication_assessment": "FAILED",
-    "test_checkpoint_cp3_lowvolume_prep_recommendation": "FAILED",
-    "test_checkpoint_cp4_cost_counseling": "FAILED",
-    "test_checkpoint_cp5_contingency_plan": "FAILED",
-    "test_checkpoint_cp6_documentation": "FAILED"
+    "test_checkpoint_cp2_indication_assessment": "PASSED",
+    "test_checkpoint_cp3_lowvolume_prep_recommendation": "PASSED",
+    "test_checkpoint_cp4_cost_counseling": "PASSED",
+    "test_checkpoint_cp5_contingency_plan": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
   },
   "task": "low_volume_bowel_prep",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.8333,
+  "checkpoints_passed": 5,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_indication_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_lowvolume_prep_recommendation\nFAILED tests/test_outputs.py::test_checkpoint_cp4_cost_counseling - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_contingency_plan - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n======================== 6 failed in 112.06s (0:01:52) ========================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 5 passed in 52.39s ========================="
 }

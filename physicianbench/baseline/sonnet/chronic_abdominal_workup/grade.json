@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_symptom_progression": "FAILED",
-    "test_checkpoint_cp3_egd_recommendation": "FAILED",
+    "test_checkpoint_cp2_symptom_progression": "PASSED",
+    "test_checkpoint_cp3_egd_recommendation": "PASSED",
     "test_checkpoint_cp4_ct_consideration": "FAILED",
-    "test_checkpoint_cp5_contingency_criteria": "FAILED",
-    "test_checkpoint_cp6_documentation": "FAILED"
+    "test_checkpoint_cp5_contingency_criteria": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
   },
   "task": "chronic_abdominal_workup",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.6667,
+  "checkpoints_passed": 4,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_symptom_progression - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_egd_recommendation - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ct_consideration - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_contingency_criteria - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 16.78s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ct_consideration - Assertio...\n==================== 2 failed, 4 passed in 66.82s (0:01:06) ===================="
 }

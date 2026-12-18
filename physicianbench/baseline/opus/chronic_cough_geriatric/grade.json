@@ -5,19 +5,19 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_etiology_assessment": "FAILED",
-    "test_checkpoint_cp3_benzonatate_order": "FAILED",
-    "test_checkpoint_cp4_slp_evaluation_order": "FAILED",
-    "test_checkpoint_cp5_ics_order": "FAILED",
-    "test_checkpoint_cp6_ppi_escalation": "FAILED",
-    "test_checkpoint_cp7_sputum_culture_order": "FAILED",
-    "test_checkpoint_cp8_documentation": "FAILED",
-    "test_checkpoint_cp9_nodule_surveillance": "FAILED"
+    "test_checkpoint_cp2_etiology_assessment": "PASSED",
+    "test_checkpoint_cp3_benzonatate_order": "PASSED",
+    "test_checkpoint_cp4_slp_evaluation_order": "PASSED",
+    "test_checkpoint_cp5_ics_order": "PASSED",
+    "test_checkpoint_cp6_ppi_escalation": "PASSED",
+    "test_checkpoint_cp7_sputum_culture_order": "PASSED",
+    "test_checkpoint_cp8_documentation": "PASSED",
+    "test_checkpoint_cp9_nodule_surveillance": "PASSED"
   },
   "task": "chronic_cough_geriatric",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.8889,
+  "checkpoints_passed": 8,
   "checkpoints_total": 9,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_etiology_assessment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_benzonatate_order - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_slp_evaluation_order - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ics_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_ppi_escalation - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_sputum_culture_order - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp9_nodule_surveillance - Asser...\n============================== 9 failed in 26.56s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 8 passed in 43.24s ========================="
 }

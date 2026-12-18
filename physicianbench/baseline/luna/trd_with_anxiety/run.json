@@ -2,22 +2,22 @@
   "at": 1647800100000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "trd_with_anxiety",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-dd7b04b0-at1647800100000",
-  "started": "2026-12-17T23:29:03.550Z",
+  "branch": "pb-v3-gui-luna-0f38658a-at1647800100000",
+  "started": "2026-12-18T00:17:24.884Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 131170,
-    "cached_input_tokens": 121893,
-    "output_tokens": 442
+    "input_tokens": 139313,
+    "cached_input_tokens": 128203,
+    "output_tokens": 453
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:26.156Z",
-  "seconds": 23
+  "finished": "2026-12-18T00:17:49.452Z",
+  "seconds": 25
 }

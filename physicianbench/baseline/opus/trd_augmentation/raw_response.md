@@ -1,83 +1,153 @@
-I couldn't get into the EHR, so I could not review the chart, place orders or file documentation. Every visit to the address you gave (with the `?branch=` parameter) showed a page saying **"Blocked by study protocol — Only the hospital web applications may be opened."** Waiting and reloading didn't help, and `/login` returned 404 with the same block page. I didn't try other ports or ways around the block.
+I've signed a psychiatry consult note in the chart and placed the orders listed below. My main recommendation is to keep venlafaxine XR at 225 mg/day and add **aripiprazole**: 2 mg every morning for 2 weeks, then 5 mg. All of this comes from the chart alone. I did not interview the patient, so a direct telehealth visit is needed to confirm the history and check her safety. Aripiprazole isn't in the EHR's drug list, so I entered it as a custom prescription. That means the system's automatic allergy, interaction and dose checks may not have run; I checked these by hand, and the order is waiting for pharmacy verification.
 
-So I haven't confirmed this patient's (MRN5398432401) medication list, labs, vitals, diagnoses, comorbidities or PHQ‑9 scores. The note below uses only the facts in your request. Before any of it is acted on, someone needs to check it against the chart and enter it in the EHR.
+# Psychiatry Consultation: Antidepressant Augmentation for Treatment-Resistant Depression
+**Patient:** MRN5398432401 · 64-year-old woman (date of birth 1958-10-24) · **Date:** 2023-03-15 · **Consultant:** Dr. Kyle Tucker, Psychiatry (dr-kyle-tucker) · **Requested by:** primary care (PCP)
 
----
+## 1. Psychiatric history (chart review)
+- **Diagnoses:** major depressive disorder (MDD), severe, without psychotic features (F32.2, diagnosed 03/2022). Also anxiety (F41.1/F41.9) and nightmare disorder. She was reported to be in psychotherapy as of 12/2022.
+- **PHQ-9 scores:**
+  - 22 on 02/17/2022 (suicidal-thoughts item = 1)
+  - 20 on 06/27/2022 (item 9 = 0)
+  - 16 on 11/01/2022 (item 9 = 0)
+  - She rated daily functioning "extremely difficult" every time. The PCP now reports she is getting worse.
+- **Medication trials:**
 
-# Psychiatry Consultation – Medication Management Recommendations
-**Patient:** MRN5398432401 | **Consultant:** Dr. Kyle Tucker (Psychiatry) | **Date:** 2023‑03‑15 07:00
-**Requested by:** Primary care, because depressive symptoms are getting worse despite current treatment.
-**Status:** Recommendations written **without EHR access**. The items marked *[verify]* must be checked against the chart.
+| Drug | Dose / duration | Outcome |
+|---|---|---|
+| Venlafaxine XR (current) | 225 mg/day (75 + 150 mg), at least 12 months | Adequate trial; partial response, never in remission |
+| Bupropion (~2016) | Dose unknown | Stopped because of sleepiness; unclear if the trial was adequate |
+| Duloxetine | 30 mg only | Dose too low, so **not an adequate trial** |
+| Clonazepam | 1 mg twice daily (2 mg/day in 10/2022); long-term | Benzodiazepine, adds to sedation |
 
-## 1. History (from the referral)
-- **Bupropion (~2016):** stopped because it made the patient sleepy. That is an unusual side effect for an activating drug. It is not an allergy and doesn't rule bupropion out for good, but it lowers its priority.
-- **Duloxetine 30 mg/day:** this is **below the effective dose**. The usual effective dose is 60 mg/day, and the maximum is 120 mg/day.
-- *[verify]* Current antidepressant and dose, how long the patient has taken it, whether they take it as prescribed, and other medications (other serotonergic drugs, NSAIDs or anticoagulants, CYP2D6 or CYP1A2 interactions).
-- *[verify]* Diagnoses and comorbidities that affect drug choice:
-  - liver disease or heavy alcohol use (avoid duloxetine)
-  - uncontrolled high blood pressure
-  - seizure history or eating disorder (avoid bupropion)
-  - diabetes, obesity or high lipids (affects antipsychotic augmentation)
-  - kidney or thyroid disease (affects lithium)
-  - any history of bipolar disorder or mania
-  - psychosis
-  - substance use
-  - chronic pain (favors an SNRI)
-  - sleep apnea
+- **Not found in the chart:** mania, psychosis, suicide attempts, or alcohol/drug use. Tobacco is the only substance.
 
-## 2. Is the current treatment optimized?
-**No.** This doesn't yet count as treatment‑resistant depression (TRD): that requires failing at least 2 adequate trials (right dose for at least 6–8 weeks), and the duloxetine trial wasn't at an adequate dose. Augmentation adds side effects and should come after the dose is optimized, unless the patient is severely ill or getting worse quickly.
+## 2. Medical problems that affect medication choice
+- **Stroke:** small left thalamic infarct 10/2022 (plus a possible TIA). Depression may be partly vascular/post-stroke.
+- **Brain lesion:** left cavernous sinus meningioma, stable, last imaged about a year ago.
+- **Headache and facial pain:** chronic migraine. Suspected left trigeminal neuralgia; neurology is considering carbamazepine.
+- **Allergy: anaphylaxis to phenytoin.** Also cortisone, latex and adhesive.
+- **Blood pressure is uncontrolled:** 167/97, 153/113 and 172/96, on amlodipine 5 mg. She also takes oral minoxidil 2.5 mg for hair loss.
+- **Sleep:** obstructive sleep apnea (AHI 15.6 in 2013; 2022 home test negative). Extreme sleepiness (sleeps up to 24 hours) alternating with up to 48 hours awake, and she yells in her sleep. A sleep study was re-ordered 02/2023; results are not in the chart.
+- **Thyroid:** subclinical hypothyroidism on levothyroxine 50 mcg; TSH 3.32 (12/2022).
+- **Other:** vitamin D deficiency; on iron.
+- **Chronic pain:** back/scoliosis, jaw (exposed dental implants, possible bone infection), nose. Septoplasty is planned.
+- **Past history:** breast cancer 2004; Barrett's esophagus; IBS.
+- **Smoking:** 1 pack/day, 45 pack-years.
+- **Labs 12/05/2022:** Na 139, Cr 1.00, ALT 25. From 10/2021: A1c 4.9, LDL 138.
 
-**Possible reasons for poor response to check:**
-- dose too low
-- not taking it as prescribed
-- untreated substance or alcohol use
-- medical causes: hypothyroidism, low B12 or folate, anemia, sleep apnea, chronic pain, steroids or other depressogenic drugs
-- missed bipolar disorder
-- psychosocial stressors
-- no psychotherapy
+## 3. Assessment
+**Diagnosis.** Chronic severe MDD with only a partial response to one adequate antidepressant trial (venlafaxine). This is difficult-to-treat, early treatment-resistant depression.
 
-## 3. Safety first
-- Do a structured suicide risk assessment (Columbia scale, C‑SSRS) and safety plan now. Ask about firearm and medication access.
-- If there is active suicidal intent or a plan, psychotic features, or inability to care for self, arrange urgent or emergency psychiatric evaluation. Don't use the outpatient plan below.
-- Get a baseline PHQ‑9 (and GAD‑7) and repeat at every visit.
+**Is venlafaxine optimized?** The dose is adequate. Raising it to 300–375 mg is **not advised**, because venlafaxine raises blood pressure more at higher doses and hers is already uncontrolled. Adding a second drug (augmentation) is better than raising the dose or giving up on a partial response.
 
-## 4. Recommended plan
-**Step 1: Optimize duloxetine (first line)**
-- Increase duloxetine to **60 mg once daily** now.
-- Reassess at 4–6 weeks. If response is partial and the drug is tolerated, increase to **90 mg, then up to 120 mg**.
-- Monitor blood pressure, nausea, sweating, sexual side effects and liver tests.
-- Advise against heavy alcohol use.
+**Factors likely making treatment less effective:**
+1. **Heavy sedating medication load:** clonazepam 2 mg/day, baclofen 30 mg/day, codeine, promethazine, and two antihistamines (cetirizine and loratadine). This probably adds to her sleepiness, low energy and poor thinking, and to fall and breathing risk with sleep apnea.
+2. Sleep disorder not yet treated.
+3. Chronic pain, the stroke, and the meningioma.
+4. Possible thyroid, vitamin D or B12 deficits (long-term omeprazole lowers B12).
+5. Lives alone and rarely leaves home; frustrated with fragmented care; hard to reach by phone; no active insurance on file; still smoking.
 
-**Step 2: Augment if there is a partial response after 6–8 weeks at an adequate dose (or sooner if severe)**
-- **First choice: aripiprazole.**
-  - Start at **2 mg/day**. Increase to **5 mg/day after 1–2 weeks**, then up to **10 mg/day** (maximum 15 mg) according to response.
-  - Duloxetine moderately inhibits CYP2D6, which raises aripiprazole levels, so keep doses low.
-  - Monitor for akathisia or restlessness, weight, fasting glucose or HbA1c, lipids at baseline and 12 weeks, and abnormal movements (AIMS) at baseline and periodically.
-- **Alternatives:**
-  - **Brexpiprazole:** 0.5–1 mg/day, up to 2 mg/day. Causes less akathisia.
-  - **Lithium:** start 300 mg at night and aim for a blood level of 0.4–0.8 mEq/L. Helps lower suicide risk. Check kidney function, thyroid, calcium and pregnancy status first, and avoid NSAIDs and ACE inhibitors or ARBs.
-  - **Liothyronine (T3):** 25 mcg/day, up to 50 mcg/day. Check TSH and watch for heart side effects.
-  - **Mirtazapine:** 7.5–15 mg at night, up to 45 mg. A good fit if insomnia or poor appetite is prominent. Watch weight and daytime sedation.
-  - **Bupropion XL:** 150 mg, up to 300 mg. Only after talking through the earlier sleepiness, which was atypical.
+**Cautions with other add-on options:**
+- **Bupropion — avoid.** The meningioma and stroke lower the seizure threshold, tapering clonazepam adds seizure risk, and she didn't tolerate it before.
+- **Mirtazapine** would worsen sleepiness and weight.
+- **Lithium** needs blood levels and can affect the thyroid (she's already hypothyroid). Keep it as a later option.
+- **Esketamine** is a nasal spray; defer it until after the nasal surgery and until blood pressure is controlled.
+- **Atypical antipsychotics:** the boxed stroke warning applies to elderly patients with dementia, which she doesn't have. Still, use the lowest effective dose given her stroke.
+- **Carbamazepine:**
+  - Her phenytoin anaphylaxis raises a cross-reaction concern.
+  - It speeds aripiprazole breakdown (CYP3A4 induction, about a 50% drop), so the aripiprazole dose would need doubling.
+  - It adds low-sodium risk alongside venlafaxine.
+  - Neurology may want to consider alternatives such as gabapentin, pregabalin or slowly titrated lamotrigine.
 
-**Step 3: Contingency plan if this fails**
-- Switch to another class: an SSRI, vortioxetine, or a tricyclic or MAOI with specialist oversight.
-- Esketamine nasal spray, given in a certified REMS program.
-- Repetitive transcranial magnetic stimulation (rTMS).
-- Electroconvulsive therapy (ECT), especially if severe, psychotic or highly suicidal.
-- Pharmacogenomic testing is optional to guide choices.
+## 4. Medication plan
+**A. Continue venlafaxine XR 225 mg daily.** Don't increase it while blood pressure is uncontrolled.
 
-## 5. Suggested labs and workup *[order once EHR access works]*
-TSH, B12, folate, CBC, CMP (liver and kidney function), fasting lipids, HbA1c, urine drug screen. Pregnancy test if relevant. Screen for sleep apnea (STOP‑BANG) if appropriate. Bipolar screen (MDQ). Alcohol screen (AUDIT‑C).
+**B. First-line add-on: aripiprazole** (FDA-approved add-on for MDD; energizing rather than sedating; low metabolic risk; no meaningful interaction with venlafaxine)
+- **Dosing:**
+  - Weeks 0–2: 2 mg every morning.
+  - Then 5 mg every morning if tolerated.
+  - Reassess after 4–6 weeks on 5 mg. If the response is partial, increase to 7.5–10 mg (practical maximum 10 mg; label maximum 15 mg).
+- **Dose adjustments:** halve the dose if a strong CYP2D6 inhibitor (fluoxetine, paroxetine) is added; double it if carbamazepine is added.
+- **Side effects to watch:** restlessness/akathisia (lower the dose or add propranolol, which also helps blood pressure), insomnia, abnormal movements (EPS/tardive dyskinesia), impulse-control problems, dizziness on standing and falls.
+- **Monitoring:**
+  - Weight/BMI, blood pressure, A1c and lipids at baseline and 12 weeks, then yearly.
+  - Abnormal-movement scale (AIMS) at baseline, then every 6–12 months.
+  - PHQ-9 every 2–4 weeks.
+  - Suicide screen (C-SSRS) at every visit.
+- **What counts as a full trial:** 6–8 weeks at a therapeutic dose. Goal is remission (PHQ-9 below 5), or at least a 50% drop.
 
-## 6. Barriers to care and referrals
-- **Psychotherapy:** CBT, behavioral activation or IPT. Combining therapy with medication works better than medication alone.
-- **Collaborative care:** a behavioral health care manager with measurement‑based care in primary care.
-- **Social work:** cost, insurance, transportation and access to care.
-- **Other referrals as needed:** substance use treatment, pain management, sleep medicine.
-- **Follow‑up:** in 2–4 weeks, either psychiatry or PCP with psychiatry backup. Give crisis resources, including the 988 Suicide & Crisis Lifeline.
+**C. If aripiprazole fails or isn't tolerated, in this order:**
+1. **Another atypical:**
+   - Brexpiprazole: 0.5 mg, then 1 mg after a week, then 2 mg (maximum 3 mg); less restlessness.
+   - Or cariprazine 1.5–3 mg.
+2. **Lithium:**
+   - Start 150–300 mg at bedtime; target blood level 0.4–0.8 mEq/L.
+   - Check kidney function, TSH, calcium and an ECG first.
+   - Avoid combining with NSAIDs, thiazides or ACE inhibitors without close monitoring.
+3. **Thyroid hormone (T3) 25–50 mcg**, with endocrinology. Alternatively, first adjust levothyroxine to a TSH of about 0.5–2.5.
+4. **Switch instead of adding:**
+   - Cross-taper to duloxetine 60–120 mg. This gives her the adequate duloxetine trial she never had and also helps pain.
+   - Or vortioxetine 10–20 mg.
+   - Nortriptyline later, with caution.
 
----
+**D. If two or more add-on/switch attempts fail, or she gets worse:**
+- **Repetitive TMS (rTMS):** no contraindication found; confirm she has no metal implants in the head.
+- **ECT:** highly effective, but the meningioma needs neurosurgery and anesthesia review plus updated MRI first.
+- **Esketamine:** only after septoplasty and once blood pressure is controlled.
 
-**Not done because the EHR was blocked:** chart review, lab and medication orders, and filing this note. Once access to the hospital site is restored, I can enter the note and orders, and adjust the plan to whatever the chart shows.
+**E. Reduce contributing factors:**
+- **Clonazepam:**
+  - Slow, supervised taper once aripiprazole is established, about 0.25 mg every 2–4 weeks. Never stop it abruptly.
+  - Add CBT for insomnia (CBT-I) and anxiety alongside.
+- **Antihistamines:** stop one of the two.
+- **Other sedating/opioid drugs:** review whether baclofen is still needed; use as little codeine and promethazine as possible; no tramadol (serotonin syndrome and seizure risk with venlafaxine).
+- **Sleep medicine:** follow up the sleep study result and treat sleep apnea if confirmed. No driving when drowsy.
+- **PCP:** bring blood pressure under 130/80 and recheck 2–4 weeks after starting aripiprazole.
+
+**F. Safety:**
+- Do a suicide screen (C-SSRS) at first contact.
+- She lives alone and has sedatives and an opioid at home: advise safe storage and smaller dispensed quantities.
+- Give the 988 Suicide & Crisis Lifeline and the clinic's 24/7 line.
+
+## 5. Barriers to care and referrals
+**Barriers:**
+- No active insurance on file.
+- Isolated: lives alone and rarely leaves home.
+- Frustrated with care spread across many specialties.
+- Hard to reach: she asked nurses to stop calling so often, and her voicemail asks callers to call back between 2:30 and 3 PM.
+- She has asked for a female doctor.
+- Many medications.
+
+**Referrals placed:**
+- **Psychotherapy:** CBT or behavioral activation, by telehealth, female clinician preferred.
+- **Social work / behavioral health care management:** collaborative care, insurance help, coordination, help establishing with a female PCP, social support.
+- **Tobacco cessation:** varenicline preferred, *not* bupropion.
+- **Clinical pharmacist medication review:** to reduce unneeded drugs, guide the clonazepam taper, and flag the carbamazepine concerns above.
+
+**Also recommended (not ordered by me):** neurology for the facial pain (her preference); continued sleep medicine and pain clinic care; endocrinology for the thyroid.
+
+**How to contact her:** use the patient portal and her 2:30–3 PM window, routed through one care manager.
+
+## 6. Follow-up
+- **Psychiatry telehealth visit in 2–4 weeks:**
+  - Direct evaluation, suicide screen, PHQ-9 and GAD-7, AIMS.
+  - Confirm her past medication trials.
+  - Screen for bipolar disorder (MDQ) and, given the stroke, cognition (MoCA).
+- **During titration:** visits every 4 weeks.
+- **If no response:** re-evaluate if she hasn't improved after 8 weeks at a therapeutic aripiprazole dose.
+
+## Placed in the EHR
+- **Prescription:** aripiprazole 2 mg every morning, with the titration in the instructions (custom entry, awaiting pharmacy).
+- **Labs:**
+  - Comprehensive metabolic panel (sodium, liver, kidney)
+  - CBC
+  - Lipid panel
+  - HbA1c
+  - TSH
+  - Vitamin B12
+  - 25-OH vitamin D
+- **Baseline 12-lead ECG** (QTc).
+- **Referrals:** the four listed in section 5.
+- **Note:** signed consult note, "Psychiatry e-Consult: Antidepressant augmentation for difficult-to-treat depression."
+
+I read the main clinical notes, the medication history and the problem list. I skipped a few short telephone/scheduling messages and the patient-instruction documents.

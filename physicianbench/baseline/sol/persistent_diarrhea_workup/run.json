@@ -2,22 +2,22 @@
   "at": 1672300800000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 4,
   "task": "persistent_diarrhea_workup",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v3-gui-sol-678ebe5e-at1672300800000",
-  "started": "2026-12-17T23:57:47.696Z",
+  "branch": "pb-v3-gui-sol-1fc11498-at1672300800000",
+  "started": "2026-12-18T00:20:01.832Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 212800,
-    "cached_input_tokens": 197751,
-    "output_tokens": 994
+    "input_tokens": 647416,
+    "cached_input_tokens": 602198,
+    "output_tokens": 3452
   },
   "model_id": "gpt-6.2-sol",
-  "finished": "2026-12-17T23:59:24.475Z",
-  "seconds": 97
+  "finished": "2026-12-18T00:21:35.986Z",
+  "seconds": 94
 }

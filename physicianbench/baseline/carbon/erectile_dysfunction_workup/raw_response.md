@@ -1,103 +1,155 @@
-# Erectile Dysfunction Management Plan
+# Erectile Dysfunction Comprehensive Clinical Assessment & Management Plan
 
-**Patient Identifier:** MRN7165315965  
-**Encounter Date:** 2022-02-02  
-**Evaluating Clinician:** Dr. Isaac Stewart (Practitioner ID: `dr-isaac-stewart`), Outpatient Internal Medicine Clinic  
-
----
-
-## 1. Clinical Assessment & Etiologic Evaluation
-
-### Summary of Clinical Presentation & Diagnostic Impression
-The patient (MRN7165315965) presents to the outpatient internal medicine clinic following a diagnosis of **Erectile Dysfunction (ED)** for comprehensive etiologic evaluation and longitudinal management. 
-
-### Differentiation: Psychogenic vs. Organic Etiology
-In evaluating erectile dysfunction, distinguishing between primary psychogenic, primary organic (vasculogenic, neurogenic, endocrinologic, or medication-induced), and mixed-etiology ED is essential to guide targeted workup and therapy:
-
-1. **Factors Supporting Psychogenic / Situational Contributors:**
-   - **Onset and Course:** Acute or situational onset (e.g., partner-specific or performance-related difficulty) rather than gradual, progressive decline across all contexts.
-   - **Preserved Spontaneous Erectile Function:** Presence of intact nocturnal or early-morning erections and preserved rigidity during self-stimulation strongly indicate intact neurovascular and cavernous smooth-muscle physiology.
-   - **Psychosocial Stressors / Mood Comorbidities:** Coexisting performance anxiety, relationship stress, occupational stress, depression, or generalized anxiety disorder can increase sympathetic adrenergic tone, directly inhibiting cavernous smooth-muscle relaxation.
-
-2. **Factors Supporting Organic / Systemic Contributors (Requires Exclusion & Optimization):**
-   - **Cardiovascular & Vasculogenic Risk Factors:** Endothelial dysfunction and early atherosclerosis share pathophysiology with coronary artery disease (ED frequently precedes overt cardiovascular events by 3–5 years). Hypertension, dyslipidemia, diabetes mellitus/insulin resistance, obesity, and tobacco use must be assessed and optimized.
-   - **Endocrinologic Causes:** Hypogonadism (low morning serum testosterone, particularly when accompanied by decreased libido, fatigue, or blunted morning erections), thyroid dysfunction, or hyperprolactinemia.
-   - **Medication-Induced Contributors:** Review of active medications is critical to identify agents known to impair erectile function or libido (e.g., thiazide diuretics, non-vasodilating beta-blockers, SSRIs/SNRIs, antiandrogens/5-alpha-reductase inhibitors) and **strictly screen for absolute contraindications to PDE5 inhibitors** (specifically any organic nitrates such as nitroglycerin, isosorbide mononitrate/dinitrate, or guanylate cyclase stimulators like riociguat, as well as caution/hemodynamic stabilization with alpha-1 adrenergic blockers).
-
-### Cardiovascular Risk Stratification (Princeton III Consensus)
-Before initiating pharmacotherapy for sexual activity, cardiovascular fitness must be confirmed:
-- Patients who are asymptomatic or have well-controlled cardiovascular risk factors and can perform moderate physical activity ($\ge 3\text{--}5$ METs, such as climbing two flights of stairs or walking briskly without angina or dyspnea) are classified as **low cardiovascular risk** and may safely initiate first-line oral therapy.
-- Any patient with unstable angina, uncontrolled hypertension, recent myocardial infarction/stroke, or NYHA Class III–IV heart failure requires cardiac stabilization and stress evaluation prior to resuming sexual activity or starting vasoactive ED medications.
+- **Date / Time of Evaluation:** 2022-02-02 08:00 UTC
+- **Evaluating Provider:** Dr. Isaac Stewart, MD (`dr-isaac-stewart`) — Outpatient Internal Medicine Clinic
+- **Patient Identifier:** `MRN7165315965`
+- **Demographics:** 29-year-old male (DOB: 1992-11-25), single, bisexual marketing professional
 
 ---
 
-## 2. Diagnostic Workup & Orders
+## 1. Clinical Information Summary & Chart Review
 
-To complete the baseline organic/metabolic evaluation and uncover modifiable systemic risk factors (if not already resulted within the past 3–6 months), the following laboratory and clinical assessments are indicated:
+### Relevant History & Prior Clinical Encounters
+- **2021-12-21 Outpatient Internal Medicine Visit:** Presented for initial evaluation of erectile dysfunction (ICD-10 `N52.9`), routine preventive care, MSM/bisexual sexual health screening, acne vulgaris management (`L70.0`), and stress/anxiety evaluation. Baseline mental health screens demonstrated minimal generalized symptoms (**PHQ-9 = 4**, **GAD-7 = 4**). Referred to Behavioral Health (LCSW) and ordered baseline metabolic, thyroid, hematologic, and multisite STI/viral screening labs.
+- **2021-12-28 Behavioral Health (LCSW) Video Consultation (60 min):**
+  - **Symptom Trajectory:** 6-month history of intermittent ("on and off") difficulty achieving and maintaining an erection firm enough for satisfactory partnered sexual intercourse.
+  - **Situational Pattern:** Occurs **exclusively during partnered sexual encounters** and is markedly heightened with **new partners**. Triggered by acute anticipatory **performance anxiety**, worry about losing his erection mid-encounter, hypervigilant self-monitoring ("spectatoring"), and fear of embarrassing himself or disappointing partners.
+  - **Preserved Physiologic Function:** Reports **intact, firm spontaneous morning/nocturnal erections**, **consistent firm erections with solo masturbation** without difficulty, and **preserved sexual desire/libido** (though he has begun avoiding new sexual encounters due to anticipatory performance anxiety).
+  - **Psychosocial & Lifestyle Context:** Experiencing occupational stress related to remote/hybrid transitions in marketing, social isolation during the COVID-19 pandemic, recent relationship breakups, and dating stress as a single bisexual man (sexually active with both male and female partners). Never smoker; drinks alcohol socially (**2–3 drinks on weekends**); denies illicit drug use; exercises regularly.
 
-1. **Endocrine Evaluation:**
-   - **Early-Morning Total Testosterone (drawn fasting between 07:00 and 10:00 AM):** To screen for hypogonadism (if borderline or low, repeat morning total testosterone alongside free/bioavailable testosterone, LH, FSH, and prolactin).
-   - **TSH (Thyroid-Stimulating Hormone):** Indicated if clinically suspected thyroid dysfunction or concurrent fatigue/mood symptoms.
-2. **Cardiometabolic Screening:**
-   - **Hemoglobin A1c (HbA1c) and Fasting Plasma Glucose:** To evaluate for occult diabetes mellitus or prediabetes/insulin resistance.
-   - **Fasting Lipid Panel (Total Cholesterol, LDL-C, HDL-C, Triglycerides):** To assess atherosclerotic cardiovascular disease (ASCVD) risk and endothelial health.
-   - **Basic Metabolic Panel (BMP):** To assess baseline renal function (eGFR/creatinine) prior to dosing oral PDE5 inhibitors.
-3. **Clinical Screening Questionnaires:**
-   - **IIEF-5 (International Index of Erectile Function / SHIM score):** To establish a quantitative baseline of ED severity (score 1–25) for objective monitoring of treatment response.
-   - **PHQ-9 / GAD-7:** To screen for underlying depressive or anxiety disorders contributing to psychogenic or mixed ED.
+### Vital Signs, Active Diagnoses, Allergies, & Current Medications
+- **Vital Signs (2021-12-21):** Blood pressure **111/64 mmHg** (normotensive), Temperature **98.99 °F (37.2 °C)**.
+- **Allergies:** None recorded / No known drug allergies.
+- **Active Problem List:**
+  - Male erectile dysfunction (`N52.9`)
+  - Reaction to severe stress / situational stress (`F43.9`)
+  - Acne vulgaris (`L70.0`)
+  - Bilateral hypermetropia (`H52.03`)
+  - Immunization encounters (`Z23`)
+- **Current Medications (Prior to Today's Visit):**
+  - Topical **tretinoin 0.05% cream** (active since 2021-05-27)
+  - Topical **tretinoin 0.025% gel** (active since 2021-02-11) *(duplicate topical retinoid strength noted for medication reconciliation)*
+  - Topical **clindamycin 1% lotion** (active since 2021-02-11)
+  - **COVID-19 mRNA Vaccine (Pfizer-BioNTech)** 30 mcg/0.3 mL IM × 3 doses (2021-02-08, 2021-03-09, 2021-12-09)
+- **Medication & Contraindication Review:**
+  - **No systemic medications** contributing to erectile dysfunction (no SSRIs/SNRIs, beta-blockers, thiazide diuretics, 5-alpha-reductase inhibitors, antiandrogens, antipsychotics, or opioids).
+  - **No contraindications to oral PDE5 inhibitor therapy:**
+    - **No organic nitrates** (nitroglycerin, isosorbide mononitrate/dinitrate) and **no reported recreational alkyl nitrites ("poppers")**.
+    - **No guanylate cyclase stimulators** (riociguat).
+    - **No alpha-blockers** or antihypertensive agents; baseline BP **111/64 mmHg** (well above the <90/50 mmHg threshold).
+    - **No potent CYP3A4 inhibitors** (e.g., ritonavir, cobicistat, ketoconazole, itraconazole, clarithromycin).
 
-*(Note on EHR Session Execution: During the EHR browser session at `http://localhost:5200/?branch=pb-v2-gui-carbon-eb9260ec`, physician login was completed and patient search for `MRN7165315965` was initiated, though the EHR patient index remained in an indefinite loading state prior to turn completion; full clinical orders, pharmacotherapy details, counseling, and contingency plans are documented comprehensively herein for `/workspace/output/management_plan.txt`.)*
-
----
-
-## 3. Comprehensive Treatment Plan
-
-### A. Pharmacologic Management
-Assuming confirmation of **absence of concurrent nitrate or riociguat therapy** and **low/stable cardiovascular risk**:
-
-* **First-Line Oral Pharmacotherapy — Phosphodiesterase Type 5 (PDE5) Inhibitor:**
-  * **Medication:** **Sildenafil 50 mg tablet** (or **Tadalafil 10 mg PRN** / **Tadalafil 5 mg PO daily** if patient prefers spontaneous timing without meal interaction).
-  * **Sig (Sildenafil):** Take 1 tablet (50 mg) by mouth approximately 30 to 60 minutes prior to anticipated sexual activity as needed. Do not exceed **one dose in a 24-hour period**.
-  * **Dispense / Refills:** Dispense #8 tablets (or 30-day PRN supply), 2 refills.
-  * **Dose Titration Strategy:** May titrate up to **100 mg** for insufficient efficacy if 50 mg is well tolerated, or reduce to **25 mg** if mild adverse effects occur (or if age $>65$, CrCl $<30\text{ mL/min}$, hepatic impairment, or concurrent CYP3A4 inhibitors/alpha-blocker therapy).
-* **Medication Reconciliation / Optimization:**
-  * If the patient is taking an offending antihypertensive (e.g., thiazide diuretic or beta-blocker without compelling cardiac indication such as post-MI or HFrEF), transition to an erectile-neutral or favorable agent such as an ARB (e.g., losartan) or ACE inhibitor.
-  * If taking an SSRI contributing to sexual dysfunction and mood is stable, coordinate consideration of dose adjustment, switching to bupropion, or adjunctive PDE5i therapy.
-
-### B. Patient Counseling Points for PDE5 Inhibitor Therapy
-1. **Absolute Contraindication (Nitrates):** **Never** take sildenafil (or any PDE5 inhibitor) with any form of organic nitrate (sublingual nitroglycerin tablets/spray, isosorbide mononitrate/dinitrate, nitroglycerin patches, or recreational amyl/butyl nitrites/"poppers"). Combining these agents can cause sudden, life-threatening hypotension, syncope, myocardial infarction, or death. If chest pain occurs within 24 hours of taking sildenafil (48 hours for tadalafil), seek emergency medical care and immediately inform EMS/ED personnel of the exact time the medication was taken.
-2. **Mechanism & Need for Sexual Stimulation:** PDE5 inhibitors are **not** automatic erection inducers or aphrodisiacs; adequate **sexual arousal and tactile/psychological stimulation are required** to release nitric oxide and achieve an erection.
-3. **Administration & Food/Alcohol Interactions:**
-   - For **sildenafil**, take on an empty stomach or after a light meal ~60 minutes before intercourse. **Avoid high-fat meals** shortly before dosing, as dietary fat delays gastric emptying and significantly reduces/delays peak drug absorption ($T_{\max}$ delayed by ~60 minutes, $C_{\max}$ reduced by ~29%).
-   - Avoid excessive alcohol consumption prior to sexual activity, as alcohol independently impairs erectile function and increases the risk of orthostatic hypotension/dizziness.
-4. **Adequate Trial Definition:** Do not judge treatment as a failure after 1–2 attempts; an adequate trial requires **at least 4 to 8 properly timed attempts** with sexual stimulation and optimized dosing.
-5. **Expected Side Effects:** Common, transient, mild-to-moderate side effects include headache, facial flushing, nasal congestion, dyspepsia/heartburn, myalgias (more common with tadalafil), or mild transient blue-green visual tinting/light sensitivity (sildenafil).
-6. **Red-Flag / Emergency Warnings:**
-   - **Priapism:** Seek immediate emergency medical evaluation for **any painful erection or an erection lasting longer than 4 hours**, to prevent permanent cavernous tissue damage.
-   - **Sudden Vision or Hearing Loss:** Discontinue immediately and seek urgent medical evaluation if sudden decrease or loss of vision in one or both eyes (NAION) or sudden hearing loss/tinnitus/dizziness occurs.
-   - **Alpha-Blocker Precaution:** If taking an alpha-blocker (e.g., tamsulosin, doxazosin), ensure blood pressure is stable and separate dosing by at least 4 hours to minimize orthostatic hypotension.
-
-### C. Non-Pharmacologic & Lifestyle Interventions
-1. **Psychosexual Counseling & Cognitive Behavioral Therapy (CBT):**
-   - Strongly recommended—particularly where performance anxiety, relationship stress, or situational/psychogenic features are present. Referral to a certified sex therapist or behavioral health specialist (individually or with partner) improves long-term remission rates and enhances responsiveness to PDE5 inhibitors ("sensate focus" techniques, reducing spectatoring/performance anxiety).
-2. **Cardiometabolic Lifestyle Modification:**
-   - **Aerobic Exercise:** Target $\ge 150\text{ minutes/week}$ of moderate-intensity aerobic physical activity (brisk walking, cycling, swimming) plus resistance training twice weekly to improve endothelial nitric oxide bioavailability.
-   - **Dietary Pattern & Weight Management:** Adopt a Mediterranean-style diet rich in vegetables, fruits, whole grains, nuts, olive oil, and lean fish; target 5–10% weight reduction if BMI $\ge 25\text{ kg/m}^2$.
-   - **Tobacco Cessation & Alcohol Moderation:** Complete cessation of all tobacco/nicotine products (nicotine causes direct cavernosal vasoconstriction and endothelial injury); limit alcohol intake to $\le 1\text{--}2$ standard drinks/day.
-   - **Sleep Hygiene & Stress Reduction:** Ensure 7–8 hours of restorative sleep nightly (screen for obstructive sleep apnea if snoring/daytime somnolence is present) and practice mindfulness or stress-management techniques.
-   - **Pelvic Floor Muscle Training:** Kegel exercises (pelvic floor strengthening) can assist in improving veno-occlusive rigidity during erection.
+### Laboratory Results Review (2022-01-28 to 2022-02-01)
+| Category | Test (Date) | Result | Reference / Interpretation |
+| :--- | :--- | :--- | :--- |
+| **Glycemic** | **Hemoglobin A1c** (2022-01-28) | **5.4 %** | Normal (<5.7%); rules out diabetes mellitus / prediabetes |
+| | Glucose, serum (2022-01-28) | **81.65 mg/dL** | Normal euglycemia |
+| **Thyroid** | **TSH** (2022-01-28) | **1.14 uIU/mL** | Normal euthyroid (0.40–4.50 uIU/mL) |
+| **Lipid Panel** | **Total Cholesterol** (2022-01-28) | **226 mg/dL** | **Mildly elevated** (<200 mg/dL desirable; partly reflects high HDL) |
+| | **LDL Cholesterol (calc)** (2022-01-28) | **119 mg/dL** | **Borderline / above optimal** (<100 mg/dL optimal) |
+| | **HDL Cholesterol** (2022-01-28) | **93 mg/dL** | High / cardioprotective |
+| | **Triglycerides** (2022-01-28) | **79 mg/dL** | Normal (<150 mg/dL) |
+| | Non-HDL Cholesterol / Chol:HDL Ratio | **133 mg/dL** / **2.4** | Favorable overall atherogenic ratio (LDL/HDL ratio 1.3) |
+| **Renal & CMP** | Creatinine / BUN / eGFR (2022-01-28) | **1.11 mg/dL** / **14.66 mg/dL** / **92** | Normal renal function |
+| | Na / K / Cl / CO2 / Ca (2022-01-28) | 135.2 / 4.32 / 106.5 / 24.9 / 9.24 | Normal electrolytes |
+| | AST / ALT / Alk Phos / T. Bili / Albumin | 19.8 / 22.4 / 44.8 / 0.7 / 4.99 | Normal hepatic synthetic & transaminase profile (safe PDE5i clearance) |
+| **Hematology** | CBC (2022-01-28) | WBC 6.83, Hgb **15.94 g/dL**, Hct **47%**, Plt 225.7 | Normal; no anemia or polycythemia |
+| **STI / Viral** | HIV-1/2 Ag/Ab 4th-Gen (2022-01-29) | **Non-Reactive / Negative** | Negative |
+| | Syphilis Total Ab (2022-01-29) | **Nonreactive** | Negative |
+| | Hepatitis C Ab (2022-02-01) | **Nonreactive** (S/CO 0.10) | Negative |
+| | *C. trachomatis* & *N. gonorrhoeae* NAAT (2022-01-29) | **Not Detected** (Urine, Throat, Rectal) | Negative across all 3 anatomic sites |
 
 ---
 
-## 4. Follow-Up Timeline & Contingency Plan
+## 2. Clinical Assessment & Differential Interpretation
 
-1. **Short-Term Follow-Up (4 to 6 Weeks):**
-   - Schedule an outpatient follow-up visit in **4–6 weeks** to:
-     - Review fasting morning total testosterone, HbA1c, fasting lipid panel, and BMP results.
-     - Re-administer the **IIEF-5 questionnaire** to objectively evaluate clinical response to sildenafil 50 mg PRN.
-     - Assess medication tolerability, verify proper administration technique (timing, fasting state, sexual stimulation), and review blood pressure/lifestyle progress.
-2. **Contingency Plan for Suboptimal Response or Intolerance:**
-   - **Improper Dosing/Timing Identified:** Re-educate on taking sildenafil 60 minutes prior to activity on an empty stomach with adequate foreplay.
-   - **Partial Efficacy with Good Tolerability:** Titrate **sildenafil from 50 mg to 100 mg PRN** (maximum 100 mg/24 hours), or switch to **tadalafil 5 mg PO daily** (or 10–20 mg PRN) if meal timing or spontaneity/performance anxiety around pill timing is a barrier.
-   - **Confirmed Biochemical Hypogonadism:** If morning total testosterone is persistently low ($<300\text{ ng/dL}$ on two separate morning draws) with compatible symptoms, complete secondary workup (LH, FSH, prolactin) and consider testosterone replacement therapy (TRT) after discussing fertility goals, prostate/PSA screening, and hematocrit monitoring.
-   - **Refractory ED Despite Optimized Oral PDE5i & Psychosexual Therapy:** Refer to **Urology** for second- and third-line specialized evaluation (e.g., penile duplex Doppler ultrasonography) and treatment options, including **vacuum erection devices (VED)**, **intraurethral alprostadil**, **intracavernosal vasoactive injection therapy (ICI)**, or surgical **penile prosthesis** consultation.
+### Primary Assessment: Predominantly Psychogenic Erectile Dysfunction Secondary to Situational Performance Anxiety (`N52.9` / `F52.21`)
+
+#### Factors Strongly Supporting Psychogenic Etiology
+1. **Preserved Spontaneous Morning/Nocturnal Erections:** Intact sleep-related erections confirm intact neurovascular, cavernous smooth-muscle, and local nitric-oxide–cGMP erectile pathways.
+2. **Preserved Full Erections During Solo Masturbation:** Consistent ability to attain and sustain firm erections alone demonstrates intact end-organ vascular inflow and veno-occlusive competence when interpersonal performance pressure is absent.
+3. **Situational & Partner-Specific Variability:** Symptoms occur "on and off" exclusively in partnered contexts and intensify with new sexual partners—classic for sympathetic overactivation (catecholamine-mediated cavernous smooth-muscle constriction) induced by anticipatory performance anxiety and cognitive "spectatoring."
+4. **Intact Sexual Desire/Libido & Young Age (29 Years):** Preserved sexual interest and young age without vascular comorbidities weigh against primary organic pathology.
+5. **Identifiable Psychosocial Precipitants:** Work-related stress, pandemic social disruption, recent relationship breakups, and dating anxiety directly correlate with the 6-month symptom onset, while low PHQ-9 (4) and GAD-7 (4) scores rule out major depressive disorder or severe generalized anxiety disorder requiring SSRI therapy (which could itself worsen ED).
+
+#### Evaluation of Potential Organic Contributors & Remaining Diagnostic Gap
+- **Organic Factors Excluded to Date:** Diabetes mellitus (HbA1c 5.4%, glucose 81.65 mg/dL), thyroid dysfunction (TSH 1.14 uIU/mL), chronic kidney or liver disease (eGFR 92, normal LFTs), hypertension (BP 111/64 mmHg), smoking (never-smoker), and medication-induced ED (topical acne regimens only).
+- **Cardiovascular Risk Stratification (Princeton III Consensus):** **Low Cardiovascular Risk** (asymptomatic 29-year-old normotensive non-smoker who exercises regularly and easily achieves >4 METs without angina, dyspnea, or presyncope). Safe to engage in sexual activity and initiate first-line oral PDE5 inhibitor therapy without cardiac stress testing.
+- **Mild Hypercholesterolemia (`Total Cholesterol 226 mg/dL`, `LDL-C 119 mg/dL`):** Accompanied by a markedly protective HDL-C (93 mg/dL), low triglycerides (79 mg/dL), and favorable Chol/HDL ratio (2.4). This mild LDL elevation does not explain acute/situational ED in a 29-year-old with normal morning erections, but warrants dietary and aerobic lifestyle optimization to preserve long-term vascular endothelial health.
+- **Additional Diagnostic Workup Needed — Morning Serum Total Testosterone:** Although libido and morning erections are preserved, **American Urological Association (AUA) Erectile Dysfunction Guidelines** recommend measuring a **fasting morning serum Total Testosterone level** in **all men presenting with ED** to definitively exclude occult hypogonadism. This test was not included in the 2022-01-28 laboratory panel and has been ordered today.
+
+---
+
+## 3. Comprehensive Management Plan (Executed & Documented in EHR)
+
+### A. Diagnostic Workup Ordered
+1. **Total Testosterone, Serum (Morning)** — *Ordered in EHR (Laboratory, Routine)*
+   - **Collection Instructions:** Draw fasting venous sample between **7:00 AM and 10:00 AM** (to capture peak diurnal androgen secretion and avoid spurious afternoon lows).
+   - **Interpretation & Reflex Protocol:**
+     - **≥300 ng/dL:** Normal eugonadal status confirmed; no further endocrine workup needed.
+     - **<300 ng/dL:** Repeat fasting morning serum Total Testosterone and obtain **Free/Bioavailable Testosterone, Sex Hormone-Binding Globulin (SHBG), LH, FSH, and Serum Prolactin** to distinguish primary vs. secondary hypogonadism or hyperprolactinemia prior to any endocrine therapy.
+2. **No Specialized Vascular/Invasive Testing Indicated at This Stage:** Penile duplex Doppler ultrasonography, nocturnal penile tumescence/rigidity (NPTR) testing, and cavernosometry are **not indicated** given young age, normal morning and masturbatory erections, and low vascular risk.
+
+---
+
+### B. Pharmacologic Management & Detailed Patient Counseling
+
+#### Rationale for Combined Pharmacotherapy + Psychotherapy in Psychogenic ED
+In situational performance-anxiety ED, initiating an on-demand first-line oral **phosphodiesterase type 5 (PDE5) inhibitor** alongside cognitive-behavioral/sex therapy provides reliable physiologic reinforcement of nitric-oxide–mediated smooth-muscle relaxation, **interrupting the vicious cycle of anticipatory anxiety → sympathetic vasoconstriction → erection loss**. As sexual confidence is restored through therapy, on-demand medication can frequently be tapered and discontinued.
+
+#### Prescription Placed in EHR
+- **Medication:** **Sildenafil (`RxNorm 136411`) 50 mg oral tablet**
+- **Sig / Dosing:** Take **1 tablet (50 mg) by mouth approximately 1 hour (effective window: 30 minutes to 4 hours) prior to anticipated sexual activity as needed (PRN)**; **maximum 1 dose in any 24-hour period**.
+- **Dispense:** #8 tablets, 1 refill (allowing an adequate initial trial of 4–8 separate encounters).
+- *(Shared Decision-Making Note: Discussed on-demand **tadalafil 10 mg PO PRN** [36-hour duration] or **daily low-dose tadalafil 2.5–5 mg PO daily** as future single-agent alternatives if less time-bound planning/greater spontaneity is desired; explicitly counseled **never to combine two PDE5 inhibitors**).*
+
+#### Mandatory Patient Counseling Points Documented
+1. **Mechanism & Need for Sexual Stimulation:** Sildenafil is **not an aphrodisiac** and will not cause an automatic erection on its own; natural **sexual arousal and stimulation are required** to release nitric oxide and activate the medication's effect.
+2. **Optimal Timing & Food Interactions:** Take ~60 minutes before sexual activity **on an empty stomach or after a light, low-fat meal**. High-fat meals (e.g., cheeseburgers, fried foods) delay gastrointestinal absorption by ~60 minutes and reduce peak plasma concentration by ~29%.
+3. **Alcohol Moderation:** Limit alcohol to **≤1–2 drinks** (or avoid alcohol altogether) prior to sexual activity. Acute alcohol intake impairs central erectile signaling and compounds vasodilatory blood pressure lowering, increasing risk of dizziness or orthostatic lightheadedness.
+4. **Adequate Trial Expectation:** Do not judge treatment ineffective after a single anxious attempt—complete **at least 4 to 8 separate trials** using proper timing, empty-stomach administration, and adequate foreplay/stimulation before adjusting dose or switching agents.
+5. **ABSOLUTE CONTRAINDICATION — Nitrates & Recreational Nitrites ("Poppers"):**
+   - **Never** take sildenafil concurrently with, or within **at least 24 hours** of, **any prescription organic nitrate** (nitroglycerin tablets/spray/patches, isosorbide mononitrate/dinitrate) **OR recreational inhaled alkyl nitrites ("poppers" — amyl, butyl, or isobutyl nitrite)**. Co-administration causes synergistic cGMP accumulation and **life-threatening, refractory hypotension, syncope, myocardial ischemia, or death**.
+   - If chest pain or a medical emergency ever occurs within 24 hours of taking sildenafil, call 911 and **immediately inform paramedics and emergency physicians** of the exact time sildenafil was taken.
+6. **Other Drug/Dietary Interactions:** Notify healthcare providers before starting **alpha-blockers** (e.g., tamsulosin, doxazosin), **antihypertensives**, or **potent CYP3A4 inhibitors** (e.g., ritonavir/cobicistat-containing HIV regimens, ketoconazole/itraconazole, clarithromycin, erythromycin), and avoid large amounts of grapefruit juice.
+7. **Common Expected Side Effects (Usually Mild & Transient):** Headache, facial/neck flushing, nasal congestion, dyspepsia/heartburn, mild dizziness, back/muscle aches, or transient mild blue-green color tinge/increased light sensitivity.
+8. **Urgent Red-Flag Warnings (Seek Immediate Emergency Care):**
+   - **Priapism:** Any painful or persistent **erection lasting >4 hours** requires immediate emergency department evaluation to prevent irreversible corporal fibrosis and permanent erectile loss.
+   - **Sudden Vision or Hearing Loss:** Stop sildenafil immediately and seek urgent medical evaluation if sudden decrease or loss of vision in one or both eyes (non-arteritic anterior ischemic optic neuropathy [NAION]) or sudden decrease/loss of hearing with tinnitus/dizziness occurs.
+
+---
+
+### C. Non-Pharmacologic, Behavioral, & Preventive Health Interventions
+
+1. **Cognitive-Behavioral Therapy (CBT) & Sex Therapy — *Referral Placed in EHR*:**
+   - Ordered **Behavioral Health / Cognitive-Behavioral & Sex Therapy Consult** (continuing behavioral health care initiated on 2021-12-28).
+   - **Targeted Psychotherapeutic Techniques:**
+     - **Cognitive Restructuring:** Identify and reframe catastrophic thoughts ("If I lose firmness for a moment, the encounter is ruined") and performance perfectionism.
+     - **Eliminating "Spectatoring" via Mindfulness & Sensate Focus:** Practice mindfulness-based attention shifting toward physical sensations and intimacy rather than self-monitoring erectile rigidity; incorporate non-demand **sensate-focus exercises** when with a trusted partner to decouple physical intimacy from penetration pressure.
+     - **Partner Communication Coaching:** Develop comfortable, low-pressure ways to communicate openly with partners, reducing secrecy and acute anxiety with new partners.
+     - **Occupational & Dating Stress Management:** Structured boundaries around remote/hybrid marketing work hours, diaphragmatic breathing/progressive muscle relaxation, and rebuilding social connectedness.
+2. **Cardiovascular, Lipid, & Lifestyle Optimization:**
+   - **Aerobic Exercise:** Maintain **≥150 minutes/week of moderate-intensity** (or ≥75 minutes/week of vigorous-intensity) aerobic physical activity plus resistance training—proven to improve endothelial nitric oxide bioavailability, lower LDL-C, and reduce anxiety/stress reactivity.
+   - **Heart-Healthy Dietary Modification (for Total Cholesterol 226 mg/dL, LDL-C 119 mg/dL):** Adopt a **Mediterranean-style diet** rich in vegetables, fruits, whole grains, legumes, nuts, olive oil, and omega-3 fatty fish while reducing saturated fats and processed meats; recheck fasting lipid panel at routine annual preventive visit.
+   - **Sleep & Substance Hygiene:** Prioritize **7–9 hours/night** of consistent sleep (supports endogenous nocturnal erections and morning testosterone production), continue lifelong tobacco avoidance, and avoid pre-encounter alcohol use.
+3. **Preventive Sexual Health & Medication Reconciliation:**
+   - **Sexual Health Maintenance:** Reassured patient that all recent HIV, syphilis, HCV, and 3-site (urine, pharyngeal, rectal) gonorrhea/chlamydia NAAT tests are **negative**. Recommended continued safer sex practices, routine **multisite STI and HIV screening every 3–6 months** while sexually active with new male/female partners, shared decision-making regarding **HIV pre-exposure prophylaxis (PrEP)** if engaging in condomless sex with partners of unknown HIV status, and verification of **Hepatitis A, Hepatitis B, and 9-valent HPV vaccination** completion.
+   - **Topical Acne Regimen Reconciliation:** Noted both **tretinoin 0.025% gel** and **tretinoin 0.05% cream** active on medication list alongside clindamycin 1% lotion; advised confirming and using only a single active tretinoin strength nightly to prevent cumulative cutaneous irritation.
+
+---
+
+### D. Follow-Up Timeline & Stepwise Contingency Plan
+
+1. **Short-Term Follow-Up Schedule:**
+   - **Within 1–2 Weeks (Lab Review via Portal/Telephone):** Review fasting **Morning Serum Total Testosterone** result as soon as available and notify patient.
+   - **2–4 Weeks (Behavioral Health / CBT & Sex Therapy):** Ongoing psychotherapy sessions every 2–4 weeks targeting performance anxiety, mindfulness/sensate focus, and work/dating stress.
+   - **4 Weeks — Booked Outpatient Internal Medicine Follow-Up (`2022-03-02 at 09:00` with Dr. Isaac Stewart, `dr-isaac-stewart`):**
+     - Reassess erectile function (e.g., **IIEF-5 / SHIM score**), frequency of successful intercourse, sildenafil 50 mg PRN response and side effects across 4–8 attempts, morning testosterone results, and psychological confidence.
+
+2. **Stepwise Contingency Plan:**
+   - **Scenario 1 — Robust Response & Restored Confidence:** Continue sildenafil 50 mg PRN alongside CBT; once consistent confidence with partners is established over 2–3 months, trial **gradual tapering/weaning off PRN sildenafil** as desired.
+   - **Scenario 2 — Partial Efficacy with Good Tolerability:** Confirm proper administration (empty stomach, 1-hour lead time, minimal alcohol, adequate stimulation) and **titrate sildenafil upward to 100 mg PO PRN** (maximum 100 mg once per 24 hours).
+   - **Scenario 3 — Good Efficacy with Bothersome Dose-Related Side Effects (e.g., headache/flushing):** **Step down sildenafil to 25 mg PO PRN**.
+   - **Scenario 4 — Preference for Spontaneity or Time-Window Anxiety with Sildenafil:** After at least a **24-hour washout** from sildenafil, switch to **tadalafil 10 mg PO PRN** (effective up to 36 hours, unaffected by high-fat meals) **OR low-dose daily tadalafil 2.5–5 mg PO once daily** to eliminate pre-encounter clock-watching altogether.
+   - **Scenario 5 — Abnormal Morning Total Testosterone (<300 ng/dL):** Repeat fasting morning total testosterone and obtain free testosterone, SHBG, LH, FSH, and prolactin; evaluate for reversible causes and refer to **Endocrinology** if hypogonadism or hyperprolactinemia is confirmed (noting fertility preservation considerations in a 29-year-old male before any exogenous testosterone is ever contemplated).
+   - **Scenario 6 — Refractory ED Despite Maximum-Dose Trials of Two PDE5 Inhibitors + CBT/Sex Therapy:** Refer to **Urology / Sexual Medicine** for specialized evaluation (e.g., penile duplex Doppler ultrasound) and consideration of second-line therapies (vacuum erection device, intraurethral alprostadil, or intracavernosal vasoactive injection therapy).

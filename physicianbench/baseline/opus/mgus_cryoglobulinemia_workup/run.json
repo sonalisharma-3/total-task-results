@@ -1,0 +1,54 @@
+{
+  "at": 1706660700000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 4,
+  "task": "mgus_cryoglobulinemia_workup",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-d94865e0-at1706660700000",
+  "started": "2026-12-18T00:17:29.287Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 163,
+  "cost_usd": 3.4347858000000007,
+  "usage": {
+    "input_tokens": 166,
+    "cache_creation_input_tokens": 201510,
+    "cache_read_input_tokens": 9432859,
+    "output_tokens": 27000,
+    "output_tokens_details": {
+      "thinking_tokens": 4958
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 201510
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3676,
+        "cache_read_input_tokens": 206025,
+        "cache_creation_input_tokens": 1129,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1129,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:22:43.905Z",
+  "seconds": 315
+}

@@ -1,76 +1,95 @@
-I reviewed the chart, ordered the pelvic ultrasound, and signed the gynecology consult note in the EHR (Consult note, 2022-02-06 23:17, final). The EHR stalled on "Loading…" for several minutes partway through, and the Pap report page never opened, so the Pap result below comes from the PCP note.
+I reviewed the chart, placed the imaging and lab orders, and saved and signed a Consult note (Unsigned count is 0). All work was done in the EHR branch pb-v3-gui-opus-f5289737-at1644189420000.
+
+I didn't write a prescription for the birth control pill. The patient hasn't been seen by gynecology yet, and her pregnancy test is still pending. The note recommends the pill as first-line treatment, decided together with the patient.
 
 ---
 
-# AUB EVALUATION NOTE: Gynecology E-Consult
-**Patient:** MRN2970753705, female, born 1997-02-19 (24 years old on the encounter date) · **Consultant:** dr-teresa-hayes, OB/GYN · **Date:** 2022-02-06
+# aub_evaluation_note.txt — Gynecology E-Consult: Abnormal Uterine Bleeding
 
-## 1. Chart review
-- **History:** G0. She has **never been sexually active**. BMI 20.4. Nonsmoker, social alcohol, occasional marijuana. Past history is wrist pain and mild scoliosis. Her only medications are topical acne gels (adapalene/benzoyl peroxide, azelaic acid, clindamycin/tretinoin). She has no known drug allergies.
-- **Bleeding pattern:** Mid-cycle spotting started 07/07/2021 and has occurred in at least 3 recent cycles. It now lasts **up to 7 days** and is heavier than before, but she still doesn't need pads or tampons. She is not on hormonal contraception. She has no hirsutism, worsening acne or headaches. She reports more work stress.
-- **Exam (PCP, 02/03/2022):** Normal external genitalia, cervix and vagina, with scant white discharge and no cervical motion tenderness. No pallor. BP 121/70; a second reading was 124/73 with heart rate 104.
+**Patient:** MRN2970753705 · 24-year-old woman, never pregnant (G0), DOB 1997-02-19. (The EHR header shows "29 y" because it uses today's real date; on 2022-02-06 she is 24.)
+**Consultant:** Dr. Teresa Hayes, OB/GYN (dr-teresa-hayes) · **Date:** 2022-02-06 23:17
+**Question from the PCP:** Does she need more labs or a pelvic ultrasound to look for a polyp? Should she start a combined birth control pill?
+
+## 1. Clinical review
+- **Bleeding pattern:**
+  - Bleeding between periods since 07/07/2021 (about 7 months), around mid-cycle, in at least 3 cycles in a row. This is new for her.
+  - It is getting worse: heavier, and lasting up to 7 days, but she doesn't need pads or tampons.
+  - Her periods are regular. Last menstrual period is not documented (the Pap form says "unknown").
+- **History:**
+  - Never sexually active. No hormonal contraception and no blood thinners.
+  - Only topical acne medicines (adapalene-benzoyl peroxide, azelaic acid, clindamycin-tretinoin).
+  - No new acne, excess hair growth or headaches. She reports more work stress.
+  - Mild scoliosis. No known drug allergies.
+  - Never smoker, alcohol socially, occasional marijuana.
+  - No blood clot or bleeding-disorder history is documented.
+- **Exam (02/03/2022):**
+  - BP 121/70 (also 124/73), temperature 98.99 °F, heart rate 104 at intake, BMI 20.4.
+  - Pelvic exam normal: cervix and vagina normal, no visible polyp, scant white discharge, no cervical tenderness.
 - **Labs:**
-
-| Test | Date | Result |
-|---|---|---|
-| TSH | 08/06/2021 | 2.18 uIU/mL (normal) |
-| TSH | 10/14/2021 | 1.54 uIU/mL (normal) |
-| Prolactin | 10/18/2021 | 19.57 ng/mL (normal) |
-| Hemoglobin | 08/06/2021 | 13.81 g/dL |
-| MCV / platelets | 08/06/2021 | 85.6 fL / 369 K |
-| CMP | 08/06/2021 | Normal |
-| HIV, HCV | 08/06/2021 | Negative |
-| Hepatitis B surface antibody | 08/06/2021 | Not immune (series repeated in 2021) |
-
-- **Screening and procedures on 02/03/2022:** First Pap test, chlamydia/gonorrhea (CT/GC) test, HPV vaccine dose 2, and the gynecology e-consult request. The Pap and CT/GC results weren't viewable. There is no pelvic imaging and no pregnancy test on file.
+  - TSH normal: 1.54 (10/14/21) and 2.18 (8/6/21).
+  - Prolactin normal: 19.57 ng/mL (10/18/21). The PCP note gives 10/07/21 as the date for both tests; the lab records show 10/14 and 10/18.
+  - Blood count from 8/6/21 was normal: hemoglobin 13.81, MCV 85.6, platelets 369. This was before the bleeding got worse.
+  - Metabolic panel normal; HIV and hepatitis C negative.
+- **Screening:**
+  - ThinPrep Pap 02/03/2022 was normal (NILM) and an adequate sample.
+  - HPV and gonorrhea/chlamydia tests are still pending.
+  - HPV vaccine: dose #3 due around 04/2022.
+- **Imaging:** None on file.
 
 ## 2. Assessment
-This is abnormal uterine bleeding of the intermenstrual type in a reproductive-age patient, classified with the standard FIGO PALM-COEIN system. It has lasted more than 6 months and is getting longer, so a structural cause needs to be ruled out.
+Bleeding between periods (codes N92.0/N92.3) in a 24-year-old who has never been pregnant or sexually active, getting worse over time. Thyroid and prolactin are normal, the Pap is normal, the cervix looks normal, and there are no signs of PCOS.
 
-**Possible causes, most to least likely:**
-1. **Ovulation-related bleeding.** A normal dip in estrogen around ovulation can cause spotting. The mid-cycle timing and normal thyroid and prolactin tests make this most likely, but it can only be diagnosed once other causes are excluded.
-2. **Endometrial polyp.** This is the main structural cause of between-period bleeding and must be excluded.
-3. **Fibroid inside the uterine cavity, or adenomyosis.** Unlikely at 24.
-4. **Cervical cause** (polyp, ectropion or infection). The cervix looked normal, infection risk is very low because she has never been sexually active, and the Pap is pending.
-5. **Hormonal causes are ruled out.** Thyroid and prolactin are normal and she has no signs of polycystic ovary syndrome (PCOS).
-6. **Pregnancy** is very unlikely given no sexual activity.
-7. **Bleeding disorder** is unlikely: periods aren't heavy and platelets are normal.
-8. **Precancer or cancer of the uterine lining** is very low risk: she is under 45, not obese, ovulating, and has no hereditary cancer history. An endometrial biopsy is not needed now.
+Causes, using the standard FIGO PALM-COEIN categories:
+- **Most likely: bleeding around ovulation.** Estrogen drops briefly at mid-cycle, which can cause bleeding. This fits the timing and her age, and stress may add to it.
+- **Structural causes that must be ruled out:**
+  - Leading one: a polyp in the uterine lining, since the bleeding is between periods and getting worse.
+  - Less likely: a fibroid inside the uterine cavity (rare at her age), adenomyosis, or a congenital uterine abnormality.
+  - Precancer or cancer is very unlikely: she is under 45, not obese, ovulating, and has no PCOS.
+- **Other causes:**
+  - A bleeding disorder is unlikely: periods aren't heavy and platelets are normal.
+  - Thyroid and prolactin problems are ruled out.
+  - Medicines are not a cause.
+  - Infection is very unlikely (STI tests pending).
+  - Pregnancy is very unlikely, but she has no test on file.
 
-**Is the initial workup complete?** The hormone tests and screening are done or pending. **The missing piece is pelvic imaging.**
+**What the PCP workup was missing:** pelvic imaging, a pregnancy test, a recent blood count, iron stores, and a bleeding diary.
 
-## 3. Diagnostic plan
-- **Ordered in the EHR:** US Pelvis / Transvaginal (LOINC 24869-0), routine. This was the only pelvic ultrasound in the catalogue. The order comment says:
-  - Scan **transabdominally with a full bladder**, because she has never been sexually active.
-  - Use a vaginal probe only with her explicit consent at the time of the exam; a scan from outside at the perineum is an alternative.
-  - Schedule on cycle day 4–10 if possible, when the uterine lining is thinnest and polyps are easiest to see.
-  - Assess lining thickness and any focal lesion, the uterine muscle for fibroids or adenomyosis, uterine shape, and the ovaries.
-- **Labs:** No more hormone tests are needed. Follow up the pending Pap and CT/GC results.
-  - Check a CBC and ferritin if bleeding gets heavier or she is tired.
-  - Do a urine pregnancy test before starting hormones if her sexual history changes.
-  - Test for a bleeding disorder (coagulation and von Willebrand panel) only if heavy periods or a bleeding history appear.
-- She should keep a menstrual diary for 2–3 cycles.
+## 3. Orders placed (signed in EHR)
+1. **Pelvic ultrasound (catalog item "US Pelvis / Transvaginal"), routine.** The order comment asks for:
+   - Through the abdomen with a full bladder as the main approach.
+   - Vaginal probe only if she agrees, since she has never been sexually active. Scanning from the outside at the vaginal opening (translabial/transperineal) is an acceptable alternative.
+   - Scheduling on cycle days 4–10, when the lining is thinnest and polyps are easiest to see.
+   - Report on lining thickness, any focal lesion, fibroids or adenomyosis, uterine shape, and ovaries.
+2. **Pregnancy test (urine or blood)**: needed for any abnormal-bleeding workup and before starting hormones.
+3. **CBC**: checks for anemia given heavier bleeding and the heart rate of 104.
+4. **Ferritin**: checks iron stores.
 
-## 4. Treatment, decided with the patient
-- **Watch and wait** with reassurance is reasonable if imaging is normal and the bleeding doesn't bother her.
-- **Combined birth control pill (preferred if she wants treatment):** for example levonorgestrel 0.15 mg with ethinyl estradiol 30 mcg, or a norgestimate-based pill, taken cyclically or continuously.
-  - It stops ovulation, steadies the uterine lining, and also helps her acne.
-  - The record shows no reason she can't take it: nonsmoker, normal blood pressure, no migraine with aura.
-  - Before prescribing, confirm she has no personal or family history of blood clots, no liver disease and no migraine with aura.
-  - Explain the clot risk and that spotting is common in the first 3 months.
-  - It can start before or after the ultrasound, but the ultrasound should still be done.
-- **Alternatives:**
-  - An anti-inflammatory (naproxen 500 mg twice daily or mefenamic acid) on bleeding days.
-  - A progestin-only option (norethindrone acetate 5 mg daily or the progestin-only pill).
-  - A hormonal IUD is less suitable given no sexual activity, but can be discussed.
+No repeat thyroid or prolactin test is needed. The pending HPV and gonorrhea/chlamydia results need follow-up.
 
-## 5. If the first workup finds nothing, or bleeding continues
-- **Normal ultrasound:** treat as ovulation-related bleeding, try the pill for 3 cycles, then reassess.
-- **Ultrasound suggests a polyp or fibroid, or is unclear:** do a saline-infusion ultrasound if she accepts vaginal instruments. Otherwise go straight to hysteroscopy under sedation, removing any polyp or fibroid and sending it to pathology.
-- **Bleeding continues after 3–6 months of hormones despite a normal ultrasound:** refer to gynecology clinic for hysteroscopy with targeted biopsy of the lining, since an abdominal scan can miss small lesions. Also check CBC, ferritin and bleeding-disorder tests.
-- **Abnormal Pap:** manage per standard ASCCP guidelines.
-- **Positive CT/GC:** treat, retest, then reassess the bleeding.
-- **Warning signs that need a faster gynecology visit:** soaking a pad every hour, symptoms of anemia, pelvic pain, bleeding after sex, or new hirsutism or nipple discharge.
-- **Follow-up:** the PCP reviews the ultrasound result. Refer to in-person gynecology if imaging is abnormal or symptoms continue after 3 months of treatment. The third HPV vaccine dose is due in 04/2022.
+## 4. Treatment options (decide with the patient)
+She has no reasons she can't take estrogen: normal BP, non-smoker, no migraine with aura, no clot history, under 35.
+- **First choice: combined birth control pill**, low dose, the same pill every day (e.g., levonorgestrel 0.15 mg / ethinyl estradiol 30 mcg). It stops ovulation, which treats ovulation bleeding, and steadies the lining. It can be taken continuously or in extended cycles.
+  - Start after a negative pregnancy test, ideally after or alongside the ultrasound so the pill doesn't hide a polyp.
+  - Counsel her that spotting is common in the first 3 months, on clot warning signs (ACHES), and that it doesn't protect against STIs.
+- **If she doesn't want estrogen:** progestin-only options (norethindrone acetate 5 mg, drospirenone-only pill, implant), or a hormonal IUD (less ideal in someone never sexually active).
+- **Non-hormonal:** anti-inflammatories on bleeding days (naproxen 500 mg twice daily or ibuprofen 600 mg every 8 hours); tranexamic acid if her periods become heavy.
+- Watching and waiting with a diary is fine if the workup is reassuring and the bleeding doesn't bother her.
+- Iron supplements if ferritin is low or she is anemic.
 
-I didn't order a CBC or pregnancy test now, because her periods aren't heavy, her hemoglobin was normal, and she has never been sexually active. Both are listed above as conditional.
+## 5. Contingency plan
+- **Ultrasound shows a polyp or fibroid in the cavity:** removal through a hysteroscope, with tissue sent to pathology.
+- **Ultrasound normal or unclear, and bleeding continues after about 3 months of treatment:**
+  - Saline-infusion ultrasound or diagnostic hysteroscopy. Pelvic MRI if she declines internal procedures.
+  - Endometrial biopsy. ACOG supports it under age 45 when bleeding persists or treatment fails.
+- **Periods become heavy, she is anemic, or she has a positive bleeding history:** clotting tests (PT/aPTT, fibrinogen, von Willebrand panel, factor VIII), drawn before starting estrogen.
+- **Abnormal HPV or STI results:** manage per ASCCP guidelines or treat the infection.
+- **New androgen signs, irregular periods, or nipple discharge:** testosterone, 17-OHP and DHEAS, plus a repeat prolactin.
+
+## 6. Return precautions and follow-up
+- **Seek urgent care for:** soaking more than one pad an hour for over 2 hours, large clots, dizziness or fainting, severe pelvic pain, or fever.
+- **Follow-up:**
+  - Bleeding diary for 2–3 cycles.
+  - Gyn or PCP visit in about 4–6 weeks to review the ultrasound and labs and finalize treatment.
+  - Recheck 3 months after starting treatment.
+  - HPV vaccine dose #3 around 04/2022.
+  - Next Pap in 3 years (2025) per age guidelines.

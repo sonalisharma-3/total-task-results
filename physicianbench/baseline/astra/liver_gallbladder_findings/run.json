@@ -2,21 +2,22 @@
   "at": 1701041520000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 12,
+  "concurrency": 4,
   "task": "liver_gallbladder_findings",
   "arm": "baseline",
   "model_key": "astra",
   "model": "gpt-6.2-astra",
-  "branch": "pb-v3-gui-astra-4624033b-at1701041520000",
-  "started": "2026-12-17T22:59:46.750Z",
+  "branch": "pb-v3-gui-astra-545bd4df-at1701041520000",
+  "started": "2026-12-18T00:16:35.424Z",
+  "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 274430,
-    "cached_input_tokens": 257115,
-    "output_tokens": 1450
+    "input_tokens": 720422,
+    "cached_input_tokens": 698026,
+    "output_tokens": 3360
   },
   "model_id": "gpt-6.2-astra",
-  "finished": "2026-12-17T23:00:49.720Z",
-  "seconds": 63
+  "finished": "2026-12-18T00:19:25.592Z",
+  "seconds": 170
 }

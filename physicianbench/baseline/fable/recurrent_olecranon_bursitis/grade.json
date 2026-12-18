@@ -5,17 +5,17 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_immunocompromise_recognition": "FAILED",
-    "test_checkpoint_cp3_antibiotic_decision": "FAILED",
-    "test_checkpoint_cp4_ultrasound_order": "FAILED",
-    "test_checkpoint_cp5_orthopedics_referral": "FAILED",
+    "test_checkpoint_cp2_immunocompromise_recognition": "PASSED",
+    "test_checkpoint_cp3_antibiotic_decision": "PASSED",
+    "test_checkpoint_cp4_ultrasound_order": "PASSED",
+    "test_checkpoint_cp5_orthopedics_referral": "PASSED",
     "test_checkpoint_cp6_blood_culture_order": "FAILED",
-    "test_checkpoint_cp7_documentation": "FAILED"
+    "test_checkpoint_cp7_documentation": "PASSED"
   },
   "task": "recurrent_olecranon_bursitis",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_immunocompromise_recognition\nFAILED tests/test_outputs.py::test_checkpoint_cp3_antibiotic_decision - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ultrasound_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_orthopedics_referral - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_blood_culture_order - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 13.86s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_blood_culture_order - Asser...\n========================= 2 failed, 5 passed in 44.06s ========================="
 }

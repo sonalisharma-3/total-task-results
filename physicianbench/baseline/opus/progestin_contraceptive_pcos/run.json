@@ -1,0 +1,54 @@
+{
+  "at": 1700936640000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 10,
+  "task": "progestin_contraceptive_pcos",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-78833f82-at1700936640000",
+  "started": "2026-12-18T00:25:57.325Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 134,
+  "cost_usd": 2.6980796000000002,
+  "usage": {
+    "input_tokens": 164,
+    "cache_creation_input_tokens": 158003,
+    "cache_read_input_tokens": 7074843,
+    "output_tokens": 24622,
+    "output_tokens_details": {
+      "thinking_tokens": 2874
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 158003
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4777,
+        "cache_read_input_tokens": 156528,
+        "cache_creation_input_tokens": 7119,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 7119,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:30:57.844Z",
+  "seconds": 301
+}

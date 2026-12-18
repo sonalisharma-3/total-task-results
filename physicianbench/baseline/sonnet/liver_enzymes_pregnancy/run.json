@@ -2,24 +2,24 @@
   "at": 1707586320000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "liver_enzymes_pregnancy",
   "arm": "baseline",
   "model_key": "sonnet",
   "model": "sonnet",
-  "branch": "pb-v3-gui-sonnet-3076f982-at1707586320000",
-  "started": "2026-12-17T23:50:29.411Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-sonnet-ce2ec699-at1707586320000",
+  "started": "2026-12-18T00:25:58.193Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 5,
-  "cost_usd": 0.0364902,
+  "turns": 145,
+  "cost_usd": 0.9903281000000003,
   "usage": {
-    "input_tokens": 10,
-    "cache_creation_input_tokens": 4346,
-    "cache_read_input_tokens": 42862,
-    "output_tokens": 1480,
+    "input_tokens": 158,
+    "cache_creation_input_tokens": 132269,
+    "cache_read_input_tokens": 4838996,
+    "output_tokens": 17544,
     "output_tokens_details": {
-      "thinking_tokens": 62
+      "thinking_tokens": 1563
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 4346,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 132269
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 1190,
-        "cache_read_input_tokens": 9775,
-        "cache_creation_input_tokens": 215,
+        "output_tokens": 2965,
+        "cache_read_input_tokens": 136327,
+        "cache_creation_input_tokens": 1586,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 215
+          "ephemeral_5m_input_tokens": 1586,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-sonnet-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:50:44.499Z",
-  "seconds": 15
+  "finished": "2026-12-18T00:36:20.672Z",
+  "seconds": 622
 }

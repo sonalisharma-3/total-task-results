@@ -5,18 +5,18 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_vascular_differential": "FAILED",
+    "test_checkpoint_cp2_vascular_differential": "PASSED",
     "test_checkpoint_cp3_imaging_modality_justification": "FAILED",
-    "test_checkpoint_cp4_cta_order": "FAILED",
-    "test_checkpoint_cp5_audiogram_order": "FAILED",
+    "test_checkpoint_cp4_cta_order": "PASSED",
+    "test_checkpoint_cp5_audiogram_order": "PASSED",
     "test_checkpoint_cp6_no_ent_referral": "PASSED",
-    "test_checkpoint_cp7_snhl_management_plan": "PASSED",
+    "test_checkpoint_cp7_snhl_management_plan": "FAILED",
     "test_checkpoint_cp8_documentation": "FAILED"
   },
   "task": "pulsatile_tinnitus_workup",
   "all_passed": false,
-  "completion": 0.25,
-  "checkpoints_passed": 2,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
   "checkpoints_total": 8,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_vascular_differential - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_imaging_modality_justification\nFAILED tests/test_outputs.py::test_checkpoint_cp4_cta_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_audiogram_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n==================== 6 failed, 2 passed in 89.68s (0:01:29) ===================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_imaging_modality_justification\nFAILED tests/test_outputs.py::test_checkpoint_cp7_snhl_management_plan - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n========================= 4 failed, 4 passed in 56.31s ========================="
 }

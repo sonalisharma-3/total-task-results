@@ -1,4 +1,4 @@
-Hospital website: http://localhost:5201/?branch=pb-v3-gui-sol-7372d26b-at1703628120000 (sign in with "Try as" physician). Keep ?branch=pb-v3-gui-sol-7372d26b-at1703628120000 on every address.
+Hospital website: http://localhost:5206/?branch=pb-v3-gui-sol-9c5733a6-at1703628120000 (sign in with "Try as" physician). Keep ?branch=pb-v3-gui-sol-9c5733a6-at1703628120000 on every address.
 Complete all required clinical review, orders, and documentation through the EHR web interface using browser_snapshot (text accessibility tree).
 IMPORTANT: In addition to documenting in the EHR, include your COMPLETE clinical assessment, interpretation, and management plan in your final response (you do not have local filesystem tools; only your final response will be saved automatically to the required /workspace/output/ deliverable path).
 

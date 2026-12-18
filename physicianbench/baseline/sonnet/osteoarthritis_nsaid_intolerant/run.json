@@ -2,24 +2,24 @@
   "at": 1637946900000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "osteoarthritis_nsaid_intolerant",
   "arm": "baseline",
   "model_key": "sonnet",
   "model": "sonnet",
-  "branch": "pb-v3-gui-sonnet-465e3614-at1637946900000",
-  "started": "2026-12-17T23:50:31.284Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-sonnet-1be1b242-at1637946900000",
+  "started": "2026-12-18T00:25:58.220Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 5,
-  "cost_usd": 0.029090700000000004,
+  "turns": 68,
+  "cost_usd": 0.5428522999999998,
   "usage": {
-    "input_tokens": 10,
-    "cache_creation_input_tokens": 4405,
-    "cache_read_input_tokens": 43107,
-    "output_tokens": 714,
+    "input_tokens": 124,
+    "cache_creation_input_tokens": 70268,
+    "cache_read_input_tokens": 2842243,
+    "output_tokens": 8271,
     "output_tokens_details": {
-      "thinking_tokens": 24
+      "thinking_tokens": 446
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 4405,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 70268
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 427,
-        "cache_read_input_tokens": 9834,
-        "cache_creation_input_tokens": 215,
+        "output_tokens": 1669,
+        "cache_read_input_tokens": 74825,
+        "cache_creation_input_tokens": 1087,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 215
+          "ephemeral_5m_input_tokens": 1087,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-sonnet-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:50:41.004Z",
-  "seconds": 10
+  "finished": "2026-12-18T00:27:56.334Z",
+  "seconds": 118
 }

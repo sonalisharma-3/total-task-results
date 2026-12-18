@@ -5,17 +5,17 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_mme_calculation": "FAILED",
+    "test_checkpoint_cp2_mme_calculation": "PASSED",
     "test_checkpoint_cp3_risk_factor_identification": "FAILED",
-    "test_checkpoint_cp4_taper_strategy": "FAILED",
+    "test_checkpoint_cp4_taper_strategy": "PASSED",
     "test_checkpoint_cp5_structured_dosing": "FAILED",
     "test_checkpoint_cp6_contingency_plan": "FAILED",
     "test_checkpoint_cp7_documentation": "FAILED"
   },
   "task": "opioid_taper_chronic_pain",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.2857,
+  "checkpoints_passed": 2,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_mme_calculation - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_risk_factor_identification\nFAILED tests/test_outputs.py::test_checkpoint_cp4_taper_strategy - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_structured_dosing - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_contingency_plan - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 24.35s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_risk_factor_identification\nFAILED tests/test_outputs.py::test_checkpoint_cp5_structured_dosing - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_contingency_plan - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n==================== 5 failed, 2 passed in 81.23s (0:01:21) ===================="
 }

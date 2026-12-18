@@ -2,24 +2,24 @@
   "at": 1644189420000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "abnormal_uterine_bleeding",
   "arm": "baseline",
   "model_key": "opus",
   "model": "opus",
-  "branch": "pb-v3-gui-opus-0848ce6e-at1644189420000",
-  "started": "2026-12-17T23:29:37.299Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-opus-f5289737-at1644189420000",
+  "started": "2026-12-18T00:17:09.015Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 136,
-  "cost_usd": 2.0427552,
+  "turns": 86,
+  "cost_usd": 1.2407604,
   "usage": {
-    "input_tokens": 170,
-    "cache_creation_input_tokens": 97247,
-    "cache_read_input_tokens": 4542796,
-    "output_tokens": 17777,
+    "input_tokens": 100,
+    "cache_creation_input_tokens": 88794,
+    "cache_read_input_tokens": 2529352,
+    "output_tokens": 14526,
     "output_tokens_details": {
-      "thinking_tokens": 2096
+      "thinking_tokens": 1747
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 97247,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 88794
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 2878,
-        "cache_read_input_tokens": 102389,
-        "cache_creation_input_tokens": 502,
+        "output_tokens": 3035,
+        "cache_read_input_tokens": 93986,
+        "cache_creation_input_tokens": 452,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 502
+          "ephemeral_5m_input_tokens": 452,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-opus-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:40:28.045Z",
-  "seconds": 651
+  "finished": "2026-12-18T00:20:54.369Z",
+  "seconds": 225
 }

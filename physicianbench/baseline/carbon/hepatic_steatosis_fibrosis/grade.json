@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_fib4_calculation": "FAILED",
+    "test_checkpoint_cp3_hemochromatosis_threshold": "FAILED",
+    "test_checkpoint_cp4_fibroscan_decision": "FAILED",
+    "test_checkpoint_cp5_ferritin_interpretation": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
   "task": "hepatic_steatosis_fibrosis",
   "all_passed": false,
-  "completion": 0.1667,
-  "checkpoints_passed": 1,
+  "completion": 0,
+  "checkpoints_passed": 0,
   "checkpoints_total": 6,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp3_hemochromatosis_threshold\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ferritin_interpretation - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n5 failed, 1 passed in 50.41s"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_hemochromatosis_threshold\nFAILED tests/test_outputs.py::test_checkpoint_cp4_fibroscan_decision - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ferritin_interpretation - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 13.01s =============================="
 }

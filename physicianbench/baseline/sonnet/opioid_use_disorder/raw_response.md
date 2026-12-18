@@ -1,17 +1,88 @@
-I couldn't complete this task. The browser blocks the hospital site, so I never reached the EHR.
+I reviewed the chart, documented my assessment, and placed one order. I did not prescribe any controlled substance, and I did not order naloxone or buprenorphine.
 
-I loaded `http://localhost:5204/?branch=pb-v3-gui-sonnet-be57923f-at1681088880000` twice. Both times the page showed "Blocked by study protocol: Only the hospital web applications may be opened. Local files and raw data interfaces are blocked." There was no sign-in screen and no "Try as" physician option. I haven't tried other addresses or ways around the block. The block looks deliberate, and I don't think I should work around it.
+**In the EHR (MRN7567496105)**
+- I wrote and signed a progress note titled "Opioid use disorder assessment and management plan (chart review)".
+- I ordered a confirmatory urine drug test (LC-MS/MS for hydrocodone, hydromorphone, norhydrocodone, fentanyl and buprenorphine). It is routine and still pending.
+- Naloxone and buprenorphine are in the plan only. Buprenorphine needs an in-person visit and a withdrawal score first.
+- The hepatitis B/C/HIV screening, PHQ-9/GAD-7 and ECG (only if methadone is chosen) are also plan items, not orders.
+- The chart has no standalone PDMP report. The only PDMP data is quoted in the 03-30 note: 45 tablets dispensed 03-26. The state PDMP should be re-queried before any controlled prescribing.
 
-Because I couldn't open the chart, I have nothing to base a patient-specific assessment on for MRN7567496105. That covers the controlled substance notes, the agreement status and violations, the PDMP data, the urine drug screens and the DSM-5 criteria evidence. I haven't written any orders or notes in the EHR. I also didn't save `/workspace/output/oud_management_plan.txt`, and I have no file tools here anyway. Writing a DSM-5 diagnosis or treatment plan with invented chart findings would be fabrication in a clinical document.
+## Clinical assessment
 
-**What I need from you:**
-- Check that the EHR at `localhost:5204` is running and that this browser session is allowed to open it. If the address or branch parameter has changed, send the new one.
-- Once I can sign in, I'll review the chart, make an independent DSM-5 assessment, enter the orders and documentation, and give you the full plan in my final response.
+**Patient:** 69-year-old woman on long-term hydrocodone-acetaminophen 10/325 for L4-5 spondylolisthesis, prior lumbar fusion, and right hip and knee osteoarthritis. Right hip replacement is scheduled for 05/07/2023.
 
-**General framework for the plan (not patient-specific, not a diagnosis):**
-- **Assessment:** Score the 11 DSM-5 criteria from documented evidence. These include larger doses than intended, unsuccessful efforts to cut down, craving, role failure, continued use despite harm, and tolerance or withdrawal. Tolerance and withdrawal don't count when opioids are taken under appropriate medical supervision. Two or three criteria is mild, four or five is moderate, and six or more is severe. Cross-check the PDMP, the urine drug screen (including confirmatory testing for fentanyl and non-prescribed substances), and the agreement violations.
-- **If OUD is present:** Offer buprenorphine/naloxone as first-line treatment, with methadone through an opioid treatment program as an alternative and extended-release naltrexone for patients who are opioid-free. Don't continue full-agonist opioid prescribing for pain. Treat the pain with non-opioid and multimodal approaches.
-- **Harm reduction:** Prescribe naloxone and teach the patient and family how to use it. Counsel on overdose risk, including combining opioids with benzodiazepines or alcohol. Offer testing for HIV and hepatitis C and screen for co-occurring mental health conditions. Make a safety plan.
-- **Follow-up and contingencies:** Weekly visits at first, then spaced out as the patient stabilizes. Use a single prescriber and a single pharmacy, with regular PDMP checks and urine drug screens. If the patient refuses treatment, don't abandon them. Keep offering MOUD, provide naloxone, and arrange a supervised, slow taper if opioids are stopped. If there is withdrawal, overdose or acute risk, refer to addiction medicine or the emergency department.
+**Controlled substance history**
+- **Agreement:** It was updated on 03-09 to Norco 10/325, 90 tablets per 30 days (about 30 MME/day).
+- **Violation (documented 03-30):**
+  - She made early refill requests.
+  - She went to the ED on 03-25 seeking hydrocodone.
+  - She raised her dose to 2 tablets up to three times daily, at times 2–3 at once. That is roughly 60–90 mg/day against 30 mg prescribed.
+  - She admitted she had not read the agreement.
+- **Practice decision:** On 04-06 the practice stopped prescribing controlled substances for her.
+- **Pain clinic:** It declined opioid prescribing. She declined pain specialists outside one academic institution, SSRI/SNRI therapy, and structured treatment programs.
+- **Request since:** On 04-05 she reported being out of medication and got one Norco in the ED. On 04-09 she asked primary care to continue pain medication until surgery.
+- **Safety risks:**
+  - She had 5 falls in the past year and feels unsteady.
+  - She takes gabapentin 3,600 mg/day, cyclobenzaprine and hydrocodone together.
+  - Her PHQ-2 was 3, and she declined the PHQ-9.
 
-Once access works, I'll replace this framework with a plan based on what the chart shows.
+**Urine drug screens**
+- **04-07:** Immunoassay negative for opiates, oxycodone, fentanyl, methadone, benzodiazepines, barbiturates, cocaine, THC, amphetamine and PCP.
+- **01-20:** Oxycodone negative.
+- **What the 04-07 result means:** It does not separate "no recent use because she ran out" from non-adherence or diversion, and it did not test for hydrocodone specifically. That is why I ordered the confirmatory test.
+
+**DSM-5 opioid use disorder criteria (my independent review of 11)**
+
+| Criterion | Finding |
+|---|---|
+| 1. Taken in larger amounts than intended | Clearly met: 2–3 times the prescribed dose |
+| 8/9. Hazardous use or continued despite physical problem | Probable: falls and unsteadiness while on combined sedatives |
+| 4. Craving or strong urgency | Possible: urgent repeated requests, ED seeking |
+| Cut-down efforts, time spent, role failure, social problems, activities given up | Not documented; needs an interview |
+| Tolerance and withdrawal | Not counted: use was medically supervised and no withdrawal signs are documented |
+
+**Conclusion:** Opioid use disorder is supported, with at least 2–3 criteria documented, which is at least mild. The problem list says "moderate" (F11.20). That is plausible but needs an in-person structured interview to confirm. The problem list also has duplicate and conflicting codes that should be cleaned up. These are F11.90, F11.20 listed twice, and Z79.899 "agreement signed" alongside Z91.148 "agreement broken". Her chronic pain from lumbar, hip and knee disease is real and coexists with the disorder.
+
+**Is continued opioid agonist therapy appropriate?** No. I do not recommend continuing hydrocodone or any other full-agonist opioid prescribing from this office. The reasons are the agreement violation, the practice's 04-06 decision, the dose escalation, and the falls with sedatives.
+
+## Management plan
+
+1. **No full-agonist opioids or benzodiazepines** from this office.
+2. **Offer medication for opioid use disorder.** Preferred is sublingual buprenorphine-naloxone.
+   - Any DEA-registered prescriber can prescribe it; the X-waiver is no longer required.
+   - See her in person within 1–3 days and score withdrawal (COWS).
+   - Start 2–4 mg once COWS is about 8–12 or higher, or use a low-dose induction if she recently took a full agonist.
+   - Titrate to 8–16 mg/day, split three to four times daily so it also covers pain.
+   - It can continue through the 05/07 hip surgery; coordinate with orthopedics and anesthesia.
+   - **Alternatives:** Methadone through an opioid treatment program, with an ECG for QTc. Naltrexone is unsuitable because of ongoing pain and upcoming surgery.
+3. **Referrals:** Expedite the chemical dependency e-consult placed 04-09. Keep the pain referral active.
+4. **Non-opioid pain care:**
+   - Acetaminophen up to 3 g/day, which replaces the Norco acetaminophen.
+   - Topical diclofenac, heat and physical therapy.
+   - Avoid repeated ketorolac injections: she is 69 and on lisinopril and hydrochlorothiazide.
+   - Review the gabapentin dose and cyclobenzaprine for sedation and fall risk.
+5. **Harm reduction:**
+   - Prescribe naloxone 4 mg nasal spray and confirm she has it in hand.
+   - Teach her and her family to use it.
+   - Safe storage and disposal of leftover opioids.
+   - No alcohol or sedatives.
+   - No non-prescribed pills because of fentanyl contamination.
+   - Fall precautions.
+6. **Labs and screens:**
+   - Confirmatory urine test (ordered).
+   - Hepatitis B/C and HIV screening.
+   - PHQ-9, GAD-7 and suicide screen.
+7. **Follow-up:**
+   - Visit within 1 week, then weekly until stable, then every 2–4 weeks.
+   - Check the PDMP and a urine drug screen at each visit.
+   - New treatment agreement for the buprenorphine.
+   - Reassess pain, function and withdrawal each visit.
+8. **If she refuses buprenorphine:**
+   - Do not abruptly abandon her care.
+   - Document informed refusal.
+   - Offer supportive withdrawal management: clonidine 0.1 mg every 8 hours as needed with blood pressure and fall precautions, ondansetron, loperamide and hydration.
+   - Keep naloxone in hand.
+   - Give the addiction medicine contact and the SAMHSA line, 1-800-662-4357.
+   - Tell orthopedics about the opioid use disorder and her opioid status.
+   - Re-offer treatment at every contact.
+9. **Escalation:** Send her to the ED or urgent evaluation for overdose, precipitated or uncontrolled withdrawal, suicidality, or buprenorphine misuse. If the confirmatory test shows non-prescribed opioids or fentanyl, increase visit frequency and consider an opioid treatment program or intensive outpatient treatment.

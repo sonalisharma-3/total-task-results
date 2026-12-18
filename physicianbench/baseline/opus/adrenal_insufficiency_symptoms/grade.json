@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_replacement_assessment": "PASSED",
+    "test_checkpoint_cp3_dose_adjustment": "PASSED",
+    "test_checkpoint_cp4_cardiology_referral": "PASSED",
+    "test_checkpoint_cp5_contingency_plan": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
+  },
+  "task": "adrenal_insufficiency_symptoms",
+  "all_passed": false,
+  "completion": 0.8333,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 5 passed in 43.77s ========================="
+}

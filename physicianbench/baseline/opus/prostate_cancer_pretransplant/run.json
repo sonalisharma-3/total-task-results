@@ -1,0 +1,54 @@
+{
+  "at": 1671255120000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "prostate_cancer_pretransplant",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-6d6aa534-at1671255120000",
+  "started": "2026-12-18T00:13:31.025Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 136,
+  "cost_usd": 2.5969474,
+  "usage": {
+    "input_tokens": 172,
+    "cache_creation_input_tokens": 148880,
+    "cache_read_input_tokens": 6736797,
+    "output_tokens": 25225,
+    "output_tokens_details": {
+      "thinking_tokens": 4406
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 148880
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3412,
+        "cache_read_input_tokens": 153261,
+        "cache_creation_input_tokens": 1263,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1263,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:20:19.146Z",
+  "seconds": 408
+}

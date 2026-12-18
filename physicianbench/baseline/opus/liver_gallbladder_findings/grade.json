@@ -6,16 +6,16 @@
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
     "test_checkpoint_cp2_fib4_calculation": "FAILED",
-    "test_checkpoint_cp3_fib4_interpretation": "FAILED",
-    "test_checkpoint_cp4_liver_imaging_order": "FAILED",
-    "test_checkpoint_cp5_gb_polyp_surveillance": "FAILED",
-    "test_checkpoint_cp6_alt_followup": "FAILED",
-    "test_checkpoint_cp7_documentation": "FAILED"
+    "test_checkpoint_cp3_fib4_interpretation": "PASSED",
+    "test_checkpoint_cp4_liver_imaging_order": "PASSED",
+    "test_checkpoint_cp5_gb_polyp_surveillance": "PASSED",
+    "test_checkpoint_cp6_alt_followup": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED"
   },
   "task": "liver_gallbladder_findings",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_fib4_interpretation - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_liver_imaging_order - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_gb_polyp_surveillance - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_alt_followup - AssertionErr...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 20.69s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\n========================= 2 failed, 5 passed in 41.32s ========================="
 }

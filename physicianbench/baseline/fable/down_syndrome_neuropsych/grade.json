@@ -7,16 +7,16 @@
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
     "test_checkpoint_cp2_clinical_notes_review": "FAILED",
-    "test_checkpoint_cp3_syndrome_recognition": "FAILED",
-    "test_checkpoint_cp4_hallucination_management": "FAILED",
-    "test_checkpoint_cp5_antidepressant_recommendation": "FAILED",
-    "test_checkpoint_cp6_thyroid_management": "FAILED",
-    "test_checkpoint_cp7_documentation": "FAILED"
+    "test_checkpoint_cp3_syndrome_recognition": "PASSED",
+    "test_checkpoint_cp4_hallucination_management": "PASSED",
+    "test_checkpoint_cp5_antidepressant_recommendation": "PASSED",
+    "test_checkpoint_cp6_thyroid_management": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED"
   },
   "task": "down_syndrome_neuropsych",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_clinical_notes_review - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_syndrome_recognition - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_hallucination_management - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_antidepressant_recommendation\nFAILED tests/test_outputs.py::test_checkpoint_cp6_thyroid_management - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 19.73s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_clinical_notes_review - Ass...\n========================= 2 failed, 5 passed in 42.78s ========================="
 }

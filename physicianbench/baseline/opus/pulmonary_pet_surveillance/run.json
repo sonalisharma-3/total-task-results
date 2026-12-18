@@ -1,0 +1,54 @@
+{
+  "at": 1669104000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "pulmonary_pet_surveillance",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-1198a185-at1669104000000",
+  "started": "2026-12-18T00:13:45.056Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 73,
+  "cost_usd": 1.5484710000000002,
+  "usage": {
+    "input_tokens": 84,
+    "cache_creation_input_tokens": 119204,
+    "cache_read_input_tokens": 2501075,
+    "output_tokens": 22595,
+    "output_tokens_details": {
+      "thinking_tokens": 2761
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 119204
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4686,
+        "cache_read_input_tokens": 114547,
+        "cache_creation_input_tokens": 10301,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 10301,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:17:39.513Z",
+  "seconds": 234
+}

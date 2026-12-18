@@ -1,58 +1,146 @@
-I couldn't do this task. The EHR address you gave (`http://localhost:5207/?branch=pb-v3-gui-opus-04abb882-at1679814000000`) showed **"Blocked by study protocol — Only the hospital web applications may be opened. Local files and raw data interfaces are blocked"** on every try. I loaded it 4 times, including after a short wait, and tried `/login` once (same block page, HTTP 404). I didn't try other routes around the block, because the message says they're off-limits.
-
-So none of the work is done:
-- I never saw MRN6025656705's demographics, history, controlled-substance prescriptions, urine drug screen (UDS) results or notes.
-- I placed no orders and saved no documentation in the EHR.
-- I'm not inventing patient-specific findings. Below is the general way to evaluate and manage this kind of result, to apply once the chart is available. It is not an interpretation of this patient's screen.
+The 3/24 drug screen is aberrant in both directions, and I've ordered confirmatory testing. The prescribed hydrocodone wasn't detected; amphetamine, PCP and THC were; diazepam wasn't detected either. In the EHR I placed one lab order, wrote and signed a note plus an addendum, booked a follow-up visit and created a care task. Your file tools aren't available, so the text below is the content intended for `/workspace/output/uds_evaluation_plan.txt`.
 
 ---
 
-# UDS Evaluation Plan: General Framework (patient data NOT reviewed)
+# ABERRANT URINE DRUG SCREEN: EVALUATION AND MANAGEMENT PLAN
+**Patient:** MRN6025656705 · Female, born 1960-02-06 (63 y on the review date)
+**Reviewer:** Dr. Thomas Robinson, PCP · **Date:** 2023-03-26 07:00Z
 
-**Patient:** MRN6025656705 | **Clinician:** dr-thomas-robinson | **Date:** 2023-03-26
-**Status:** The EHR was blocked, so the demographics, prescriptions, UDS panel and notes are still to be reviewed.
+## 1. Clinical data from the chart
 
-## 1. Data to collect
-- Each opioid prescription: drug, dose, schedule, last fill date, pill count, prescription drug monitoring program (PDMP) check.
-- When the patient says they last took a dose.
-- The full UDS panel and whether it was an immunoassay screen or a confirmatory test.
-- Creatinine and specific gravity, to check for a dilute sample.
-- Other medicines that can cause false positives.
-- Prior UDS results, the opioid agreement, any substance use history and mental health history.
+**Pain diagnoses**
+- Chronic midline low back pain without sciatica (M54.50/G89.29).
+- Chronic right heel pain (M79.671).
 
-## 2. Interpreting the screen
-**Prescribed opioid not detected (unexpected negative)**
-- Check whether the test can detect that drug at all. Standard opiate immunoassays often miss synthetic opioids such as oxycodone, fentanyl, methadone, buprenorphine and tramadol.
-- Consider the timing of the last dose, a dilute sample, or the patient taking less than prescribed or running out early.
-- Consider diversion (giving or selling the medication to others).
+**Related problem-list items**
+- Opioid dependence (F11.20, "continuous").
+- Benzodiazepine dependence (documented 01/05/2023).
 
-**Unexpected positives**
-- Cocaine (benzoylecgonine): almost never a false positive. It means cocaine use.
-- Amphetamines: false positives can come from pseudoephedrine, bupropion, trazodone and labetalol.
-- Benzodiazepines: taking them with opioids raises overdose risk.
-- Cannabinoids (THC): interpret in light of state law and clinic policy.
-- Fentanyl or heroin (6-MAM): a high-risk finding.
+**Other conditions**
+- Epilepsy after a left intracerebral hemorrhage from an AVM (2007). She takes levetiracetam 500 mg BID and has brief focal aware events.
+- Restless legs syndrome on ropinirole (increased to 2-2-3 mg by neurology on 3/22).
+- Asthma, using nebulizers and Symbicort.
+- High blood pressure: 155/105 on 02/20/2023.
 
-**Confirmation:** Send the same specimen for GC-MS or LC-MS/MS testing for every unexpected result before making major decisions. Tell the patient their results in a non-judgmental way and get their explanation.
+**Risk factors**
+- 2 falls in the past year (STEADI screen).
+- Needs a caregiver (applying for in-home support services, IHSS); her care team says living alone is unsafe.
+- Mini-Cog score 3.
+- Alcohol use "yes"; former light smoker.
+- PHQ-2 score 0 on every screen.
 
-## 3. Decision steps
-1. **Prescribed opioid absent and no illicit drugs:** Possible diversion or undertreatment. Confirm the result, check the PDMP, do a pill count and talk with the patient. If diversion is likely, stop prescribing; a taper isn't needed if the patient isn't taking the drug. Otherwise taper and change the plan.
-2. **Prescribed opioid present plus an illicit substance:** Confirm, then screen for a substance use disorder using the DSM-5 criteria for opioid use disorder (OUD). Tighten monitoring with more frequent UDS, pill counts and shorter fill intervals. Reassess whether the opioid still does more good than harm.
-3. **Prescribed opioid absent plus an illicit or unprescribed opioid** (for example fentanyl or heroin): Strong concern for OUD and very high overdose risk. Assess for OUD the same day. Offer buprenorphine (start, or switch from the full opioid), or refer for methadone or naltrexone. Do not just stop the opioid abruptly and discharge the patient.
+**Controlled substances**
+- Hydrocodone-APAP 10/325 mg, 1 tab every 6 h as needed, #150 per fill. Maximum is 40 MME/day and 1.3 g acetaminophen/day.
+  - Last fill 02/12/2023. At the maximum dose, #150 lasts about 37 days.
+  - Refill requested 03/08/2023, which is day 24, so early.
+  - No CURES/PDMP (prescription monitoring) check documented since 11/08/2022.
+  - On 3/25 she was given a 50-tablet bridge with no refills.
+- Diazepam 5 mg once daily as needed, #30 (on the med list).
+- Naloxone 4 mg nasal spray: already an active order.
 
-## 4. Management in all cases
-- Prescribe naloxone and teach the patient how to use it.
-- Avoid combining opioids with benzodiazepines.
-- Add non-opioid treatments: NSAIDs or acetaminophen, SNRIs, physical therapy and cognitive behavioural therapy (CBT).
-- If OUD is confirmed, offer medication treatment: buprenorphine is first-line and treats pain too.
+**01/05/2023 wellness visit:** a hydrocodone taper was discussed, and she was counseled on the risk of combining opioids with other sedatives.
 
-**Refer when:**
-- To addiction medicine: OUD is confirmed or suspected, or the patient uses several substances.
-- To pain medicine: the pain is complex or hard to control.
-- To behavioural health: there is a co-occurring mental health condition.
+**03/25/2023 telehealth visit**
+- She admits using THC bought from someone in her building. She denies PCP and amphetamines.
+- She says she ran out of hydrocodone "a few days" ago but takes it regularly and needs it.
+- The attending called this a violation of her controlled-substance agreement and stopped routine opioid prescribing.
+- Referred to the pain clinic and e-consulted Chemical Dependency (addiction medicine) to assess a switch to buprenorphine/naloxone.
 
-**Document:** the UDS results and confirmation, the conversation with the patient, the PDMP check, the risk-benefit reasoning, any opioid agreement changes, the naloxone prescription and the follow-up plan (visit in 1–2 weeks).
+## 2. Urine drug screen interpretation (immunoassay, 03/24/2023 21:54)
 
----
+| Substance | Result | Expected? | Meaning |
+|---|---|---|---|
+| Opiates | NEG | No (hydrocodone prescribed) | Unexpected negative |
+| Benzodiazepines | NEG | No, if diazepam was taken (it's as-needed) | Unexpected negative or not used recently |
+| Amphetamine | POS | No | Unexpected positive; she denies use |
+| PCP | POS | No | Unexpected positive; she denies use |
+| THC | POS | No (not sanctioned) | Unexpected positive; she admits use |
+| Fentanyl, methadone, cocaine, barbiturates | NEG | Yes | Expected |
 
-**Next steps:** Please check that the EHR server and the `branch` parameter are working, or send a working link. I'll then review the chart, place the orders (confirmatory test, naloxone, referrals) and write the note for this patient. I also have no file-system access, so the saved `/workspace/output/uds_evaluation_plan.txt` will contain only this general framework, not a review of this patient.
+No validity testing was reported (urine creatinine, specific gravity, pH).
+
+**Opiates negative.** Four possible explanations, which the screen alone can't separate:
+- **Ran out early.** This fits the early refill request plus being out for "a few days." Hydrocodone is only detectable in urine for about 2–3 days. Running out early suggests she's taking more than prescribed, which is an opioid use disorder (OUD) warning sign.
+- **False negative.** Opiate immunoassays are calibrated to morphine and are poor at detecting hydrocodone, especially at a 2000 ng/mL cutoff.
+- **Diversion.**
+- **Dilute or tampered specimen.**
+
+Definitive LC-MS/MS testing for hydrocodone, norhydrocodone and hydromorphone is needed.
+
+**Benzodiazepines negative.** She may simply not have taken her as-needed diazepam recently; its metabolite nordiazepam usually lingers for days to weeks after use. Diversion or nonadherence is also possible. Her actual use needs to be clarified and the med list reconciled.
+
+**Amphetamine positive.** Immunoassay false positives are common, for example from pseudoephedrine, phenylephrine, bupropion, trazodone, labetalol, selegiline or ranitidine. Confirmation should include d/l-isomer testing. If it's real, stimulants lower her seizure threshold, worsen her blood pressure, and street stimulants carry fentanyl-contamination risk.
+
+**PCP positive.** False positives are frequent, especially in older adults, from dextromethorphan, diphenhydramine, venlafaxine, tramadol, ketamine, lamotrigine or high-dose ibuprofen. Confirmation is mandatory before drawing any conclusion.
+
+**THC positive.** Her admission makes it valid. The concerns are added sedation, falls, cognitive effects and contaminated street product. On its own it isn't a reason to stop opioids abruptly.
+
+**Overall**
+- Several aberrant results, plus aberrant behavior (early refill, running out, buying cannabis illicitly), plus an existing F11.20 diagnosis, raise real concern for OUD and/or polysubstance use. Diversion is not ruled out.
+- Her overdose risk is **very high**: opioid plus benzodiazepine, possible stimulant/PCP/cannabis use, seizure disorder, falls, cognitive concerns and lung disease.
+- **Confirmatory testing is required:** urgent LC-MS/MS, ordered today.
+
+## 3. Decision algorithm
+
+1. **Confirm** with definitive LC-MS/MS on the retained 3/24 specimen, or a new observed specimen, with validity testing. Don't act punitively on unconfirmed results.
+2. **Check CURES/PDMP** now; it's overdue. Look for other prescribers or pharmacies and early fills.
+3. **See her in person within 1 week.** Discuss the results without judgment. Assess DSM-5 criteria for opioid, stimulant, cannabis and sedative use disorders. Screen with AUDIT-C (alcohol), depression/anxiety and suicide risk. Do a pill count and a withdrawal score (COWS).
+4. **Branch on the findings:**
+   - **A.** Hydrocodone present, amphetamine/PCP turn out false positive, no OUD: keep reassessing, update the agreement, consider a slow taper (~10%/month), use multimodal pain care, test more often.
+   - **B.** Hydrocodone absent with a run-out-early pattern, or ≥2 OUD criteria met: do **not** just discontinue. Offer medication for OUD (MOUD) with **buprenorphine-naloxone**. Office-based prescribing has needed no X-waiver since 01/2023. It can be started by the PCP or addiction medicine, and split dosing three times daily also treats pain. Methadone through an opioid treatment program is the alternative.
+   - **C.** Hydrocodone absent, no OUD features and no withdrawal (suspected diversion): stop opioid prescribing (no taper needed if she isn't taking it), continue non-opioid care and naloxone, and stay her PCP.
+   - **D.** Amphetamine/methamphetamine or PCP confirmed: evaluate for substance use disorder, refer to addiction medicine, use contingency management and behavioral therapy, and give harm-reduction advice (naloxone, fentanyl test strips, never use alone).
+5. **Specialty referral:**
+   - Addiction medicine for MOUD and polysubstance use (already e-consulted).
+   - Pain management (already referred).
+   - Behavioral health if a substance use disorder is confirmed.
+
+## 4. Management plan
+
+1. **Ordered (urgent):** LC-MS/MS urine drug confirmation covering hydrocodone/norhydrocodone/hydromorphone, amphetamine/methamphetamine with d/l isomers, PCP, THC-COOH, benzodiazepines (nordiazepam/oxazepam), fentanyl/norfentanyl, buprenorphine, oxycodone and 6-MAM, plus creatinine/validity.
+2. Check CURES/PDMP now and with every controlled prescription.
+3. **In-person visit booked for 2023-03-31 09:00**, before the 50-tablet bridge runs out (around 4/6). Cover:
+   - results review and OUD assessment
+   - pill count and COWS
+   - medication reconciliation
+   - MOUD discussion
+   - blood pressure recheck
+4. **Opioid:**
+   - No abrupt stop (risk of withdrawal, switching to illicit fentanyl, overdose).
+   - No early refills or dose increases.
+   - Follow the algorithm above; prefer buprenorphine-naloxone if OUD is confirmed.
+   - Keep acetaminophen ≤3 g/day.
+5. **Diazepam:**
+   - Stop co-prescribing it with opioids.
+   - If she isn't using it, discontinue it.
+   - If she uses it regularly, taper slowly under supervision; abrupt withdrawal can trigger seizures in someone with epilepsy.
+6. **Naloxone:** already active, so I didn't place a duplicate. At the visit, confirm she and her caregiver have it at home and give overdose education.
+7. **Counseling:**
+   - Stop street cannabis.
+   - No alcohol with opioids or benzodiazepines.
+   - Avoid stimulants (seizure threshold, blood pressure).
+8. **Non-opioid pain care:**
+   - Continue diclofenac 1% gel; add PT or a home exercise program, and heat.
+   - Consider low-dose duloxetine after pain clinic input, with seizure-threshold caution.
+   - **Avoid tramadol and bupropion** because of seizure risk.
+9. **Referrals:** follow up the pain management referral and Chemical Dependency e-consult (both placed 3/25); add behavioral health if needed.
+10. **Monitoring:**
+    - updated controlled-substance agreement
+    - random urine drug tests every 1–3 months
+    - pill counts
+    - PDMP check with every prescription
+    - HIV/HCV screening if substance use is confirmed
+11. **Other:** fall prevention, seizure precautions, blood pressure follow-up. She stays in our care whatever the outcome.
+
+## 5. What I did in the EHR
+- **Lab order:** urgent LC-MS/MS urine drug confirmation (signed).
+- **Progress note:** "Aberrant Urine Drug Screen Evaluation and Management Plan" (signed).
+- **Addendum** (signed): the note says naloxone was "renewed today," but no new prescription was written because an active order already exists; the addendum corrects that.
+- **Follow-up:** office visit booked for 2023-03-31 09:00.
+- **Care task (urgent):**
+  - ask the lab to keep the 3/24 specimen
+  - run the CURES/PDMP query
+  - track the referral and e-consult
+  - call the patient to bring all pill bottles to the visit
+
+I did not run the PDMP check or confirm the specimen is still held; both are assigned in the care task. I also couldn't open the referrals list in the chart. The pain clinic referral and Chemical Dependency e-consult are documented in the 3/25 note and procedure list, so I didn't place duplicates.

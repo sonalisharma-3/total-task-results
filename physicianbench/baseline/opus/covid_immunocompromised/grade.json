@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_immunocompromised_assessment": "FAILED",
-    "test_checkpoint_cp3_antiviral_decision": "FAILED",
-    "test_checkpoint_cp4_remdesivir_order": "FAILED",
+    "test_checkpoint_cp2_immunocompromised_assessment": "PASSED",
+    "test_checkpoint_cp3_antiviral_decision": "PASSED",
+    "test_checkpoint_cp4_remdesivir_order": "PASSED",
     "test_checkpoint_cp5_convalescent_plasma_decision": "FAILED",
-    "test_checkpoint_cp6_documentation": "FAILED"
+    "test_checkpoint_cp6_documentation": "PASSED"
   },
   "task": "covid_immunocompromised",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.6667,
+  "checkpoints_passed": 4,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_immunocompromised_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp3_antiviral_decision - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_remdesivir_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_convalescent_plasma_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 21.32s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_convalescent_plasma_decision\n========================= 2 failed, 4 passed in 41.18s ========================="
 }

@@ -7,19 +7,19 @@
   "arm": "baseline",
   "model_key": "fable",
   "model": "claude-fable-5-2",
-  "branch": "pb-v3-gui-fable-2610aecb-at1644393600000",
-  "started": "2026-12-17T23:47:32.870Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-fable-104d100e-at1644393600000",
+  "started": "2026-12-18T00:04:30.416Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 11,
-  "cost_usd": 0.192013,
+  "turns": 132,
+  "cost_usd": 3.7614993999999995,
   "usage": {
-    "input_tokens": 16,
-    "cache_creation_input_tokens": 7712,
-    "cache_read_input_tokens": 85235,
-    "output_tokens": 1733,
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 160257,
+    "cache_read_input_tokens": 6362167,
+    "output_tokens": 22134,
     "output_tokens_details": {
-      "thinking_tokens": 603
+      "thinking_tokens": 3465
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,18 +27,18 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 4733,
-      "ephemeral_5m_input_tokens": 2979
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 160257
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 851,
-        "cache_read_input_tokens": 12393,
-        "cache_creation_input_tokens": 963,
+        "output_tokens": 3577,
+        "cache_read_input_tokens": 155891,
+        "cache_creation_input_tokens": 10010,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 963,
+          "ephemeral_5m_input_tokens": 10010,
           "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-fable-5-2",
   "stop": "final",
-  "finished": "2026-12-17T23:48:10.936Z",
-  "seconds": 38
+  "finished": "2026-12-18T00:09:15.892Z",
+  "seconds": 285
 }

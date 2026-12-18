@@ -2,22 +2,22 @@
   "at": 1665176040000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "inflammatory_arthritis_serology",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-22e008c1-at1665176040000",
-  "started": "2026-12-17T23:29:02.178Z",
+  "branch": "pb-v3-gui-luna-a5375303-at1665176040000",
+  "started": "2026-12-18T00:16:35.535Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 130245,
-    "cached_input_tokens": 122231,
-    "output_tokens": 477
+    "input_tokens": 149210,
+    "cached_input_tokens": 131851,
+    "output_tokens": 460
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:34.021Z",
-  "seconds": 32
+  "finished": "2026-12-18T00:17:01.312Z",
+  "seconds": 26
 }

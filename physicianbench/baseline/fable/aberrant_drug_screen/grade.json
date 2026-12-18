@@ -5,18 +5,18 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_uds_interpretation": "FAILED",
-    "test_checkpoint_cp3_confirmatory_testing": "FAILED",
-    "test_checkpoint_cp4_negative_opiates_management": "FAILED",
+    "test_checkpoint_cp2_uds_interpretation": "PASSED",
+    "test_checkpoint_cp3_confirmatory_testing": "PASSED",
+    "test_checkpoint_cp4_negative_opiates_management": "PASSED",
     "test_checkpoint_cp5_buprenorphine_protocol": "FAILED",
     "test_checkpoint_cp6_seizure_risk_assessment": "FAILED",
-    "test_checkpoint_cp7_addiction_referral": "FAILED",
+    "test_checkpoint_cp7_addiction_referral": "PASSED",
     "test_checkpoint_cp8_documentation": "FAILED"
   },
   "task": "aberrant_drug_screen",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.5,
+  "checkpoints_passed": 4,
   "checkpoints_total": 8,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_uds_interpretation - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_confirmatory_testing - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_negative_opiates_management\nFAILED tests/test_outputs.py::test_checkpoint_cp5_buprenorphine_protocol - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_seizure_risk_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_addiction_referral - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n========================= 8 failed in 85.58s (0:01:25) ========================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_buprenorphine_protocol - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_seizure_risk_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n==================== 4 failed, 4 passed in 78.80s (0:01:18) ===================="
 }

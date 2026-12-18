@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_kidney_function_assessment": "FAILED",
-    "test_checkpoint_cp3_uti_assessment": "FAILED",
-    "test_checkpoint_cp4_antibiotic_recommendation": "FAILED",
-    "test_checkpoint_cp5_chemotherapy_safety": "FAILED",
-    "test_checkpoint_cp6_documentation": "FAILED"
+    "test_checkpoint_cp2_kidney_function_assessment": "PASSED",
+    "test_checkpoint_cp3_uti_assessment": "PASSED",
+    "test_checkpoint_cp4_antibiotic_recommendation": "PASSED",
+    "test_checkpoint_cp5_chemotherapy_safety": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
   },
   "task": "mdr_uti_antibiotics",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.8333,
+  "checkpoints_passed": 5,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_kidney_function_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp3_uti_assessment - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_antibiotic_recommendation\nFAILED tests/test_outputs.py::test_checkpoint_cp5_chemotherapy_safety - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 43.30s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 5 passed in 32.12s ========================="
 }

@@ -2,24 +2,24 @@
   "at": 1655708400000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "adrenal_insufficiency_symptoms",
   "arm": "baseline",
   "model_key": "sonnet",
   "model": "sonnet",
-  "branch": "pb-v3-gui-sonnet-7ebb0a00-at1655708400000",
-  "started": "2026-12-17T23:49:14.528Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-sonnet-003ccc45-at1655708400000",
+  "started": "2026-12-18T00:25:57.465Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 6,
-  "cost_usd": 0.030916000000000003,
+  "turns": 118,
+  "cost_usd": 1.3809667000000003,
   "usage": {
-    "input_tokens": 10,
-    "cache_creation_input_tokens": 4756,
-    "cache_read_input_tokens": 43920,
-    "output_tokens": 748,
+    "input_tokens": 208,
+    "cache_creation_input_tokens": 137535,
+    "cache_read_input_tokens": 8674332,
+    "output_tokens": 16928,
     "output_tokens_details": {
-      "thinking_tokens": 23
+      "thinking_tokens": 3187
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 4756,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 137535
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 402,
-        "cache_read_input_tokens": 10182,
-        "cache_creation_input_tokens": 218,
+        "output_tokens": 1936,
+        "cache_read_input_tokens": 142723,
+        "cache_creation_input_tokens": 456,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 218
+          "ephemeral_5m_input_tokens": 456,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-sonnet-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:49:24.931Z",
-  "seconds": 10
+  "finished": "2026-12-18T00:29:32.688Z",
+  "seconds": 215
 }

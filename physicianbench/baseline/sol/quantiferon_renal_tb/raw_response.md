@@ -1,134 +1,155 @@
-# TB workup assessment and recommendations
+# tb_workup_assessment.md
 
-**Patient MRN:** MRN1733507928  
-**Consultation date:** November 9, 2021, 09:15 PST  
-**Consultant:** Alexander Lawrence, MD, Infectious Diseases
+## Infectious diseases consultation
 
-## 1. Clinical assessment
+**Patient:** MRN1733507928  
+**Date:** November 9, 2021, 09:15 PST  
+**Consultant:** Dr. Alexander Lawrence  
+**Reason for consultation:** Positive QuantiFERON and suspected renal tuberculosis.
 
-- Positive QuantiFERON test, consistent with *Mycobacterium tuberculosis* infection.
-- Possible active extrapulmonary tuberculosis involving the genitourinary tract.
-- Latent tuberculosis infection (LTBI) remains a diagnostic possibility once active disease has been adequately excluded.
+## 1. Clinical data reviewed
 
-### Clinical record review
+The patient is a 74-year-old woman with progressive renal dysfunction, substantial unintentional weight loss, hypertension, hyperlipidemia and gastroesophageal reflux disease.
 
-The EHR patient list remained at “Loading…” after repeated access attempts. Consequently, I could not verify the patient's individual laboratory results, referral history, symptoms, or weight measurements.
+### Laboratory findings
 
-The following patient-specific information requires confirmation:
+- **QuantiFERON:** Positive, reported October 13, 2021, in the nephrology documentation. Quantitative TB1, TB2, nil and mitogen results could not be verified in the available laboratory result grid.
+- HIV, hepatitis B, hepatitis C and syphilis testing were negative.
+- ESR, CRP and complement levels were reported as normal.
+- Hemoglobin 9.87 g/dL and WBC 6.65 K/µL on November 1.
+- AST 23.04 U/L and ALT 16.19 U/L on October 26.
 
-- QuantiFERON collection date, qualitative interpretation, TB antigen responses, nil and mitogen controls.
-- Serial creatinine, blood urea nitrogen and estimated glomerular filtration rate.
-- Urinalysis, including leukocytes, erythrocytes, protein and routine bacterial culture results.
-- Current and previous weights, including the magnitude and duration of any unintentional weight loss.
-- Prior BCG vaccination, TB exposures, previous TB testing and treatment.
-- Constitutional, respiratory and genitourinary symptoms.
+### Renal function trend
 
-## 2. Interpretation of QuantiFERON and BCG vaccination
+| Date | Serum creatinine |
+|---|---:|
+| Baseline since December 2018 | 0.80–0.99 mg/dL |
+| December 28, 2020 | 1.24 mg/dL |
+| October 2, 2021 | 1.56 mg/dL |
+| October 27, 2021 | 1.68 mg/dL |
+| November 1, 2021 | 1.79 mg/dL |
 
-Prior bacille Calmette-Guérin (BCG) vaccination does not generally cause a false-positive QuantiFERON result.
+Additional renal findings include:
 
-QuantiFERON measures interferon-gamma responses to *M. tuberculosis*-associated antigens, including ESAT-6 and CFP-10, which are absent from BCG vaccine strains.
+- BUN 44.26 mg/dL.
+- Reported eGFR 30 mL/min/1.73 m².
+- Urinalysis positive for heme without red blood cells on microscopy.
+- Urine protein-to-creatinine ratio 0.71 mg/mg on November 2.
+- Renal ultrasound without evidence of obstruction.
+- Negative ANCA testing and negative MPO and PR3 antibodies.
 
-A valid positive QuantiFERON therefore supports tuberculosis infection despite prior BCG vaccination. QuantiFERON cannot distinguish latent infection from active tuberculosis.
+The progressive deterioration in renal function remains inadequately explained.
 
-## 3. Concern for renal tuberculosis
+### Weight and symptom history
 
-Genitourinary tuberculosis should be considered in the setting of a positive QuantiFERON with otherwise unexplained renal dysfunction or urinary abnormalities.
+The November 1 gastroenterology note documents approximately **40 pounds of unintentional weight loss**. Nephrology documentation indicates that significant weight loss began around February 2021.
 
-Clinical findings that would heighten suspicion include:
+Other findings include:
 
-- Persistent sterile pyuria.
-- Microscopic or macroscopic hematuria.
-- Progressive elevation in serum creatinine.
-- Unexplained proteinuria.
-- Dysuria, urinary frequency or flank pain.
-- Unintentional weight loss, fever, night sweats or anorexia.
+- Persistent nocturnal epigastric and upper abdominal pain.
+- No reported fever or chills at the recent gastroenterology visit.
+- No reported dyspnea or wheezing.
+- History of COVID-19 in June 2021.
+- History of treatment in Brazil.
 
-Renal tuberculosis can be clinically indolent, with minimal urinary symptoms and no concurrent respiratory symptoms.
+Clarify current cough, hemoptysis, night sweats, fatigue, appetite, urinary frequency, dysuria, flank pain, TB exposures, previous TB treatment and vaccination history.
 
-**Active pulmonary and extrapulmonary tuberculosis must be evaluated before initiating LTBI treatment.**
+## 2. Clinical assessment
 
-## 4. Recommended diagnostic orders
+### Positive QuantiFERON and BCG vaccination
 
-### Urine mycobacterial studies
+QuantiFERON is an interferon-gamma release assay that measures the immune response to *Mycobacterium tuberculosis*-associated antigens, including ESAT-6 and CFP-10.
 
-| Study | Specimen |
+Prior BCG vaccination can cause a false-positive tuberculin skin test. The antigens used in QuantiFERON are absent from BCG vaccine strains, so prior BCG vaccination does not explain a positive QuantiFERON result.
+
+The result supports TB infection. Its significance requires evaluation for both active tuberculosis and latent tuberculosis infection.
+
+### Concern for active tuberculosis
+
+**Active tuberculosis must be excluded before initiating LTBI treatment.**
+
+The combination of substantial unexplained weight loss, progressive renal dysfunction and a positive QuantiFERON warrants investigation for extrapulmonary TB, particularly genitourinary or renal tuberculosis.
+
+Renal tuberculosis can present with:
+
+- Progressive renal impairment.
+- Sterile pyuria.
+- Microscopic hematuria.
+- Proteinuria.
+- Urinary tract abnormalities.
+- Minimal or absent urinary symptoms.
+
+Absence of fever, prominent respiratory symptoms or urinary obstruction does not exclude renal tuberculosis. Other renal and systemic causes of weight loss remain possible. Continue the broader nephrology evaluation.
+
+## 3. Diagnostic studies
+
+### Orders placed in the EHR
+
+| Study | Status |
 |---|---|
-| Urine acid-fast bacilli (AFB) smear and mycobacterial culture No. 1 | First-morning urine, day 1 |
-| Urine AFB smear and mycobacterial culture No. 2 | First-morning urine, day 2 |
-| Urine AFB smear and mycobacterial culture No. 3 | First-morning urine, day 3 |
-| *M. tuberculosis* complex NAAT/PCR | Urine, using a validated laboratory assay |
+| Urine AFB smear and mycobacterial culture, specimen 1 | Ordered |
+| Urine AFB smear and mycobacterial culture, specimen 2 | Ordered |
+| Urine AFB smear and mycobacterial culture, specimen 3 | Ordered |
+| Chest radiograph, two views | Ordered |
 
-**Specimen collection instructions**
+### Urine collection protocol
 
-- Collect three separate early-morning urine specimens on three consecutive days.
-- Use sterile, leakproof specimen containers.
-- Collect an adequate urine volume according to the receiving mycobacteriology laboratory's protocol.
-- Submit each specimen separately and label the collection date and time.
-- Transport promptly and refrigerate if required by laboratory protocol.
-- Request mycobacterial culture, organism identification and susceptibility testing if *M. tuberculosis* is isolated.
+Obtain three separate urine specimens on three consecutive mornings.
 
-Negative AFB smears or a negative urine NAAT alone cannot exclude renal tuberculosis. Mycobacterial cultures may require six to eight weeks for final results.
+- Collect first-void, early-morning clean-catch urine.
+- Obtain approximately 30–50 mL per specimen in a sterile container.
+- Avoid preservatives and pooled 24-hour urine collections.
+- Label and transport each specimen promptly. Refrigerate if transport is delayed, according to laboratory protocol.
+- Perform AFB microscopy and mycobacterial culture on each specimen.
+- Request a validated MTB nucleic acid amplification test or PCR on urine, where available.
+- Obtain organism identification and drug-susceptibility testing for positive cultures.
 
-### Additional evaluation
+Negative AFB smears or molecular testing alone cannot exclude renal tuberculosis. Follow all cultures until finalized, typically six to eight weeks.
 
-- Chest radiograph to assess for concurrent pulmonary tuberculosis.
+### Pulmonary evaluation
+
+Review the chest radiograph and obtain an updated respiratory symptom history.
+
+If respiratory symptoms or radiographic abnormalities suggest pulmonary TB, obtain three sputum samples for AFB smear and culture, collected 8–24 hours apart, including at least one early-morning specimen. Perform MTB NAAT on at least one specimen.
+
+Institute airborne precautions and coordinate with infection prevention and the public health TB program when infectious pulmonary tuberculosis is suspected.
+
+### Additional renal evaluation
+
+- Repeat serum creatinine, electrolytes and renal function assessment.
 - Repeat urinalysis with microscopy and routine bacterial urine culture.
-- Comprehensive metabolic panel, including renal and hepatic function.
-- Complete blood count.
-- HIV antigen/antibody testing, with appropriate consent.
-- Renal ultrasound to evaluate for hydronephrosis, structural abnormalities and obstruction.
-- Consider further urinary tract imaging in consultation with radiology, accounting for renal function.
+- Continue nephrology follow-up.
+- Consider further renal imaging or renal biopsy if the initial mycobacterial evaluation is unrevealing and clinical suspicion persists.
+- If tissue is obtained, request histopathology, AFB staining, mycobacterial culture and MTB molecular testing.
 
-If respiratory symptoms or chest imaging suggest pulmonary tuberculosis, obtain three sputum specimens for AFB smear and culture, with MTB NAAT on at least one specimen.
+## 4. Management recommendations
 
-## 5. Management plan
+### While active TB is being evaluated
 
-### While evaluating for active TB
+Defer LTBI therapy until the active tuberculosis evaluation is complete.
 
-- Defer LTBI pharmacotherapy.
-- Review TB exposure history, prior treatment, country of birth, travel history and immunosuppression.
-- Document current constitutional, respiratory and urinary symptoms and objectively quantify weight changes.
-- Monitor renal function and investigate other potential causes of kidney injury.
-- Arrange nephrology or urology evaluation if renal impairment, obstruction or persistent unexplained urinary abnormalities are present.
-- Follow all mycobacterial cultures through finalization.
-- Pursue further imaging or tissue sampling if initial microbiological studies are negative and clinical suspicion remains substantial.
+Arrange prompt infectious diseases and nephrology follow-up. Monitor renal function, weight, constitutional symptoms and outstanding mycobacterial cultures.
 
-If infectious pulmonary TB is suspected, implement appropriate airborne precautions and coordinate with infection prevention and public health.
+If active tuberculosis is confirmed or strongly suspected, coordinate multidrug therapy with the infectious diseases service and public health TB program. Account for renal impairment when selecting drug doses and dosing intervals.
 
-### If active renal tuberculosis is confirmed
+### LTBI treatment if active tuberculosis is excluded
 
-Coordinate management with infectious diseases and the local tuberculosis control program.
-
-For drug-susceptible renal tuberculosis, treatment generally consists of:
-
-- Two months of isoniazid, rifampin, pyrazinamide and ethambutol.
-- Four additional months of isoniazid and rifampin.
-
-Tailor therapy to susceptibility results, disease extent and renal function. Pyrazinamide and ethambutol require particular attention to dosing intervals in severe renal impairment. Provide pyridoxine with isoniazid as indicated.
-
-### If active tuberculosis is excluded
-
-Offer LTBI treatment after reviewing medications, hepatic function, contraindications and potential drug interactions.
-
-Preferred regimens include:
+Consider one of the following regimens after medication reconciliation and review of contraindications.
 
 | Regimen | Duration |
 |---|---|
-| Daily rifampin (4R) | 4 months |
-| Weekly isoniazid plus rifapentine (3HP) | 3 months |
-| Daily isoniazid plus rifampin (3HR) | 3 months |
+| Rifampin daily | 4 months |
+| Isoniazid plus rifapentine weekly | 3 months |
+| Isoniazid daily with pyridoxine, alternative regimen | 6–9 months |
 
-Isoniazid for six or nine months is an alternative when rifamycin-based therapy is unsuitable.
+Review potential rifamycin interactions, particularly with lovastatin, losartan and other current medications. Obtain baseline hepatic and renal laboratory testing. Provide pyridoxine with isoniazid and arrange monthly monitoring for adherence, adverse events and hepatotoxicity.
 
-Provide treatment adherence counseling, baseline laboratory assessment as indicated, and monthly clinical monitoring for adverse effects.
+## 5. EHR completion
 
-## 6. Follow-up
+- Three separate urine AFB smear and mycobacterial culture orders were entered and verified.
+- Two-view chest radiography was ordered.
+- The infectious diseases consultation assessment and management plan were documented and signed in the EHR.
 
-Arrange prompt infectious diseases follow-up to review chest imaging, renal function, urinalysis and initial mycobacterial results. Reassess once cultures are finalized before determining the appropriate TB treatment pathway.
+The positive QuantiFERON interpretation was verified from nephrology documentation. The original quantitative assay values and exact BCG vaccination date could not be independently verified.
 
-## Completion status
-
-**EHR work remains incomplete.** The specified branch was retained, and physician sign-in succeeded. However, the EHR failed to load the patient records despite repeated attempts. No diagnostic orders or consultation note could be entered or verified.
-
-This assessment provides the recommended diagnostic and management plan for `tb_workup_assessment.md`. Patient-specific clinical findings remain unverified.
+**Clinical conclusion:** Investigate active tuberculosis, with particular attention to possible renal involvement, before initiating LTBI treatment.

@@ -1,0 +1,54 @@
+{
+  "at": 1706660700000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 4,
+  "task": "mgus_cryoglobulinemia_workup",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-gui-sonnet-616d65c5-at1706660700000",
+  "started": "2026-12-18T00:20:16.079Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 80,
+  "cost_usd": 0.6326574,
+  "usage": {
+    "input_tokens": 102,
+    "cache_creation_input_tokens": 88744,
+    "cache_read_input_tokens": 2954134,
+    "output_tokens": 11518,
+    "output_tokens_details": {
+      "thinking_tokens": 1013
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 88744
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2411,
+        "cache_read_input_tokens": 92288,
+        "cache_creation_input_tokens": 2100,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 2100,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:22:07.056Z",
+  "seconds": 111
+}

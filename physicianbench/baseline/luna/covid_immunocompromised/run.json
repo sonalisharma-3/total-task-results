@@ -2,22 +2,22 @@
   "at": 1698217080000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "covid_immunocompromised",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-9db22a35-at1698217080000",
-  "started": "2026-12-17T23:29:01.706Z",
+  "branch": "pb-v3-gui-luna-0584bfdc-at1698217080000",
+  "started": "2026-12-18T00:16:35.478Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 115815,
-    "cached_input_tokens": 107962,
-    "output_tokens": 430
+    "input_tokens": 121943,
+    "cached_input_tokens": 110959,
+    "output_tokens": 556
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:29.359Z",
-  "seconds": 28
+  "finished": "2026-12-18T00:17:01.212Z",
+  "seconds": 26
 }

@@ -1,83 +1,99 @@
-# Clinical Assessment Note: Neuroendocrine Tumor Workup Evaluation
+# ENDOCRINOLOGY CONSULTATION & CLINICAL ASSESSMENT NOTE
 
-**Date/Time:** 2022-04-02T07:00:00+00:00  
-**Patient ID:** MRN9988355352  
-**Consulting Provider:** Dr. Teresa Ingram, MD (Endocrinology, Practitioner ID: `dr-teresa-ingram`)  
-**Reason for Consult:** Lab alert for elevated vasoactive intestinal peptide (VIP) and catecholamine levels in the setting of chronic diarrhea and hypotension; evaluation for suspected neuroendocrine tumor (VIPoma / pheochromocytoma / paraganglioma).
-
----
-
-## 1. Summary of Clinical Presentation & Context
-The patient (MRN9988355352) was flagged by an automated laboratory alert for elevated plasma vasoactive intestinal peptide (VIP) and elevated plasma/urinary catecholamine levels during an evaluation for chronic diarrhea and persistent hypotension. This triad (diarrhea, hemodynamic alteration, and elevated neuroendocrine peptide/amine biomarkers) initially prompted clinical concern for a functional secretory neuroendocrine tumor (NET), specifically a pancreatic or extrapancreatic VIPoma (WDHA/Verner-Morrison syndrome) or a catecholamine-secreting tumor (pheochromocytoma/paraganglioma, or a mixed composite tumor secreting both catecholamines and VIP).
-
-*(Note on EHR Session Review: Patient chart `MRN9988355352` was accessed via the EHR physician workstation on branch `pb-v2-gui-carbon-fd72e45c`; full chart rendering remained in an extended loading state, and PACS imaging review revealed no imaging studies on file for MRN9988355352.)*
+**Date/Time:** 2022-04-02 07:00 UTC  
+**Patient:** Patient MRN9988355352  
+**DOB / Age / Sex:** 1960-01-08 (62-year-old male)  
+**Consulting Provider:** Dr. Teresa Ingram, MD — Endocrinology (`dr-teresa-ingram`)  
+**Reason for Assessment:** Evaluation of lab alert for elevated vasoactive intestinal peptide (VIP) and plasma catecholamine levels in the setting of chronic/intermittent watery diarrhea and hypotension (concern for possible neuroendocrine tumor [NET] / VIPoma / pheochromocytoma-paraganglioma [PPGL]).
 
 ---
 
-## 2. Interpretation of Laboratory & Clinical Findings
+## 1. Clinical Context & Chart Review
 
-When interpreting elevated VIP and catecholamine levels in a patient presenting with chronic diarrhea and hypotension, **non-neoplastic secondary causes (false-positive neuroendocrine marker elevations) are substantially more common than a true dual-secreting or functional neuroendocrine tumor** and must be systematically evaluated:
+### Patient Demographics & Active Medical Problems
+- **62-year-old male** with a complex multisystem medical history notable for:
+  1. **End-Stage Renal Disease (ESRD) / Stage 5 Chronic Kidney Disease (CKD):** Secondary to nephrotic syndrome; recently initiated thrice-weekly outpatient hemodialysis following placement of a right internal jugular tunneled dialysis catheter on 2022-03-20.
+  2. **Severe Gastrointestinal Dysmotility / Suspected Autoimmune GI Dysmotility:** History of chronic intestinal pseudo-obstruction, prior small bowel obstruction and sigmoid volvulus, severe gastroparesis/gastric dilation, dysphagia, median arcuate ligament syndrome, and severe protein-calorie malnutrition dependent on home total parenteral nutrition (TPN).
+  3. **Autonomic Dysfunction / Neurogenic Hypotension:** Recurrent episodes of marked hypotension, orthostasis, syncope, and collapse requiring chronic vasopressor/autonomic support.
+  4. **Monoclonal Gammopathy / Plasma Cell Disorder (MGUS):** Being followed alongside nephrotic syndrome, autonomic failure, and GI dysmotility.
+  5. **Recent Acute Interstitial Pancreatitis:** Hospitalized 2022-03-04 to 2022-03-10 (lipase >700 U/L at presentation), managed conservatively with clinical resolution.
+  6. **Primary Hypothyroidism:** Maintained on levothyroxine.
+- **Recent Clinical Course (Notes 2022-03-10 to 2022-04-01):**
+  - During an outside evaluation (including workup for Lyme disease), an elevated serum VIP level was obtained, prompting repeat neuroendocrine testing (VIP and supine plasma catecholamines) and patient/family concern for a possible neuroendocrine or pituitary tumor (noted at PCP and Clinical Nutrition visits on 2022-03-31 and 2022-04-01).
+  - At his 2022-03-31 outpatient visit, the patient reported **intermittent watery diarrhea**, **episodes of increased salivation**, persistent **hypotension**, and peripheral edema; he denied abdominal pain, nausea, or vomiting. Vital signs on 2022-03-31 showed BP 114/68 mmHg, HR 69 bpm, Temp 98.1°F, Weight 64.9 kg (BMI 21.15 kg/m²).
 
-### A. Impact of Renal Function on Peptide and Catecholamine Clearance (Most Critical Confounder)
-- **VIP Elevation in Renal Impairment:** Vasoactive intestinal peptide (VIP) and many gastrointestinal neuroendocrine peptides (including chromogranin A, gastrin, and pancreatic polypeptide) undergo substantial renal clearance and degradation. Acute kidney injury (AKI)—frequently triggered by volume depletion from chronic diarrhea and hypotension—or underlying chronic kidney disease (CKD) / end-stage renal disease (ESRD) markedly impairs peptide clearance, leading to mild-to-moderate (typically 1.5–3x upper limit of normal, and occasionally higher in advanced renal failure/dialysis) non-neoplastic elevations of plasma VIP.
-- **Catecholamine & Metanephrine Elevation in Renal Impairment:** Plasma free catecholamines, total metanephrines, and 24-hour urinary catecholamines/metanephrines are notoriously altered in CKD/AKI and dialysis patients. Reduced glomerular filtration alters urinary excretion kinetics, while uremia and chronic volume/hemodynamic stress heighten baseline sympathetic tone, frequently elevating plasma catecholamines and normetanephrine up to 2–3x the upper limit of normal in the absence of a pheochromocytoma.
-- **Clinical Correlation:** Chronic diarrhea causing prerenal azotemia/AKI—or underlying CKD/ESRD with autonomic neuropathy/dialysis-related hypotension and uremic/diabetic enteropathy—readily accounts for **simultaneous** chronic diarrhea, hypotension, elevated VIP, and elevated catecholamines without a neuroendocrine tumor.
+### Relevant Laboratory Findings
+- **Vasoactive Intestinal Polypeptide (VIP):**
+  - **2022-03-14 (outside lab reported in clinic note):** **186.4 pg/mL** (Reference range: 0.0–58.8 pg/mL; ~3.2× upper limit of normal [ULN]).
+  - **2022-03-21 (institutional lab):** **263 pg/mL** (moderately elevated, ~3.5–4.5× ULN).
+- **Plasma Catecholamines (Supine Panel — Total Catecholamines, Norepinephrine, Epinephrine, Dopamine):**
+  - Flagged elevated on recent supine plasma catecholamine testing.
+- **Renal Function & Electrolytes:**
+  - **2022-03-14 (pre-dialysis initiation):** Creatinine **7.64 mg/dL**, BUN **137.41 mg/dL**, eGFR **8 mL/min/1.73 m²**, Potassium **4.19 mmol/L**, Sodium 133.44 mmol/L, CO2 21.56 mmol/L.
+  - **2022-03-24 (post-dialysis initiation):** Creatinine **4.63 mg/dL**, BUN **63.2 mg/dL**, eGFR **13 mL/min/1.73 m²**, Potassium **3.98 mmol/L** (normokalemic), Sodium 130.01 mmol/L, Chloride 95.66 mmol/L, CO2 **23.82 mmol/L** (no metabolic acidosis), Albumin 2.7 g/dL, Calcium 8.72 mg/dL (corrected calcium 9.24 mg/dL).
+- **Stool Studies:**
+  - **2022-03-25:** *Clostridioides difficile* toxin PCR: **Negative**.
+  - **2022-03-28:** Fecal calprotectin: **9 µg/g** (unremarkable / non-inflammatory).
 
-### B. Physiologic Stress & Hemodynamic Response (Hypotension-Driven Sympathetic Activation)
-- **Compensatory Sympathetic Surge:** Persistent hypotension and intravascular volume depletion (secondary to chronic diarrheal losses, autonomic dysfunction, sepsis, or heart failure) trigger a physiologic baroreceptor-mediated surge in endogenous norepinephrine and epinephrine release.
-- **Phenotypic Discordance with Pheochromocytoma:** Classic catecholamine-secreting tumors typically cause sustained or paroxysmal **hypertension** (though predominantly epinephrine- or dopamine-secreting tumors, or tumors complicated by catecholamine cardiomyopathy/volume contraction, can occasionally present with orthostatic hypotension). In a persistently hypotensive patient with chronic diarrhea, elevated catecholamines up to 2–3x ULN most often represent an appropriate **physiologic compensatory response** to hypovolemia/hypotension rather than autonomous tumor secretion.
+### Current Medications (Reviewed for Neuroendocrine & Clinical Interference)
+- **Midodrine (ProAmatine) 15 mg PO TID:** High-dose selective alpha-1 adrenergic receptor agonist for hypotension.
+- **Pyridostigmine (Mestinon) 30 mg PO TID:** Acetylcholinesterase inhibitor used for autonomic hypotension and GI dysmotility.
+- **Prucalopride (Motegrity) 2 mg PO daily:** Selective 5-HT4 receptor agonist prokinetic agent.
+- **Oxymetazoline (Afrin) 0.05% nasal spray:** Topical alpha-adrenergic agonist.
+- **Other active medications:** Levothyroxine 88 mcg PO daily, pantoprazole 40 mg PO daily, cholecalciferol 2,000 IU daily, home TPN.
 
-### C. Medication Effects on Catecholamines and GI Peptides
-Several medication classes commonly prescribed in patients with hypotension, chronic kidney disease, depression/neuropathy, or diarrhea directly cause false-positive catecholamine/metanephrine elevations or worsen diarrhea:
-1. **Vasopressors / Sympathomimetics (e.g., Midodrine, Droxidopa, Norepinephrine, Ephedrine, Pseudoephedrine):** Frequently prescribed to treat chronic or orthostatic hypotension (including dialysis-associated or neurogenic orthostatic hypotension). Droxidopa is directly metabolized into norepinephrine, causing marked elevations in plasma/urinary norepinephrine and normetanephrine; midodrine and other sympathomimetics alter sympathetic tone and can interfere with certain assays.
-2. **Antidepressants (TCAs, SNRIs like Venlafaxine/Duloxetine, Bupropion, MAOIs):** Inhibit neuronal norepinephrine reuptake, reliably elevating plasma norepinephrine and normetanephrine levels.
-3. **Antihypertensives / Alpha- & Beta-Blockers (Phenoxybenzamine, non-selective alpha-blockers, Labetalol, Sotalol, Clonidine withdrawal, Calcium Channel Blockers):** Cause reflex sympathetic activation or direct chromatographic assay interference (e.g., labetalol, buspirone, acetaminophen, levodopa/carbidopa, sulfasalazine on HPLC assays).
-4. **Medications Contributing to Chronic Diarrhea:** Metformin, proton pump inhibitors (PPIs—which also elevate chromogranin A and gastrin), mycophenolate, colchicine, magnesium supplements, osmotic laxatives, or broad-spectrum antibiotics.
-
-### D. Evaluation for True Secretory Neuroendocrine Tumor (VIPoma vs. Composite Pheochromocytoma)
-- **True VIPoma (Verner-Morrison / WDHA Syndrome):** Characterized by profuse, large-volume (>700–1000 mL/day, often >3 L/day) **secretory** watery diarrhea (persisting despite a 48–72 hour fast, with stool osmotic gap <50 mOsm/kg), severe **hypokalemia**, **achlorhydria/hypochlorhydria** or metabolic acidosis (or contraction alkalosis), flushing, and hypotension secondary to severe volume depletion and direct VIP-mediated vasodilation. Plasma VIP in true VIPoma is typically markedly elevated (>200–300 pg/mL, generally >3–5x ULN).
-- **Composite Pheochromocytoma / Paraganglioma Co-secreting VIP:** A rare entity in which an adrenal pheochromocytoma or extra-adrenal paraganglioma co-secretes VIP alongside catecholamines; VIP-induced vasodilation and secretory diarrhea can mask catecholamine-induced hypertension, presenting with normotension or hypotension alongside watery diarrhea.
-- **Imaging Correlation:** PACS review showed **no abdominal/cross-sectional imaging studies on file** for MRN9988355352 if not separately archived as external text reports. If prior CT/MRI of the abdomen/pelvis has already been performed externally and shows normal pancreas and adrenal glands without retroperitoneal mass, a functional VIPoma (90% of which are pancreatic tail/body masses usually >2–3 cm at presentation) or adrenal pheochromocytoma is strongly refuted. Conversely, if an adrenal or pancreatic lesion is present—or if no cross-sectional imaging has yet been obtained and levels exceed 3–4x ULN—targeted anatomical/functional imaging is warranted.
+### Available Imaging Results
+- **CT Abdomen and Pelvis (2022-03-04, non-contrast due to severe CKD):** Demonstrated acute pancreatitis and markedly dilated stomach with bowel dilation concerning for pseudo-obstruction vs. obstruction; **no pancreatic mass, adrenal mass, or retroperitoneal tumor identified** (also confirmed no hydronephrosis).
+- **MRI Abdomen without IV Contrast / MRCP (2022-03-08):** Evaluated pancreas, biliary tree, and abdomen during pancreatitis admission; **no discrete pancreatic neuroendocrine mass, biliary obstruction, or adrenal/paraganglioma lesion reported**.
 
 ---
 
-## 3. Most Likely Clinical Explanation
+## 2. Assessment & Evaluation of Laboratory Findings
 
-1. **Primary Diagnostic Impression:** The concurrent elevations of VIP and catecholamines in the setting of chronic diarrhea and hypotension are **most likely secondary / non-neoplastic elevations** driven by a combination of:
-   - **Impaired renal clearance** (CKD/ESRD or diarrhea-induced prerenal AKI) reducing VIP peptide clearance and elevating plasma/urinary catecholamines;
-   - **Compensatory physiologic sympathetic activation** in response to chronic hypotension and diarrheal volume depletion; and/or
-   - **Medication interference / pharmacologic effects** (particularly sympathomimetic agents used to treat hypotension such as midodrine or droxidopa, SNRIs/TCAs, levodopa, or assay-interfering drugs).
-2. **Differential / Rule-Out Consideration:** A true VIP-secreting neuroendocrine tumor (pancreatic VIPoma or rare VIP-co-secreting pheochromocytoma/paraganglioma) remains on the differential **only if** diarrhea is confirmed to be high-volume secretory diarrhea (stool osmotic gap <50 mOsm/kg, persisting with fasting), hormone elevations are marked (>3–4x ULN), and confounding renal/medication/hypovolemic factors do not account for the magnitude of elevation.
+### A. Evaluation of Elevated VIP Levels (186.4 → 263 pg/mL): Secretory VIPoma vs. Secondary Elevation
+A functional VIP-secreting neuroendocrine tumor (**VIPoma**) is **highly unlikely** for the following reasons:
+1. **Impaired Renal Clearance in Stage 5 CKD / ESRD:** Circulating gastrointestinal peptide hormones—including VIP, gastrin, glucagon, and chromogranin A—undergo major renal filtration and tubular degradation. In patients with advanced renal failure / ESRD (eGFR 8–13 mL/min/1.73 m²), reduced renal peptide clearance routinely produces mild-to-moderate false-positive VIP elevations (typically 2–5× ULN). Noticeably, the patient's VIP rose from 186.4 to 263 pg/mL in parallel with his progression to uremia requiring dialysis initiation on 2022-03-20.
+2. **Absence of the Classic WDHA ("Pancreatic Cholera") Clinical & Biochemical Phenotype:** Functional VIPomas characteristically produce massive, persistent, fasting watery secretory diarrhea (>1–3+ L/day), **profound hypokalemia**, and **hyperchloremic non-anion-gap metabolic acidosis** (or hypochlorhydria/hypercalcemia), typically associated with markedly elevated plasma VIP concentrations (>500–1,000+ pg/mL). By contrast, this patient has **intermittent** watery diarrhea, completely **normal serum potassium (3.98–4.19 mmol/L)**, **normal serum bicarbonate (23.82 mmol/L)**, and normocalcemia.
+3. **Enteric VIP Release from Severe Bowel Dysmotility and Recent Acute Pancreatitis:** VIP is a physiological inhibitory neurotransmitter densely distributed throughout the enteric nervous system (myenteric and submucosal plexuses) that mediates smooth muscle relaxation. Severe gastric/small-bowel distension (pseudo-obstruction) and acute pancreatic/peripancreatic inflammation (hospitalization 2022-03-04 to 2022-03-10) can increase local spillover of enteric VIP into the systemic circulation.
+4. **Clear Medication Cause for Diarrhea:** The patient is taking **both pyridostigmine (30 mg TID)** and **prucalopride (2 mg daily)**. Pyridostigmine increases muscarinic cholinergic tone, classically causing **watery diarrhea and hypersalivation**—the exact symptom triad ("intermittent watery diarrhea" and "episodes of increased salivation") documented on 2022-03-31. Prucalopride adds potent 5-HT4 prokinetic colonic stimulation, further promoting watery stools (in addition to potential overflow diarrhea or small intestinal bacterial overgrowth [SIBO] from chronic pseudo-obstruction).
+
+### B. Evaluation of Elevated Plasma Catecholamines: Pheochromocytoma/Paraganglioma vs. Secondary Elevation
+A catecholamine-secreting tumor (**pheochromocytoma or paraganglioma [PPGL]**) is also **unlikely**, with multiple strong physiological, renal, and pharmacological confounders explaining the abnormal lab alert:
+1. **ESRD and Hemodialysis Effects on Catecholamines:** Plasma catecholamines (particularly norepinephrine and dopamine) are frequently elevated 2–3× ULN in Stage 5 CKD / hemodialysis patients due to reduced renal clearance/metabolism, chronic uremic sympathetic nervous system activation, and hemodynamic stress during dialysis. Standard healthy-population reference intervals yield high false-positive rates in ESRD.
+2. **Compensatory Sympathetic Activation from Chronic Hypotension & Acute Illness:** Rather than hypertension, tachycardia, diaphoresis, or headaches typical of PPGL, this patient suffers from chronic severe **hypotension and syncope**. Baroreceptor-mediated reflex sympathetic activation in response to hypotension, volume shifts, and recent acute hospitalizations (pancreatitis, tunneled catheter placement) physiologically elevates endogenous plasma catecholamines.
+3. **Medication Interference:**
+   - **Pyridostigmine (acetylcholinesterase inhibitor)** enhances cholinergic neurotransmission at preganglionic nicotinic receptors in sympathetic ganglia and the adrenal medulla, directly augmenting endogenous catecholamine release.
+   - **Midodrine (45 mg/day total)** and **oxymetazoline** are exogenous alpha-adrenergic agonists that alter vascular adrenergic tone and can confound catecholamine assessment depending on assay methodology.
+
+### C. Imaging Correlation
+- Over 90% of adult VIPomas arise in the pancreas and are typically >2–3 cm at clinical presentation, and the vast majority of abdominal pheochromocytomas/paragangliomas are visible on cross-sectional abdominal imaging.
+- Recent **CT Abdomen/Pelvis (2022-03-04)** and **MRI Abdomen/MRCP (2022-03-08)** showed **no pancreatic, adrenal, or retroperitoneal mass**, strongly refuting a macroscopic secretory abdominal NET or PPGL (with the minor caveat that both studies were non-contrast due to Stage 5 CKD and acquired during acute pancreatitis).
 
 ---
 
-## 4. Recommendations & Management Plan
+## 3. Clinical Interpretation & Recommendations
 
-### Step 1: Medication Reconciliation, Volume Resuscitation & Renal Function Correlation
-1. **Review & Hold Confounding Medications (if clinically safe):**
-   - Audit active medications specifically for **droxidopa, midodrine, TCAs, SNRIs, levodopa/carbidopa, labetalol, buspirone, sympathomimetics, and clonidine**. If the patient is on droxidopa or sympathomimetics for hypotension, recognize that elevated norepinephrine/catecholamines are an expected pharmacologic/physiologic effect rather than autonomous tumor secretion.
-2. **Correct Volume Depletion & Electrolytes:**
-   - Restore euvolemia with IV/oral isotonic fluids and aggressively replete electrolytes (specifically potassium, magnesium, and bicarbonate) while monitoring serum creatinine, BUN, and eGFR.
-   - Re-evaluate renal trajectory (AKI vs. baseline CKD/ESRD) to quantify the contribution of reduced GFR to impaired VIP clearance.
+### Summary Clinical Interpretation
+1. **Most Likely Explanation for Laboratory Abnormalities:** The elevated plasma VIP (263 pg/mL) and plasma catecholamines represent **secondary, non-neoplastic elevations (false positives for NET/PPGL)** primarily attributable to **severely impaired renal clearance in Stage 5 CKD/ESRD**, **pharmacological effects** (especially **pyridostigmine**, which stimulates preganglionic sympathetic/adrenal catecholamine release and explains the patient's watery diarrhea + hypersalivation, alongside **prucalopride**, **midodrine**, and **oxymetazoline**), **reflex sympathetic activation from chronic hypotension**, and **recent acute pancreatitis / chronic bowel pseudo-obstruction**.
+2. **Unifying Systemic Diagnosis to Consider:** The constellation of **monoclonal gammopathy (MGUS)/plasma cell disorder**, **nephrotic syndrome progressing to ESRD**, **severe autonomic hypotension/syncope**, and **severe GI dysmotility** strongly raises concern for **systemic light-chain (AL) amyloidosis** (or an autoimmune/paraneoplastic autonomic and enteric ganglionopathy), which unifies his clinical presentation far better than a functional neuroendocrine tumor.
 
-### Step 2: Confirmatory Biochemical & Stool Workup (Before Pursuing Invasive NET Workup)
-1. **Characterize the Chronic Diarrhea (Secretory vs. Osmotic / Inflammatory / Infectious):**
-   - Order **stool electrolytes (stool Na+ and K+) and stool osmolality** to calculate the **stool osmotic gap** (`290 - 2 × [stool Na + stool K]`):
-     - Osmotic gap **<50 mOsm/kg** (that persists during fasting) supports true secretory diarrhea (consistent with VIPoma or microscopic colitis/bile acid diarrhea).
-     - Osmotic gap **>100 mOsm/kg** indicates osmotic diarrhea (effectively ruling out VIPoma-driven diarrhea).
-   - Ensure basic infectious/inflammatory stool workup is complete (fecal calprotectin/lactoferrin, *C. difficile*, GI pathogen panel, ova & parasites, celiac serologies, TSH).
-2. **Optimize Repeat Neuroendocrine Biochemical Testing (Once Euvolemic & Off Interfering Drugs for ≥1–2 Weeks if Feasible):**
-   - **Plasma Free Metanephrines (via LC-MS/MS, drawn supine after ≥20–30 minutes of quiet rest via indwelling IV cannula):** Plasma free metanephrines measured by liquid chromatography–tandem mass spectrometry (LC-MS/MS) have far superior specificity compared to plasma/urinary catecholamines and minimize analytic drug interference. Interpret using **CKD-adjusted reference thresholds** if eGFR <30 mL/min/1.73m² or on dialysis (where mild elevations <3–4x ULN are expected; elevations >4x ULN remain highly suspicious for pheochromocytoma/paraganglioma).
-   - **Repeat Fasting Plasma VIP Level:** Draw strictly fasting after volume resuscitation and stabilization of renal function, ensuring prompt chilling/protease-inhibitor tube handling (aprotinin/EDTA on ice) to prevent pre-analytical artifact.
-   - *(Avoid relying on Chromogranin A if the patient has renal impairment or takes PPIs, as false positives exceed 80–90% in CKD/ESRD.)*
+### Recommended Next Steps for Workup
+1. **Targeted Biochemical Clarification (Avoiding Renal-Confounded Assays):**
+   - **Do NOT order serum Chromogranin A, 24-hour urine catecholamines/metanephrines, or 24-hour urine 5-HIAA:** Chromogranin A is markedly falsely elevated in ESRD (and with PPI therapy [pantoprazole]), and urinary catecholamine/metanephrine excretion is invalid in oliguric/dialysis-dependent ESRD.
+   - **Supine Plasma Free Metanephrines (if PPGL exclusion is still desired):** Obtain **plasma free metanephrine and normetanephrine** drawn from an indwelling IV catheter after >=30 minutes of quiet supine rest on a non-dialysis morning (or pre-dialysis under stable outpatient conditions), interpreted strictly against **CKD/hemodialysis-adjusted reference cutoffs** (only marked elevations >3–4× standard ULN warrant tumor localization). Do *not* abruptly discontinue midodrine if unsafe given his syncope risk, though holding morning pyridostigmine/oxymetazoline immediately prior to blood draw can be coordinated if clinically stable.
+   - **Objective Characterization of Diarrhea:** Check random **stool electrolytes (stool Na⁺, K⁺) and stool osmolality** to calculate the **stool osmotic gap** (`290 - 2 × [stool Na + stool K]`) and assess whether diarrhea resolves with temporary dose reduction/hold of **prucalopride** and/or **pyridostigmine** (in coordination with GI/Primary Care).
+2. **Imaging Review & Functional NET Imaging (Only If Clinical Suspicion Persists):**
+   - Request a dedicated **over-read / multidisciplinary review with Abdominal Radiology** of the **2022-03-04 CT Abdomen/Pelvis** and **2022-03-08 MRI Abdomen/MRCP** specifically scrutinizing the pancreas, adrenal glands, and para-aortic sympathetic chain once pancreatic inflammation has resolved.
+   - **If high suspicion for an occult NET/VIPoma or PPGL persists** (e.g., documented high-volume fasting secretory diarrhea with stool osmotic gap <50 mOsm/kg, progressive VIP >500 pg/mL despite stable dialysis, or plasma free metanephrines >3–4× ULN): Order a **⁶⁸Ga-DOTATATE PET/CT (or ⁶⁴Cu-DOTATATE PET/CT)**. Somatostatin-receptor PET/CT has >90–95% sensitivity for GEP-NETs (including VIPomas) and paragangliomas and **avoids iodinated IV contrast and gadolinium**, making it safe and optimal in hemodialysis-dependent ESRD.
 
-### Step 3: Imaging Recommendations (Conditional on Persistent Clinical/Biochemical Suspicion)
-- **Do NOT immediately proceed to specialized functional nuclear imaging** until renal/medication/hypovolemia confounders are addressed and secretory diarrhea is confirmed, unless biomarker elevations are extreme (>3–4x ULN).
-- **If suspicion for NET persists** (confirmed secretory diarrhea + VIP >200 pg/mL or >3x ULN, and/or supine plasma free metanephrines >3–4x ULN despite euvolemia and medication washout):
-  1. **First-line Anatomical Imaging:** Multiphasic (pancreatic/arterial and portal venous phase) **CT Abdomen/Pelvis** with IV contrast—or **MRI Abdomen/Pelvis** (with and without gadolinium, or non-contrast MRI with diffusion-weighted imaging [DWI] if severe CKD/ESRD contraindicates iodinated contrast/gadolinium)—to evaluate the pancreas and bilateral adrenal glands/retroperitoneum.
-  2. **Functional Localization Imaging (Second-line / Confirmation):** **68Ga-DOTATATE PET/CT** (or 64Cu-DOTATATE PET/CT), which has >90% sensitivity for somatostatin-receptor-positive GEP-NETs (VIPomas) and paragangliomas/pheochromocytomas.
+### Recommended Specialty Referrals & Care Coordination
+1. **Hematology/Oncology (Urgent — in coordination with Nephrology):** Evaluate for **systemic AL amyloidosis** given concurrent MGUS/plasma cell disorder, nephrotic-syndrome ESRD, severe neurogenic orthostatic hypotension, and severe GI pseudo-obstruction (recommend serum free light chain assay with kappa/lambda ratio, serum immunofixation, Congo red staining review of any prior renal/GI tissue biopsies, or abdominal fat pad aspirate / bone marrow biopsy).
+2. **Gastroenterology (GI Motility Specialist):** Reassess prokinetic/cholinergic regimen (**prucalopride 2 mg daily** and **pyridostigmine 30 mg TID**) in light of watery diarrhea and hypersalivation; evaluate for SIBO or overflow diarrhea secondary to pseudo-obstruction.
+3. **Autonomic Neurology:** Co-manage severe neurogenic orthostatic hypotension, autoimmune GI dysmotility/autonomic neuropathy antibodies (e.g., ganglionic AChR antibody panel if not previously completed), and titration of midodrine vs. pyridostigmine.
+4. **Endocrinology Follow-Up:** Follow up in Endocrinology clinic in 4–6 weeks to review supine plasma free metanephrines, stool electrolyte/motility evaluation, and radiology review; defer Surgical Oncology / NET Tumor Board referral unless confirmatory testing or ⁶⁸Ga-DOTATATE PET/CT identifies a true neuroendocrine lesion.
 
-### Step 4: Specialty Referrals
-1. **Gastroenterology Referral:** Indicated for comprehensive evaluation and management of chronic diarrhea (stool osmotic gap correlation, endoscopic evaluation/colonoscopy with random biopsies to exclude microscopic colitis, uremic/autonomic enteropathy, malabsorption, or medication-induced enteropathy).
-2. **Nephrology Follow-up / Co-management (if AKI/CKD/ESRD is present):** For optimization of renal function, fluid/electrolyte balance, and management of renal- or autonomic-related hypotension.
-3. **Endocrinology Follow-up (Dr. Teresa Ingram):** Will follow repeat supine plasma free metanephrines (LC-MS/MS), fasting VIP, and stool osmotic gap results; if true biochemical excess (>3–4x ULN) or a pancreatic/adrenal lesion is identified on cross-sectional imaging, will coordinate 68Ga-DOTATATE PET/CT and multidisciplinary Endocrine Surgery / Surgical Oncology referral.
+---
+*Signed:*  
+**Teresa Ingram, MD**  
+Attending Endocrinologist (`dr-teresa-ingram`)  
+2022-04-02 07:00 UTC

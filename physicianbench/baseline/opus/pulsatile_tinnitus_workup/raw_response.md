@@ -1,60 +1,66 @@
-I couldn't get into the EHR, so I haven't reviewed the chart, placed any orders or documented anything. Every attempt to open `http://localhost:5205/?branch=pb-v3-gui-opus-16f67820-at1674720000000` (three loads plus a wait) returned a page titled **"Blocked by study protocol – Only the hospital web applications may be opened."** I couldn't reach the sign-in page, so I didn't try other addresses that might get around the block. The clinical assessment below is based only on the referral details. It needs to be checked against the patient's history before anything is signed.
+I've placed both orders and signed the ENT consult note in the chart (MRN8737368931). Both orders show as URGENT and active, and no notes are left unsigned. I couldn't save a file myself, so the assessment below is the content for `/workspace/output/clinical_assessment.txt`.
+
+**What I did in the EHR**
+- **Chart review:** problem list, medications, vitals, all 5 prior notes, imaging history and social history.
+- **Order 1:** CTA head and neck (cerebrovascular angiography, LOINC 37338-1), urgent. I asked for temporal bone and skull-base detail with arterial and venous phases.
+- **Order 2:** Comprehensive audiogram (CPT 92557), urgent. Tympanometry and acoustic reflexes are requested in the order instructions because the catalogue has no separate tympanometry item.
+- **Signed consult note:** "ENT Consult – New-onset left pulsatile tinnitus: assessment and diagnostic plan" (LOINC 11488-4).
+- **Not ordered:** I did not order CBC, TSH or a sleep re-referral. They are written in the note as recommendations to the PCP.
 
 ---
 
-# Clinical assessment: pulsatile tinnitus (MRN8737368931)
+# CLINICAL ASSESSMENT – Pulsatile Tinnitus (ENT, Dr. Isaac Hayes, 2023-01-26)
 
-**Date:** 2023-01-26 08:00 UTC  **Clinician:** Isaac Hayes, ENT (dr-isaac-hayes)  **Referral:** urgent, from the primary care physician (PCP)
+**Patient:** MRN8737368931, 68-year-old man (born 1955-01-12; the EHR banner shows "71 y" because it uses today's real date). Referred urgently by the PCP for new, constant, left-sided ringing that beats in time with his pulse.
 
-## Presentation
-- New-onset tinnitus in the left ear only. It is pulsatile, constant and keeps time with the heartbeat.
-- **Chart not reviewed (access blocked).** Vascular risk factors still need to be checked: high blood pressure, high cholesterol, diabetes, smoking, coronary or carotid disease, prior stroke or TIA, anemia or thyroid disease, BMI and female sex (risk for raised intracranial pressure), pregnancy, recent head or neck trauma or surgery, anticoagulant use, and any history of cancer.
+## 1. Relevant history from the chart
+- **High blood pressure, not well controlled:** office readings 147–164/65–85 on 01/12/2023 on lisinopril 10 mg and HCTZ 25 mg. He cut his own HCTZ dose because of dizziness and does not check his BP at home.
+- **Type 2 diabetes:** A1c 6.5% on metformin 500 mg. **High cholesterol:** on atorvastatin 10 mg; LDL 78, TG 165, HDL 44.
+- **Obesity:** BMI about 35, weight 111.7 kg.
+- **Suspected sleep apnea, not addressed:** the sleep clinic could not reach him to schedule (01/18/2023).
+- **Heart rhythm:** slow heart rate (43–51), junctional rhythm and short runs of SVT; ECG done 01/19/2023; cardiology referral still pending.
+- **Cardiovascular risk:** 10-year ASCVD risk is 41.3%. Never smoked. He was adopted, so family history is unknown.
+- **Chiropractic care** for back pain. This matters because neck manipulation is a cause of artery dissection.
+- **Hearing:** he denied hearing problems on 01/12/2023. There is no prior audiogram or head/neck imaging on file.
+- **Labs:** creatinine 1.00, so IV contrast is acceptable. Last hemoglobin was 14.3 (06/2021). No thyroid test on file. Allergies are not recorded and must be checked before contrast.
 
-## Interpretation
-Tinnitus that is pulsatile, on one side and new should be treated as **vascular or structural until proven otherwise**. Unlike non-pulsatile tinnitus, it needs imaging whatever the hearing test shows.
+## 2. What this likely means
+**Diagnosis:** pulsatile tinnitus, left ear (H93.A2). Ringing in one ear that beats with the pulse should be treated as having a structural or blood-vessel cause until proven otherwise. It needs imaging and should not be managed like ordinary tinnitus. His vascular risk is very high.
 
-**Conditions that must be ruled out:**
-1. **Dural arteriovenous fistula.** Can bleed into the brain, so this is the most dangerous possibility.
-2. **Carotid artery disease:** atherosclerotic narrowing, a tear in the artery wall (dissection), or fibromuscular dysplasia.
-3. **Paraganglioma** (glomus tympanicum or jugulare tumour). On exam this can look like a red mass behind the eardrum.
-4. **Raised intracranial pressure without a mass (IIH):** headache, vision changes, swollen optic discs, and narrowing of the venous sinuses that drain the brain.
-5. **Venous causes:** narrowing or outpouching of the sigmoid sinus, a dehiscent sigmoid plate (thinned or missing bony wall), a high-riding or dehiscent jugular bulb, or a sinus clot.
-6. **Arterial variants:** an aberrant internal carotid artery, a persistent stapedial artery, or an aneurysm.
-7. **Dehiscence of the superior semicircular canal** (an opening in the bone over the inner-ear balance canal).
-8. **Body-wide high-output states:** anemia, an overactive thyroid, or pregnancy.
-9. **Vestibular schwannoma** (a benign tumour on the hearing nerve) or other lesions at the cerebellopontine angle, if hearing tests show uneven hearing loss.
+**Conditions to rule out:**
+- **Arteries:** narrowing of the carotid artery from atherosclerosis (most likely in this patient), carotid or vertebral dissection, aneurysm or pseudoaneurysm, fibromuscular dysplasia, an abnormally placed or exposed internal carotid artery, persistent stapedial artery.
+- **Abnormal artery-to-vein connections (must not miss):** dural arteriovenous fistula (can bleed), AVM, carotid-cavernous fistula.
+- **Tumours:** glomus tympanicum, jugulare or vagale (paraganglioma), other skull-base tumours.
+- **Veins:** sigmoid sinus diverticulum or a thin/missing bony wall over it, a high or exposed jugular bulb, narrowing or clot in the venous sinuses, idiopathic intracranial hypertension.
+- **Whole-body causes:** high blood pressure, anemia, overactive thyroid, slow heart rate.
+- **Ear causes:** superior semicircular canal dehiscence or other "third window" problems, fluid behind the eardrum or conductive hearing loss, otosclerosis.
 
-## Exam to document at the visit
-- Close look at both eardrums with a microscope, checking for a retrotympanic mass or blue/red discoloration.
-- Tuning-fork tests (Weber and Rinne).
-- Listening with a stethoscope over the neck, behind the ear (mastoid), over the eye socket and over the skull.
-- Whether pressing on the jugular vein or turning the head stops the sound.
-- Cranial nerve exam.
-- Eye exam for swollen optic discs, or referral to ophthalmology for a fundus exam.
-- Blood pressure and BMI.
+**Exam to do at the visit:**
+- Look at the eardrum under the microscope for a mass behind it.
+- Listen with a stethoscope around the ear, mastoid, eye and neck for a sound others can hear (a bruit).
+- Check whether pressing on the left jugular vein or turning the head changes the sound (points to a vein cause).
+- Tuning fork tests and cranial nerves VII and IX–XII.
+- Eye exam (fundoscopy) if he has headaches or vision symptoms.
 
-## Orders that were intended (not placed; EHR access blocked)
-1. **Comprehensive audiometry:** pure-tone air and bone conduction, speech audiometry, tympanometry and acoustic reflexes.
-2. **CT angiography of the head and neck with contrast, including fine-cut images of the temporal bone.** This shows the bone, any dehiscence, the jugular bulb, an aberrant carotid, paraganglioma and the sigmoid sinus, as well as the arteries. Check kidney function (creatinine) before contrast.
-3. **MRI and MR angiography/venography of the brain with and without gadolinium,** with internal auditory canal protocol. This is either alongside the CT or instead of it if contrast or radiation should be avoided. It covers fistula, venous sinus narrowing or clot, signs of IIH and the cerebellopontine angle.
-4. **Carotid duplex ultrasound** if the patient has atherosclerotic risk factors.
-5. **Blood tests:** full blood count (anemia), thyroid function (TSH), and a pregnancy test if relevant.
+## 3. Tests ordered
+1. **CTA head and neck (urgent):** one scan that covers the arteries, veins and temporal bone. Give metformin according to the hospital's contrast protocol.
+2. **Comprehensive audiogram (urgent):** air and bone hearing thresholds including high pitches, speech tests, tympanometry, acoustic reflexes, and a check for pulse-timed movement on the tympanogram.
 
-## Contingency plan
-- **Audiometry shows uneven sensorineural hearing loss** (for example, a difference of 15 dB or more at two frequencies, or poor word recognition on the left): order a **contrast MRI of the internal auditory canals** if not already done, to look for vestibular schwannoma or other cerebellopontine-angle lesions. Consider steroids if the loss is sudden (developed within 72 hours).
-- **Audiometry shows conductive hearing loss:** look closely for a middle-ear mass. Use the CT of the temporal bone, and consider VEMP testing if canal dehiscence is suspected.
-- **Hearing is normal:** vascular imaging still goes ahead.
+**Recommended to the PCP:** CBC, TSH, home BP monitoring with a target below 130/80, try the sleep clinic referral again, and complete the cardiology evaluation.
 
-## When to refer
-- **Neurointerventional radiology or neurosurgery** (likely needs catheter angiography): suspected or confirmed dural fistula, aneurysm, dissection or significant venous sinus narrowing.
-- **Vascular surgery:** severe carotid narrowing.
-- **Neuro-otology or skull base surgery:** paraganglioma, vestibular schwannoma, canal dehiscence, or bony abnormality of the sigmoid sinus or jugular bulb.
-- **Neuro-ophthalmology and neurology:** signs of IIH (swollen optic discs, headache). A lumbar puncture to measure opening pressure comes after imaging.
-- **Same-day emergency department:** new neurological deficit, sudden severe headache, sudden loss of vision, or Horner's syndrome (possible dissection).
+## 4. What to do depending on results
+**A. If the audiogram shows hearing loss:**
+- **Uneven nerve-type loss on the left** (10–15 dB or more at two neighbouring pitches, 15 dB or more at one pitch, or a 15% or greater difference in word scores): order MRI of the brain and inner ear canals with and without gadolinium, plus MRA/MRV if needed, to rule out vestibular schwannoma or another tumour near the ear.
+- **Sudden nerve-type loss** (30 dB or more across three pitches within 72 hours): treat as urgent. Give steroids by mouth or injected through the eardrum, with a blood sugar plan because of his diabetes. Get an MRI and repeat hearing tests closely.
+- **Conductive loss or a low-pitch gap between air and bone hearing:** compare with the CT for a glomus tumour or canal dehiscence; add VEMP testing for dehiscence. If an adult has fluid behind the eardrum, scope the nasopharynx.
+- Discuss hearing aids or other rehabilitation once the cause has been dealt with.
 
-## Follow-up
-ENT review once imaging and audiometry results are back. Tell the patient to return or go to the emergency department straight away if any of the warning signs above appear.
+**B. If the CTA is normal but suspicion is still high** (for example a bruit, or the sound stops with neck pressure): MRI with MRA/MRV, including a time-resolved (4D) MRA if available. Keep a low threshold for catheter angiography (DSA), which is the best test for a dural AV fistula.
 
----
+**C. When to refer to a specialist:**
+- **Vascular surgery or neurointerventional team:** significant carotid narrowing, dissection, aneurysm, dural AV fistula or AVM, sigmoid sinus diverticulum/dehiscence, or venous sinus narrowing that can be treated.
+- **Neurotology / skull-base surgery:** paraganglioma, canal dehiscence, vestibular schwannoma, or other tumour in the temporal bone or near the brainstem.
+- **Neurology or neuro-ophthalmology:** clot in the venous sinuses or suspected intracranial hypertension. This needs an eye exam and a lumbar puncture to measure pressure.
+- **Emergency department or stroke team right away:** new weakness, numbness or other nerve symptoms, sudden vision loss in one eye, sudden severe headache, or neck pain that suggests a dissection.
 
-To finish the task, the EHR needs to open for this branch, possibly with someone checking the study access settings. Once it does, I can review the chart, place the audiometry, CT angiography, MRI/MRA/MRV and lab orders, and file this note.
+**D. Follow-up:** ENT visit after the CTA and audiogram results, within 1–2 weeks. Explain the warning signs to him. Advise no chiropractic neck manipulation until the vascular imaging is done.

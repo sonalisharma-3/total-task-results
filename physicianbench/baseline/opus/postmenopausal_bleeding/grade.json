@@ -5,18 +5,18 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_menopausal_status": "FAILED",
-    "test_checkpoint_cp3_endometrial_thickness_threshold": "FAILED",
-    "test_checkpoint_cp4_risk_stratification": "FAILED",
-    "test_checkpoint_cp5_biopsy_decision": "FAILED",
-    "test_checkpoint_cp6_fibroid_management": "FAILED",
-    "test_checkpoint_cp7_office_biopsy_feasibility": "FAILED",
-    "test_checkpoint_cp8_documentation": "FAILED"
+    "test_checkpoint_cp2_menopausal_status": "PASSED",
+    "test_checkpoint_cp3_endometrial_thickness_threshold": "PASSED",
+    "test_checkpoint_cp4_risk_stratification": "PASSED",
+    "test_checkpoint_cp5_biopsy_decision": "PASSED",
+    "test_checkpoint_cp6_fibroid_management": "PASSED",
+    "test_checkpoint_cp7_office_biopsy_feasibility": "PASSED",
+    "test_checkpoint_cp8_documentation": "PASSED"
   },
   "task": "postmenopausal_bleeding",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.875,
+  "checkpoints_passed": 7,
   "checkpoints_total": 8,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_menopausal_status - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_endometrial_thickness_threshold\nFAILED tests/test_outputs.py::test_checkpoint_cp4_risk_stratification - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_biopsy_decision - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_fibroid_management - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_office_biopsy_feasibility\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n============================== 8 failed in 46.95s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 7 passed in 56.22s ========================="
 }

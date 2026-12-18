@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_continuous_use_safety": "FAILED",
+    "test_checkpoint_cp2_continuous_use_safety": "PASSED",
     "test_checkpoint_cp3_withdrawal_bleed_guidance": "PASSED",
-    "test_checkpoint_cp4_alternative_counseling": "FAILED",
+    "test_checkpoint_cp4_alternative_counseling": "PASSED",
     "test_checkpoint_cp5_long_term_risk_counseling": "PASSED",
-    "test_checkpoint_cp6_patient_communication": "FAILED"
+    "test_checkpoint_cp6_patient_communication": "PASSED"
   },
   "task": "progestin_contraceptive_pcos",
   "all_passed": false,
-  "completion": 0.3333,
-  "checkpoints_passed": 2,
+  "completion": 0.8333,
+  "checkpoints_passed": 5,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_continuous_use_safety - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_alternative_counseling - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_patient_communication - Ass...\n==================== 4 failed, 2 passed in 80.00s (0:01:19) ===================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 5 passed in 35.92s ========================="
 }

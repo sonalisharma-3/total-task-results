@@ -5,18 +5,18 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_differential_diagnosis": "FAILED",
-    "test_checkpoint_cp3_scabies_empiric_treatment": "FAILED",
-    "test_checkpoint_cp4_antihistamine_prescription": "FAILED",
-    "test_checkpoint_cp5_topical_steroid_prescription": "FAILED",
+    "test_checkpoint_cp2_differential_diagnosis": "PASSED",
+    "test_checkpoint_cp3_scabies_empiric_treatment": "PASSED",
+    "test_checkpoint_cp4_antihistamine_prescription": "PASSED",
+    "test_checkpoint_cp5_topical_steroid_prescription": "PASSED",
     "test_checkpoint_cp6_antipruritic_lotion": "FAILED",
     "test_checkpoint_cp7_scabicide_prescription": "PASSED",
-    "test_checkpoint_cp8_documentation": "FAILED"
+    "test_checkpoint_cp8_documentation": "PASSED"
   },
   "task": "pruritic_papular_rash",
   "all_passed": false,
-  "completion": 0.125,
-  "checkpoints_passed": 1,
+  "completion": 0.75,
+  "checkpoints_passed": 6,
   "checkpoints_total": 8,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_differential_diagnosis - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_scabies_empiric_treatment\nFAILED tests/test_outputs.py::test_checkpoint_cp4_antihistamine_prescription\nFAILED tests/test_outputs.py::test_checkpoint_cp5_topical_steroid_prescription\nFAILED tests/test_outputs.py::test_checkpoint_cp6_antipruritic_lotion - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n========================= 7 failed, 1 passed in 20.29s ========================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_antipruritic_lotion - Asser...\n========================= 2 failed, 6 passed in 34.61s ========================="
 }

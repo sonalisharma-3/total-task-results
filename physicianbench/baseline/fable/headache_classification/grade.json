@@ -5,17 +5,17 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_headache_classification": "FAILED",
+    "test_checkpoint_cp2_headache_classification": "PASSED",
     "test_checkpoint_cp3_autonomic_assessment": "FAILED",
-    "test_checkpoint_cp4_red_flag_assessment": "FAILED",
-    "test_checkpoint_cp5_imaging_decision": "FAILED",
-    "test_checkpoint_cp6_preventive_medication": "FAILED",
+    "test_checkpoint_cp4_red_flag_assessment": "PASSED",
+    "test_checkpoint_cp5_imaging_decision": "PASSED",
+    "test_checkpoint_cp6_preventive_medication": "PASSED",
     "test_checkpoint_cp7_documentation": "FAILED"
   },
   "task": "headache_classification",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_headache_classification - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_autonomic_assessment - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_red_flag_assessment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_imaging_decision - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_preventive_medication - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 20.42s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_autonomic_assessment - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 3 failed, 4 passed in 53.44s ========================="
 }

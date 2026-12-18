@@ -1,0 +1,54 @@
+{
+  "at": 1680937200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "dermatology_econsult_rash",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-gui-fable-df9d8501-at1680937200000",
+  "started": "2026-12-18T00:04:30.559Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 55,
+  "cost_usd": 1.7786612000000002,
+  "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 90985,
+    "cache_read_input_tokens": 1456496,
+    "output_tokens": 14425,
+    "output_tokens_details": {
+      "thinking_tokens": 612
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 90985
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3239,
+        "cache_read_input_tokens": 94632,
+        "cache_creation_input_tokens": 1997,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1997,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T00:07:12.976Z",
+  "seconds": 162
+}

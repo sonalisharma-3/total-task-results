@@ -2,24 +2,24 @@
   "at": 1657868400000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "microscopic_hematuria_htn",
   "arm": "baseline",
   "model_key": "sonnet",
   "model": "sonnet",
-  "branch": "pb-v3-gui-sonnet-1feae1fa-at1657868400000",
-  "started": "2026-12-17T23:50:30.149Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-sonnet-1b2c3c32-at1657868400000",
+  "started": "2026-12-18T00:25:58.028Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 5,
-  "cost_usd": 0.0283567,
+  "turns": 59,
+  "cost_usd": 0.46594470000000004,
   "usage": {
-    "input_tokens": 10,
-    "cache_creation_input_tokens": 4367,
-    "cache_read_input_tokens": 42887,
-    "output_tokens": 658,
+    "input_tokens": 76,
+    "cache_creation_input_tokens": 80079,
+    "cache_read_input_tokens": 1721752,
+    "output_tokens": 9342,
     "output_tokens_details": {
-      "thinking_tokens": 32
+      "thinking_tokens": 618
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 4367,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 80079
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 359,
-        "cache_read_input_tokens": 9794,
-        "cache_creation_input_tokens": 217,
+        "output_tokens": 2717,
+        "cache_read_input_tokens": 85250,
+        "cache_creation_input_tokens": 473,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 217
+          "ephemeral_5m_input_tokens": 473,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-sonnet-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:50:40.343Z",
-  "seconds": 10
+  "finished": "2026-12-18T00:27:47.557Z",
+  "seconds": 110
 }

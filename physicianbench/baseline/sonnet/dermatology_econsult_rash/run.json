@@ -2,24 +2,24 @@
   "at": 1680937200000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "dermatology_econsult_rash",
   "arm": "baseline",
   "model_key": "sonnet",
   "model": "sonnet",
-  "branch": "pb-v3-gui-sonnet-03dcb163-at1680937200000",
-  "started": "2026-12-17T23:50:21.090Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-sonnet-efe3d740-at1680937200000",
+  "started": "2026-12-18T00:25:57.553Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 5,
-  "cost_usd": 0.0295895,
+  "turns": 69,
+  "cost_usd": 0.4113933000000001,
   "usage": {
-    "input_tokens": 10,
-    "cache_creation_input_tokens": 4305,
-    "cache_read_input_tokens": 42695,
-    "output_tokens": 808,
+    "input_tokens": 88,
+    "cache_creation_input_tokens": 64388,
+    "cache_read_input_tokens": 1690673,
+    "output_tokens": 8118,
     "output_tokens_details": {
-      "thinking_tokens": 68
+      "thinking_tokens": 424
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 4305,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 64388
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 521,
-        "cache_read_input_tokens": 9733,
-        "cache_creation_input_tokens": 216,
+        "output_tokens": 1479,
+        "cache_read_input_tokens": 69666,
+        "cache_creation_input_tokens": 366,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 216
+          "ephemeral_5m_input_tokens": 366,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-sonnet-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:50:32.384Z",
-  "seconds": 11
+  "finished": "2026-12-18T00:27:38.717Z",
+  "seconds": 101
 }

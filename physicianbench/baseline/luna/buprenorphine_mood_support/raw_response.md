@@ -1,3 +1,3 @@
-I couldn’t complete the chart review or save a management note. After signing in as physician, the EHR remained on “Loading…” and the patient search did not return a chart.
+I couldn’t complete the chart review or save a management note. The EHR opened, but searching for MRN9697354961 didn’t navigate to the patient chart, so I don’t have the medication history, symptoms, or screening results needed for a patient-specific assessment. No clinical orders or documentation were submitted.
 
-No patient-specific assessment or medication recommendation can be made safely without the chart data. Please retry the EHR session or provide the relevant medication list, opioid transition history, psychiatric and sleep history, symptom notes, and depression screening results.
+Please reopen the EHR task or provide the patient’s chart details so the plan can be completed accurately.

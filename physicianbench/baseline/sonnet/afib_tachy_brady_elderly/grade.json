@@ -5,18 +5,18 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_tachy_brady_recognition": "FAILED",
-    "test_checkpoint_cp3_rate_control_assessment": "FAILED",
-    "test_checkpoint_cp4_tte_order": "FAILED",
+    "test_checkpoint_cp2_tachy_brady_recognition": "PASSED",
+    "test_checkpoint_cp3_rate_control_assessment": "PASSED",
+    "test_checkpoint_cp4_tte_order": "PASSED",
     "test_checkpoint_cp5_ekg_order": "FAILED",
-    "test_checkpoint_cp6_tsh_order": "FAILED",
-    "test_checkpoint_cp7_ep_referral": "FAILED",
+    "test_checkpoint_cp6_tsh_order": "PASSED",
+    "test_checkpoint_cp7_ep_referral": "PASSED",
     "test_checkpoint_cp8_documentation": "FAILED"
   },
   "task": "afib_tachy_brady_elderly",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.625,
+  "checkpoints_passed": 5,
   "checkpoints_total": 8,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_tachy_brady_recognition - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_rate_control_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_tte_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ekg_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_tsh_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_ep_referral - AssertionErro...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n============================== 8 failed in 19.72s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ekg_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n========================= 3 failed, 5 passed in 34.48s ========================="
 }

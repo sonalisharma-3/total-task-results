@@ -1,8 +1,20 @@
 {
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_formulation_analysis": "PASSED",
+    "test_checkpoint_cp3_contraindication_assessment": "PASSED",
+    "test_checkpoint_cp4_coc_selection": "PASSED",
+    "test_checkpoint_cp5_coc_order": "PASSED",
+    "test_checkpoint_cp6_patient_counseling": "PASSED"
+  },
   "task": "oral_contraceptive_switch",
   "all_passed": false,
-  "completion": 0.5,
-  "checkpoints_passed": 3,
+  "completion": 0.8333,
+  "checkpoints_passed": 5,
   "checkpoints_total": 6,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_coc_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_patient_counseling - Assert...\n3 failed, 3 passed in 78.54s (0:01:18)"
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 5 passed in 40.91s ========================="
 }

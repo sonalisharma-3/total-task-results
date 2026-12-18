@@ -1,1 +1,3 @@
-I couldn’t complete the clinical review because the EHR remained on a “Loading…” screen after sign-in, and I couldn’t access the patient chart. I therefore couldn’t safely determine the abnormal marker, interpret the lab pattern, or document a patient-specific plan. No assessment or orders were saved in the EHR, and I can’t provide the requested clinical deliverable without the chart data.
+I couldn’t complete the clinical review: although I signed in as a physician, the patient search did not open a chart, so I could not verify the patient’s history, lab results, trends, medications, or bone health. I therefore did not enter an assessment, place orders, or make patient-specific treatment recommendations.
+
+No clinical assessment was saved to `/workspace/output/endocrine_assessment.txt`. The EHR was accessed through the browser interface, but I could not complete the requested documentation there.

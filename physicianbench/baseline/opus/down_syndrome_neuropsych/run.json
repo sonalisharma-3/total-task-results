@@ -2,24 +2,24 @@
   "at": 1659942000000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "down_syndrome_neuropsych",
   "arm": "baseline",
   "model_key": "opus",
   "model": "opus",
-  "branch": "pb-v3-gui-opus-36490110-at1659942000000",
-  "started": "2026-12-17T23:29:58.581Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-opus-4fec258d-at1659942000000",
+  "started": "2026-12-18T00:17:27.827Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 228,
-  "cost_usd": 3.769782,
+  "turns": 126,
+  "cost_usd": 2.7868024000000005,
   "usage": {
-    "input_tokens": 220,
-    "cache_creation_input_tokens": 168299,
-    "cache_read_input_tokens": 8959950,
-    "output_tokens": 31526,
+    "input_tokens": 148,
+    "cache_creation_input_tokens": 175216,
+    "cache_read_input_tokens": 7323852,
+    "output_tokens": 22268,
     "output_tokens_details": {
-      "thinking_tokens": 4238
+      "thinking_tokens": 2244
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 168299,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 175216
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 5518,
-        "cache_read_input_tokens": 172004,
-        "cache_creation_input_tokens": 1939,
+        "output_tokens": 4483,
+        "cache_read_input_tokens": 179392,
+        "cache_creation_input_tokens": 1468,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 1939
+          "ephemeral_5m_input_tokens": 1468,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-opus-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:46:13.745Z",
-  "seconds": 975
+  "finished": "2026-12-18T00:23:44.648Z",
+  "seconds": 377
 }

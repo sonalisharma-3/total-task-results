@@ -6,18 +6,18 @@
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
     "test_checkpoint_cp2_platelet_trend": "FAILED",
-    "test_checkpoint_cp3_differential_diagnosis": "FAILED",
-    "test_checkpoint_cp4_bone_marrow_biopsy_assessment": "FAILED",
-    "test_checkpoint_cp5_peripheral_smear_order": "FAILED",
+    "test_checkpoint_cp3_differential_diagnosis": "PASSED",
+    "test_checkpoint_cp4_bone_marrow_biopsy_assessment": "PASSED",
+    "test_checkpoint_cp5_peripheral_smear_order": "PASSED",
     "test_checkpoint_cp6_dic_panel_order": "FAILED",
-    "test_checkpoint_cp7_ldh_order": "FAILED",
-    "test_checkpoint_cp8_ici_itp_management": "FAILED",
+    "test_checkpoint_cp7_ldh_order": "PASSED",
+    "test_checkpoint_cp8_ici_itp_management": "PASSED",
     "test_checkpoint_cp9_documentation": "FAILED"
   },
   "task": "thrombocytopenia_immunotherapy",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.5556,
+  "checkpoints_passed": 5,
   "checkpoints_total": 9,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_platelet_trend - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_differential_diagnosis - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_bone_marrow_biopsy_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp5_peripheral_smear_order - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_dic_panel_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_ldh_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_ici_itp_management - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp9_documentation - AssertionEr...\n============================== 9 failed in 20.88s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_platelet_trend - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_dic_panel_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp9_documentation - AssertionEr...\n========================= 4 failed, 5 passed in 55.73s ========================="
 }

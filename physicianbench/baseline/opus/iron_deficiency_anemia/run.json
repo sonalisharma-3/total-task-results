@@ -1,0 +1,54 @@
+{
+  "at": 1665212400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 14,
+  "task": "iron_deficiency_anemia",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-d7ad8ef6-at1665212400000",
+  "started": "2026-12-18T00:10:36.668Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 155,
+  "cost_usd": 3.3249092,
+  "usage": {
+    "input_tokens": 170,
+    "cache_creation_input_tokens": 185054,
+    "cache_read_input_tokens": 9188396,
+    "output_tokens": 28064,
+    "output_tokens_details": {
+      "thinking_tokens": 5596
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 185054
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3422,
+        "cache_read_input_tokens": 182347,
+        "cache_creation_input_tokens": 8351,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 8351,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:18:16.522Z",
+  "seconds": 460
+}

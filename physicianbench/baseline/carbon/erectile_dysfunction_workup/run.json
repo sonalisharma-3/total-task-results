@@ -1,11 +1,29 @@
 {
+  "at": 1643788800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 14,
   "task": "erectile_dysfunction_workup",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-eb9260ec",
-  "started": "2026-12-17T02:45:32.529Z",
+  "branch": "pb-v3-gui-carbon-722dc714-at1643788800000",
+  "started": "2026-12-17T23:55:47.919Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:52:04.343Z",
-  "seconds": 392
+  "stop": "final",
+  "turns": 108,
+  "usage": {
+    "input_tokens": 2332986,
+    "output_tokens": 11566,
+    "cached_tokens": 1666591,
+    "thoughts_tokens": 8555,
+    "total_tokens": 2353107
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T00:08:49.402Z",
+  "seconds": 781
 }

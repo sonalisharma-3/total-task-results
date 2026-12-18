@@ -5,17 +5,17 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_regimen_assessment": "FAILED",
+    "test_checkpoint_cp2_regimen_assessment": "PASSED",
     "test_checkpoint_cp3_augmentation_selection": "FAILED",
     "test_checkpoint_cp4_dosing_titration": "PASSED",
     "test_checkpoint_cp5_alternatives_contingency": "FAILED",
-    "test_checkpoint_cp6_care_coordination": "FAILED",
-    "test_checkpoint_cp7_documentation": "FAILED"
+    "test_checkpoint_cp6_care_coordination": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED"
   },
   "task": "trd_augmentation",
   "all_passed": false,
-  "completion": 0.1429,
-  "checkpoints_passed": 1,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_regimen_assessment - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_augmentation_selection - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_alternatives_contingency - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_care_coordination - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n==================== 6 failed, 1 passed in 68.19s (0:01:08) ===================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_augmentation_selection - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_alternatives_contingency - ...\n=================== 3 failed, 4 passed in 105.16s (0:01:45) ===================="
 }

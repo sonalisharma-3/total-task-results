@@ -5,17 +5,17 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_polypharmacy_assessment": "FAILED",
-    "test_checkpoint_cp3_tca_level_order": "FAILED",
-    "test_checkpoint_cp4_thyroid_panel_order": "FAILED",
-    "test_checkpoint_cp5_treatment_strategy_decision": "FAILED",
-    "test_checkpoint_cp6_medication_order": "FAILED",
+    "test_checkpoint_cp2_polypharmacy_assessment": "PASSED",
+    "test_checkpoint_cp3_tca_level_order": "PASSED",
+    "test_checkpoint_cp4_thyroid_panel_order": "PASSED",
+    "test_checkpoint_cp5_treatment_strategy_decision": "PASSED",
+    "test_checkpoint_cp6_medication_order": "PASSED",
     "test_checkpoint_cp7_documentation": "FAILED"
   },
   "task": "trd_refill_review",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_polypharmacy_assessment - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_tca_level_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_thyroid_panel_order - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_treatment_strategy_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp6_medication_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 21.34s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 2 failed, 5 passed in 30.77s ========================="
 }

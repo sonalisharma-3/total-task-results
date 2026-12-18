@@ -1,3 +1,3 @@
-I couldn’t complete the chart review or save the assessment. The EHR remained on “Loading…” after signing in as physician, so I couldn’t access the patient record, place orders, or document a clinically grounded plan. I haven’t made any medication or order changes.
+I signed in as a physician, but the patient search did not return a chart, so I could not retrieve or verify this patient’s medication list, diagnoses, prior trials, labs, symptom response, or safety history. I therefore could not responsibly place patient-specific orders or document a clinical assessment in the EHR. No assessment note was saved.
 
-The requested deliverable path is not accessible through the browser interface, and I have no filesystem tool here to save a local file.
+The requested deliverable path is not writable through the browser interface, and I do not have filesystem tools in this session. The chart-specific assessment and management plan cannot be completed safely without the record.

@@ -1,79 +1,82 @@
-I've reviewed the chart for patient MRN5386175109 and made all changes in the EHR on the required branch. Glipizide and the duplicate standalone metformin are stopped, a repeat A1c is ordered for 2022-04-08, and my note is signed. One caveat: the main workstation's EHR window kept hanging on "Loading…", so I worked through the standalone EHR address (`/ehr/?branch=pb-v3-gui-opus-56460bfb-at1641628800000`) on the same branch.
-
-**What was changed in the EHR**
-| Action | Status |
-|---|---|
-| Stop glipizide 5 mg daily | Discontinued, reason recorded |
-| Stop standalone metformin 500 mg BID (it repeats the metformin in Janumet) | Discontinued, reason recorded |
-| Hemoglobin A1c, routine, scheduled 2022-04-08 | Ordered and active |
-| Endocrinology progress note (2022-01-08 08:00) | Signed (final) |
+I reviewed the chart, made the medication changes, placed the follow-up A1c order and signed a progress note in the EHR. The main finding: his A1c is now **5.1%**, which is too low for a 72-year-old who is still on glipizide, so I stopped the glipizide. All changes were made on branch `pb-v3-gui-opus-fc8da990-at1641628800000`.
 
 ---
 
-# Diabetes Management Note — `/workspace/output/diabetes_management_note.txt`
+# diabetes_management_note.txt
 
 **ENDOCRINOLOGY NOTE: DIABETES MANAGEMENT REASSESSMENT**
-Date: 2022-01-08 08:00. Author: Dr. Catherine Tucker, Endocrinology (dr-catherine-tucker)
-Patient: MRN5386175109, 72-year-old man (DOB 1949-12-28)
-Reason: lab alert for a markedly improved hemoglobin A1c
+Date: 2022-01-08 08:00 | Author: Dr. Catherine Tucker, Endocrinology (dr-catherine-tucker) | Patient: MRN5386175109 | Chart review after a lab alert (no visit)
 
-## History
-- **Diabetes and hospitalization:** He has type 2 diabetes and was hospitalized about February 2021 for poorly controlled diabetes. The problem list includes diabetes with hyperosmolarity without coma (E08.00), so that admission was probably for a hyperosmolar hyperglycemic state. His A1c then was **10.55%** (89 mmol/mol, 2021-02-13).
-- **Discharge (2021-02-17):** He went home on **glipizide 5 mg daily** and **metformin 500 mg BID with meals**, plus a FreeStyle meter, strips and lancets.
-- **Janumet added (2021-06-06):** sitagliptin-metformin **(Janumet) 50/1000 mg BID**.
-- **Change of care:** He moved to a new PCP in December 2021, and his prior records did not transfer.
-  - The new PCP's notes (2021-12-10 and 2022-01-07) list Janumet as his only diabetes drug.
-  - Glipizide and metformin 500 mg BID were still active on the medication list.
-  - So he may be taking a sulfonylurea plus duplicate metformin (up to 3000 mg/day of metformin).
-- **Other conditions and medications:**
-  - Essential hypertension: amlodipine 10 mg, plus overlapping list entries for valsartan (320 and 160 mg), labetalol (300 and 100 mg BID) and nebivolol 20 mg.
-  - High cholesterol: rosuvastatin 10 mg.
-  - Aspirin 81 mg, gabapentin 300 mg (possible neuropathy), vitamin B12.
-  - Former smoker (30+ pack-years), now vapes nicotine daily.
-  - Drinks about 2 beers a day.
-- **Hypoglycemia:** none recorded, but he has not been specifically asked, and there is no home glucose log on file.
+## 1. Patient summary
+- **Demographics:** Male, born 1949-12-28, **age 72** on the review date. The EHR banner shows "76 y" because it calculates age from the system clock, not the review date.
+- **Diabetes history:** Type 2 diabetes. He was hospitalized about 02/2021 for severely uncontrolled diabetes with hyperosmolar hyperglycemia (problem list code E08.00). A1c then was 10.55% (89 mmol/mol) on 2021-02-13.
+    - At discharge on 2021-02-17 he started glipizide 5 mg daily and metformin 500 mg twice daily.
+    - Janumet (sitagliptin-metformin) 50/1000 mg twice daily was started on 2021-06-06.
+- **Other conditions:**
+    - Hypertension
+    - Moderate non-proliferative diabetic retinopathy (NPDR) in the right eye, no macular edema (eye clinic, 12/12/2021); hypertensive retinopathy in both eyes; nuclear cataracts
+    - High cholesterol, treated with rosuvastatin
+    - Former smoker, about 30 pack-years; now vapes nicotine
+    - Takes gabapentin and aspirin 81 mg
+- **Lifestyle:** He reports daily exercise and a low-carbohydrate diet.
+- **Diabetes medications listed in the EHR before today:**
+    - Janumet 50/1000 mg twice daily
+    - Glipizide 5 mg daily
+    - Metformin 500 mg twice daily
+    - Freestyle meter, strips and lancets
+- **What the patient reports taking:** At the eye clinic on 12/12/2021 he listed only Janumet. He did not mention glipizide or separate metformin.
+- **PCP visit on 2022-01-07:** Plan was to continue Janumet.
+- **Hypoglycemia:** None documented. No home glucose logs are on file.
 
-## Results
-- **A1c 5.1%** (2022-01-08), down from 10.55% on 2021-02-13. That is a fall of about 5.4 points in 11 months, and the value is now in the non-diabetic range (reference 4.0–5.6%).
-- Random (non-fasting) glucose 113 mg/dL.
-- Kidney function: creatinine 0.71 mg/dL, **eGFR 96**. K 4.88, Na 135.2, CO2 25.2, BUN 10.2.
-- Liver tests normal: AST 22.9, ALT 20.0, alkaline phosphatase 57.8, total bilirubin 0.6, albumin 4.69.
-- Lipids: total cholesterol 118, LDL 49–50, HDL 49, triglycerides 101.
-- BP 154/80 and 144/83 (2022-01-07); weight 74.4 kg.
+## 2. Results
+| Test | 2021-02-13 | 2022-01-08 |
+|---|---|---|
+| HbA1c | 10.55% | **5.1%** |
+| Glucose (non-fasting) | — | 113 mg/dL |
+| Creatinine / eGFR | — | 0.71 mg/dL / 96 |
+| Electrolytes, LFTs | — | Normal (Na 135, K 4.88) |
+| LDL / HDL / TG | — | 49–50 / 49 / 101 |
 
-## Assessment
-1. **His diabetes is now overtreated.**
-   - An A1c of 5.1% is well below the target for a 72-year-old. ADA guidance for older adults is under 7.0–7.5%, and not below about 6.5% while on drugs that cause hypoglycemia.
-   - The improvement is real and welcome: the very high sugars of 2021 have resolved, and adherence or lifestyle has likely improved.
-   - But an A1c this low gives him no extra benefit and exposes him to hypoglycemia.
-2. **His risks for hypoglycemia:**
-   - glipizide, a sulfonylurea and on the Beers list for older adults;
-   - age over 70;
-   - daily alcohol, which blunts the liver's glucose output;
-   - two beta-blockers (labetalol and nebivolol), which can hide warning symptoms;
-   - a medication list that has not been reconciled since the change of care.
-3. **Duplicate metformin:** taking metformin 500 mg BID on top of Janumet (2000 mg/day of metformin) exceeds the usual effective dose and adds stomach side effects and B12 risk.
-4. **The A1c could be falsely low** with anemia, hemolysis, blood loss or a recent transfusion. There is no CBC on file, so the result should be checked against glucose readings.
+- Blood pressure on 2022-01-07 was 152/82 and 154/80. Weight was 74.4 kg.
+- There is no recent CBC on file.
 
-## Plan
-1. **Stop glipizide 5 mg daily now.** It drives most of the hypoglycemia risk.
-2. **Stop standalone metformin 500 mg BID**, because Janumet already contains metformin.
-3. **Continue Janumet 50/1000 mg BID.**
-   - Its hypoglycemia risk is low, and no dose change is needed at eGFR 96.
-   - If the repeat A1c is still under 6.5% on Janumet alone, step down further (Janumet 50/1000 once daily, or 50/500 BID).
-4. **Other medications:**
-   - Continue rosuvastatin and aspirin.
-   - Ask the PCP to manage blood pressure (above goal at 144–154 systolic) and to reconcile the repeated blood-pressure entries: two valsartan, two labetalol, plus nebivolol.
-5. **Home glucose checks:**
-   - Check fasting glucose daily for 2–4 weeks after stopping glipizide, then several times a week.
-   - Call if fasting readings stay above 180 mg/dL, or for any reading below 70 mg/dL.
-6. **Hypoglycemia teaching:**
-   - Symptoms, which beta-blockers may blunt.
-   - The "rule of 15": take 15 g of fast sugar, then recheck in 15 minutes.
-   - Don't drink alcohol on an empty stomach.
-7. **CBC at the next blood draw** to rule out anemia or hemolysis as a cause of the low A1c.
-8. **Follow-up:**
-   - A1c is ordered for about **2022-04-08** (3 months); target 7.0–7.5%.
-   - If it rises above 7.5–8%, add a drug that does not cause hypoglycemia, such as a GLP-1 receptor agonist or an SGLT2 inhibitor. Do not restart a sulfonylurea.
-   - Once stable, check A1c every 6 months.
-9. **Tell the PCP and the patient** about these changes and update the medication reconciliation.
+## 3. Assessment
+1. **A1c fell 5.45 points in about 11 months, to 5.1%.** That is well below the right target for him, and it suggests **over-treatment**.
+    - For older adults with microvascular disease (his NPDR) and many medications, ADA guidance sets an A1c target of about **<7.0–7.5%**.
+    - The same guidance says to reduce or stop drugs that cause low blood sugar when A1c is below 6.5%.
+2. **His hypoglycemia risk is high:**
+    - Age over 65
+    - Glipizide, a sulfonylurea, which can cause prolonged lows in older patients and is on the Beers list
+    - Two beta-blockers on his list (labetalol and nebivolol), which can hide the warning symptoms of a low
+    - A low-carbohydrate diet plus daily exercise
+    - Gabapentin, which can cause sedation and falls
+3. **Duplicate metformin.** Janumet 1000 mg twice daily plus separate metformin 500 mg twice daily adds up to 3000 mg a day, above the 2550 mg maximum. The separate metformin looks like a discharge prescription that was never stopped.
+4. **The A1c result is probably real.** The glucose of 113 mg/dL fits an A1c of 5.1% (that A1c corresponds to an average glucose of about 100 mg/dL). Still, anemia or blood loss can make A1c read falsely low, so a CBC is reasonable.
+
+## 4. Plan
+1. **Stopped glipizide 5 mg daily** in the EHR, with the reason recorded (hypoglycemia risk / over-treatment).
+2. **Stopped separate metformin 500 mg twice daily** in the EHR, as a duplicate of the metformin in Janumet.
+3. **Continue Janumet 50/1000 mg twice daily.**
+    - Sitagliptin and metformin carry little risk of low blood sugar on their own.
+    - His eGFR of 96 needs no dose change.
+    - The eye clinic recommended staying on metformin.
+    - Continue vitamin B12. No insulin.
+4. **What to do at the next A1c:**
+    - If it stays below 6.5% without glipizide, consider lowering Janumet to 50/500 mg twice daily.
+    - If it rises above 7.5%, add a drug that doesn't cause lows (a GLP-1 RA or an SGLT2 inhibitor). Do not restart the sulfonylurea.
+5. **Follow-up testing:**
+    - **Hemoglobin A1c is ordered for 2022-04-08** (in 3 months; routine).
+    - He should check his blood sugar at home for 2–4 weeks after stopping glipizide. Because his 2021 admission was for hyperosmolar hyperglycemia, he should call if readings stay above 250 mg/dL or he has symptoms of high blood sugar.
+    - Ask him about any readings below 70 mg/dL.
+    - Add a CBC at the next blood draw.
+6. **Patient education:** symptoms of low blood sugar (which his beta-blockers may hide) and the "rule of 15" treatment.
+7. **Tell the patient and his PCP about these changes.** PCP follow-up is in 3 months.
+    - Continue a yearly dilated eye exam (due 12/2022), a urine albumin-to-creatinine ratio and a foot exam.
+    - His blood pressure is above goal. The PCP should also sort out other duplicate entries on his list: valsartan 160 and 320 mg, labetalol 100 and 300 mg, and nebivolol alongside labetalol.
+
+## 5. What was done in the EHR
+- Glipizide 5 mg: **stopped**, reason recorded.
+- Metformin 500 mg twice daily: **stopped**, recorded as a duplicate.
+- Janumet: left active.
+- Hemoglobin A1c: **ordered**, routine, scheduled 2022-04-08.
+- Progress note "Endocrinology – Diabetes Management Reassessment (A1c 5.1%, overtreatment risk)": **signed**.

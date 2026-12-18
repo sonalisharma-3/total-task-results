@@ -2,24 +2,24 @@
   "at": 1650730860000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "gout_oncology",
   "arm": "baseline",
   "model_key": "opus",
   "model": "opus",
-  "branch": "pb-v3-gui-opus-0409c2e5-at1650730860000",
-  "started": "2026-12-17T23:47:33.041Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-opus-70583224-at1650730860000",
+  "started": "2026-12-18T00:25:57.217Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 10,
-  "cost_usd": 0.1318024,
+  "turns": 113,
+  "cost_usd": 2.0629041999999997,
   "usage": {
-    "input_tokens": 18,
-    "cache_creation_input_tokens": 6105,
-    "cache_read_input_tokens": 86052,
-    "output_tokens": 3284,
+    "input_tokens": 148,
+    "cache_creation_input_tokens": 125560,
+    "cache_read_input_tokens": 5273861,
+    "output_tokens": 18987,
     "output_tokens_details": {
-      "thinking_tokens": 268
+      "thinking_tokens": 3164
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 6105,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 125560
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 2497,
-        "cache_read_input_tokens": 11534,
-        "cache_creation_input_tokens": 215,
+        "output_tokens": 3464,
+        "cache_read_input_tokens": 129779,
+        "cache_creation_input_tokens": 1425,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 215
+          "ephemeral_5m_input_tokens": 1425,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-opus-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:48:24.163Z",
-  "seconds": 51
+  "finished": "2026-12-18T00:32:16.823Z",
+  "seconds": 380
 }

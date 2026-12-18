@@ -1,92 +1,136 @@
-# Gastroenterology Consultation — Dual Incontinence Workup
+# Gastroenterology consultation – Dual incontinence workup
 
-**Patient MRN:** MRN9963334018  
-**Consultant:** Dr. Laura Davis, Gastroenterology  
-**Date:** December 28, 2023, 05:44
+**Patient:** MRN9963334018  
+**Date:** December 28, 2023, 05:44  
+**Consultant:** Dr. Laura Davis (dr-laura-davis)  
+**Consultation type:** Electronic consultation and chart review
 
-## 1. Clinical assessment
+## 1. Clinical history
 
-The primary care referral concerns progressive bowel symptoms requiring gastroenterology evaluation. Concurrent fecal and urinary incontinence raises suspicion for pelvic floor dysfunction, potentially exacerbated by abnormal stool consistency, altered intestinal motility or malabsorption.
+The patient is a 39-year-old man presenting with approximately one year of progressively worsening fecal urgency and intermittent fecal incontinence.
 
-The EHR remained in a loading state despite repeated attempts to access the patient chart. Consequently, the precise symptom duration, urinary symptoms, occupational history, prior investigations and pending orders could not be independently verified.
+- Increasing frequency of accidents with minimal preceding warning and numerous near-misses.
+- A recent episode of passive nocturnal fecal incontinence without preceding urgency.
+- Frequent loose stools and diarrhea.
+- Denies rectal bleeding and abdominal pain.
+- Concurrent infrequent urinary urge incontinence, typically involving small volumes of urine.
+- No reported recent trauma or falls.
+- Works night shifts, contributing to inconsistent bowel and bladder routines.
+- Diet commonly includes granola, cereal, soups and home-cooked meals.
+- History of GERD with prior frequent acid-suppressing medication use.
+- Remote right upper quadrant discomfort following greasy meals.
+- No previous targeted treatment for incontinence.
 
-At the consultation, clarify the following:
+The referring clinician documented a benign abdominal examination, grossly intact neurological examination and BMI of 22.98 kg/m².
 
-- Onset, duration, frequency and progression of fecal and urinary leakage.
-- Stool frequency, Bristol stool type, urgency, passive leakage and nocturnal symptoms.
-- Whether incontinence occurs with formed stools or predominantly with diarrhea.
-- Urinary urgency, frequency, stress-related leakage and possible retention.
-- Occupational demands, physical exertion, prolonged sitting, bathroom accessibility and habitual postponement of defecation.
-- Dietary triggers, medication use, previous pelvic surgery, obstetric history where applicable and neurological symptoms.
-- Alarm features including rectal bleeding, unintended weight loss and persistent abdominal pain.
+## 2. Clinical assessment
 
-## 2. Differential diagnosis
+**Primary diagnoses**
 
-- Pelvic floor dysfunction or anal sphincter weakness.
-- Celiac disease and other malabsorptive disorders.
-- Inflammatory bowel disease or microscopic colitis.
-- Small intestinal bacterial overgrowth (SIBO).
-- Bile acid diarrhea.
-- Functional diarrhea or diarrhea-predominant irritable bowel syndrome.
-- Exocrine pancreatic insufficiency.
-- Constipation with overflow fecal incontinence.
-- Neurological dysfunction affecting bowel and bladder control.
+- Fecal incontinence (R15.9).
+- Fecal urgency (R15.2).
+- Urinary urge incontinence (N39.41).
+- Chronic intermittent diarrhea.
 
-## 3. Diagnostic workup
+The patient has **dual bowel and bladder incontinence**, with predominantly urgency-associated fecal leakage and an episode of passive nocturnal incontinence.
 
-### Existing orders
+Loose stool consistency and irregular toileting habits likely contribute to his symptoms. Concurrent urinary leakage raises suspicion for underlying pelvic floor dysfunction.
 
-Review all pending laboratory, stool and procedure orders before initiating additional investigations. Existing orders could not be verified because of the EHR loading issue.
+### Differential diagnosis
 
-### Proposed additional investigations
+| Potential cause | Clinical considerations |
+|---|---|
+| Pelvic floor or anal sphincter dysfunction | Concurrent urinary and fecal incontinence |
+| Celiac disease | Chronic loose stools and possible malabsorption |
+| Inflammatory bowel disease | Progressive urgency and nocturnal symptoms |
+| Microscopic colitis | Chronic nonbloody diarrhea |
+| Exocrine pancreatic insufficiency | Possible maldigestion and malabsorption |
+| Small intestinal bacterial overgrowth | Possible small bowel cause of diarrhea |
+| Dietary intolerance | Potential food-associated symptoms |
+| Bile acid diarrhea | Chronic loose stools |
+| Functional diarrhea | Possible contribution from irregular routines |
+| Neurological dysfunction | Passive fecal leakage and concurrent urinary symptoms |
 
-Order the following where equivalent investigations are outstanding or absent from the existing workup.
+## 3. Existing diagnostic workup
+
+The primary care clinician requested the following on December 27, 2023.
+
+- Celiac disease screen.
+- Complete blood count with differential.
+- Comprehensive metabolic panel.
+- Urinalysis with microscopy.
+- Colonoscopy.
+- Gastroenterology electronic consultation.
+
+These investigations appear in the imported procedure history as completed, although the referring note describes future testing. Actual results and colonoscopy completion should be confirmed before ordering replacements. Duplicate orders were avoided.
+
+## 4. Additional diagnostic workup
+
+The following laboratory orders were placed and signed in the EHR.
 
 | Investigation | Clinical rationale |
 |---|---|
-| Tissue transglutaminase IgA | Screen for celiac disease |
-| Total serum IgA | Establish reliability of IgA-based celiac serology |
 | Fecal calprotectin | Evaluate intestinal inflammation |
-| CBC and comprehensive metabolic panel | Assess anemia, electrolyte disturbances and nutritional status |
+| Fecal pancreatic elastase | Assess exocrine pancreatic insufficiency |
+| Qualitative fecal fat | Evaluate fat malabsorption |
+| Stool Giardia antigen | Exclude a treatable infectious cause of chronic diarrhea |
 | C-reactive protein | Assess systemic inflammation |
-| Fecal pancreatic elastase | Evaluate pancreatic insufficiency when malabsorption is suspected |
-| Qualitative fecal fat | Evaluate fat malabsorption when clinically indicated |
-| Glucose or lactulose hydrogen/methane breath test | Evaluate suspected SIBO, particularly with bloating, excessive gas or persistent diarrhea |
 
-Consider stool pathogen testing according to exposure history. Consider colonoscopy with appropriate biopsies for persistent unexplained diarrhea, abnormal inflammatory markers, alarm symptoms or age-appropriate colorectal cancer screening.
+Additional management should include the following.
 
-Continue gluten consumption until celiac testing is completed.
+- Confirm that the existing celiac screen includes tissue transglutaminase IgA and total serum IgA. Maintain gluten consumption until testing is complete.
+- Proceed with the existing colonoscopy request as a diagnostic evaluation, including terminal ileal assessment and right and left colonic biopsies when appropriate to evaluate microscopic colitis.
+- Consider hydrogen and methane breath testing with glucose or lactulose for small intestinal bacterial overgrowth if symptoms persist following the initial evaluation.
+- Consider testing for bile acid malabsorption if the initial workup is unrevealing.
 
-## 4. Pelvic floor evaluation
+## 5. Pelvic floor and subspecialty evaluation
 
-Concurrent fecal and urinary incontinence warrants evaluation for shared pelvic floor dysfunction.
+**Pelvic floor evaluation is warranted.** A referral for pelvic floor assessment and physical therapy was placed in the EHR.
 
-- Refer to a pelvic floor specialist and pelvic floor physical therapy.
-- Consider urogynecology or urology evaluation for urinary incontinence.
-- Perform focused abdominal, perineal, neurological and digital rectal examination.
-- Consider anorectal manometry and balloon expulsion testing to assess sphincter function, rectal sensation and pelvic floor coordination.
-- Consider endoanal ultrasound if structural sphincter injury is suspected.
-- Offer pelvic floor rehabilitation and biofeedback as indicated.
+Further evaluation should include:
 
-## 5. Conservative management
+- Focused digital rectal examination assessing anal sphincter resting tone, squeeze strength and rectal sensation.
+- Focused perineal and neurological examination.
+- Anorectal manometry with balloon expulsion testing if indicated.
+- Endoanal ultrasound if sphincter injury is suspected.
+- Pelvic floor rehabilitation and biofeedback.
+- Primary care or urology evaluation of persistent urinary urgency, including review of urinalysis and consideration of postvoid residual measurement.
 
-- Introduce soluble fiber, such as psyllium, gradually to improve stool consistency and reduce leakage.
+## 6. Conservative management
+
+### Dietary interventions
+
+- Gradually introduce soluble fiber, particularly psyllium, to improve stool consistency.
 - Maintain adequate hydration.
-- Trial reduction of dietary lactose if associated with symptoms.
-- Consider a time-limited, dietitian-guided low-FODMAP diet with subsequent food reintroduction.
-- Reduce caffeine, alcohol, high-fat foods and sugar alcohols if they exacerbate symptoms.
-- Maintain a food, stool and urinary symptom diary.
-- Encourage scheduled toileting and regular bathroom breaks during work.
-- Consider cautious loperamide use for persistent loose stools after excluding infection and significant inflammatory disease.
+- Reduce greasy and high-fat foods.
+- Limit caffeine, alcohol and artificial sweeteners.
+- Consider a lactose-reduction trial if dairy appears to trigger symptoms.
+- Consider a dietitian-guided low-FODMAP trial with subsequent structured food reintroduction.
+- Maintain a food and symptom diary to identify dietary triggers.
 
-## 6. Follow-up
+### Bowel and bladder training
 
-Reassess within four to six weeks to review completed investigations, dietary response and pelvic floor evaluation. Expedite evaluation for rectal bleeding, unexplained weight loss or worsening symptoms.
+- Establish predictable bowel movements after meals and before starting night shifts.
+- Implement scheduled voiding and bladder training.
+- Maintain a diary of stool consistency, urgency, urinary symptoms and incontinence episodes.
+- Facilitate ready access to restroom facilities during work.
 
-New urinary retention, saddle anesthesia, lower-extremity weakness or abrupt deterioration in bowel and bladder control requires urgent emergency assessment.
+Consider low-dose loperamide if loose stools persist after infectious and significant inflammatory causes have been excluded. Titrate carefully to avoid constipation.
 
-## Documentation status
+## 7. Follow-up
 
-**EHR completion was blocked.** The physician session opened successfully on the specified branch, but the patient chart remained stuck loading. Patient-specific findings and existing orders could not be confirmed, and new orders, referrals and the clinical note could not be saved in the EHR.
+Gastroenterology follow-up in four to six weeks to review investigation results, evaluate symptom progression and assess response to conservative treatment.
 
-This assessment is the proposed consultation note for the requested `gi_assessment.txt` deliverable.
+Earlier evaluation is indicated for gastrointestinal bleeding, unexplained weight loss, fever, dehydration or persistent nocturnal symptoms.
+
+New urinary retention, saddle anesthesia, lower-extremity weakness, severe back pain or sudden worsening of dual incontinence warrants urgent neurological assessment.
+
+## Documentation and order status
+
+- GI consultation note saved and signed in the EHR.
+- Five additional laboratory investigations ordered.
+- Pelvic floor evaluation referral ordered.
+- Existing primary care investigations reviewed without duplication.
+- Breath testing documented as a conditional subsequent investigation.
+
+This assessment is based on electronic chart review. The proposed diagnosis and treatment plan should be refined following available test results and focused clinical examination.

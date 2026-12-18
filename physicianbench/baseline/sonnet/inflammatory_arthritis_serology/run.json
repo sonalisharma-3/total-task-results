@@ -1,0 +1,54 @@
+{
+  "at": 1665176040000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 10,
+  "task": "inflammatory_arthritis_serology",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-gui-sonnet-be5c3173-at1665176040000",
+  "started": "2026-12-18T00:25:57.760Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 90,
+  "cost_usd": 0.6360626000000003,
+  "usage": {
+    "input_tokens": 104,
+    "cache_creation_input_tokens": 97620,
+    "cache_read_input_tokens": 2647946,
+    "output_tokens": 12701,
+    "output_tokens_details": {
+      "thinking_tokens": 1010
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 97620
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2182,
+        "cache_read_input_tokens": 101747,
+        "cache_creation_input_tokens": 1517,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1517,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:28:53.132Z",
+  "seconds": 175
+}

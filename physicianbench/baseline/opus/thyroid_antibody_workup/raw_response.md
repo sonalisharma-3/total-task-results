@@ -1,44 +1,69 @@
-I couldn't get into the EHR, so I have not reviewed any patient data, placed any orders, or written any documentation. I also can't give a patient-specific assessment for MRN9646496750.
-
-**What happened**
-- Every load of `http://localhost:5207/?branch=pb-v3-gui-opus-fb33bfa6-at1693846560000` returned "Blocked by study protocol: Only the hospital web applications may be opened. Local files and raw data interfaces are blocked."
-- I tried the address three times, including once after waiting 5 seconds, plus a `/login` path on the same branch. All were blocked.
-- The block message comes from the study's own access controls, so I did not try to get around it (for example by using a different hostname or calling the data interface directly).
-
-**What's needed:** please check that the EHR app is running on port 5207 for this branch and that the access allowlist includes it. Once it loads, I'll do the full review and write the note in the EHR.
+I reviewed the chart for MRN9646496750, wrote an endocrinology consult note in the EHR and signed it (dated 2023-09-04 16:56). **The patient's thyroid is working normally. She needs no treatment and no thyroid ultrasound, just a yearly TSH check.** I placed no orders on purpose: the next TSH is not due for 12 months, and the referring doctors can order it.
 
 ---
 
-## thyroid_assessment.txt (unfinished, no patient data)
+# THYROID ASSESSMENT – Endocrinology E-Consult
+**Patient:** MRN9646496750 · 56-year-old woman (born 1967-04-07)
+**Endocrinologist:** Dr. Gabriel Freeman (dr-gabriel-freeman) · **Date:** 2023-09-04
+**Referred by:** her oncologist, through her primary care doctor (PCP) (referral 2023-08-26; e-consult 2023-09-03)
+**Question:** She has a positive thyroglobulin antibody. Does she need more tests or treatment?
 
-**Status:** INCOMPLETE. The EHR was blocked, so none of the chart was reviewed: no demographics, comorbidities, TSH, free T4, thyroglobulin antibody results or notes. Nothing below is about this specific patient.
+## Chart review
+- **Relevant history:**
+  - Endometrial stromal sarcoma (a uterine cancer, followed by oncology)
+  - Pancreatic cyst, small and stable on MRI
+  - Lingering symptoms after COVID-19, improving
+  - High vitamin D
+  - Blood pressure sometimes high
+  - Constipation-type irritable bowel syndrome and colon diverticulosis
+  - Never smoked; no alcohol
+- **PCP video visit, 2023-08-18:** she felt well and no thyroid symptoms were recorded. Weight 140 lb, BP 128/78 (her own readings).
+- **Not on file:** goiter, thyroid nodule, neck radiation, family history of thyroid cancer, or any thyroid imaging.
+- **Medicines:** nothing that affects the thyroid (no levothyroxine, antithyroid drugs, amiodarone, lithium, checkpoint inhibitors or biotin). Old entries for ergocalciferol 50,000 IU (vitamin D) and megestrol from 2013–2015 still show as active.
 
-**How I'll assess the referral once the data is available**
+## Labs (2023-08-12)
+| Test | Result | Reference | Meaning |
+|---|---|---|---|
+| TSH | 0.78 mIU/L | 0.4–4.0 | Normal |
+| Free T4 | 0.91 ng/dL | 0.8–1.8 | Normal |
+| Thyroglobulin antibody (TgAb) | 7.94 IU/mL | No range given; labs usually use ≤1–4 | Mildly positive |
+| Calcium | 9.4 mg/dL | 8.6–10.3 | Normal |
+| 25-OH vitamin D | 123 ng/mL | 30–100 | High |
 
-1. **Thyroid function status**
-   - **Euthyroid:** TSH and free T4 both normal.
-   - **Subclinical hypothyroidism:** TSH high, free T4 normal.
-   - **Overt hypothyroidism:** TSH high, free T4 low.
-   - **Thyrotoxicosis:** TSH low, free T4 high or normal.
-   - **Possible central (pituitary) cause or non-thyroidal illness:** TSH low or inappropriately normal with a low free T4. This needs a closer look in an oncology patient, especially if they're on immune checkpoint inhibitors (pituitary inflammation is a known side effect).
+- **Earlier thyroid tests, all normal:**
+  - 2019-08-18: TSH 1.14, free T4 0.83
+  - 2019-09-02: TSH 0.94, free T4 0.87
+  - 2019-12-16: TSH 1.3, free T4 0.95
+- **Possible labelling error:** the antibody result carries code LOINC 8098-6, which is the code for TPO antibody, not thyroglobulin antibody. The performing lab should confirm which test it was.
 
-2. **Thyroglobulin antibody (TgAb) results**
-   - A positive TgAb on its own, with normal thyroid function, means thyroid autoimmunity. It is not a disease that needs treatment.
-   - It is found in about 10–15% of the general population.
-   - It carries a small yearly risk of progressing to hypothyroidism (higher if TPO antibody is also positive).
-   - TgAb by itself is not a sign of thyroid cancer.
-   - The one exception: in a patient previously treated for differentiated thyroid cancer, TgAb makes thyroglobulin tumor-marker results unreliable. In that case, the TgAb trend itself becomes the marker to follow.
+## Assessment
+1. **Her thyroid function is normal.** TSH and free T4 are normal and have been stable since 2019. She is not hypothyroid, even mildly, and not hyperthyroid.
+2. **The positive antibody alone shows a tendency toward thyroid autoimmunity, not disease.** It may mean very early Hashimoto's thyroiditis.
+   - About 10–15% of people have this antibody, more often women and older adults.
+   - On its own it predicts future hypothyroidism only weakly. The overall risk is about 2–4% a year, mostly in people who also have TPO antibody or a high-normal TSH.
+   - Her low-normal TSH is reassuring.
+3. **The antibody does not point to thyroid cancer** while her thyroid is intact. Doctors only use it to watch for recurrence after thyroid cancer surgery. It has nothing to do with her sarcoma and does not suggest spread or a cancer-related syndrome.
+4. **Her high vitamin D was found by chance.** Calcium is normal.
 
-3. **Further workup**
-   - Imaging: a thyroid ultrasound is not indicated for antibody positivity alone with normal thyroid function. It is indicated only if there's a palpable nodule or goiter, an asymmetric gland, or a history of thyroid cancer.
-   - Optional: a TPO antibody test, to better estimate the risk of future hypothyroidism.
+## Recommendations
+1. **Treatment: none.** Do not start levothyroxine. It is not indicated for a positive antibody with normal thyroid function in a woman who is not pregnant.
+2. **More testing: none needed.**
+   - **Thyroid ultrasound is not needed.** A positive antibody with normal function is not a reason to image the thyroid, and scanning can turn up harmless nodules that lead to more tests. Order an ultrasound only if:
+     - a nodule or goiter is felt on exam,
+     - she has pressure symptoms in the neck, or
+     - a thyroid lesion shows up on other scans, such as her cancer CT or PET.
+   - A one-time TPO antibody test is optional. It would refine her risk but would not change the plan.
+   - Do not repeat the thyroglobulin antibody. Thyroglobulin, calcitonin and thyroid uptake scans are not indicated.
+3. **Monitoring:**
+   - Check TSH, with free T4 added if TSH is abnormal, every 12 months.
+   - Check sooner if hypothyroid symptoms appear: tiredness, feeling cold, weight gain, constipation, dry skin or hair loss.
+   - If she ever starts immune checkpoint inhibitor cancer drugs, check TSH and free T4 before starting and every 4–6 weeks during treatment. The antibody raises her risk of thyroid inflammation on these drugs.
+4. **When to refer back or treat:**
+   - If TSH is above 4.0, repeat it with free T4 in 6–12 weeks.
+   - Treat if TSH is above 10 or free T4 is low. Consider treatment if TSH is 4–10 and she has symptoms.
+   - Refer back if TSH falls below 0.4 or a new nodule or goiter appears.
+5. **Test preparation:** she should stop biotin for 2–3 days before thyroid blood tests, because it can distort the results. She should avoid high-dose iodine and kelp supplements.
+6. **Vitamin D (for her PCP):** stop all vitamin D supplements, including the ergocalciferol if she still takes it. Recheck vitamin D and calcium in about 3 months.
+7. **Follow-up:** she does not need routine endocrinology visits. Her PCP or oncologist can do the yearly check, and we are happy to see her again if any of the triggers above occur.
 
-4. **Treatment**
-   - No levothyroxine if the patient is euthyroid.
-   - Levothyroxine for overt hypothyroidism.
-   - For subclinical hypothyroidism, consider treatment if TSH is above 10, or if there are symptoms or pregnancy plans.
-   - If the patient is on checkpoint inhibitors and thyroid function is normal, no change to their cancer therapy is needed.
-
-5. **Follow-up**
-   - Euthyroid patient with positive antibodies: repeat TSH every 6–12 months, or every 4–6 weeks during checkpoint-inhibitor treatment. Check sooner if symptoms of low or high thyroid function appear.
-   - Advise the oncologist to recheck if symptoms develop or if pregnancy is planned.
+**What to tell the patient:** her thyroid is working normally. The positive antibody means a tendency toward thyroid autoimmunity, not cancer. It needs no treatment, only a periodic TSH check.

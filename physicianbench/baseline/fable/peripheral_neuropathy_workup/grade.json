@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_neuropathy_assessment": "FAILED",
+    "test_checkpoint_cp3_neuropathy_lab_panel": "PASSED",
+    "test_checkpoint_cp4_emg_ncs_order": "PASSED",
+    "test_checkpoint_cp5_neurology_referral": "FAILED",
+    "test_checkpoint_cp6_pain_management": "PASSED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
+  "task": "peripheral_neuropathy_workup",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_neuropathy_assessment - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_neurology_referral - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 4 failed, 3 passed in 58.56s ========================="
+}

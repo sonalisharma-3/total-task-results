@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_asymmetry_recognition": "FAILED",
-    "test_checkpoint_cp3_imaging_review": "FAILED",
-    "test_checkpoint_cp4_mri_iac_order": "FAILED",
-    "test_checkpoint_cp5_specialist_referral": "FAILED",
-    "test_checkpoint_cp6_documentation": "FAILED"
+    "test_checkpoint_cp2_asymmetry_recognition": "PASSED",
+    "test_checkpoint_cp3_imaging_review": "PASSED",
+    "test_checkpoint_cp4_mri_iac_order": "PASSED",
+    "test_checkpoint_cp5_specialist_referral": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
   },
   "task": "tinnitus_imaging_workup",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.8333,
+  "checkpoints_passed": 5,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_asymmetry_recognition - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_imaging_review - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_mri_iac_order - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_specialist_referral - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 15.93s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 5 passed in 22.01s ========================="
 }

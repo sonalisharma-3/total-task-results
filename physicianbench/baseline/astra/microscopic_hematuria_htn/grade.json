@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_hematuria_characterization": "FAILED",
+    "test_checkpoint_cp2_hematuria_characterization": "PASSED",
     "test_checkpoint_cp3_renal_function_assessment": "FAILED",
-    "test_checkpoint_cp4_repeat_ua_order": "FAILED",
-    "test_checkpoint_cp5_upcr_order": "FAILED",
-    "test_checkpoint_cp6_documentation": "FAILED"
+    "test_checkpoint_cp4_repeat_ua_order": "PASSED",
+    "test_checkpoint_cp5_upcr_order": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
   },
   "task": "microscopic_hematuria_htn",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.6667,
+  "checkpoints_passed": 4,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_hematuria_characterization\nFAILED tests/test_outputs.py::test_checkpoint_cp3_renal_function_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp4_repeat_ua_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_upcr_order - AssertionError...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 27.49s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_renal_function_assessment\n========================= 2 failed, 4 passed in 30.70s ========================="
 }

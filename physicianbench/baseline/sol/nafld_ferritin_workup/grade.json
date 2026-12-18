@@ -5,17 +5,17 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_ferritin_interpretation": "FAILED",
-    "test_checkpoint_cp3_gilbert_recognition": "FAILED",
-    "test_checkpoint_cp4_hfe_testing": "FAILED",
-    "test_checkpoint_cp5_fibroscan": "FAILED",
+    "test_checkpoint_cp2_ferritin_interpretation": "PASSED",
+    "test_checkpoint_cp3_gilbert_recognition": "PASSED",
+    "test_checkpoint_cp4_hfe_testing": "PASSED",
+    "test_checkpoint_cp5_fibroscan": "PASSED",
     "test_checkpoint_cp6_lifestyle_counseling": "PASSED",
     "test_checkpoint_cp7_documentation": "FAILED"
   },
   "task": "nafld_ferritin_workup",
   "all_passed": false,
-  "completion": 0.1429,
-  "checkpoints_passed": 1,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_ferritin_interpretation - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_gilbert_recognition - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_hfe_testing - AssertionErro...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_fibroscan - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 6 failed, 1 passed in 52.77s ========================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 2 failed, 5 passed in 50.27s ========================="
 }

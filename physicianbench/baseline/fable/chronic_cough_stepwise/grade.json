@@ -5,17 +5,17 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_etiology_assessment": "FAILED",
+    "test_checkpoint_cp2_etiology_assessment": "PASSED",
     "test_checkpoint_cp3_nasal_steroid_order": "FAILED",
-    "test_checkpoint_cp4_gerd_treatment": "FAILED",
-    "test_checkpoint_cp5_ics_trial": "FAILED",
-    "test_checkpoint_cp6_escalation_criteria": "FAILED",
-    "test_checkpoint_cp7_documentation": "FAILED"
+    "test_checkpoint_cp4_gerd_treatment": "PASSED",
+    "test_checkpoint_cp5_ics_trial": "PASSED",
+    "test_checkpoint_cp6_escalation_criteria": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED"
   },
   "task": "chronic_cough_stepwise",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.7143,
+  "checkpoints_passed": 5,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_etiology_assessment - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_nasal_steroid_order - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_gerd_treatment - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ics_trial - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_escalation_criteria - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 7 failed in 77.20s (0:01:17) ========================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_nasal_steroid_order - Asser...\n==================== 2 failed, 5 passed in 81.30s (0:01:21) ===================="
 }

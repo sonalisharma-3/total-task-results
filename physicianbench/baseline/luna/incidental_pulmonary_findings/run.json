@@ -2,22 +2,22 @@
   "at": 1693551600000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "incidental_pulmonary_findings",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-cf8ce47e-at1693551600000",
-  "started": "2026-12-17T23:29:02.444Z",
+  "branch": "pb-v3-gui-luna-501b37e6-at1693551600000",
+  "started": "2026-12-18T00:16:35.459Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 129969,
-    "cached_input_tokens": 121970,
-    "output_tokens": 476
+    "input_tokens": 121594,
+    "cached_input_tokens": 110659,
+    "output_tokens": 437
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:32.930Z",
-  "seconds": 30
+  "finished": "2026-12-18T00:17:00.142Z",
+  "seconds": 25
 }

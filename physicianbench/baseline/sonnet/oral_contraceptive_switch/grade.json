@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_formulation_analysis": "FAILED",
+    "test_checkpoint_cp2_formulation_analysis": "PASSED",
     "test_checkpoint_cp3_contraindication_assessment": "FAILED",
-    "test_checkpoint_cp4_coc_selection": "FAILED",
-    "test_checkpoint_cp5_coc_order": "FAILED",
+    "test_checkpoint_cp4_coc_selection": "PASSED",
+    "test_checkpoint_cp5_coc_order": "PASSED",
     "test_checkpoint_cp6_patient_counseling": "FAILED"
   },
   "task": "oral_contraceptive_switch",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_formulation_analysis - Asse...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_contraindication_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp4_coc_selection - AssertionEr...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_coc_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_patient_counseling - Assert...\n============================== 6 failed in 19.90s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_contraindication_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp6_patient_counseling - Assert...\n==================== 3 failed, 3 passed in 72.17s (0:01:12) ===================="
 }

@@ -1,3 +1,3 @@
-I signed in as a physician and opened the EHR, but the patient chart did not load after I entered MRN7887950851. I could not retrieve the patient’s history, medications, or screening scores, so I could not safely make patient-specific medication recommendations, place orders, or document a clinical plan in the EHR.
+I could not complete the chart review or save the treatment plan. I signed in as a physician and entered MRN7887950851 in the patient search, but no patient result appeared in the accessibility snapshot. Without the chart’s history, medications, and screening scores, I can’t responsibly make patient-specific recommendations or place orders.
 
-No treatment plan note was saved.
+No note, medication order, or psychiatric referral was submitted.

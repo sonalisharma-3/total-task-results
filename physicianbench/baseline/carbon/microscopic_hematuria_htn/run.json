@@ -1,11 +1,29 @@
 {
+  "at": 1657868400000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 14,
   "task": "microscopic_hematuria_htn",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-e1d75226",
-  "started": "2026-12-17T02:53:49.208Z",
+  "branch": "pb-v3-gui-carbon-1b37be0f-at1657868400000",
+  "started": "2026-12-17T23:55:47.989Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T03:00:15.866Z",
-  "seconds": 387
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2495354,
+    "output_tokens": 8002,
+    "cached_tokens": 1705976,
+    "thoughts_tokens": 10791,
+    "total_tokens": 2514147
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T00:10:48.623Z",
+  "seconds": 901
 }

@@ -1,121 +1,140 @@
-# Clinical Assessment, Interpretation, and Management Plan
-**Date/Time:** 2023-01-26 08:00 UTC  
-**Evaluating Provider:** Dr. Isaac Hayes, MD – Otolaryngology / Head & Neck Surgery (`dr-isaac-hayes`)  
-**Patient MRN:** MRN8737368931  
-**Referral Reason:** Urgent PCP referral for new-onset, constant, unilateral (left-sided) pulsatile tinnitus synchronous with heartbeat  
-
-*(Note on EHR Session: During EHR review via the workstation interface, the FHIR data backend remained in an indefinite loading state across Dashboard, Patient Search, and Orders views; below is the comprehensive ENT clinical assessment, risk stratification, diagnostic workup orders, and contingency/referral management plan required for MRN8737368931.)*
-
----
-
-## 1. Clinical Presentation & Vascular Risk Review
-
-### Symptom Characterization
-- **Presentation:** New-onset, **unilateral (left-sided)**, **constant pulsatile tinnitus** that directly correlates (is synchronous) with the patient's heartbeat.
-- **Clinical Significance:** Heartbeat-synchronous unilateral pulsatile tinnitus is presumptively **vascular in origin** until proven otherwise. It results from turbulent blood flow in arterial or venous structures adjacent to the petrous temporal bone/cochlea, increased cardiac output/flow states, or abnormal bone/middle-ear sound conduction transmitting normal vascular pulsations.
-
-### Medical History & Comorbidities Affecting Vascular Risk
-In evaluating unilateral pulsatile tinnitus, medical history and vascular risk comorbidities stratify the likelihood of arterial atherosclerotic vs. venous/structural vs. neoplastic etiologies:
-- **Atherosclerotic Cardiovascular Risk Factors** (hypertension, hyperlipidemia, diabetes mellitus, smoking history, coronary/peripheral arterial disease, advanced age): Strongly elevate risk for **ipsilateral internal carotid artery (ICA) atherosclerotic stenosis**, fibromuscular dysplasia (FMD), carotid dissection, or petrous ICA aneurysm.
-- **Venous / Intracranial Pressure Risk Factors** (obesity/elevated BMI, female sex of childbearing age, recent weight gain, headaches, visual obscurations/papilledema, transverse/sigmoid sinus stenosis): Strongly elevate risk for **idiopathic intracranial hypertension (IIH) / pseudotumor cerebri**, sigmoid sinus diverticulum/dehiscence, or high-riding/dehiscent jugular bulb.
-- **Thrombotic / Trauma / Prior Cranial History** (prior head/neck trauma, otologic surgery, mastoiditis, hypercoagulable states/venous sinus thrombosis): Elevate risk for **dural arteriovenous fistula (dAVF)** or arteriovenous malformation (AVM)—high-priority, potentially life-threatening lesions due to risk of intracranial hemorrhage.
-- **Systemic High-Output States** (anemia, hyperthyroidism/thyrotoxicosis, pregnancy, Paget disease): Can amplify turbulent cranial blood flow, though typically bilateral unless paired with asymmetric temporal bone/vascular anatomy.
-
-### Targeted Physical Examination Priorities
-- **Otoscopy / Otomicroscopy:** Mandatory inspection for a **retrotympanic vascular mass** (e.g., red/blue pulsatile mass behind an intact tympanic membrane such as a glomus tympanicum, glomus jugulare, aberrant internal carotid artery, or dehiscent high-riding jugular bulb—*biopsy or myringotomy is strictly contraindicated prior to imaging*). Also assess for middle ear effusion or Eustachian tube dysfunction causing conductive amplification.
-- **Auscultation & Jugular Compression Maneuver:** Auscultate over the left mastoid, preauricular region, orbit, and neck for an **objective bruit** (strongly indicative of dAVF, AVM, or high-grade carotid stenosis). Perform gentle ipsilateral internal jugular vein compression: cessation/attenuation of tinnitus suggests a **venous etiology** (sigmoid sinus wall anomaly, jugular bulb abnormality, IIH), whereas persistence suggests an **arterial etiology**.
-- **Neuro-ophthalmologic & Cranial Nerve Exam:** Fundoscopy for papilledema (IIH) and lower cranial nerve testing (CN VII–XII) to screen for jugular foramen pathology (paraganglioma).
+# CLINICAL ASSESSMENT AND DIAGNOSTIC MANAGEMENT PLAN
+**Specialty:** Otolaryngology – Head and Neck Surgery (ENT)  
+**Consulting Specialist:** Dr. Isaac Hayes (`dr-isaac-hayes`)  
+**Evaluation Date/Time:** 2023-01-26T08:00:00+00:00  
+**Patient Identifier:** MRN8737368931  
+**Demographics:** 68-year-old Male (DOB: 1955-01-12)  
+**Referring Provider:** Dr. Victoria Ramos, MD (Family Medicine) — Urgent Flag for New-Onset Unilateral Pulsatile Tinnitus  
 
 ---
 
-## 2. Differential Diagnosis: Conditions That Must Be Ruled Out
+## 1. CLINICAL PRESENTATION AND EHR REVIEW
 
-Given constant, heartbeat-synchronous, left-sided pulsatile tinnitus, the diagnostic workup must systematically rule out the following life-threatening, structurally destructive, and treatable conditions:
+### A. History of Present Illness
+The patient is a 68-year-old male urgently flagged by his primary care physician (Dr. Victoria Ramos) for evaluation of **new-onset, unilateral (left-sided), constant pulsatile tinnitus that is synchronous with his heartbeat**. Per the 2023-01-18 PCP telephone encounter, the patient reported perceiving a continuous pulse in his left ear correlating directly with his cardiac pulse and expressed specific concern regarding whether he requires carotid artery imaging or evaluation for an underlying tumor. No prior baseline audiometry or head/neck vascular imaging is on file.
 
-1. **Arteriovenous Shunts (CRITICAL / Urgent Rule-Out):**
-   - **Dural Arteriovenous Fistula (dAVF)** (especially transverse-sigmoid sinus dAVF, most common acquired cause of objective pulsatile tinnitus; carries risk of cortical venous reflux and intracranial hemorrhage)
-   - **Arteriovenous Malformation (AVM)** or carotid-cavernous fistula
-2. **Arterial Pathology (Stroke / Hemorrhage Risk):**
-   - **Left Internal Carotid Artery (ICA) atherosclerotic stenosis** or occlusion
-   - **Carotid artery dissection** (especially if acute onset or associated with neck pain/headache/Horner syndrome)
-   - **Fibromuscular dysplasia (FMD)** or **petrous/cervical ICA aneurysm**
-   - **Aberrant internal carotid artery** or persistent stapedial artery
-3. **Hypervascular Skull Base / Middle Ear Neoplasms:**
-   - **Paraganglioma:** Glomus tympanicum or glomus jugulare (jugulotympanic paraganglioma)
-   - Endolymphatic sac tumor, hemangioma, or vascular schwannoma/meningioma
-4. **Venous & Intracranial Hypertension Etiologies:**
-   - **Idiopathic Intracranial Hypertension (IIH)** with transverse venous sinus stenosis
-   - **Sigmoid sinus wall anomalies** (sigmoid sinus diverticulum or dehiscence)
-   - **Jugular bulb abnormalities** (high-riding or dehiscent jugular bulb, jugular bulb diverticulum)
-   - Cerebral venous sinus thrombosis
-5. **Temporal Bone / Otologic Structural Causes:**
-   - **Superior semicircular canal dehiscence (SSCD)**
-   - Otosclerosis, Paget disease, or middle ear effusion producing conductive hearing loss that unmasks physiological vascular sounds.
+### B. Relevant Medical History, Comorbidities, and Vascular Risk Profile
+Comprehensive EHR review demonstrates a **high systemic atherosclerotic and cerebrovascular risk profile**:
 
----
+1. **Uncontrolled Stage 2 Systolic Hypertension with Widened Pulse Pressure:**
+   - Active diagnosis of essential hypertension treated with **hydrochlorothiazide (HCTZ) 25 mg PO daily** (confirmed adherent at 2023-01-12 wellness visit).
+   - Five consecutive clinic blood pressure measurements on **2023-01-12** were markedly elevated: **152/69, 154/62, 150/69, 158/76, and 164/80 mmHg** (pulse pressure **81–92 mmHg**).
+   - *Clinical Significance:* Isolated/predominant systolic hypertension and widened pulse pressure reflect significant arterial stiffness and systemic atherosclerosis (increasing pre-test probability of cervical/intracranial carotid stenosis) while directly amplifying hyperdynamic systolic pulse-wave transmission and turbulent flow perception within the petrous temporal bone.
 
-## 3. Diagnostic Workup & Orders
+2. **Type 2 Diabetes Mellitus (without documented microvascular complications):**
+   - Managed on **metformin 1000 mg PO daily** (500 mg tablets × 2) with FreeStyle Libre 14-day flash glucose monitoring.
+   - Well-controlled glycemic indices on **2023-01-12**: **HbA1c 6.5%**, fasting glucose **111.46 mg/dL**, and urine albumin-to-creatinine ratio **<10 mg/g** (2023-01-13).
+   - *Clinical Significance:* Major independent risk factor for accelerated macrovascular extracranial and intracranial carotid atherosclerosis.
 
-Both **comprehensive audiometric testing** and **dedicated neurovascular/temporal bone cross-sectional imaging** are indicated immediately.
+3. **Hyperlipidemia / Dyslipidemia:**
+   - Managed with statin therapy (**atorvastatin 80 mg PO QHS** documented in the 2023-01-12 PCP progress note; note a discrepancy in the migrated medication order list showing atorvastatin 10 mg tablet requiring medication reconciliation).
+   - Lipid panel (**2022-09-21**): Total cholesterol **150 mg/dL**, LDL-C **78 mg/dL**, HDL-C **44 mg/dL**, triglycerides **165 mg/dL**.
+   - *Clinical Significance:* High-intensity statin requirement underscores established dyslipidemia and elevated atherosclerotic cardiovascular risk.
 
-### A. Vascular & Temporal Bone Imaging Studies (Indicated & Ordered)
-1. **CTA Head and Neck with Contrast (and/or CTV Head with Contrast) [Alternative/Complementary: MRI Brain/Internal Auditory Canals (IAC) with & without IV Contrast + MRA Head/Neck + MRV Head]:**
-   - **Rationale:** Combined arterial- and venous-phase cross-sectional angiography (CTA/CTV of head and neck, or MRI/MRA/MRV) is the gold-standard initial noninvasive workup for unilateral pulsatile tinnitus.
-   - **Targets Evaluated:**
-     - *Arterial phase (CTA/MRA):* Evaluates cervical and intracranial left ICA for atherosclerotic stenosis, dissection, FMD, aneurysm, aberrant ICA, and screens for arterial feeders of a dAVF or AVM.
-     - *Venous phase (CTV/MRV):* Evaluates transverse/sigmoid sinus stenosis (IIH), venous sinus thrombosis, sigmoid sinus diverticulum, and high-riding jugular bulb.
-     - *Bone/Soft-tissue reconstruction (CT Temporal Bone / Contrast MRI):* High-resolution bone windows on CTA/CTV (or dedicated high-resolution CT temporal bone) evaluate dehiscence of the sigmoid plate, jugular bulb, carotid canal, or superior semicircular canal, as well as "moth-eaten" jugular foramen erosion from glomus jugulare; contrast-enhanced parenchyma/skull base imaging identifies glomus tympanicum/jugulare tumors.
-2. **Carotid Duplex Ultrasound (Bilateral Cervical Carotid/Vertebral Doppler) *(Adjunctive if high atherosclerotic risk or renal/contrast contraindication)*:**
-   - Rapidly quantifies hemodynamic significance of extracranial carotid bifurcation stenosis.
+4. **Non-Modifiable & Lifestyle Cardiovascular Risk Factors:**
+   - **Age and Sex:** 68-year-old male.
+   - **Social History:** Never-smoker; denies illicit drug use; rare alcohol intake (1 glass of red wine every 2–3 months); **sedentary lifestyle** (rarely exercises).
 
-### B. Audiometric Testing (Indicated & Ordered)
-1. **Comprehensive Audiometry (CPT 92557) + Tympanometry & Acoustic Reflex Testing (CPT 92567 / 92568):**
-   - **Pure-Tone Audiometry (Air & Bone Conduction, including low frequencies 125–250 Hz up to 8000 Hz)** and **Speech Audiometry (Speech Reception Threshold [SRT] & Word Recognition Scores [WRS]).**
-   - **Tympanometry:** Evaluates middle ear compliance/effusion and can detect **pulsatile tympanometric oscillations** synchronous with the vascular pulse (classic in glomus tumors, dehiscent jugular bulb, or carotid canal dehiscence).
-   - **Rationale:** Objective audiometry is mandatory in all unilateral tinnitus evaluations to detect subclinical conductive, sensorineural, or mixed hearing loss that narrows the anatomic localization of pathology.
+5. **Renal Function & Contrast Safety Assessment:**
+   - Basic metabolic panel (**2023-01-12**): **Serum creatinine 0.95 mg/dL**, **eGFR 82 mL/min/1.73 m²**, BUN 20.62 mg/dL, Na 138.6 mmol/L, K 3.99 mmol/L, Cl 101.5 mmol/L, HCO3 26.8 mmol/L, Ca 9.48 mg/dL.
+   - *Clinical Significance:* Preserved renal function permits safe administration of **iodinated IV contrast (CTA/CTV)** and **gadolinium-based contrast agents (MRI/MRA)**. Per ACR Manual on Contrast Media guidelines, because eGFR is ≥60 mL/min/1.73 m² (82 mL/min/1.73 m²) without acute kidney injury, metformin does not need to be withheld prior to intravenous iodinated contrast CT angiography (though routine peri-procedural oral hydration is advised; metformin hold protocols would apply only if intra-arterial catheter angiography/DSA is subsequently required).
 
-### Summary of Diagnostic Orders Placed/Specified
-- **Order 1 (Urgent):** `CT Angiography (CTA) Head and Neck with IV Contrast` + `CT Venography (CTV) Head` with thin-slice temporal bone reconstructions *(Indication: New-onset constant left-sided heartbeat-synchronous pulsatile tinnitus; rule out dAVF, carotid stenosis/dissection, paraganglioma, venous sinus pathology)*.
-- **Order 2 (Urgent):** `Comprehensive Diagnostic Audiogram (Pure-Tone Air/Bone Conduction, Speech Threshold & Discrimination) with Tympanometry` *(Indication: Unilateral left pulsatile tinnitus; evaluate for asymmetric sensorineural or conductive hearing loss)*.
-- *(Conditional Baseline Labs if not recently resulted in PCP chart)*: CBC (rule out severe anemia), TSH (rule out hyperthyroidism), BMP/eGFR (prior to iodinated contrast).
+6. **Medication Ototoxicity & Other History Review:**
+   - Current medications (HCTZ 25 mg, metformin, atorvastatin) do not explain unilateral heartbeat-synchronous pulsatile tinnitus; unlike high-dose loop diuretics, low-dose thiazides rarely cause ototoxicity, and drug-induced tinnitus is characteristically bilateral, high-pitched, and non-pulsatile.
+   - Other history: Knee osteoarthritis, chronic low back pain, prior rotator cuff repair (2005), vasectomy, normal colonoscopy (2018), mild hyperopic presbyopia. Allergies not yet verified on file (must confirm absence of iodinated/gadolinium contrast allergy prior to scan).
 
 ---
 
-## 4. Contingency Plan for Potential Findings & Subspecialty Referral Criteria
+## 2. DIFFERENTIAL DIAGNOSIS: CONDITIONS THAT MUST BE RULED OUT
 
-### A. Contingency Plan Based on Audiometry Findings
-1. **If Audiometry Reveals Conductive Hearing Loss (CHL) or Low-Frequency Air-Bone Gap on the Left:**
-   - **Interpretation:** Points toward middle ear mass/fluid (e.g., glomus tympanicum/jugulare impinging on ossicles/TM, middle ear effusion) OR a "third mobile window" lesion (e.g., superior semicircular canal dehiscence [SSCD], carotid/jugular dehiscence) or otosclerosis.
-   - **Further Action:**
-     - Correlate urgently with **High-Resolution CT (HRCT) of the Temporal Bones without contrast** (if thin-slice bone reconstructions from CTA/CTV are insufficient) to inspect the middle ear cavity, ossicular chain, otic capsule, jugular plate, carotid canal, and arcuate eminence (Pöschl/Stenvers views for SSCD).
-     - If SSCD is suspected (low-frequency air-bone gap with preserved acoustic reflexes/supranormal bone thresholds), order **Vestibular Evoked Myogenic Potentials (cVEMP / oVEMP)** for physiologic confirmation.
-     - **Do NOT perform myringotomy or middle ear biopsy** until vascular imaging rules out aberrant ICA, dehiscent jugular bulb, or paraganglioma.
+Constant, **unilateral (left-sided), heartbeat-synchronous pulsatile tinnitus** indicates turbulent blood flow in arterial, arteriovenous, venous, or hypervascular neoplastic structures transmitted to the left cochlea and petrous temporal bone. Unlike bilateral non-pulsatile tinnitus or non-synchronous myoclonic clicking (palatal/middle ear myoclonus), this presentation mandates ruling out potentially life-threatening vascular lesions and skull-base/middle-ear tumors:
 
-2. **If Audiometry Reveals Asymmetric Sensorineural Hearing Loss (SNHL) or Reduced Word Recognition on the Left:**
-   - *(Defined standardly as ≥15 dB asymmetry at 2+ frequencies, ≥10 dB at 3+ contiguous frequencies, or ≥15% WRS asymmetry)*
-   - **Interpretation:** Raises high suspicion for **retrocochlear / cerebellopontine angle (CPA) / internal auditory canal (IAC) or petrous apex pathology** (e.g., vestibular schwannoma, meningioma, endolymphatic sac tumor, vascular loop/compression, or inner ear erosion from a skull base mass) or cochlear ischemia.
-   - **Further Action:**
-     - Order **MRI Brain and Internal Auditory Canals (IAC) with and without gadolinium contrast** (if CTA/CTV was used initially) to definitively evaluate retrocochlear/CPA structures and inner ear enhancement.
-     - If SNHL onset was acute/sudden (<72 hours to 2–4 weeks), initiate urgent sudden SNHL protocol evaluation (corticosteroid consideration if no medical contraindications).
+### A. Arterial Etiologies (Highest Priority Given Age 68 + HTN + T2DM + HLD)
+1. **Extracranial or Intracranial Internal Carotid Artery (ICA) Atherosclerotic Stenosis** (left cervical carotid bifurcation, petrous, or cavernous ICA): Most common arterial etiology in patients >50–60 years with hypertension, diabetes, and dyslipidemia; carries significant ischemic stroke risk and directly addresses the patient's question regarding a carotid scan.
+2. **Dural Arteriovenous Fistula (dAVF) or Pial Arteriovenous Malformation (AVM)** (particularly left transverse-sigmoid sinus or petrosal/tentorial dAVF): Critical "cannot-miss" lesion; dAVFs with cortical venous reflux carry high risk of intracranial hemorrhage and venous infarction.
+3. **Carotid Artery Dissection or Petrous/Cavernous ICA Aneurysm:** Must exclude especially in the setting of severe systolic hypertension (screen for ipsilateral head/neck pain, Horner syndrome, or cranial neuropathies).
+4. **Fibromuscular Dysplasia (FMD) or Anatomical Arterial Variants** (aberrant internal carotid artery coursing through the middle ear, persistent stapedial artery).
 
-3. **If Audiometry is Normal AND Noninvasive CTA/CTV (or MRI/MRA/MRV) is Unremarkable, Yet Objective Bruit or High Clinical Suspicion for dAVF Persists:**
-   - **Further Action:** Noninvasive CTA/MRA can miss small or low-flow **dural arteriovenous fistulas (dAVFs)**. Proceed to catheter **Digital Subtraction Angiography (DSA)** (6-vessel cerebral angiogram including external carotid artery branches), which remains the definitive gold standard to rule out dAVF.
+### B. Hypervascular Neoplastic & Retrocochlear Etiologies (Addresses Patient's Tumor Concern)
+5. **Paraganglioma (Glomus Tympanicum or Glomus Jugulare / Jugulotympanic Paraganglioma):** Classic hypervascular neuroendocrine tumor of the middle ear promontory or jugular foramen presenting with constant unilateral heartbeat-synchronous pulsatile tinnitus, frequently accompanied by conductive or mixed hearing loss and a pulsatile reddish-blue retrotympanic mass.
+6. **Cerebellopontine Angle (CPA) / Internal Auditory Canal (IAC) / Temporal Bone Neoplasms:** Vestibular schwannoma (acoustic neuroma), hypervascular meningioma, endolymphatic sac tumor, or hypervascular skull-base metastasis.
 
----
-
-### B. Criteria for Subspecialty Referral
-- **Neurointerventional Radiology / Endovascular Neurosurgery (URGENT Referral):**
-  - Detection or high suspicion of **dural arteriovenous fistula (dAVF)**, **AVM**, **intracranial aneurysm**, or **carotid dissection** (for diagnostic DSA and endovascular embolization/stenting).
-  - Symptomatic, severe **venous sinus stenosis** or refractory **sigmoid sinus diverticulum** amenable to venous sinus stenting/coiling.
-- **Vascular Surgery / Stroke Neurology (URGENT Referral):**
-  - Identification of **hemodynamically significant extracranial left ICA stenosis** (e.g., ≥50–70% stenosis) or carotid plaque/dissection requiring antiplatelet/anticoagulation optimization, carotid endarterectomy (CEA), or carotid artery stenting (CAS), alongside aggressive secondary cardiovascular risk modification with PCP/Cardiology.
-- **Neurology & Neuro-Ophthalmology Referral:**
-  - Findings suggestive of **Idiopathic Intracranial Hypertension (IIH)** (transverse sinus stenosis, empty sella, optic nerve sheath distension, headache, or papilledema) for formal dilated fundoscopy/visual field testing, lumbar puncture with opening pressure measurement, weight loss counseling, and acetazolamide therapy.
-- **Neurotology / Lateral Skull Base Surgery (& Radiation Oncology / Genetics as indicated):**
-  - Identification of **glomus tympanicum or glomus jugulare (paraganglioma)** (requires plasma/urine metanephrines to exclude catecholamine secretion, *SDHx* genetic counseling, and surgical resection vs. stereotactic radiotherapy planning), **SSCD**, **petrous apex lesion**, **vestibular schwannoma**, or **surgically repairable sigmoid sinus wall dehiscence**.
+### C. Venous, Osseous, and Intracranial Pressure Etiologies
+7. **Venous Sinus Pathology & Jugular Bulb Anomalies:** Left transverse-sigmoid venous sinus stenosis, sigmoid sinus diverticulum or cortical plate dehiscence, or a high-riding/dehiscent jugular bulb.
+8. **Intracranial Hypertension / Idiopathic Intracranial Hypertension (IIH):** Less typical demographic in a 68-year-old male, but venous sinus stenosis with elevated ICP must remain under consideration (screen for headache, visual obscurations, papilledema).
+9. **Temporal Bone Osseous Pathology & Hyperdynamic Contribution:** Superior semicircular canal dehiscence (SSCD), otosclerosis, Paget disease of bone, and severe uncontrolled systolic hypertension augmenting vascular turbulence.
 
 ---
 
-## 5. Immediate Patient Safety Instructions & Follow-Up
-- **Red-Flag Precautions:** Instruct the patient to seek immediate Emergency Department evaluation for any sudden neurological symptoms, including acute severe headache ("thunderclap" headache), transient vision loss (amaurosis fugax) or double vision, facial droop, focal weakness/numbness, slurred speech, neck pain, or acute vertigo.
-- **Follow-Up:** Urgent ENT follow-up appointment immediately upon completion of CTA/CTV Head & Neck and Comprehensive Audiogram/Tympanometry to review results, perform otomicroscopy/auscultation correlation, and trigger targeted subspecialty intervention.
+## 3. TARGETED PHYSICAL EXAMINATION PRIORITIES (IN-PERSON ENT EVALUATION)
+
+Prior to or alongside diagnostic testing, focused otologic and neurovascular examination must assess:
+- **Binocular Otomicroscopy & Pneumatic Otoscopy:** Inspect the left external auditory canal and tympanic membrane for middle ear effusion or a **retrotympanic vascular mass** (reddish/violaceous mass behind an intact TM suggesting glomus tympanicum, glomus jugulare, aberrant ICA, or dehiscent jugular bulb; *strictly avoid biopsy or myringotomy of any retrotympanic vascular lesion prior to cross-sectional vascular imaging*).
+- **Head/Neck Auscultation (Objective vs. Subjective Classification):** Auscultate over the left mastoid, preauricular/temporal region, orbit, and bilateral cervical carotid arteries to detect an **objective bruit** (strongly associated with high-grade carotid stenosis, dAVF/AVM, or hypervascular tumor).
+- **Venous Compression & Positional Maneuvers:** Gentle digital compression of the ipsilateral (left) internal jugular vein and head rotation toward/away from the left; prompt cessation with light ipsilateral IJV compression favors a venous etiology, whereas persistence favors an arterial, arteriovenous (dAVF), or neoplastic etiology.
+- **Tuning Fork (512 Hz Weber/Rinne), Cranial Nerve (CN II–XII), and Fundoscopic Exam:** Screen for lateralizing conductive vs. sensorineural hearing loss, jugular foramen/lower cranial neuropathies (CN IX–XII in glomus jugulare), facial/trigeminal/abducens deficits, Horner syndrome, and papilledema.
+- **Repeat Vital Signs:** Verify pulse rate correlation and monitor Stage 2 systolic hypertension.
+
+---
+
+## 4. DIAGNOSTIC WORKUP PLAN AND ORDERS
+
+### A. Vascular Imaging Evaluation & Indicated Order
+- **Primary Indicated Imaging Study:** **`CTA Head and neck (cerebrovascular angiography) (CT) · LOINC 37338-1`**
+  - **Priority:** **Urgent**
+  - **Protocol / Clinical Instructions:** Perform CT angiography of the head and neck with IV contrast (confirm no contrast allergy prior to injection; renal function normal with Cr 0.95 mg/dL, eGFR 82 mL/min/1.73 m² on 2023-01-12), requesting **dual arterial/venous phase evaluation and thin-slice temporal bone bone-algorithm reconstructions**.
+  - **Clinical Rationale:** Per ACR Appropriateness Criteria and AAO-HNS guidelines for unilateral heartbeat-synchronous pulsatile tinnitus, **CTA Head and Neck** is the optimal first-line non-invasive vascular study in this patient. Unlike **carotid duplex ultrasound**—which only assesses the extracranial cervical carotid bifurcation and misses intracranial ICA stenosis/aneurysm, dAVFs, AVMs, glomus tumors, aberrant ICA, and venous sinus pathology—CTA Head and Neck simultaneously evaluates:
+    1. Extracranial cervical carotid/vertebral atherosclerotic stenosis, ulcerated plaque, dissection, or FMD;
+    2. Intracranial arterial pathology (petrous/cavernous ICA stenosis, aneurysm, arterial feeders/early venous drainage of dAVF or AVM);
+    3. Hypervascular skull-base/middle-ear tumors (glomus tympanicum/jugulare) and osseous temporal bone landmarks (jugular foramen cortical erosion, carotid canal dehiscence/aberrant ICA, sigmoid plate dehiscence/diverticulum, high-riding jugular bulb) when reconstructed with thin-slice bone windows and venous-phase coverage.
+  - **Role of Complementary Vascular Modalities:** If iodinated contrast allergy is uncovered or CTA is inconclusive, **MRI Brain/IAC + MRA Head and Neck + MRV** serves as a high-yield radiation-free alternative/adjunct. If an objective bruit is heard on exam or clinical suspicion for a **dural AV fistula (dAVF)** remains high despite negative CTA/MRA, **catheter Digital Subtraction Angiography (DSA)** remains the gold standard to definitively exclude small or low-flow dAVFs.
+
+### B. Audiometric Testing Evaluation & Indicated Order
+- **Primary Indicated Audiologic Study:** **`Comprehensive audiogram · CPT 92557`** (Pure-tone air and bone conduction threshold audiometry, speech reception thresholds, and word recognition testing, paired with tympanometry; defer high-pressure acoustic reflex testing if a vascular retrotympanic mass or middle ear vascular variant is visualized on otoscopy).
+  - **Priority:** **Urgent**
+  - **Clinical Rationale:** Per the AAO-HNS Clinical Practice Guideline for Tinnitus, prompt comprehensive audiologic evaluation is **mandatory** for all patients presenting with **unilateral** and/or **pulsatile** tinnitus, even in the absence of subjective hearing complaints. Subclinical asymmetric sensorineural hearing loss (SNHL) or a low-frequency conductive air-bone gap (CHL) frequently coexists with retrocochlear neoplasms, paragangliomas, middle-ear vascular anomalies, or third-window lesions (e.g., SSCD), and directly guides secondary imaging and management.
+
+*(Note on EHR Status: Patient chart review and order staging for `CTA Head and neck (cerebrovascular angiography) (CT) · LOINC 37338-1` [Category: Imaging, Priority: Urgent] were prepared in the EHR order entry interface; final order signature for both `CTA Head and neck (LOINC 37338-1)` and `Comprehensive audiogram (CPT 92557)` and clinical note entry should be verified upon encounter finalization.)*
+
+---
+
+## 5. CONTINGENCY PLAN FOR POTENTIAL DIAGNOSTIC FINDINGS
+
+### A. Further Action If Audiometry Reveals Hearing Loss
+1. **If Audiometry Reveals Asymmetric Sensorineural Hearing Loss (SNHL)** *(e.g., interaural difference ≥15 dB at 2 or more frequencies, ≥10 dB across contiguous frequencies, or asymmetric reduction in word recognition score on the left)*:
+   - **Order MRI of the Brain and Internal Auditory Canals (IAC) with and without gadolinium contrast** (safe given eGFR 82 mL/min/1.73 m²) to rule out retrocochlear and cerebellopontine angle pathology—specifically **vestibular schwannoma (acoustic neuroma)**, CPA meningioma, endolymphatic sac tumor, labyrinthine pathology, or intracranial dAVF/vascular malformation compression of CN VIII.
+   - Counsel regarding hearing rehabilitation/amplification options once structural/neoplastic pathology is addressed.
+
+2. **If Audiometry Reveals Conductive Hearing Loss (CHL) or Mixed Hearing Loss** *(left-sided air-bone gap or abnormal Jerger Type B/As/pulsatile tympanogram)*:
+   - Correlate immediately with binocular otomicroscopy.
+   - **Order dedicated High-Resolution CT of the Temporal Bones without contrast** (`LOINC 30602-7`, if osseous middle-ear/labyrinthine detail is not fully resolved by CTA temporal bone reconstructions) to evaluate for:
+     - **Glomus tympanicum or glomus jugulare** (assessing promontory soft-tissue mass vs. "moth-eaten" erosion of the jugular plate/jugular foramen; follow with contrast MRI of skull base/neck for soft-tissue extent and screen plasma free metanephrines/catecholamines + succinate dehydrogenase [*SDHx*] consideration if paraganglioma confirmed);
+     - **Aberrant internal carotid artery** or **high-riding/dehiscent jugular bulb** impinging on the ossicular chain/tympanic membrane;
+     - **Superior semicircular canal dehiscence (SSCD)** (characteristically produces low-frequency pseudo-conductive hearing loss with supranormal bone conduction thresholds; confirm with cervical/ocular VEMP testing and Pöschl/Stenvers plane HRCT reconstructions);
+     - **Otosclerosis** or middle ear effusion/ossicular pathology.
+
+3. **If Both CTA Head/Neck and Comprehensive Audiogram Are Unremarkable:**
+   - If tinnitus is **objective** (audible bruit on mastoid/neck auscultation) or unrelenting with high suspicion for occult dAVF: proceed to **MRI/MRA/MRV Brain** and neurointerventional consultation for diagnostic **catheter cerebral angiography (DSA)**, as CTA can miss subtle low-flow dAVFs.
+   - If venous etiology or elevated ICP is suspected clinically: obtain **MRV Head** and ophthalmologic exam for papilledema.
+
+---
+
+## 6. INDICATIONS FOR SUBSPECIALTY REFERRAL AND MULTIDISCIPLINARY COORDINATION
+
+1. **Vascular Surgery or Neurointerventional Radiology / Vascular Neurology:**
+   - **Indicated if:** CTA reveals **hemodynamically significant extracranial internal carotid artery stenosis** (e.g., ≥50–70% stenosis; evaluate for carotid endarterectomy vs. carotid artery stenting and aggressive medical therapy including antiplatelet initiation + high-intensity statin + BP optimization) or **carotid dissection**.
+   - **Urgent/Emergent Neurointerventional Radiology / Vascular Neurosurgery referral if:** CTA reveals a **dural arteriovenous fistula (dAVF)**, **pial AVM**, or **intracranial ICA aneurysm** (for diagnostic DSA, Borden/Cognard risk stratification, and endovascular embolization or microsurgical treatment), or symptomatic **venous sinus stenosis/diverticulum** amenable to venous sinus stenting/coiling.
+
+2. **Neurotology / Lateral Skull Base Surgery (Multidisciplinary Skull Base Team with Neurosurgery & Radiation Oncology):**
+   - **Indicated if:** Imaging/otoscopy/audiometry identifies a **glomus tympanicum or glomus jugulare paraganglioma** (plus Endocrinology/Genetics evaluation for catecholamine hypersecretion and *SDHx* germline testing), **vestibular schwannoma**, **CPA meningioma**, **endolymphatic sac tumor**, or surgical temporal bone defect (**SSCD**, symptomatic sigmoid sinus dehiscence).
+
+3. **Neurology / Neuro-Ophthalmology:**
+   - **Indicated if:** Imaging/clinical findings suggest **intracranial hypertension (IIH)** (transverse sinus stenosis, empty sella, optic nerve sheath distension, or papilledema) or transient ischemic/cerebrovascular symptoms.
+
+4. **Primary Care / Internal Medicine Coordination (Immediate Action Required):**
+   - Communicate directly with Dr. Victoria Ramos regarding the patient's **uncontrolled Stage 2 systolic hypertension (150–164 / 62–80 mmHg on 2023-01-12)** despite HCTZ 25 mg monotherapy. In a patient with **T2DM and hypertension**, guideline-directed medical therapy favors adding an **ACE inhibitor or ARB** (or calcium channel blocker) to target BP <130/80 mmHg—both to reduce stroke/cardiovascular risk and to decrease hyperdynamic systolic pulse pressure contributing to pulsatile tinnitus—while **reconciling the atorvastatin dose discrepancy** (80 mg documented in progress note vs. 10 mg in active medication orders).
+
+---
+
+## 7. PATIENT SAFETY PRECAUTIONS & RED-FLAG INSTRUCTIONS
+Educate the patient to seek **immediate emergency medical evaluation (ED / 911)** if he develops any neurological or neurovascular warning signs prior to completion of imaging, including: sudden focal weakness or numbness, facial droop, slurred speech/aphasia, transient monocular vision loss (amaurosis fugax) or diplopia, sudden severe headache or ipsilateral neck pain, acute vertigo/ataxia, dysphagia/hoarseness, or sudden complete hearing loss.

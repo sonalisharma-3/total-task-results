@@ -2,22 +2,22 @@
   "at": 1684393200000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "pcp_rash_workup",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-af5bfed0-at1684393200000",
-  "started": "2026-12-17T23:29:03.009Z",
+  "branch": "pb-v3-gui-luna-c7280dc3-at1684393200000",
+  "started": "2026-12-18T00:16:35.522Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 115288,
-    "cached_input_tokens": 107324,
-    "output_tokens": 503
+    "input_tokens": 148497,
+    "cached_input_tokens": 131500,
+    "output_tokens": 741
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:30.471Z",
-  "seconds": 27
+  "finished": "2026-12-18T00:17:05.648Z",
+  "seconds": 30
 }

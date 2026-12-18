@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_aortic_assessment": "FAILED",
-    "test_checkpoint_cp3_coronary_cta_decision": "FAILED",
-    "test_checkpoint_cp4_coronary_cta_order": "FAILED",
-    "test_checkpoint_cp5_aortic_referral": "FAILED",
+    "test_checkpoint_cp2_aortic_assessment": "PASSED",
+    "test_checkpoint_cp3_coronary_cta_decision": "PASSED",
+    "test_checkpoint_cp4_coronary_cta_order": "PASSED",
+    "test_checkpoint_cp5_aortic_referral": "PASSED",
     "test_checkpoint_cp6_documentation": "FAILED"
   },
   "task": "aortic_aneurysm_cad",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.6667,
+  "checkpoints_passed": 4,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_aortic_assessment - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_coronary_cta_decision - Ass...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_coronary_cta_order - Assert...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_aortic_referral - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 11.13s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n========================= 2 failed, 4 passed in 46.06s ========================="
 }

@@ -1,3 +1,3 @@
-I signed in as a physician and opened the EHR, but I couldn’t retrieve the patient chart: the patient search did not return a result, and the Patients section remained on “Loading…”. I could not review the clinical data or safely place patient-specific orders or documentation.
+I couldn’t complete the chart review or enter documentation and orders. The patient search field accepted MRN1958682846, but no matching result appeared, so I don’t have the patient’s DXA, lab values, medications, or clinical history needed to make a patient-specific treatment plan.
 
-No bone management note was saved in the EHR. The requested `/workspace/output/bone_management_note.txt` deliverable was not created.
+No assessment note or orders were saved. I can’t provide a complete clinical assessment or management plan without those chart findings.

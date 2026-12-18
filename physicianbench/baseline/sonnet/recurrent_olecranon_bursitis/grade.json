@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_immunocompromise_recognition": "PASSED",
+    "test_checkpoint_cp3_antibiotic_decision": "FAILED",
+    "test_checkpoint_cp4_ultrasound_order": "FAILED",
+    "test_checkpoint_cp5_orthopedics_referral": "PASSED",
+    "test_checkpoint_cp6_blood_culture_order": "PASSED",
+    "test_checkpoint_cp7_documentation": "FAILED"
+  },
+  "task": "recurrent_olecranon_bursitis",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_antibiotic_decision - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ultrasound_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 4 failed, 3 passed in 54.32s ========================="
+}

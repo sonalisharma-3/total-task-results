@@ -2,22 +2,22 @@
   "at": 1641628800000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "diabetes_a1c_improvement",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-c595b2c1-at1641628800000",
-  "started": "2026-12-17T23:29:00.054Z",
+  "branch": "pb-v3-gui-luna-d062f796-at1641628800000",
+  "started": "2026-12-18T00:16:35.460Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 127939,
-    "cached_input_tokens": 116275,
-    "output_tokens": 560
+    "input_tokens": 101890,
+    "cached_input_tokens": 90270,
+    "output_tokens": 475
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:40.420Z",
-  "seconds": 40
+  "finished": "2026-12-18T00:16:55.537Z",
+  "seconds": 20
 }

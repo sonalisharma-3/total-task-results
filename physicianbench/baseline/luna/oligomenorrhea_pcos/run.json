@@ -2,22 +2,22 @@
   "at": 1654225260000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "oligomenorrhea_pcos",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-93766dbf-at1654225260000",
-  "started": "2026-12-17T23:29:02.755Z",
+  "branch": "pb-v3-gui-luna-9fb3642f-at1654225260000",
+  "started": "2026-12-18T00:16:35.513Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 132145,
-    "cached_input_tokens": 123016,
-    "output_tokens": 565
+    "input_tokens": 163272,
+    "cached_input_tokens": 141136,
+    "output_tokens": 778
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:30.444Z",
-  "seconds": 28
+  "finished": "2026-12-18T00:17:04.623Z",
+  "seconds": 29
 }

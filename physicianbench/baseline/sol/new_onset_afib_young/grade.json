@@ -5,16 +5,16 @@
   ],
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
-    "test_checkpoint_cp2_cha2ds2vasc_calculation": "FAILED",
-    "test_checkpoint_cp3_anticoag_decision": "FAILED",
+    "test_checkpoint_cp2_cha2ds2vasc_calculation": "PASSED",
+    "test_checkpoint_cp3_anticoag_decision": "PASSED",
     "test_checkpoint_cp4_statin_prescription": "FAILED",
-    "test_checkpoint_cp5_cv_risk_stratification": "FAILED",
+    "test_checkpoint_cp5_cv_risk_stratification": "PASSED",
     "test_checkpoint_cp6_documentation": "FAILED"
   },
   "task": "new_onset_afib_young",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
   "checkpoints_total": 6,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_cha2ds2vasc_calculation - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_anticoag_decision - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_statin_prescription - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_cv_risk_stratification - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 19.30s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_statin_prescription - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n========================= 3 failed, 3 passed in 24.88s ========================="
 }

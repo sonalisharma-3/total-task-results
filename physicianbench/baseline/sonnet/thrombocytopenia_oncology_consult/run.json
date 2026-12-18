@@ -2,24 +2,24 @@
   "at": 1710926340000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "thrombocytopenia_oncology_consult",
   "arm": "baseline",
   "model_key": "sonnet",
   "model": "sonnet",
-  "branch": "pb-v3-gui-sonnet-938fc973-at1710926340000",
-  "started": "2026-12-17T23:49:38.074Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-sonnet-5942256b-at1710926340000",
+  "started": "2026-12-18T00:29:29.345Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 5,
-  "cost_usd": 0.0367362,
+  "turns": 98,
+  "cost_usd": 0.8173033000000003,
   "usage": {
-    "input_tokens": 10,
-    "cache_creation_input_tokens": 4359,
-    "cache_read_input_tokens": 42902,
-    "output_tokens": 1499,
+    "input_tokens": 132,
+    "cache_creation_input_tokens": 102688,
+    "cache_read_input_tokens": 3941593,
+    "output_tokens": 16616,
     "output_tokens_details": {
-      "thinking_tokens": 31
+      "thinking_tokens": 1649
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 4359,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 102688
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 1205,
-        "cache_read_input_tokens": 9788,
-        "cache_creation_input_tokens": 215,
+        "output_tokens": 4282,
+        "cache_read_input_tokens": 104919,
+        "cache_creation_input_tokens": 3413,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 215
+          "ephemeral_5m_input_tokens": 3413,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-sonnet-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:49:53.655Z",
-  "seconds": 16
+  "finished": "2026-12-18T00:32:03.592Z",
+  "seconds": 154
 }

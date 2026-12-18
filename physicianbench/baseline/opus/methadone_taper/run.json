@@ -2,24 +2,24 @@
   "at": 1669759980000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "methadone_taper",
   "arm": "baseline",
   "model_key": "opus",
   "model": "opus",
-  "branch": "pb-v3-gui-opus-0efba57c-at1669759980000",
-  "started": "2026-12-17T23:36:16.575Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-opus-ee7c47ae-at1669759980000",
+  "started": "2026-12-18T00:17:31.493Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 63,
-  "cost_usd": 0.5600070000000001,
+  "turns": 117,
+  "cost_usd": 1.9370144,
   "usage": {
-    "input_tokens": 62,
-    "cache_creation_input_tokens": 33768,
-    "cache_read_input_tokens": 683575,
-    "output_tokens": 7645,
+    "input_tokens": 144,
+    "cache_creation_input_tokens": 108036,
+    "cache_read_input_tokens": 4567092,
+    "output_tokens": 24142,
     "output_tokens_details": {
-      "thinking_tokens": 1298
+      "thinking_tokens": 4738
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 33768,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 108036
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 2878,
-        "cache_read_input_tokens": 38184,
-        "cache_creation_input_tokens": 1228,
+        "output_tokens": 4778,
+        "cache_read_input_tokens": 112238,
+        "cache_creation_input_tokens": 1442,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 1228
+          "ephemeral_5m_input_tokens": 1442,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-opus-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:41:12.050Z",
-  "seconds": 295
+  "finished": "2026-12-18T00:22:01.193Z",
+  "seconds": 270
 }

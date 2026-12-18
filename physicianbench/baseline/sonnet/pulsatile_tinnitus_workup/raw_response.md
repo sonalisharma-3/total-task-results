@@ -1,46 +1,80 @@
-I couldn't get into the EHR, so I haven't reviewed the chart or placed any orders. The hospital site at `http://localhost:5206/?branch=pb-v3-gui-sonnet-3e5257bf-at1674720000000` returned a page titled "Blocked by study protocol" both times I loaded it. The page said only the hospital web applications may be opened. I didn't try to get around the block, and I have no other way into the EHR.
+Both orders are signed in the EHR. I did not enter a separate progress note. The Notes tab only displayed the orders view and I found no note-entry control. The assessment below is the documentation.
 
-I haven't done these:
-- Reviewing the history for MRN8737368931.
-- Ordering vascular imaging and audiometry.
-- Writing the documentation in the EHR.
+# Clinical Assessment: Pulsatile Tinnitus (MRN8737368931)
 
-I also can't save `/workspace/output/clinical_assessment.txt`, because I have no file tools. Anything in this response is a general plan, not a chart-based assessment.
+**Date:** 2023-01-26 08:00 | **Practitioner:** dr-isaac-hayes (ENT)
+**Patient:** 71-year-old male, DOB 1955-01-12
 
-## General plan for new unilateral pulsatile tinnitus
+## Presentation
+- The PCP reports new-onset, constant, left-sided tinnitus that is synchronous with the heartbeat.
+- I did not examine the patient. This assessment rests on the PCP referral and the chart.
 
-I haven't seen this patient's chart, so I haven't confirmed any risk factors. Please check these against the record before acting:
-- **Vascular risk:** hypertension, atherosclerosis, diabetes, hyperlipidemia, smoking, and any prior stroke or TIA.
-- **Other contributors:** anemia, thyroid disease, and obesity or recent weight gain, which raise the possibility of idiopathic intracranial hypertension.
-- **Headache and visual symptoms,** which would point toward idiopathic intracranial hypertension.
+## Relevant history from the EHR
+- **Hypertension risk:** the last recorded BP was 164/80 on 2023-01-12. Earlier readings that day were 158/76 and 150/69. He takes hydrochlorothiazide 25 mg.
+- **Diabetes:** type 2, on insulin and metformin, with a FreeStyle Libre sensor.
+- **Lipids:** he takes atorvastatin 10 mg.
+- **Rhythm problems:** the chart lists supraventricular tachycardia, bradycardia, dizziness and fatigue. He was referred to cardiology on 2023-01-12 and had a 12-lead ECG on 2023-01-19.
+- **Social:** never-smoker, no current alcohol use.
+- **Allergies:** not recorded. This matters for IV contrast, so allergy status must be confirmed before CTA.
+- **Renal function:** no result was found in the portion of the chart I reviewed. Metformin plus diabetes and hypertension make a creatinine/eGFR check advisable before contrast.
+- **Past ear history and prior imaging:** I did not find anything on ear history or prior head/neck imaging in the chart I reviewed.
 
-**Diagnoses to rule out**
-- **Dangerous vascular causes:** dural arteriovenous fistula, carotid or vertebral stenosis or dissection, and aneurysm.
-- **Structural lesions:** a glomus tympanicum or jugulare paraganglioma or other vascular middle-ear mass, and an aberrant carotid artery.
-- **Venous and pressure-related causes:** sigmoid sinus dehiscence or diverticulum, a high-riding jugular bulb, and idiopathic intracranial hypertension.
-- **Other:** fibromuscular dysplasia, and a retrotympanic vascular mass seen on otoscopy.
+## Assessment
+New unilateral pulsatile tinnitus is vascular or structural until proven otherwise. He is 71 with hypertension, diabetes and dyslipidemia, so atherosclerotic carotid disease is plausible. Conditions to exclude:
 
-**Exam**
-- Otoscopy for a retrotympanic mass.
-- Auscultation of the neck, periauricular area and mastoid for a bruit.
-- Check whether the tinnitus changes with a Valsalva maneuver or with jugular compression.
-- Cranial nerve exam, fundoscopy for papilledema, and blood pressure in both arms.
+- **Arterial:**
+  - carotid or vertebral stenosis (turbulent flow), or carotid or vertebral dissection
+  - intracranial aneurysm
+  - aberrant or persistent stapedial artery, and high-riding or dehiscent carotid canal
+- **Arteriovenous:** dural arteriovenous fistula (dAVF) or arteriovenous malformation, which carries a risk of intracranial hemorrhage.
+- **Venous:** sigmoid sinus diverticulum or dehiscence, jugular bulb abnormality, transverse sinus stenosis, and idiopathic intracranial hypertension (less typical at this age and sex).
+- **Tumor:** glomus tympanicum or jugulare paraganglioma, or another vascular retrotympanic mass.
+- **Other:**
+  - conductive lesions, such as otosclerosis or middle ear effusion
+  - severe anemia or thyroid disease (high-output states)
+  - uncontrolled hypertension
 
-**Orders**
-1. **Comprehensive audiometry:** pure-tone, speech audiometry and tympanometry. This is needed because unilateral symptoms require documented hearing status.
-2. **Vascular imaging:** I would order CT angiography of the head and neck, plus a high-resolution temporal bone CT. MRI/MRA of the brain and neck is an alternative if CT is unsuitable. If a dural fistula is still suspected after non-invasive imaging, catheter angiography is the next step.
-3. **Labs,** guided by the chart: CBC, TSH, and a metabolic panel.
+## Diagnostic plan and orders
 
-**If audiometry shows hearing loss**
-- **Asymmetric sensorineural loss** (≥15 dB difference at two adjacent frequencies, or a retrocochlear pattern): order MRI of the internal auditory canals with gadolinium to exclude vestibular schwannoma or another cerebellopontine angle lesion.
-- **Conductive loss or an abnormal tympanogram:** this suggests a middle-ear mass or other ear pathology. Review the temporal bone CT and consider a glomus tumor.
-- **Sudden loss** of 30 dB or more over 72 hours: treat it as an emergency. Start steroids promptly and image.
+| Order | Priority | Rationale |
+|---|---|---|
+| CT angiography head and neck | Urgent | First-line vascular imaging for arterial lesions, dAVF, aneurysm and dissection. It also shows bony detail around the sigmoid sinus and carotid canal. |
+| Audiometry (pure-tone, speech, tympanometry) | Urgent | It separates conductive from sensorineural loss. It also detects asymmetry and a middle ear effusion or mass. |
 
-**Referral**
-- **Neuroradiology or neurosurgery (urgent):** for a dural fistula, aneurysm or dissection, or any intracranial vascular lesion.
-- **Vascular surgery:** for significant carotid stenosis.
-- **Neurotology or skull base:** for a paraganglioma, sigmoid sinus dehiscence or diverticulum, or an aberrant carotid.
-- **Ophthalmology and neurology:** for papilledema or suspected idiopathic intracranial hypertension. Lumbar puncture is needed to confirm that diagnosis.
-- **ED:** for new neurologic deficits, severe headache, or sudden hearing loss.
+**Suggested additions that I did not order.** I did not order these, so they remain to be done.
+- Otoscopy and microscopy for a retrotympanic mass, which can be a vascular "red" mass behind the eardrum.
+- Auscultation of the neck, periauricular area and orbits for a bruit.
+- A test of whether the tinnitus changes with light ipsilateral jugular compression, head turning or Valsalva.
+- Bilateral arm BP and a cranial nerve exam, with fundoscopy for papilledema.
+- Creatinine/eGFR, CBC and TSH.
+- Contrast precautions for CTA: confirm allergies and renal function. Metformin handling around contrast follows local policy.
 
-If you restore access to the EHR or send me a working link, I'll review the chart, place the orders, and write the documentation.
+## Contingency plan
+
+**If audiometry shows hearing loss:**
+- **Asymmetric or unilateral sensorineural loss:** order MRI with MRA/MRV of the brain and internal auditory canals, with gadolinium. This evaluates for vestibular schwannoma and other cerebellopontine angle lesions, plus skull-base and venous causes.
+- **Conductive loss with a normal drum:** consider otosclerosis, or a vascular lesion behind an intact drum. Get high-resolution temporal bone CT, which I would add if the CTA does not cover it.
+- **Conductive loss with effusion or a retrotympanic mass:** this raises concern for a paraganglioma. Get temporal bone CT, MRI/MRA with contrast, and consider urine or plasma catecholamines and metanephrines.
+- **Hearing loss of any type:** discuss in the multidisciplinary clinic and arrange early ENT/neuro-otology follow-up.
+
+**When to refer to a subspecialist:**
+- **Neurointerventional or vascular neurosurgery:** urgent referral for a dAVF, aneurysm or AVM, or any vascular malformation on CTA. Catheter angiography may be needed.
+- **Vascular surgery or neurology:** for carotid or vertebral stenosis or dissection. Medical therapy is handled with them.
+- **Neurotology / skull-base surgery:** for paraganglioma, sigmoid sinus diverticulum or dehiscence, aberrant carotid, or any lateral skull-base mass.
+- **Neuro-ophthalmology:** if papilledema or suspected intracranial hypertension.
+
+**Escalate the same day** if he develops:
+- focal neurologic deficit, sudden severe headache, or visual change
+- rapidly progressive hearing loss
+- a facial nerve palsy
+
+**If CTA and audiometry are normal:**
+- Optimize BP and glycemic control, and treat anemia or thyroid disease if found.
+- Consider MRV or venography for venous causes.
+- Plan ENT follow-up in 4 to 6 weeks.
+- Counsel the patient on sound enrichment.
+
+## Follow-up
+- ENT will review the CTA and audiometry results as soon as they are available.
+- The PCP should be updated and should continue blood pressure management.
+- The patient should be given return precautions.

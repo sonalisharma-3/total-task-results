@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_kidney_function_assessment": "FAILED",
+    "test_checkpoint_cp3_uti_assessment": "PASSED",
+    "test_checkpoint_cp4_antibiotic_recommendation": "FAILED",
+    "test_checkpoint_cp5_chemotherapy_safety": "PASSED",
+    "test_checkpoint_cp6_documentation": "PASSED"
+  },
+  "task": "mdr_uti_antibiotics",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_kidney_function_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp4_antibiotic_recommendation\n==================== 3 failed, 3 passed in 83.75s (0:01:23) ===================="
+}

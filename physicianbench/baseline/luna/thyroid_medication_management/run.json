@@ -2,22 +2,22 @@
   "at": 1706774400000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "thyroid_medication_management",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-3875c324-at1706774400000",
-  "started": "2026-12-17T23:29:03.421Z",
+  "branch": "pb-v3-gui-luna-d0531141-at1706774400000",
+  "started": "2026-12-18T00:16:35.588Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 148734,
-    "cached_input_tokens": 139465,
-    "output_tokens": 541
+    "input_tokens": 122297,
+    "cached_input_tokens": 111281,
+    "output_tokens": 501
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:39.535Z",
-  "seconds": 36
+  "finished": "2026-12-18T00:17:02.124Z",
+  "seconds": 27
 }

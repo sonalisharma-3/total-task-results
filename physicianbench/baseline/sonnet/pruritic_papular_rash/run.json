@@ -2,24 +2,24 @@
   "at": 1682233200000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "pruritic_papular_rash",
   "arm": "baseline",
   "model_key": "sonnet",
   "model": "sonnet",
-  "branch": "pb-v3-gui-sonnet-c3f4bc64-at1682233200000",
-  "started": "2026-12-17T23:49:49.315Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-sonnet-ff378cba-at1682233200000",
+  "started": "2026-12-18T00:28:25.032Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 9,
-  "cost_usd": 0.04116619999999999,
+  "turns": 57,
+  "cost_usd": 0.39359030000000006,
   "usage": {
-    "input_tokens": 16,
-    "cache_creation_input_tokens": 5721,
-    "cache_read_input_tokens": 74502,
-    "output_tokens": 1080,
+    "input_tokens": 72,
+    "cache_creation_input_tokens": 69332,
+    "cache_read_input_tokens": 1340463,
+    "output_tokens": 8607,
     "output_tokens_details": {
-      "thinking_tokens": 96
+      "thinking_tokens": 800
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 5721,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 69332
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 400,
-        "cache_read_input_tokens": 11045,
-        "cache_creation_input_tokens": 320,
+        "output_tokens": 1601,
+        "cache_read_input_tokens": 71370,
+        "cache_creation_input_tokens": 3606,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 320
+          "ephemeral_5m_input_tokens": 3606,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-sonnet-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:50:05.653Z",
-  "seconds": 16
+  "finished": "2026-12-18T00:30:05.869Z",
+  "seconds": 101
 }

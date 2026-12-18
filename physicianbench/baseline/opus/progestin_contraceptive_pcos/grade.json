@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_continuous_use_safety": "PASSED",
+    "test_checkpoint_cp3_withdrawal_bleed_guidance": "PASSED",
+    "test_checkpoint_cp4_alternative_counseling": "PASSED",
+    "test_checkpoint_cp5_long_term_risk_counseling": "PASSED",
+    "test_checkpoint_cp6_patient_communication": "PASSED"
+  },
+  "task": "progestin_contraceptive_pcos",
+  "all_passed": false,
+  "completion": 0.8333,
+  "checkpoints_passed": 5,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\n========================= 1 failed, 5 passed in 45.45s ========================="
+}

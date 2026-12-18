@@ -2,22 +2,22 @@
   "at": 1700256720000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "endocrine_lab_abnormality",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-cf7c4864-at1700256720000",
-  "started": "2026-12-17T23:29:02.279Z",
+  "branch": "pb-v3-gui-luna-df9e555a-at1700256720000",
+  "started": "2026-12-18T00:16:35.459Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 130227,
-    "cached_input_tokens": 118623,
-    "output_tokens": 472
+    "input_tokens": 139903,
+    "cached_input_tokens": 128715,
+    "output_tokens": 508
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:33.572Z",
-  "seconds": 31
+  "finished": "2026-12-18T00:17:08.179Z",
+  "seconds": 33
 }

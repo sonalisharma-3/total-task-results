@@ -1,11 +1,29 @@
 {
+  "at": 1664089200000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 14,
   "task": "buprenorphine_initiation",
   "arm": "baseline",
   "model_key": "carbon",
   "model": "gemini-4-carbon",
-  "branch": "pb-v2-gui-carbon-a3236308",
-  "started": "2026-12-17T02:38:03.774Z",
+  "branch": "pb-v3-gui-carbon-f81eaef4-at1664089200000",
+  "started": "2026-12-17T23:55:47.850Z",
+  "auth_mode": "api",
   "exit": 0,
-  "finished": "2026-12-17T02:47:05.300Z",
-  "seconds": 542
+  "stop": "turn_limit",
+  "turns": 120,
+  "usage": {
+    "input_tokens": 2507693,
+    "output_tokens": 7609,
+    "cached_tokens": 1643084,
+    "thoughts_tokens": 9878,
+    "total_tokens": 2525180
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T00:10:53.982Z",
+  "seconds": 906
 }

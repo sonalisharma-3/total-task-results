@@ -2,22 +2,22 @@
   "at": 1665176040000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 4,
   "task": "inflammatory_arthritis_serology",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v3-gui-sol-2668e60b-at1665176040000",
-  "started": "2026-12-17T23:57:42.224Z",
+  "branch": "pb-v3-gui-sol-f2892532-at1665176040000",
+  "started": "2026-12-18T00:18:26.573Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 301306,
-    "cached_input_tokens": 284038,
-    "output_tokens": 1420
+    "input_tokens": 1543114,
+    "cached_input_tokens": 1493521,
+    "output_tokens": 5559
   },
   "model_id": "gpt-6.2-sol",
-  "finished": "2026-12-18T00:00:02.073Z",
-  "seconds": 140
+  "finished": "2026-12-18T00:21:10.726Z",
+  "seconds": 164
 }

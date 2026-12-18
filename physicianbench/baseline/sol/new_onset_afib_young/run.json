@@ -2,22 +2,22 @@
   "at": 1680131160000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 4,
   "task": "new_onset_afib_young",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v3-gui-sol-35bad90e-at1680131160000",
-  "started": "2026-12-17T23:56:16.283Z",
+  "branch": "pb-v3-gui-sol-989114f8-at1680131160000",
+  "started": "2026-12-18T00:20:24.291Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 258232,
-    "cached_input_tokens": 241180,
-    "output_tokens": 2196
+    "input_tokens": 1036239,
+    "cached_input_tokens": 975460,
+    "output_tokens": 5427
   },
   "model_id": "gpt-6.2-sol",
-  "finished": "2026-12-17T23:58:36.313Z",
-  "seconds": 140
+  "finished": "2026-12-18T00:22:53.431Z",
+  "seconds": 149
 }

@@ -2,22 +2,22 @@
   "at": 1654381980000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "aromatase_inhibitor_bone_loss",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-305a6dec-at1654381980000",
-  "started": "2026-12-17T23:29:01.413Z",
+  "branch": "pb-v3-gui-luna-6b03932b-at1654381980000",
+  "started": "2026-12-18T00:16:35.409Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 138598,
-    "cached_input_tokens": 129959,
-    "output_tokens": 529
+    "input_tokens": 110097,
+    "cached_input_tokens": 100432,
+    "output_tokens": 442
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:35.006Z",
-  "seconds": 34
+  "finished": "2026-12-18T00:17:46.728Z",
+  "seconds": 71
 }

@@ -1,0 +1,54 @@
+{
+  "at": 1700256720000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 4,
+  "task": "endocrine_lab_abnormality",
+  "arm": "baseline",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-gui-opus-78b667af-at1700256720000",
+  "started": "2026-12-18T00:17:21.615Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 159,
+  "cost_usd": 2.6436545999999996,
+  "usage": {
+    "input_tokens": 146,
+    "cache_creation_input_tokens": 170154,
+    "cache_read_input_tokens": 6260203,
+    "output_tokens": 27013,
+    "output_tokens_details": {
+      "thinking_tokens": 3482
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 170154
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3817,
+        "cache_read_input_tokens": 174364,
+        "cache_creation_input_tokens": 1434,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1434,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:22:35.935Z",
+  "seconds": 314
+}

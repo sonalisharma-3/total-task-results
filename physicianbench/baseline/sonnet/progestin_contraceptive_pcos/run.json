@@ -1,0 +1,54 @@
+{
+  "at": 1700936640000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 10,
+  "task": "progestin_contraceptive_pcos",
+  "arm": "baseline",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-gui-sonnet-da95e48e-at1700936640000",
+  "started": "2026-12-18T00:29:34.794Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 39,
+  "cost_usd": 0.3160723000000001,
+  "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 54544,
+    "cache_read_input_tokens": 988603,
+    "output_tokens": 8072,
+    "output_tokens_details": {
+      "thinking_tokens": 471
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 54544
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2547,
+        "cache_read_input_tokens": 59740,
+        "cache_creation_input_tokens": 448,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 448,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T00:30:54.555Z",
+  "seconds": 80
+}

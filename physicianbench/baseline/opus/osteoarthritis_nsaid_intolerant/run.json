@@ -2,24 +2,24 @@
   "at": 1637946900000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "osteoarthritis_nsaid_intolerant",
   "arm": "baseline",
   "model_key": "opus",
   "model": "opus",
-  "branch": "pb-v3-gui-opus-62bd83be-at1637946900000",
-  "started": "2026-12-17T23:48:33.103Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-opus-d460d99a-at1637946900000",
+  "started": "2026-12-18T00:25:57.279Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 11,
-  "cost_usd": 0.122674,
+  "turns": 86,
+  "cost_usd": 1.4193550000000004,
   "usage": {
-    "input_tokens": 14,
-    "cache_creation_input_tokens": 6351,
-    "cache_read_input_tokens": 66250,
-    "output_tokens": 2928,
+    "input_tokens": 106,
+    "cache_creation_input_tokens": 105690,
+    "cache_read_input_tokens": 3115505,
+    "output_tokens": 13369,
     "output_tokens_details": {
-      "thinking_tokens": 514
+      "thinking_tokens": 1264
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 6351,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 105690
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 2091,
-        "cache_read_input_tokens": 11759,
-        "cache_creation_input_tokens": 236,
+        "output_tokens": 3286,
+        "cache_read_input_tokens": 109872,
+        "cache_creation_input_tokens": 1462,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 236
+          "ephemeral_5m_input_tokens": 1462,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-opus-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:49:09.303Z",
-  "seconds": 36
+  "finished": "2026-12-18T00:30:00.993Z",
+  "seconds": 244
 }

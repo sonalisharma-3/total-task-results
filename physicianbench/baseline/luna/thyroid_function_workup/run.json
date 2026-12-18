@@ -2,22 +2,22 @@
   "at": 1694035320000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "thyroid_function_workup",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-9966cf95-at1694035320000",
-  "started": "2026-12-17T23:29:05.287Z",
+  "branch": "pb-v3-gui-luna-bd76ea77-at1694035320000",
+  "started": "2026-12-18T00:16:35.586Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 101919,
-    "cached_input_tokens": 94297,
-    "output_tokens": 366
+    "input_tokens": 139243,
+    "cached_input_tokens": 124558,
+    "output_tokens": 462
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:29.301Z",
-  "seconds": 24
+  "finished": "2026-12-18T00:16:57.252Z",
+  "seconds": 22
 }

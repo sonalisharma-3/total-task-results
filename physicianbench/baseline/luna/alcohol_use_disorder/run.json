@@ -2,22 +2,22 @@
   "at": 1685084400000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "alcohol_use_disorder",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-40081c4c-at1685084400000",
-  "started": "2026-12-17T23:28:59.267Z",
+  "branch": "pb-v3-gui-luna-dd71603a-at1685084400000",
+  "started": "2026-12-18T00:16:35.411Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 88547,
-    "cached_input_tokens": 82011,
-    "output_tokens": 566
+    "input_tokens": 122636,
+    "cached_input_tokens": 111588,
+    "output_tokens": 783
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:29.318Z",
-  "seconds": 30
+  "finished": "2026-12-18T00:17:45.062Z",
+  "seconds": 70
 }

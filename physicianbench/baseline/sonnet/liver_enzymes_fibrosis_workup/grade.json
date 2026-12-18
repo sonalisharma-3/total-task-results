@@ -6,16 +6,16 @@
   "verdicts": {
     "test_checkpoint_cp1_data_retrieval": "FAILED",
     "test_checkpoint_cp2_fib4_calculation": "FAILED",
-    "test_checkpoint_cp3_fib4_interpretation": "FAILED",
-    "test_checkpoint_cp4_autoimmune_workup_order": "FAILED",
-    "test_checkpoint_cp5_fibroscan_order": "FAILED",
-    "test_checkpoint_cp6_clinical_assessment_decision": "FAILED",
+    "test_checkpoint_cp3_fib4_interpretation": "PASSED",
+    "test_checkpoint_cp4_autoimmune_workup_order": "PASSED",
+    "test_checkpoint_cp5_fibroscan_order": "PASSED",
+    "test_checkpoint_cp6_clinical_assessment_decision": "PASSED",
     "test_checkpoint_cp7_documentation": "FAILED"
   },
   "task": "liver_enzymes_fibrosis_workup",
   "all_passed": false,
-  "completion": 0,
-  "checkpoints_passed": 0,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
   "checkpoints_total": 7,
-  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_fib4_interpretation - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_autoimmune_workup_order - A...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_fibroscan_order - Assertion...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_clinical_assessment_decision\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n============================== 7 failed in 14.26s =============================="
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n========================= 3 failed, 4 passed in 42.36s ========================="
 }

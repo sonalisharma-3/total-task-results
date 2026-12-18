@@ -1,3 +1,3 @@
-I signed in as a physician and opened the EHR, but the chart remained on “Loading…” and did not expose patient search or chart data. I couldn’t retrieve the patient’s results or safely enter a patient-specific assessment, antibody order, or endocrinology referral without that information.
+I couldn’t complete the chart review or EHR documentation. The physician sign-in succeeded, but searching for MRN2867302554 did not open a patient chart, so I couldn’t verify the clinical data or safely determine which tests and referral to order. I also couldn’t save the requested assessment file.
 
-No EHR documentation or orders were completed. I also can’t save the requested file through the browser interface.
+No patient-specific assessment or management plan can be provided without the chart results.

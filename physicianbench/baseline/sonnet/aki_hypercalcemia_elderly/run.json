@@ -2,24 +2,24 @@
   "at": 1688346600000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "aki_hypercalcemia_elderly",
   "arm": "baseline",
   "model_key": "sonnet",
   "model": "sonnet",
-  "branch": "pb-v3-gui-sonnet-3df79b6f-at1688346600000",
-  "started": "2026-12-17T23:49:56.190Z",
-  "auth_mode": "subscription",
+  "branch": "pb-v3-gui-sonnet-415d06ec-at1688346600000",
+  "started": "2026-12-18T00:25:57.497Z",
+  "auth_mode": "api",
   "exit": 0,
-  "turns": 7,
-  "cost_usd": 0.0366547,
+  "turns": 41,
+  "cost_usd": 0.3793428999999999,
   "usage": {
-    "input_tokens": 14,
-    "cache_creation_input_tokens": 5024,
-    "cache_read_input_tokens": 63507,
-    "output_tokens": 1018,
+    "input_tokens": 68,
+    "cache_creation_input_tokens": 72279,
+    "cache_read_input_tokens": 1168494,
+    "output_tokens": 8166,
     "output_tokens_details": {
-      "thinking_tokens": 67
+      "thinking_tokens": 740
     },
     "server_tool_use": {
       "web_search_requests": 0,
@@ -27,19 +27,19 @@
     },
     "service_tier": "standard",
     "cache_creation": {
-      "ephemeral_1h_input_tokens": 5024,
-      "ephemeral_5m_input_tokens": 0
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 72279
     },
     "inference_geo": "global",
     "iterations": [
       {
         "input_tokens": 2,
-        "output_tokens": 497,
-        "cache_read_input_tokens": 10241,
-        "cache_creation_input_tokens": 427,
+        "output_tokens": 2705,
+        "cache_read_input_tokens": 75957,
+        "cache_creation_input_tokens": 1966,
         "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 427
+          "ephemeral_5m_input_tokens": 1966,
+          "ephemeral_1h_input_tokens": 0
         },
         "type": "message"
       }
@@ -49,6 +49,6 @@
   },
   "model_id": "claude-sonnet-5-5",
   "stop": "final",
-  "finished": "2026-12-17T23:50:09.433Z",
-  "seconds": 13
+  "finished": "2026-12-18T00:27:47.823Z",
+  "seconds": 110
 }

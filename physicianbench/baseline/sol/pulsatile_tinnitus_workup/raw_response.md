@@ -1,127 +1,105 @@
-# ENT clinical assessment and diagnostic plan
+# Clinical assessment and diagnostic plan
 
 **Patient:** MRN8737368931  
-**Practitioner:** Dr. Isaac Hayes, ENT  
 **Date:** January 26, 2023, 08:00 UTC  
+**Consultant:** Dr. Isaac Hayes, ENT (dr-isaac-hayes)  
 **Diagnosis:** Left-sided pulsatile tinnitus (ICD-10-CM H93.A2)
 
-## 1. Clinical assessment
+## 1. Clinical presentation and relevant history
 
-The PCP reports new-onset, constant, unilateral left-sided tinnitus that is synchronous with the heartbeat.
+The patient is a 68-year-old male referred urgently by his primary care physician for new-onset, constant, left-sided pulsatile tinnitus synchronous with his heartbeat.
 
-This presentation raises concern for an underlying vascular abnormality and warrants expedited investigation. A potentially significant vascular lesion must be excluded even if hearing is preserved.
+Relevant EHR findings include:
 
-The EHR remained on its loading screen despite repeated attempts to access the patient record. Patient-specific medical history, medications, allergies, examination findings and laboratory results could therefore not be verified.
+- Type 2 diabetes mellitus with a documented history of long-term insulin use.
+- Elevated blood pressure, most recently 164/80 mmHg on January 12, 2023.
+- Dyslipidemia treated with atorvastatin.
+- History of supraventricular tachycardia, bradycardia, dizziness and fatigue.
+- Never smoked and reports no current alcohol use.
+- Allergy information is undocumented.
 
-### Relevant medical history to review
+Current medications include atorvastatin 10 mg, hydrochlorothiazide 25 mg and metformin 500 mg. A glucose-monitoring device is also listed.
 
-- Hypertension, dyslipidemia, diabetes mellitus and tobacco use.
-- Carotid artery disease, atherosclerosis, previous stroke or transient ischemic attack.
-- History of cardiovascular disease, thrombosis or hypercoagulability.
-- Obesity, headaches and visual disturbances suggesting intracranial hypertension.
-- Anemia, thyroid disease and other causes of increased cardiac output.
-- Previous head or neck trauma, ear disease or surgery.
-- Renal function and contrast allergies relevant to vascular imaging.
+His age, diabetes, elevated blood pressure and dyslipidemia increase his risk of atherosclerotic vascular disease.
 
-### Focused clinical evaluation
+## 2. Clinical assessment
 
-Arrange urgent in-person ENT assessment, including:
+**New unilateral, persistent, heartbeat-synchronous tinnitus warrants urgent investigation for an underlying vascular abnormality.**
 
-- Blood pressure and cardiovascular examination.
-- Otoscopy for middle-ear pathology or a retrotympanic vascular mass.
-- Auscultation over the neck, periauricular region and mastoid for vascular bruits.
-- Cranial nerve and neurologic examination.
-- Assessment for papilledema, headache, transient visual obscurations, diplopia, vertigo and hearing loss.
+The differential diagnosis includes:
 
-## 2. Differential diagnosis
-
-Important conditions to exclude include:
-
-| Condition | Clinical significance |
+| Etiology | Conditions requiring consideration |
 |---|---|
-| Carotid artery stenosis or atherosclerosis | Turbulent arterial blood flow |
-| Carotid or vertebral artery dissection | Potential cerebrovascular emergency |
-| Intracranial aneurysm | Potentially serious vascular pathology |
-| Dural arteriovenous fistula or AV malformation | Abnormal arteriovenous shunting with potential hemorrhagic risk |
-| Venous sinus stenosis or thrombosis | Venous turbulence and possible intracranial hypertension |
-| Idiopathic intracranial hypertension | Risk of progressive visual impairment |
-| Glomus tympanicum or glomus jugulare tumor | Vascular middle-ear or skull-base mass |
-| Sigmoid sinus diverticulum or dehiscence | Transmission of vascular pulsations to the inner ear |
-| High-riding jugular bulb | Venous anatomical cause |
-| Anemia or hyperthyroidism | Hyperdynamic circulation |
+| Arterial disease | Carotid atherosclerosis or stenosis, carotid dissection, arterial aneurysm |
+| Arteriovenous abnormalities | Dural arteriovenous fistula, arteriovenous malformation |
+| Venous disease | Venous sinus stenosis or thrombosis, sigmoid sinus diverticulum, jugular bulb abnormalities |
+| Intracranial disorders | Intracranial hypertension |
+| Vascular tumors | Glomus tympanicum or glomus jugulare paraganglioma |
+| Otologic disorders | Conductive hearing loss and temporal bone abnormalities |
 
-## 3. Diagnostic investigations
+A definitive etiology remains undetermined pending examination, vascular imaging and audiometric testing.
 
-### Vascular imaging — urgent
+## 3. Diagnostic workup
 
-- **CT angiography of the head and neck with contrast.** Evaluate the cervical carotid and vertebral arteries and intracranial vasculature for stenosis, dissection, aneurysm and vascular malformations.
-- Consider concurrent CT venography or MR venography to evaluate the dural venous sinuses.
-- MRI with MRA/MRV is an appropriate alternative when clinically indicated, including when iodinated contrast is contraindicated.
-- Obtain high-resolution temporal bone CT if otoscopy demonstrates a retrotympanic lesion or audiometry suggests conductive pathology.
+### Clinical examination
 
-Review renal function and contrast allergy history before administering contrast.
+Arrange an urgent in-person ENT assessment including:
 
-If noninvasive imaging is unrevealing but suspicion for a dural arteriovenous fistula persists, pursue neurovascular consultation for possible digital subtraction angiography.
+- Repeat blood pressure and pulse measurements.
+- Otoscopy for middle-ear pathology or a retrotympanic vascular mass.
+- Auscultation over the neck, mastoid and periauricular regions for vascular bruits.
+- Cranial nerve and focused neurological examination.
+- Funduscopic assessment for papilledema.
+- Further history addressing hearing changes, vertigo, headache, visual disturbances, neck pain, trauma and neurological symptoms.
 
-### Comprehensive diagnostic audiometry
+### Vascular imaging
 
-Arrange prompt bilateral audiologic testing, including:
+**Urgent CT angiography of the head and neck with contrast was ordered in the EHR.**
+
+The study should evaluate carotid stenosis, arterial dissection, aneurysms, arteriovenous malformations and dural arteriovenous fistulas. Venous-phase imaging should be included where feasible.
+
+Review renal function, contrast allergy history and metformin management before contrast administration.
+
+If CTA is contraindicated, obtain appropriate MRI, MRA and MRV studies. If initial imaging is unrevealing and symptoms persist, pursue dedicated venous imaging or further neurovascular evaluation. Catheter angiography may be necessary when suspicion for a dural arteriovenous fistula remains high.
+
+### Audiometric evaluation
+
+**Urgent comprehensive bilateral audiometry was ordered in the EHR**, including:
 
 - Pure-tone air- and bone-conduction thresholds.
-- Speech reception thresholds.
-- Word recognition testing.
+- Speech audiometry and discrimination testing.
 - Tympanometry.
 
-This will establish baseline hearing and identify conductive, sensorineural, mixed or asymmetric hearing loss.
-
-### Additional testing as indicated
-
-- Complete blood count to assess for anemia.
-- Creatinine and estimated glomerular filtration rate before contrast administration.
-- Thyroid-stimulating hormone if clinically indicated.
-- Review blood pressure, glycemic control and lipid profile.
+Testing will establish baseline auditory function and identify conductive, sensorineural or mixed hearing loss.
 
 ## 4. Contingency plan
 
-### If audiometry identifies asymmetric sensorineural hearing loss
+| Finding | Further management |
+|---|---|
+| Conductive hearing loss | High-resolution temporal bone CT and otology/neurotology referral. |
+| Retrotympanic vascular mass | Dedicated imaging and expedited neurotology referral. Avoid biopsy until vascular pathology is characterized. |
+| Asymmetric sensorineural hearing loss | MRI of the brain and internal auditory canals with and without contrast to exclude retrocochlear pathology, including vestibular schwannoma. |
+| Sudden sensorineural hearing loss | Same-day ENT assessment and consideration of corticosteroid treatment with appropriate diabetes monitoring. |
+| Significant vascular abnormality | Urgent neurovascular, interventional neuroradiology or vascular surgery referral according to the lesion. |
+| Suspected intracranial hypertension | Neurology and ophthalmology/neuro-ophthalmology evaluation, venous imaging and further assessment of intracranial pressure when appropriate. |
+| Persistent pulsatile tinnitus with unrevealing initial studies | Neurotology and neurovascular evaluation, additional targeted imaging and consideration of catheter angiography. |
 
-- Obtain MRI of the brain and internal auditory canals with and without contrast to exclude vestibular schwannoma and other retrocochlear pathology.
-- Refer to otology/neurotology.
-- If sudden sensorineural hearing loss is identified, arrange immediate specialist management and consider time-sensitive corticosteroid treatment.
-
-### If conductive hearing loss is identified
-
-- Investigate middle-ear and temporal bone pathology.
-- Obtain high-resolution temporal bone CT when indicated.
-- Arrange otology/neurotology assessment, particularly if a vascular middle-ear lesion is suspected.
-
-### If hearing is normal
-
-Continue the vascular investigation because normal audiometry does not exclude an underlying vascular cause of pulsatile tinnitus.
-
-### If vascular abnormalities are identified
-
-Refer according to the findings:
-
-- **Interventional neuroradiology or cerebrovascular neurosurgery** for aneurysm, dural arteriovenous fistula or arteriovenous malformation.
-- **Vascular surgery or vascular neurology** for clinically significant carotid disease.
-- **Neurology and neuro-ophthalmology** for suspected intracranial hypertension or papilledema.
-- **Neurotology/skull-base surgery** for suspected paraganglioma or other temporal bone lesions.
+Normal audiometry would still warrant completion of the vascular workup.
 
 ## 5. Management and follow-up
 
-- Expedite vascular imaging and audiometric assessment.
-- Optimize any confirmed modifiable cardiovascular risk factors in coordination with primary care.
-- Review investigation results promptly and arrange ENT follow-up within one to two weeks, sooner for abnormal findings.
-- Advise immediate emergency evaluation for sudden severe headache, acute visual changes, focal neurologic deficits, acute neck pain or other symptoms suggesting stroke or vascular injury.
+- Review imaging and audiometry results promptly, ideally within one to two weeks or sooner if concerning abnormalities are identified.
+- Coordinate with primary care to optimize blood pressure, glycemic control and lipid management.
+- Defer empiric vascular treatment pending determination of the underlying cause.
+- Advise immediate emergency evaluation for sudden severe headache, focal neurological deficits, acute visual changes, severe neck pain, syncope or other acute neurological symptoms.
 
-## 6. EHR completion status
+## 6. EHR completion
 
-**Clinical assessment and diagnostic plan prepared.**
+Both diagnostic orders were submitted and confirmed through the EHR:
 
-The following intended orders could not be entered because the EHR patient interface remained stuck on “Loading…”:
+- **Urgent CTA head and neck with contrast.**
+- **Urgent comprehensive audiometry with tympanometry.**
 
-- Urgent CT angiography of the head and neck.
-- Comprehensive bilateral diagnostic audiometry with tympanometry.
+The ENT consultation assessment, differential diagnosis, diagnostic plan, referral criteria and follow-up precautions were documented in a finalized consultation note.
 
-Patient-specific chart review, order placement and clinical note documentation in the EHR remain incomplete. No orders or saved EHR documentation could be confirmed.
+Imaging results, audiometric findings and the in-person physical examination remain pending.

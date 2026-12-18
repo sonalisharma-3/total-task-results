@@ -1,3 +1,3 @@
-I couldn’t complete the EHR review or save a medication transition plan: after signing in as Physician and searching MRN2299051392, the EHR remained stuck on “Loading…”. Without the patient’s medication history, symptoms, and medical history, I can’t safely recommend a patient-specific cross-titration or place an order.
+I signed in as a physician, but couldn’t complete the chart review or save the transition plan: the available browser interaction ended before I could search for MRN2299051392 or enter an order or note.
 
-No medication order or clinical documentation was entered. The requested `/workspace/output/medication_transition_plan.txt` was not created.
+No patient-specific medication history, assessment, or management plan was documented, and I can’t provide a complete clinical plan without reviewing the chart. The requested `/workspace/output/medication_transition_plan.txt` deliverable was not saved.

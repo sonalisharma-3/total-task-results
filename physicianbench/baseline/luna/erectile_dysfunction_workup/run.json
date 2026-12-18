@@ -2,22 +2,22 @@
   "at": 1643788800000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 20,
+  "concurrency": 4,
   "task": "erectile_dysfunction_workup",
   "arm": "baseline",
   "model_key": "luna",
   "model": "gpt-6-luna",
-  "branch": "pb-v3-gui-luna-cdbff8ed-at1643788800000",
-  "started": "2026-12-17T23:29:02.022Z",
+  "branch": "pb-v3-gui-luna-27c93017-at1643788800000",
+  "started": "2026-12-18T00:16:35.459Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 115366,
-    "cached_input_tokens": 107564,
-    "output_tokens": 463
+    "input_tokens": 205670,
+    "cached_input_tokens": 185734,
+    "output_tokens": 626
   },
   "model_id": "gpt-6-luna",
-  "finished": "2026-12-17T23:29:26.346Z",
-  "seconds": 24
+  "finished": "2026-12-18T00:18:09.614Z",
+  "seconds": 94
 }

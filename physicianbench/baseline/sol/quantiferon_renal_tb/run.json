@@ -2,22 +2,22 @@
   "at": 1636478100000,
   "limits": null,
   "minutes": 30,
-  "concurrency": 14,
+  "concurrency": 10,
   "task": "quantiferon_renal_tb",
   "arm": "baseline",
   "model_key": "sol",
   "model": "gpt-6.2-sol",
-  "branch": "pb-v3-gui-sol-af652ac4-at1636478100000",
-  "started": "2026-12-17T23:56:17.851Z",
+  "branch": "pb-v3-gui-sol-03d4376f-at1636478100000",
+  "started": "2026-12-18T00:25:57.454Z",
   "auth_mode": "chatgpt",
   "exit": 0,
   "turns": 1,
   "usage": {
-    "input_tokens": 291346,
-    "cached_input_tokens": 273379,
-    "output_tokens": 1981
+    "input_tokens": 1986154,
+    "cached_input_tokens": 1929197,
+    "output_tokens": 5914
   },
   "model_id": "gpt-6.2-sol",
-  "finished": "2026-12-17T23:58:44.465Z",
-  "seconds": 147
+  "finished": "2026-12-18T00:29:16.168Z",
+  "seconds": 199
 }

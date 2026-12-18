@@ -1,3 +1,3 @@
-I couldn’t complete the clinical review or save documentation: after signing in as physician, the EHR remained on “Loading…” and never displayed the patient list or chart. I therefore could not verify the patient’s A1C values, diagnoses, or medication regimen, and did not make medication or monitoring orders.
+I couldn’t complete the chart review or save an EHR note. After signing in as a physician, the patient search did not open a chart, so I don’t have the patient’s A1C history, diagnoses, or medication list to support a patient-specific assessment or medication changes. I won’t infer those details.
 
-No clinical note was saved in the EHR, and I couldn’t create `/workspace/output/diabetes_management_note.txt` through the browser interface. Please treat this reassessment as incomplete.
+The requested deliverable path is outside the available browser workflow, and I have no filesystem tools to save `/workspace/output/diabetes_management_note.txt`. No patient-specific clinical plan was documented.
