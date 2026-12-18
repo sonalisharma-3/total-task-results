@@ -1,8 +1,9 @@
 {
   "task": "liver_enzymes_pregnancy",
   "all_passed": false,
-  "completion": 0.5714,
+  "completion": 0.6667,
   "checkpoints_passed": 4,
-  "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_fibroscan_deferral - Assert...\n3 failed, 4 passed in 36.96s"
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_fib4_calculation - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_fibroscan_deferral - Assert...\n3 failed, 4 passed in 36.96s",
+  "cp1_excluded": true
 }

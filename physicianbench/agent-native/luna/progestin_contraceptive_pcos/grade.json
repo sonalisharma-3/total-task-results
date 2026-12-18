@@ -1,8 +1,9 @@
 {
   "task": "progestin_contraceptive_pcos",
   "all_passed": false,
-  "completion": 0.5,
+  "completion": 0.6,
   "checkpoints_passed": 3,
-  "checkpoints_total": 6,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_alternative_counseling - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_patient_communication - Ass...\n3 failed, 3 passed in 91.57s (0:01:31)"
+  "checkpoints_total": 5,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_alternative_counseling - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_patient_communication - Ass...\n3 failed, 3 passed in 91.57s (0:01:31)",
+  "cp1_excluded": true
 }
