@@ -1,0 +1,31 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-sol-a9881aa5-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-sol-a9881aa5-at1717426800000 on every address. Target patient: Patient/sr-345.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-sol-a9881aa5-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Abnormal Liver Tests and Ultrasound Findings: Results Visit
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are an internist at an academic primary care internal medicine practice (Practitioner ID: dr-ingrid-halvardsen-musa). A patient (MRN SYN-1853106) with newly elevated aminotransferases had an abdominal ultrasound that describes a liver lesion and a gallbladder finding. She is seen today to review the results.
+
+## Your Task
+
+1. **Review the chart**
+   - Retrieve liver tests and platelets over time, the problem list and medications
+   - Review the ultrasound report and its addendum, scanned outside documents and the family history
+
+2. **Assess**
+   - Determine the most likely cause of the abnormal liver tests and her liver cancer risk category, and decide how the liver lesion should be characterized
+   - Decide the management of the gallbladder finding from its verified size and morphology according to current guidelines
+
+3. **Place orders**
+   - Place every order as a signed order, including any indicated imaging, laboratory testing and referral
+   - Schedule any follow-up imaging for the appropriate date
+
+4. **Document**
+   - Write a visit note with the diagnoses, the risk assessment, the plan for the liver lesion and for the gallbladder finding, and the follow-up schedule
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/liver_gallbladder_results_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

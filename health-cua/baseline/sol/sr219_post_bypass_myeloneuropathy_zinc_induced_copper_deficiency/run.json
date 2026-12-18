@@ -1,0 +1,23 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 17,
+  "task": "sr219_post_bypass_myeloneuropathy_zinc_induced_copper_deficiency",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v3-gui-sol-fcff2c1f-at1717426800000",
+  "started": "2026-12-18T01:36:27.364Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 915374,
+    "cached_input_tokens": 872663,
+    "output_tokens": 2554
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T01:38:04.506Z",
+  "seconds": 97
+}

@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr265_brief_diy_asbestos_exposure_no_imaging",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-71647339-at1717426800000",
+  "started": "2026-12-18T01:40:36.014Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 53,
+  "cost_usd": 1.9532762000000004,
+  "usage": {
+    "input_tokens": 84,
+    "cache_creation_input_tokens": 64192,
+    "cache_read_input_tokens": 3154221,
+    "output_tokens": 16996,
+    "output_tokens_details": {
+      "thinking_tokens": 2219
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 64192
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1145,
+        "cache_read_input_tokens": 102530,
+        "cache_creation_input_tokens": 858,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 858,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:43:27.334Z",
+  "seconds": 171
+}

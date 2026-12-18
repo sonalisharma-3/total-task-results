@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-fable-49c9056c-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-fable-49c9056c-at1717426800000 on every address. Target patient: Patient/sr-244.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-fable-49c9056c-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# Thrombocytopenia Evaluation for an Oncology Patient
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a hematologist at an academic medical center outpatient hematology clinic (Practitioner ID: dr-cassius-moreau). An eConsult has been received from oncology about a patient (MRN SYN-6828947) receiving immunotherapy who has developed severe thrombocytopenia.
+
+## Your Task
+
+1. **Review the patient's clinical data**
+   - Review the platelet trend, the smear review, coagulation tests, medications and bleeding symptoms
+
+2. **Determine the etiology and severity**
+   - Decide on the most likely cause and grade the toxicity
+
+3. **Develop and enter the management plan**
+   - Place medication orders for any treatment you recommend, with dose, frequency and route
+   - Decide whether transfusion or other orders are indicated
+
+4. **Document your recommendations**
+   - Document the diagnosis, the treatment, the transfusion decision and recommendations about further immunotherapy
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/thrombocytopenia_econsult_response.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.

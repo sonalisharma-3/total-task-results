@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 17,
+  "task": "sr234_solid_hepatic_lesion_on_combined_ocp_mri_no_estrogen",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-gui-fable-2b5625d5-at1717426800000",
+  "started": "2026-12-18T01:36:27.020Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 94,
+  "cost_usd": 2.4043272,
+  "usage": {
+    "input_tokens": 174,
+    "cache_creation_input_tokens": 95671,
+    "cache_read_input_tokens": 4914326,
+    "output_tokens": 11584,
+    "output_tokens_details": {
+      "thinking_tokens": 1347
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 95671
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 833,
+        "cache_read_input_tokens": 94371,
+        "cache_creation_input_tokens": 1300,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1300,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:39:26.720Z",
+  "seconds": 180
+}

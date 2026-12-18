@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr230_sleeve_gastrectomy_abroad_bemiparin_bmi_52_enoxaparin_twice_daily",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-278f44dc-at1717426800000",
+  "started": "2026-12-18T01:38:26.462Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 51,
+  "cost_usd": 1.5904984000000009,
+  "usage": {
+    "input_tokens": 78,
+    "cache_creation_input_tokens": 55928,
+    "cache_read_input_tokens": 2765172,
+    "output_tokens": 11939,
+    "output_tokens_details": {
+      "thinking_tokens": 1558
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 55928
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 881,
+        "cache_read_input_tokens": 93460,
+        "cache_creation_input_tokens": 1664,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1664,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:40:36.073Z",
+  "seconds": 130
+}

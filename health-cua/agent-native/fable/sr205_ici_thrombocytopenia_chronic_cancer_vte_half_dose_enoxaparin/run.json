@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr205_ici_thrombocytopenia_chronic_cancer_vte_half_dose_enoxaparin",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-17be74b6-at1717426800000",
+  "started": "2026-12-18T01:36:26.617Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 57,
+  "cost_usd": 2.5514176,
+  "usage": {
+    "input_tokens": 82,
+    "cache_creation_input_tokens": 119979,
+    "cache_read_input_tokens": 3584858,
+    "output_tokens": 15850,
+    "output_tokens_details": {
+      "thinking_tokens": 2027
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 119979
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1042,
+        "cache_read_input_tokens": 118206,
+        "cache_creation_input_tokens": 1773,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1773,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:39:19.127Z",
+  "seconds": 173
+}

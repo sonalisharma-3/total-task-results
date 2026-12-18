@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr232_desiccated_thyroid_t3_excess_new_af_levothyroxine_conversion",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-ea5f4f02-at1717426800000",
+  "started": "2026-12-18T01:38:30.349Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 65,
+  "cost_usd": 2.0591716,
+  "usage": {
+    "input_tokens": 92,
+    "cache_creation_input_tokens": 72882,
+    "cache_read_input_tokens": 3716078,
+    "output_tokens": 14660,
+    "output_tokens_details": {
+      "thinking_tokens": 1344
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 72882
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1090,
+        "cache_read_input_tokens": 109411,
+        "cache_creation_input_tokens": 2667,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 2667,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:41:06.997Z",
+  "seconds": 157
+}

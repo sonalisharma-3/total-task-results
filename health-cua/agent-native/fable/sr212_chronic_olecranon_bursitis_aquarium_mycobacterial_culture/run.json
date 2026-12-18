@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr212_chronic_olecranon_bursitis_aquarium_mycobacterial_culture",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-a18435dc-at1717426800000",
+  "started": "2026-12-18T01:36:27.018Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 55,
+  "cost_usd": 2.3620896,
+  "usage": {
+    "input_tokens": 58,
+    "cache_creation_input_tokens": 118776,
+    "cache_read_input_tokens": 2371528,
+    "output_tokens": 17489,
+    "output_tokens_details": {
+      "thinking_tokens": 2348
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 118776
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1425,
+        "cache_read_input_tokens": 115120,
+        "cache_creation_input_tokens": 3656,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 3656,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:39:27.091Z",
+  "seconds": 180
+}

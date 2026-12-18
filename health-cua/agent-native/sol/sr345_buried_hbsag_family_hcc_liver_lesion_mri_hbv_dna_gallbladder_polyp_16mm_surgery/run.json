@@ -1,0 +1,23 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr345_buried_hbsag_family_hcc_liver_lesion_mri_hbv_dna_gallbladder_polyp_16mm_surgery",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "hcua-v3-an-sol-a9881aa5-at1717426800000",
+  "started": "2026-12-18T01:40:41.484Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 682919,
+    "cached_input_tokens": 642156,
+    "output_tokens": 3157
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T01:42:04.918Z",
+  "seconds": 83
+}

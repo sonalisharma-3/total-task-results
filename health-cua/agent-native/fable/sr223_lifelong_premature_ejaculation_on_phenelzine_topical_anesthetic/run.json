@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr223_lifelong_premature_ejaculation_on_phenelzine_topical_anesthetic",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-815b9dd6-at1717426800000",
+  "started": "2026-12-18T01:36:28.006Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 54,
+  "cost_usd": 1.7649684,
+  "usage": {
+    "input_tokens": 80,
+    "cache_creation_input_tokens": 70046,
+    "cache_read_input_tokens": 3222942,
+    "output_tokens": 10482,
+    "output_tokens_details": {
+      "thinking_tokens": 973
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 70046
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 985,
+        "cache_read_input_tokens": 106622,
+        "cache_creation_input_tokens": 2620,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 2620,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:38:26.045Z",
+  "seconds": 118
+}

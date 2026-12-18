@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr204_autophony_supranormal_bone_conduction_canal_dehiscence_ct_no_stapes_surgery",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-c94b9432-at1717426800000",
+  "started": "2026-12-18T01:36:26.563Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 45,
+  "cost_usd": 1.5937830000000002,
+  "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 86702,
+    "cache_read_input_tokens": 1960335,
+    "output_tokens": 8355,
+    "output_tokens_details": {
+      "thinking_tokens": 707
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 86702
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 861,
+        "cache_read_input_tokens": 85699,
+        "cache_creation_input_tokens": 1003,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1003,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:38:45.619Z",
+  "seconds": 139
+}

@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr244_nivolumab_immune_thrombocytopenia_prednisone_no_platelet_transfusion",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-49c9056c-at1717426800000",
+  "started": "2026-12-18T01:39:21.340Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 55,
+  "cost_usd": 1.72034,
+  "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 65621,
+    "cache_read_input_tokens": 2858090,
+    "output_tokens": 12298,
+    "output_tokens_details": {
+      "thinking_tokens": 2048
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 65621
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 973,
+        "cache_read_input_tokens": 101579,
+        "cache_creation_input_tokens": 3238,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 3238,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:41:32.539Z",
+  "seconds": 131
+}

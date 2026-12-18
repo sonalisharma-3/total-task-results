@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr249_diverticular_bleed_resolved_af_resume_full_dose_apixaban",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-9cc04219-at1717426800000",
+  "started": "2026-12-18T01:39:32.099Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 47,
+  "cost_usd": 1.3934356,
+  "usage": {
+    "input_tokens": 60,
+    "cache_creation_input_tokens": 55665,
+    "cache_read_input_tokens": 2130328,
+    "output_tokens": 10256,
+    "output_tokens_details": {
+      "thinking_tokens": 1122
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 55665
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 965,
+        "cache_read_input_tokens": 92969,
+        "cache_creation_input_tokens": 1892,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1892,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:41:17.843Z",
+  "seconds": 106
+}

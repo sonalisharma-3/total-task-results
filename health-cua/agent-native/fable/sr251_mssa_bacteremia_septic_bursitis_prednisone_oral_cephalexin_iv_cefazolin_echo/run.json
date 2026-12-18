@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "sr251_mssa_bacteremia_septic_bursitis_prednisone_oral_cephalexin_iv_cefazolin_echo",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-an-fable-f8ae882a-at1717426800000",
+  "started": "2026-12-18T01:39:54.907Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 57,
+  "cost_usd": 1.6994414000000002,
+  "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 68645,
+    "cache_read_input_tokens": 2560917,
+    "output_tokens": 12507,
+    "output_tokens_details": {
+      "thinking_tokens": 1456
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 68645
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 803,
+        "cache_read_input_tokens": 102841,
+        "cache_creation_input_tokens": 5000,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 5000,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:42:11.150Z",
+  "seconds": 136
+}

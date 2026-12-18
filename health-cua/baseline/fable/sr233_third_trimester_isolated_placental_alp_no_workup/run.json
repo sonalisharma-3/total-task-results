@@ -1,0 +1,54 @@
+{
+  "at": 1717426800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 17,
+  "task": "sr233_third_trimester_isolated_placental_alp_no_workup",
+  "arm": "baseline",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "hcua-v3-gui-fable-35f80e00-at1717426800000",
+  "started": "2026-12-18T01:36:26.962Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 52,
+  "cost_usd": 1.0754536000000001,
+  "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 62865,
+    "cache_read_input_tokens": 909378,
+    "output_tokens": 6612,
+    "output_tokens_details": {
+      "thinking_tokens": 372
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 62865
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 676,
+        "cache_read_input_tokens": 61381,
+        "cache_creation_input_tokens": 1484,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1484,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:37:47.320Z",
+  "seconds": 80
+}

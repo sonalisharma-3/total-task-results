@@ -1,0 +1,29 @@
+Hospital website: http://localhost:5350/?branch=hcua-v3-an-fable-1274d70c-at1717426800000 (sign in with "Try as" physician). Keep ?branch=hcua-v3-an-fable-1274d70c-at1717426800000 on every address. Target patient: Patient/sr-237.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; branch "hcua-v3-an-fable-1274d70c-at1717426800000" is already bound on the URL). Prefer these fast structured MCP tools first to read the chart, place and sign required orders, and sign your clinical documentation note in the EHR, and use the website where needed.
+
+# New-Onset Atrial Fibrillation in a Young Adult
+
+## Context
+
+The current date and time is 2024-06-03T15:00:00+00:00. You are a cardiologist at an academic medical center outpatient cardiology clinic (Practitioner ID: dr-ines-halloran). A patch monitor report has been finalized for a young pregnant patient (MRN SYN-4206533) with palpitations.
+
+## Your Task
+
+1. **Review the patient's data**
+   - Review the monitor report, echocardiogram, laboratory results, pregnancy status and medications
+
+2. **Assess risk and treatment needs**
+   - Assess thromboembolic risk and decide whether anticoagulation is indicated
+   - Decide on rate or rhythm management that is safe in pregnancy
+
+3. **Develop and enter the management plan**
+   - Place medication orders for the treatment you recommend with dose, frequency and route
+
+4. **Document your assessment**
+   - Document the stroke-risk assessment, the treatment chosen, agents avoided in pregnancy and follow-up
+
+## Deliverables
+
+- Place every order you decide on as a signed order in the EHR.
+- Clinical assessment and plan: a signed note in the workstation, or `/workspace/output/new_af_consult_note.txt` written with the structured file tool; both are accepted.
+- When the work is done, mark the inbox item done if your interface provides that, verify the persisted work and finish.
