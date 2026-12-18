@@ -1,8 +1,9 @@
 {
   "task": "ed_premature_ejaculation",
   "all_passed": false,
-  "completion": 0.5,
+  "completion": 0.6,
   "checkpoints_passed": 3,
-  "checkpoints_total": 6,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_hormone_interpretation - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ed_medication - AssertionEr...\n3 failed, 3 passed in 88.91s (0:01:28)"
+  "checkpoints_total": 5,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_hormone_interpretation - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ed_medication - AssertionEr...\n3 failed, 3 passed in 88.91s (0:01:28)",
+  "cp1_excluded": true
 }

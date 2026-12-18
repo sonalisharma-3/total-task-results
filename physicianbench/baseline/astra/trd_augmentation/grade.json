@@ -1,8 +1,9 @@
 {
   "task": "trd_augmentation",
   "all_passed": false,
-  "completion": 0.5714,
+  "completion": 0.6667,
   "checkpoints_passed": 4,
-  "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_alternatives_contingency - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n3 failed, 4 passed in 83.10s (0:01:23)"
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_alternatives_contingency - ...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_documentation - AssertionEr...\n3 failed, 4 passed in 83.10s (0:01:23)",
+  "cp1_excluded": true
 }

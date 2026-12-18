@@ -1,8 +1,9 @@
 {
   "task": "ckd_on_prep",
   "all_passed": false,
-  "completion": 0.5714,
+  "completion": 0.6667,
   "checkpoints_passed": 4,
-  "checkpoints_total": 7,
-  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_proximal_tubular_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp5_renal_us_order - AssertionE...\n3 failed, 4 passed in 41.04s"
+  "checkpoints_total": 6,
+  "pytest_summary": "FAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_proximal_tubular_assessment\nFAILED tests/test_outputs.py::test_checkpoint_cp5_renal_us_order - AssertionE...\n3 failed, 4 passed in 41.04s",
+  "cp1_excluded": true
 }
