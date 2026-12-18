@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_risk_assessment": "PASSED",
+    "test_checkpoint_cp3_occupational_history": "PASSED",
+    "test_checkpoint_cp4_environmental_referral": "FAILED",
+    "test_checkpoint_cp5_imaging_followup": "FAILED",
+    "test_checkpoint_cp6_optional_testing": "FAILED",
+    "test_checkpoint_cp7_contingency_plan": "FAILED",
+    "test_checkpoint_cp8_documentation": "PASSED"
+  },
+  "task": "asbestos_exposure",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_environmental_referral - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_imaging_followup - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_optional_testing - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_contingency_plan - Assertio...\n==================== 5 failed, 3 passed in 97.66s (0:01:37) ===================="
+}

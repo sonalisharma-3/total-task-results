@@ -32,12 +32,12 @@
 
 | Model | Agent Health Record (Comp %) | Baseline GUI (Comp %) | Δ vs GUI | Strict Pass (AHR vs GUI) | Avg Sec Passed (AHR vs GUI) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | **76.8%** | 76.4% | **+0.4 pp** | 34.4% vs 29.6% | 194s vs 310s |
-| Claude Sonnet | **68.9%** | 62.9% | **+6.0 pp** | 20.0% vs 12.1% | 56s vs 135s |
-| Claude Fable 5.2 | 81.9% | **82.5%** | -0.6 pp | 41.8% vs 44.0% | 186s vs 244s |
-| GPT 6.2 Astra | **64.8%** | 60.0% | **+4.9 pp** | 10.4% vs 8.2% | 83s vs 142s |
-| GPT 6.2 Sol | **62.8%** | 54.6% | **+8.3 pp** | 13.4% vs 14.6% | 142s vs 169s |
-| GPT 6 Luna | **53.9%** | 18.7% | **+35.2 pp** | 11.5% vs 1.0% | 197s vs 77s |
-| Gemini 4 Neon | **78.5%** | 45.5% | **+33.1 pp** | 34.7% vs 2.0% | 361s vs 567s |
-| Gemini 4 Carbon | **77.8%** | 28.3% | **+49.6 pp** | 27.1% vs 0.0% | 552s vs 635s |
+| Claude Opus 5.5 | 76.0% | **76.2%** | -0.3 pp | 34.0% vs 30.0% | 192s vs 309s |
+| Claude Sonnet | **64.9%** | 62.9% | **+2.0 pp** | 17.0% vs 12.0% | 57s vs 135s |
+| Claude Fable 5.2 | 80.6% | **82.5%** | -1.9 pp | 39.0% vs 44.0% | 187s vs 244s |
+| GPT 6.2 Astra | **64.0%** | 59.3% | **+4.7 pp** | 10.0% vs 8.0% | 83s vs 142s |
+| GPT 6.2 Sol | **62.8%** | 54.7% | **+8.1 pp** | 13.0% vs 14.0% | 142s vs 169s |
+| GPT 6 Luna | **52.3%** | 18.7% | **+33.6 pp** | 11.0% vs 1.0% | 197s vs 77s |
+| Gemini 4 Neon | **78.3%** | 45.5% | **+32.8 pp** | 34.0% vs 2.0% | 361s vs 567s |
+| Gemini 4 Carbon | **71.9%** | 28.3% | **+43.6 pp** | 25.0% vs 0.0% | 561s vs 635s |
 | Gemini 4 Hydrogen | **75.7%** | 36.7% | **+39.0 pp** | 29.0% vs 0.0% | 283s vs 121s |

@@ -1,0 +1,54 @@
+{
+  "at": 1664780400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "asbestos_exposure",
+  "arm": "agent-native",
+  "model_key": "opus",
+  "model": "opus",
+  "branch": "pb-v3-an-opus-f651b126-at1664780400000",
+  "started": "2026-12-18T01:37:34.558Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 37,
+  "cost_usd": 1.2417112,
+  "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 98809,
+    "cache_read_input_tokens": 2386991,
+    "output_tokens": 13501,
+    "output_tokens_details": {
+      "thinking_tokens": 730
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 98809
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3325,
+        "cache_read_input_tokens": 97310,
+        "cache_creation_input_tokens": 1499,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1499,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-opus-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T01:40:47.172Z",
+  "seconds": 193
+}

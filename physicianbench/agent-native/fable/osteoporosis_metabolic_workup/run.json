@@ -1,0 +1,54 @@
+{
+  "at": 1710261900000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "osteoporosis_metabolic_workup",
+  "arm": "agent-native",
+  "model_key": "fable",
+  "model": "claude-fable-5-2",
+  "branch": "pb-v3-an-fable-284af900-at1710261900000",
+  "started": "2026-12-18T01:39:15.196Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 99,
+  "cost_usd": 4.3424732,
+  "usage": {
+    "input_tokens": 98,
+    "cache_creation_input_tokens": 176039,
+    "cache_read_input_tokens": 7560896,
+    "output_tokens": 26728,
+    "output_tokens_details": {
+      "thinking_tokens": 4759
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 176039
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 4052,
+        "cache_read_input_tokens": 213051,
+        "cache_creation_input_tokens": 2184,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 2184,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-fable-5-2",
+  "stop": "final",
+  "finished": "2026-12-18T01:44:01.190Z",
+  "seconds": 286
+}

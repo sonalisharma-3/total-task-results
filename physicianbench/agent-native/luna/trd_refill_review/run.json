@@ -1,0 +1,23 @@
+{
+  "at": 1708416000000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "trd_refill_review",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v3-an-luna-fd31a495-at1708416000000",
+  "started": "2026-12-18T01:40:26.283Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 105949,
+    "cached_input_tokens": 76808,
+    "output_tokens": 585
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-18T01:40:43.638Z",
+  "seconds": 17
+}

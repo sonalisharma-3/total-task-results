@@ -1,0 +1,23 @@
+{
+  "at": 1703628120000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "nafld_ferritin_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v3-an-sol-0a2e9294-at1703628120000",
+  "started": "2026-12-18T01:39:50.878Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 590118,
+    "cached_input_tokens": 541260,
+    "output_tokens": 5797
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T01:42:05.089Z",
+  "seconds": 134
+}

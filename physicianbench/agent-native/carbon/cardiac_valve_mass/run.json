@@ -1,0 +1,29 @@
+{
+  "at": 1647334800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "cardiac_valve_mass",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v3-an-carbon-907831d4-at1647334800000",
+  "started": "2026-12-18T01:41:45.772Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 40,
+  "usage": {
+    "input_tokens": 5941131,
+    "output_tokens": 15710,
+    "cached_tokens": 4906918,
+    "thoughts_tokens": 15457,
+    "total_tokens": 5972298
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T01:52:58.832Z",
+  "seconds": 673
+}

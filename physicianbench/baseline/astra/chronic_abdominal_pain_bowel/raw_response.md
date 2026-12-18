@@ -1,0 +1,20 @@
+## Gastroenterology assessment and bowel management plan
+
+**October 21, 2023 · MRN6649827836 · 59-year-old woman**
+
+**Constipation-associated pain is the leading explanation for the persistent left lower quadrant pain.** Symptoms began in mid-September and persisted after empiric antibiotics. The chart documents recurrent constipation. A markedly tortuous left colon may contribute to difficult evacuation. IBS with constipation is possible, but the duration and relationship of pain to defecation or changes in stool form are insufficiently documented to establish that diagnosis. The EHR imaging tab contained no reports. The prior abdominal imaging findings therefore remain unverified, and diverticulitis, obstruction, or another structural cause cannot be excluded on the basis of this review.
+
+### Interpretation of the workup
+
+- **Colonoscopy, July 31, 2023.** The endoscopist reached the cecum. Marked left-colon tortuosity required repositioning and manual pressure. Perianal hemorrhoids were present. No mass, stricture, or colitis was described in the visualized mucosa. Residual stool limited detection of lesions, particularly in the right and transverse colon. The Boston preparation scores were 1, 1, and 2, totaling 4. The endoscopist recommended repeat colonoscopy in three years. Given the preparation quality and iron-deficiency anemia, review whether an earlier examination with an extended split preparation is warranted.
+- **EGD, July 31, 2023.** Hemorrhagic erosive antral gastritis could account for iron deficiency but is unlikely to explain focal LLQ pain. The esophagus and examined duodenum appeared normal. Verify the gastric biopsy and *H. pylori* results, duodenal histology for celiac disease, and hemoglobin and ferritin trend.
+- **Medication review.** The EGD plan specified pantoprazole 40 mg twice daily for three months. Omeprazole 20 mg daily also appears active. Confirm which PPI she takes and reassess the dose at the end of the course. Confirm current anticoagulation given prior pulmonary embolism, documented warfarin use, and hemorrhagic gastritis.
+
+### Management
+
+1. **Clarify baseline symptoms and review the prior imaging report.** Ask about spontaneous bowel movements per week, Bristol stool form, straining, incomplete evacuation, and whether pain improves after a bowel movement. Check for bleeding, weight loss, fever, vomiting, or inability to pass gas. Persistent focal tenderness or systemic symptoms warrant examination before escalating laxatives. Further empiric antibiotics are unwarranted on the available evidence.
+2. **Begin OTC polyethylene glycol 3350** if passing gas and free of obstructive symptoms. Dissolve 17 g in 4–8 oz of fluid once daily. If stools remain hard or infrequent after 3–4 days, increase to 17 g twice daily as tolerated. Reduce the dose for loose stools. Aim for one soft, easily passed stool daily. Encourage adequate fluid intake within medical limits, gradual soluble fiber as tolerated, walking, and unhurried toileting after meals.
+3. **Reassess in 2–4 weeks** using a stool and pain diary. Defer prescription therapy during the initial PEG trial. If constipation persists despite regular use, review constipating medications and assess for impaction or an evacuation disorder. Once mechanical obstruction is excluded, consider linaclotide 145 micrograms once daily for chronic idiopathic constipation, or 72 micrograms if tolerability is a concern. Take it at least 30 minutes before breakfast and stop for severe diarrhea.
+4. **If bowel movements normalize but focal pain persists,** arrange an abdominal examination and review the imaging rather than continuing to increase PEG. Reassess colonic, urinary, and pelvic causes. Persistent iron deficiency, bleeding, or weight loss should expedite structural evaluation. Seek urgent assessment for severe or worsening pain, fever, persistent vomiting, distension with inability to pass stool or gas, black or bloody stools, or syncope.
+
+The consultation and OTC regimen were documented and signed in the EHR. No prescription was initiated.

@@ -1,0 +1,29 @@
+{
+  "at": 1644393600000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "chronic_cough_geriatric",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v3-an-neon-7a09ec63-at1644393600000",
+  "started": "2026-12-18T01:40:34.925Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 17,
+  "usage": {
+    "input_tokens": 1576204,
+    "output_tokens": 12447,
+    "cached_tokens": 1442470,
+    "thoughts_tokens": 10684,
+    "total_tokens": 1599335
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-18T01:44:28.294Z",
+  "seconds": 233
+}

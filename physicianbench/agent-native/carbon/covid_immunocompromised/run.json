@@ -1,0 +1,29 @@
+{
+  "at": 1698217080000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "covid_immunocompromised",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v3-an-carbon-0e542e91-at1698217080000",
+  "started": "2026-12-18T01:42:32.448Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 17,
+  "usage": {
+    "input_tokens": 1957640,
+    "output_tokens": 3377,
+    "cached_tokens": 1816054,
+    "thoughts_tokens": 12227,
+    "total_tokens": 1973244
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T01:47:04.634Z",
+  "seconds": 272
+}

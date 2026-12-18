@@ -1,0 +1,23 @@
+{
+  "at": 1665212400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 9,
+  "task": "iron_deficiency_anemia",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v3-gui-sol-c860bc25-at1665212400000",
+  "started": "2026-12-18T01:37:34.864Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1017855,
+    "cached_input_tokens": 954982,
+    "output_tokens": 3952
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T01:39:41.562Z",
+  "seconds": 127
+}

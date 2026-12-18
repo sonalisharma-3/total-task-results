@@ -1,0 +1,29 @@
+{
+  "at": 1700898300000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "ckd_on_prep",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v3-an-carbon-62b9fab9-at1700898300000",
+  "started": "2026-12-18T01:42:25.341Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 45,
+  "usage": {
+    "input_tokens": 6237109,
+    "output_tokens": 16085,
+    "cached_tokens": 5141920,
+    "thoughts_tokens": 16007,
+    "total_tokens": 6269201
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T01:55:48.148Z",
+  "seconds": 803
+}

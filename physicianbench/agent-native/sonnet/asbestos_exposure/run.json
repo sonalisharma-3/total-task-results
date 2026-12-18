@@ -1,0 +1,54 @@
+{
+  "at": 1664780400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "asbestos_exposure",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-an-sonnet-be3a0d9f-at1664780400000",
+  "started": "2026-12-18T01:37:35.090Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 16,
+  "cost_usd": 0.2245465,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 34755,
+    "cache_read_input_tokens": 532530,
+    "output_tokens": 8437,
+    "output_tokens_details": {
+      "thinking_tokens": 191
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 34755
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3922,
+        "cache_read_input_tokens": 70928,
+        "cache_creation_input_tokens": 3023,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 3023,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T01:38:40.354Z",
+  "seconds": 65
+}

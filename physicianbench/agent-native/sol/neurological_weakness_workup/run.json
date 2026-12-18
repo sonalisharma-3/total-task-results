@@ -1,0 +1,23 @@
+{
+  "at": 1639599780000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "neurological_weakness_workup",
+  "arm": "agent-native",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v3-an-sol-b0e4f726-at1639599780000",
+  "started": "2026-12-18T01:39:58.163Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 649707,
+    "cached_input_tokens": 598242,
+    "output_tokens": 5032
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T01:41:53.605Z",
+  "seconds": 115
+}

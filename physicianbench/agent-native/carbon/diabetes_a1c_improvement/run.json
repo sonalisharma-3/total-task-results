@@ -1,0 +1,29 @@
+{
+  "at": 1641628800000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "diabetes_a1c_improvement",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v3-an-carbon-07c7504a-at1641628800000",
+  "started": "2026-12-18T01:42:36.077Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 39,
+  "usage": {
+    "input_tokens": 3649325,
+    "output_tokens": 16555,
+    "cached_tokens": 3141267,
+    "thoughts_tokens": 15767,
+    "total_tokens": 3681647
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T01:51:24.409Z",
+  "seconds": 528
+}

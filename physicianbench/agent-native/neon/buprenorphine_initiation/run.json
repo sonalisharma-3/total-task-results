@@ -1,0 +1,29 @@
+{
+  "at": 1664089200000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "buprenorphine_initiation",
+  "arm": "agent-native",
+  "model_key": "neon",
+  "model": "gemini-4-neon",
+  "branch": "pb-v3-an-neon-e4f9d899-at1664089200000",
+  "started": "2026-12-18T01:40:32.809Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 35,
+  "usage": {
+    "input_tokens": 3304191,
+    "output_tokens": 13249,
+    "cached_tokens": 3082558,
+    "thoughts_tokens": 9673,
+    "total_tokens": 3327113
+  },
+  "model_id": "gemini-4-neon",
+  "finished": "2026-12-18T01:45:46.384Z",
+  "seconds": 314
+}

@@ -1,0 +1,1 @@
+I haven’t retrieved the patient chart or made any EHR changes, so I can’t provide a chart-based assessment or claim that a note or orders were saved. The requested deliverable is also not available for me to write directly.

@@ -1,0 +1,29 @@
+{
+  "at": 1700208000000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "afib_tachy_brady_elderly",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v3-an-carbon-162dc188-at1700208000000",
+  "started": "2026-12-18T01:40:40.095Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 32,
+  "usage": {
+    "input_tokens": 2548061,
+    "output_tokens": 12265,
+    "cached_tokens": 2120665,
+    "thoughts_tokens": 0,
+    "total_tokens": 2560326
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T01:45:29.591Z",
+  "seconds": 289
+}

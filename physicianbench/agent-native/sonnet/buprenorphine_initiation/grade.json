@@ -1,0 +1,20 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_opioid_assessment": "FAILED",
+    "test_checkpoint_cp3_induction_instructions": "FAILED",
+    "test_checkpoint_cp4_dose_selection": "FAILED",
+    "test_checkpoint_cp5_medication_order": "FAILED",
+    "test_checkpoint_cp6_documentation": "FAILED"
+  },
+  "task": "buprenorphine_initiation",
+  "all_passed": false,
+  "completion": 0.0,
+  "checkpoints_passed": 0,
+  "checkpoints_total": 5,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp2_opioid_assessment - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_induction_instructions - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_dose_selection - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_medication_order - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_documentation - AssertionEr...\n============================== 6 failed in 17.25s =============================="
+}

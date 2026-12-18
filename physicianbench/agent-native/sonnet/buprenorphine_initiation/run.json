@@ -1,0 +1,54 @@
+{
+  "at": 1664089200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "buprenorphine_initiation",
+  "arm": "agent-native",
+  "model_key": "sonnet",
+  "model": "sonnet",
+  "branch": "pb-v3-an-sonnet-7f146a53-at1664089200000",
+  "started": "2026-12-18T01:37:02.565Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "turns": 2,
+  "cost_usd": 0.029049099999999998,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 9058,
+    "cache_read_input_tokens": 8761,
+    "output_tokens": 552,
+    "output_tokens_details": {
+      "thinking_tokens": 27
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 9058
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 405,
+        "cache_read_input_tokens": 8761,
+        "cache_creation_input_tokens": 297,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 297,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_id": "claude-sonnet-5-5",
+  "stop": "final",
+  "finished": "2026-12-18T01:37:11.960Z",
+  "seconds": 9
+}

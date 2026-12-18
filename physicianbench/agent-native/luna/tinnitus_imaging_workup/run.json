@@ -1,0 +1,23 @@
+{
+  "at": 1703491200000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "tinnitus_imaging_workup",
+  "arm": "agent-native",
+  "model_key": "luna",
+  "model": "gpt-6-luna",
+  "branch": "pb-v3-an-luna-0a4bbdd9-at1703491200000",
+  "started": "2026-12-18T01:40:12.329Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 385843,
+    "cached_input_tokens": 349509,
+    "output_tokens": 1431
+  },
+  "model_id": "gpt-6-luna",
+  "finished": "2026-12-18T01:40:47.077Z",
+  "seconds": 35
+}

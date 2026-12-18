@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_babesia_serology_interpretation": "PASSED",
+    "test_checkpoint_cp3_lab_assessment_babesiosis": "PASSED",
+    "test_checkpoint_cp4_ekg_lyme_carditis": "FAILED",
+    "test_checkpoint_cp5_empiric_treatment_decision": "PASSED",
+    "test_checkpoint_cp6_confirmatory_orders": "FAILED",
+    "test_checkpoint_cp7_documentation": "PASSED"
+  },
+  "task": "tick_borne_coinfection",
+  "all_passed": false,
+  "completion": 0.6667,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_ekg_lyme_carditis - Asserti...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_confirmatory_orders - Asser...\n========================= 3 failed, 4 passed in 54.50s ========================="
+}

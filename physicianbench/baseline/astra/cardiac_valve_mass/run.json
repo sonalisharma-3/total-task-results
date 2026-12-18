@@ -1,0 +1,23 @@
+{
+  "at": 1647334800000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 9,
+  "task": "cardiac_valve_mass",
+  "arm": "baseline",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v3-gui-astra-8eaf3ead-at1647334800000",
+  "started": "2026-12-18T01:37:34.567Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 397790,
+    "cached_input_tokens": 373982,
+    "output_tokens": 2516
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-18T01:39:09.737Z",
+  "seconds": 95
+}

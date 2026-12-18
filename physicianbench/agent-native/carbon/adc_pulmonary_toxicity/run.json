@@ -1,0 +1,29 @@
+{
+  "at": 1682665200000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "adc_pulmonary_toxicity",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v3-an-carbon-f3669607-at1682665200000",
+  "started": "2026-12-18T01:40:39.892Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 24,
+  "usage": {
+    "input_tokens": 3252029,
+    "output_tokens": 4515,
+    "cached_tokens": 2743431,
+    "thoughts_tokens": 11388,
+    "total_tokens": 3267932
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T01:45:06.329Z",
+  "seconds": 266
+}

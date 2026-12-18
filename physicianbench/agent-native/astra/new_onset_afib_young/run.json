@@ -1,0 +1,23 @@
+{
+  "at": 1680131160000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "new_onset_afib_young",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v3-an-astra-fa9a4dcc-at1680131160000",
+  "started": "2026-12-18T01:39:20.095Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 268714,
+    "cached_input_tokens": 249741,
+    "output_tokens": 3905
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-18T01:41:06.763Z",
+  "seconds": 107
+}

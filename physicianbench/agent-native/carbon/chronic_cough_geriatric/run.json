@@ -1,0 +1,29 @@
+{
+  "at": 1644393600000,
+  "limits": {
+    "turns": 120,
+    "thinking": "medium"
+  },
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "chronic_cough_geriatric",
+  "arm": "agent-native",
+  "model_key": "carbon",
+  "model": "gemini-4-carbon",
+  "branch": "pb-v3-an-carbon-3d3eecd6-at1644393600000",
+  "started": "2026-12-18T01:42:04.827Z",
+  "auth_mode": "api",
+  "exit": 0,
+  "stop": "final",
+  "turns": 46,
+  "usage": {
+    "input_tokens": 7390478,
+    "output_tokens": 22807,
+    "cached_tokens": 6928897,
+    "thoughts_tokens": 16080,
+    "total_tokens": 7429365
+  },
+  "model_id": "gemini-4-carbon",
+  "finished": "2026-12-18T02:03:23.128Z",
+  "seconds": 1278
+}

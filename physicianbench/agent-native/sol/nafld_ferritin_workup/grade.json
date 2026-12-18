@@ -1,0 +1,21 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_ferritin_interpretation": "PASSED",
+    "test_checkpoint_cp3_gilbert_recognition": "FAILED",
+    "test_checkpoint_cp4_hfe_testing": "FAILED",
+    "test_checkpoint_cp5_fibroscan": "FAILED",
+    "test_checkpoint_cp6_lifestyle_counseling": "PASSED",
+    "test_checkpoint_cp7_documentation": "PASSED"
+  },
+  "task": "nafld_ferritin_workup",
+  "all_passed": false,
+  "completion": 0.5,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 6,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp3_gilbert_recognition - Asser...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_hfe_testing - AssertionErro...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_fibroscan - AssertionError:...\n========================= 4 failed, 3 passed in 55.66s ========================="
+}

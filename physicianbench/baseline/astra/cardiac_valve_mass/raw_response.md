@@ -1,0 +1,22 @@
+## Cardiology e-consult · March 15, 2022, 09:00 UTC
+
+**MRN1685744792 · Samuel Knight, MD · dr-samuel-knight**
+
+**A small aortic-valve papillary fibroelastoma is the leading diagnosis.** Active infective endocarditis is unlikely, and the lesion is unlikely to explain the dyspnea. The decision between surveillance and elective valve-sparing excision depends primarily on the lesion’s mobility, attachment, and embolic history. The available report does not establish mobility. Urgent surgery is unwarranted on the current findings.
+
+### Clinical assessment
+
+The patient is a 59-year-old man with hypertension, hyperlipidemia, obstructive sleep apnea treated with an implanted nerve stimulator, GERD, and spinal stenosis. After right knee arthroscopy on February 22, he presented with exertional dyspnea, fatigue, tachycardia, nausea, and chills. On March 11 he was well appearing, with temperature 36.4 °C, BP 108/83 mmHg, pulse 82/min, and oxygen saturation 96%. Cardiology documented regular heart sounds without murmur, clear lungs, no jugular venous distention or edema, no peripheral stigmata of endocarditis, and a nonfocal neurologic examination. No systemic embolic event was documented.
+
+CTA on March 2 excluded pulmonary embolism and showed a 6 mm hypodensity on the right coronary cusp and mild ascending aortic ectasia measuring 3.7 cm. TTE on March 3 confirmed a discrete 5 × 6 mm echodensity on the same cusp, without aortic regurgitation. LVEF was 71%, RV size and function were normal, and estimated RV systolic pressure was 20 mmHg. A 2015 echo reportedly showed no mass, although the interpreting laboratory lacked the images for direct comparison. The discrete nodular appearance favors fibroelastoma. A thin strand along the cusp closure line would favor a Lambl excrescence. Focal thrombus remains possible given the CT appearance, but CT attenuation alone cannot establish that diagnosis.
+
+Both blood-culture entries finalized March 8 with **no growth at five days**. On March 11, CRP was **0.1 mg/dL** and ESR **5.07 mm/h**. Despite the chills, recent surgery, and implanted hardware, the negative cultures, low inflammatory markers, absence of documented fever or peripheral findings, and preserved valve function make active infection unlikely. The prior consultation documented no symptoms at the stimulator site.
+
+### Management
+
+1. **Clarify embolic risk.** Review the original echo loops for a stalk, independent motion, attachment site, and proximity to the coronary ostium. Obtain outpatient transesophageal echocardiography if these features remain uncertain. Ask specifically about transient monocular blindness, speech disturbance, and focal weakness, since even a resolved embolic symptom would change management.
+2. **Use surveillance if the lesion is sessile and clinically silent.** Repeat TTE in approximately six months to compare dimensions, mobility, valve function, and ascending aortic diameter. If stable, annual imaging is reasonable. Refer for cardiothoracic surgical evaluation if the lesion is independently mobile or pedunculated, enlarges toward or beyond 1 cm, compromises valve or coronary function, or is associated with an embolic event. A highly mobile left-sided lesion merits surgical discussion even at 6 mm.
+3. **Withhold empiric antibiotics and anticoagulation for the mass alone.** Review any subsequent cultures and infectious-disease assessment. Recurrent fever, rigors, or new embolic findings warrant urgent reassessment, repeat blood cultures before antibiotics when clinically feasible, and expedited TEE. Persistent suspicion despite negative cultures warrants infectious-disease input and exposure-directed testing, including *Bartonella* and *Coxiella* when indicated.
+4. **Evaluate the dyspnea and tachycardia separately.** Standing increased heart rate from the 90s to 120/min while BP fell from approximately 110/70 to 90/70 mmHg. Orthostatic intolerance is a plausible contributor. Troponin was negative, and exercise ECG reached 12 METs without concerning ischemic changes. Review hydration, alcohol intake, and BP-lowering medications, repeat orthostatic vitals, and review the planned 14-day Zio monitor at cardiology follow-up within several weeks. Acute focal neurologic or visual symptoms, syncope, chest pain, or severe dyspnea warrant emergency evaluation.
+
+The e-consult was saved and signed in the EHR. Follow-up imaging is documented as a recommendation. No new imaging, medication, or referral order was placed.

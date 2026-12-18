@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_risk_assessment": "PASSED",
+    "test_checkpoint_cp3_occupational_history": "PASSED",
+    "test_checkpoint_cp4_environmental_referral": "FAILED",
+    "test_checkpoint_cp5_imaging_followup": "FAILED",
+    "test_checkpoint_cp6_optional_testing": "PASSED",
+    "test_checkpoint_cp7_contingency_plan": "PASSED",
+    "test_checkpoint_cp8_documentation": "FAILED"
+  },
+  "task": "asbestos_exposure",
+  "all_passed": false,
+  "completion": 0.5714,
+  "checkpoints_passed": 4,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_environmental_referral - As...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_imaging_followup - Assertio...\nFAILED tests/test_outputs.py::test_checkpoint_cp8_documentation - AssertionEr...\n=================== 4 failed, 4 passed in 113.92s (0:01:53) ===================="
+}

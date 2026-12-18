@@ -1,0 +1,23 @@
+{
+  "at": 1697927400000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 9,
+  "task": "chronic_abdominal_pain_bowel",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v3-gui-sol-9563b59f-at1697927400000",
+  "started": "2026-12-18T01:37:34.740Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 1026687,
+    "cached_input_tokens": 967304,
+    "output_tokens": 3958
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T01:39:30.839Z",
+  "seconds": 116
+}

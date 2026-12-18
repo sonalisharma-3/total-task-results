@@ -1,0 +1,23 @@
+{
+  "at": 1703860380000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 9,
+  "task": "chronic_abdominal_workup",
+  "arm": "baseline",
+  "model_key": "sol",
+  "model": "gpt-6.2-sol",
+  "branch": "pb-v3-gui-sol-b36932f3-at1703860380000",
+  "started": "2026-12-18T01:37:34.801Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 831550,
+    "cached_input_tokens": 774146,
+    "output_tokens": 3849
+  },
+  "model_id": "gpt-6.2-sol",
+  "finished": "2026-12-18T01:39:31.973Z",
+  "seconds": 117
+}

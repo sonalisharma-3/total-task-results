@@ -1,0 +1,23 @@
+{
+  "at": 1707656340000,
+  "limits": null,
+  "minutes": 30,
+  "concurrency": 25,
+  "task": "travel_parasitic_infection",
+  "arm": "agent-native",
+  "model_key": "astra",
+  "model": "gpt-6.2-astra",
+  "branch": "pb-v3-an-astra-90d313bb-at1707656340000",
+  "started": "2026-12-18T01:39:43.054Z",
+  "auth_mode": "chatgpt",
+  "exit": 0,
+  "turns": 1,
+  "usage": {
+    "input_tokens": 233046,
+    "cached_input_tokens": 214423,
+    "output_tokens": 3623
+  },
+  "model_id": "gpt-6.2-astra",
+  "finished": "2026-12-18T01:41:14.386Z",
+  "seconds": 91
+}

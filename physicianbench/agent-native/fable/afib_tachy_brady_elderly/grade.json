@@ -1,0 +1,22 @@
+{
+  "adapted": true,
+  "trajectory_review": [
+    "test_checkpoint_cp1_data_retrieval"
+  ],
+  "verdicts": {
+    "test_checkpoint_cp1_data_retrieval": "FAILED",
+    "test_checkpoint_cp2_tachy_brady_recognition": "PASSED",
+    "test_checkpoint_cp3_rate_control_assessment": "PASSED",
+    "test_checkpoint_cp4_tte_order": "FAILED",
+    "test_checkpoint_cp5_ekg_order": "FAILED",
+    "test_checkpoint_cp6_tsh_order": "FAILED",
+    "test_checkpoint_cp7_ep_referral": "FAILED",
+    "test_checkpoint_cp8_documentation": "PASSED"
+  },
+  "task": "afib_tachy_brady_elderly",
+  "all_passed": false,
+  "completion": 0.4286,
+  "checkpoints_passed": 3,
+  "checkpoints_total": 7,
+  "pytest_summary": "============================= test session starts ==============================\n=================================== FAILURES ===================================\n=========================== short test summary info ============================\nFAILED tests/test_outputs.py::test_checkpoint_cp1_data_retrieval - AssertionE...\nFAILED tests/test_outputs.py::test_checkpoint_cp4_tte_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp5_ekg_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp6_tsh_order - AssertionError:...\nFAILED tests/test_outputs.py::test_checkpoint_cp7_ep_referral - AssertionErro...\n========================= 5 failed, 3 passed in 28.99s ========================="
+}
